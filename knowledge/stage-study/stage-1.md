@@ -90,6 +90,9 @@
 ### 命令调用的已执行样本（2026-11-29）
 `/stage/11/apply 为什么Hermes同名命令可能调用不同技能？` 是具体专业问题，不是第11板块学习报告。依据[关键词正本](../foundations/expert-concept-navigation-v0.1.md)的名称/概念/对象分离与[具名专家审计](../../research/2026-11-27-named-expert-methods-and-defect-audit.md)的专家问题表征、关键线索选择，再用实际Hermes命令分派及组合包源码核别名归一化、同名优先级、成员加载和缓存。结论、适用边界与12项字面反例见[现有评测正本](../../evaluation/first-cross-domain-tests.md#2026-11-29命令式知识调用样本与反例本会话语义诊断非独立模型测试)。该调用可按需要结合 /research/search、/expert/method、/verify，不强制读取11的所有主题或执行完整研究；不证明11阶段已掌握或独立模型调用改善。
 
+### 第11板块正式纵深研究：首批知识与实际应用（2026-11-29）
+[专业关键词正本7A](../foundations/expert-concept-navigation-v0.1.md#7a-第11板块纵深知识从术语到可区分的专业问题空间2026-11-29)已实质补入Taylor信息需求连续谱、Belkin ASK摘要、Chi等分类实验与同形异机制设计、SKOS关系语义、Bates六种探索策略、Manning等全局/局部查询扩展概要及实际条件。前述3历史导航、6主题、11候选跨阶段关系全部保留。原始F01–F07及11月知识母本尚未取得；本轮只恢复仓库有效整合内容，不声称历史全量恢复。02/12/22/31/32的关系在正本中按不同能力责任组织。调用样本：用 /stage/11/apply 结合 /research/search、/verify 诊断真实 Hummingbot API #158，识别为双市场行情准备遗漏而非策略盈利问题；通过真实issue、修复差异及回归测试核查，并执行4组简化逻辑对照。详见[评测](../../evaluation/first-cross-domain-tests.md#2026-11-29第11板块专业问题表征实际应用)。初步专业研究已开始，未完成全板块、个人掌握或独立调用增益。未读：ISO704全文、Furnas原文、Belkin全文、Gentner和Klein原始方法及完整检索算法；按后续专业问题优先深化，而非重复组织。
+
 <a name="sub-12"></a>
 
 ## 12 一线实践、文献与搜索
