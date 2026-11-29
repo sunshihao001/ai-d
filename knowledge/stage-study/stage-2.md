@@ -4,6 +4,8 @@
 
 [返回阶段总入口](README.md) · [当前专业知识正本](https://github.com/sunshihao001/ai-d/blob/f832000a57fa06ffebe2d13eaff0628dbdec50d2/knowledge/2026-11-27-professional-knowledge-and-leverage.md) · [现行执行入口](https://github.com/sunshihao001/ai-d/blob/f832000a57fa06ffebe2d13eaff0628dbdec50d2/AGENTS.md)
 
+<a name="sub-21"></a>
+
 ## 21 概念、抽象与颗粒度
 
 **研究范围**：术语、概念图、抽象层级、颗粒度、分解与浓缩。
@@ -32,6 +34,8 @@
 
 ### 跨阶段关系（0个其他子阶段知识节点）
 - 旧卡未列出跨阶段节点；不能据此认定无依赖，按实际对象与原件继续发现。
+
+<a name="sub-22"></a>
 
 ## 22 机制、专家判断与跨域迁移
 
@@ -135,11 +139,13 @@
 - [research/expert-cognition-distillation-positioning-2026-11-06.md](https://github.com/sunshihao001/ai-d/blob/f832000a57fa06ffebe2d13eaff0628dbdec50d2/research/expert-cognition-distillation-positioning-2026-11-06.md) — 研究／入口；目录定位；待细粒度语义校勘
 
 ### 跨阶段关系（5个其他子阶段知识节点）
-- K-INTENT 意图形成与专业问题表征 → [阶段0/02](stage-0.md#02-意图与目标演化)
-- K-UNKNOWN 未知发现与机制桥接 → [阶段1/13](stage-1.md#13-探索范围与机会选择)
-- K-DATA 源级数据语义与真实可用性 → [阶段5/52](stage-5.md#52-时间、数据与对象契约)
-- K-AUTH 授权与主动性边界 → [阶段0/03](stage-0.md#03-委托、学习与授权)
-- K-EVOLVE 反馈进化与可复用成果 → [阶段6/62](stage-6.md#62-反馈、失败与认知债务)
+- K-INTENT 意图形成与专业问题表征 → [阶段0/02](stage-0.md#sub-02)
+- K-UNKNOWN 未知发现与机制桥接 → [阶段1/13](stage-1.md#sub-13)
+- K-DATA 源级数据语义与真实可用性 → [阶段5/52](stage-5.md#sub-52)
+- K-AUTH 授权与主动性边界 → [阶段0/03](stage-0.md#sub-03)
+- K-EVOLVE 反馈进化与可复用成果 → [阶段6/62](stage-6.md#sub-62)
+
+<a name="sub-23"></a>
 
 ## 23 来源、事实与证据
 
@@ -195,8 +201,8 @@
 - [research/2026-11-07-theoretical-triangulation-provisional-acceptance.md](https://github.com/sunshihao001/ai-d/blob/f832000a57fa06ffebe2d13eaff0628dbdec50d2/research/2026-11-07-theoretical-triangulation-provisional-acceptance.md) — 研究／入口；有知识点关联；文件级归属
 
 ### 跨阶段关系（4个其他子阶段知识节点）
-- K-HOOK 认知钩子与跨层追溯 → [阶段4/43](stage-4.md#43-运行、交付与工程依赖)
-- K-EVAL 验证层级与证据门槛 → [阶段5/51](stage-5.md#51-专业指标、独立真值与反证)
-- K-CONT 跨会话状态与知识保全 → [阶段6/61](stage-6.md#61-知识组织、索引与承接)
-- K-EVOLVE 反馈进化与可复用成果 → [阶段6/62](stage-6.md#62-反馈、失败与认知债务)
+- K-HOOK 认知钩子与跨层追溯 → [阶段4/43](stage-4.md#sub-43)
+- K-EVAL 验证层级与证据门槛 → [阶段5/51](stage-5.md#sub-51)
+- K-CONT 跨会话状态与知识保全 → [阶段6/61](stage-6.md#sub-61)
+- K-EVOLVE 反馈进化与可复用成果 → [阶段6/62](stage-6.md#sub-62)
 

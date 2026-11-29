@@ -4,6 +4,8 @@
 
 [返回阶段总入口](README.md) · [当前专业知识正本](https://github.com/sunshihao001/ai-d/blob/f832000a57fa06ffebe2d13eaff0628dbdec50d2/knowledge/2026-11-27-professional-knowledge-and-leverage.md) · [现行执行入口](https://github.com/sunshihao001/ai-d/blob/f832000a57fa06ffebe2d13eaff0628dbdec50d2/AGENTS.md)
 
+<a name="sub-41"></a>
+
 ## 41 成熟能力与专业成品继承
 
 **研究范围**：成熟能力、技能、专业成品、方法与工具复用。
@@ -91,11 +93,13 @@
 - [research/2026-11-27-whole-goal-alignment-and-mature-practice.md](https://github.com/sunshihao001/ai-d/blob/f832000a57fa06ffebe2d13eaff0628dbdec50d2/research/2026-11-27-whole-goal-alignment-and-mature-practice.md) — 研究／入口；目录定位；待细粒度语义校勘
 
 ### 跨阶段关系（5个其他子阶段知识节点）
-- K-RUNTIME 运行环境与认知责任分离 → [阶段4/43](stage-4.md#43-运行、交付与工程依赖)
-- K-RESILIENCE 固定决策与事后适应 → [阶段4/42](stage-4.md#42-不同领域实际应用)
-- K-DECISION 历史决策的适用边界与复查 → [阶段6/63](stage-6.md#63-证据资产、历史与版本)
-- K-EVAL 验证层级与证据门槛 → [阶段5/51](stage-5.md#51-专业指标、独立真值与反证)
-- K-POLLUTE 知识污染与纠偏 → [阶段6/62](stage-6.md#62-反馈、失败与认知债务)
+- K-RUNTIME 运行环境与认知责任分离 → [阶段4/43](stage-4.md#sub-43)
+- K-RESILIENCE 固定决策与事后适应 → [阶段4/42](stage-4.md#sub-42)
+- K-DECISION 历史决策的适用边界与复查 → [阶段6/63](stage-6.md#sub-63)
+- K-EVAL 验证层级与证据门槛 → [阶段5/51](stage-5.md#sub-51)
+- K-POLLUTE 知识污染与纠偏 → [阶段6/62](stage-6.md#sub-62)
+
+<a name="sub-42"></a>
 
 ## 42 不同领域实际应用
 
@@ -213,8 +217,10 @@
 - [research/artifacts/v23.6-network-resilience/solve.py](https://github.com/sunshihao001/ai-d/blob/f832000a57fa06ffebe2d13eaff0628dbdec50d2/research/artifacts/v23.6-network-resilience/solve.py) — 证据／原始产物；目录定位；待细粒度语义校勘
 
 ### 跨阶段关系（2个其他子阶段知识节点）
-- K-CAP 外部成熟能力吸收与组合 → [阶段4/41](stage-4.md#41-成熟能力与专业成品继承)
-- K-EVAL 验证层级与证据门槛 → [阶段5/51](stage-5.md#51-专业指标、独立真值与反证)
+- K-CAP 外部成熟能力吸收与组合 → [阶段4/41](stage-4.md#sub-41)
+- K-EVAL 验证层级与证据门槛 → [阶段5/51](stage-5.md#sub-51)
+
+<a name="sub-43"></a>
 
 ## 43 运行、交付与工程依赖
 
@@ -281,11 +287,11 @@
 - [research/workflow-components-and-boundaries.md](https://github.com/sunshihao001/ai-d/blob/f832000a57fa06ffebe2d13eaff0628dbdec50d2/research/workflow-components-and-boundaries.md) — 研究／入口；有知识点关联；文件级归属
 
 ### 跨阶段关系（7个其他子阶段知识节点）
-- K-FACET 多轴知识组织 → [阶段6/61](stage-6.md#61-知识组织、索引与承接)
-- K-PROV 主张与证据独立 → [阶段2/23](stage-2.md#23-来源、事实与证据)
-- K-CONT 跨会话状态与知识保全 → [阶段6/61](stage-6.md#61-知识组织、索引与承接)
-- K-CAP 外部成熟能力吸收与组合 → [阶段4/41](stage-4.md#41-成熟能力与专业成品继承)
-- K-AUTH 授权与主动性边界 → [阶段0/03](stage-0.md#03-委托、学习与授权)
-- K-EVAL 验证层级与证据门槛 → [阶段5/51](stage-5.md#51-专业指标、独立真值与反证)
-- K-STOP 研究停止与价值判断 → [阶段1/13](stage-1.md#13-探索范围与机会选择)
+- K-FACET 多轴知识组织 → [阶段6/61](stage-6.md#sub-61)
+- K-PROV 主张与证据独立 → [阶段2/23](stage-2.md#sub-23)
+- K-CONT 跨会话状态与知识保全 → [阶段6/61](stage-6.md#sub-61)
+- K-CAP 外部成熟能力吸收与组合 → [阶段4/41](stage-4.md#sub-41)
+- K-AUTH 授权与主动性边界 → [阶段0/03](stage-0.md#sub-03)
+- K-EVAL 验证层级与证据门槛 → [阶段5/51](stage-5.md#sub-51)
+- K-STOP 研究停止与价值判断 → [阶段1/13](stage-1.md#sub-13)
 

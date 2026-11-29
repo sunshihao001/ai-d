@@ -4,6 +4,8 @@
 
 [返回阶段总入口](README.md) · [当前专业知识正本](https://github.com/sunshihao001/ai-d/blob/f832000a57fa06ffebe2d13eaff0628dbdec50d2/knowledge/2026-11-27-professional-knowledge-and-leverage.md) · [现行执行入口](https://github.com/sunshihao001/ai-d/blob/f832000a57fa06ffebe2d13eaff0628dbdec50d2/AGENTS.md)
 
+<a name="sub-01"></a>
+
 ## 01 价值与能力边界
 
 **研究范围**：智能资本、能力利用落差、现实价值与目标层级。
@@ -66,10 +68,12 @@
 - [decisions/2026-11-05-goal-options.md](https://github.com/sunshihao001/ai-d/blob/f832000a57fa06ffebe2d13eaff0628dbdec50d2/decisions/2026-11-05-goal-options.md) — 决策；有知识点关联；文件级归属
 
 ### 跨阶段关系（4个其他子阶段知识节点）
-- K-INTENT 意图形成与专业问题表征 → [阶段0/02](stage-0.md#02-意图与目标演化)
-- K-DECISION 历史决策的适用边界与复查 → [阶段6/63](stage-6.md#63-证据资产、历史与版本)
-- K-LEARN 人机认知增强与真实学习 → [阶段5/53](stage-5.md#53-实际收益与个人学习迁移)
-- K-HOOK 认知钩子与跨层追溯 → [阶段4/43](stage-4.md#43-运行、交付与工程依赖)
+- K-INTENT 意图形成与专业问题表征 → [阶段0/02](stage-0.md#sub-02)
+- K-DECISION 历史决策的适用边界与复查 → [阶段6/63](stage-6.md#sub-63)
+- K-LEARN 人机认知增强与真实学习 → [阶段5/53](stage-5.md#sub-53)
+- K-HOOK 认知钩子与跨层追溯 → [阶段4/43](stage-4.md#sub-43)
+
+<a name="sub-02"></a>
 
 ## 02 意图与目标演化
 
@@ -117,10 +121,12 @@
 - [research/2026-11-29-adaptive-human-ai-cognitive-collaboration.md](https://github.com/sunshihao001/ai-d/blob/f832000a57fa06ffebe2d13eaff0628dbdec50d2/research/2026-11-29-adaptive-human-ai-cognitive-collaboration.md) — 研究候选；当前增量：多职责关联，外部来源/代码静态读，未独立验证
 
 ### 跨阶段关系（4个其他子阶段知识节点）
-- K-GOAL 根本目标与智能资本 → [阶段0/01](stage-0.md#01-价值与能力边界)
-- K-EXPERT 具名专家方法而非角色 → [阶段2/22](stage-2.md#22-机制、专家判断与跨域迁移)
-- K-UNKNOWN 未知发现与机制桥接 → [阶段1/13](stage-1.md#13-探索范围与机会选择)
-- K-PROMPT 提示词与知识承接的关系 → [阶段3/31](stage-3.md#31-专业表征与提示词表达)
+- K-GOAL 根本目标与智能资本 → [阶段0/01](stage-0.md#sub-01)
+- K-EXPERT 具名专家方法而非角色 → [阶段2/22](stage-2.md#sub-22)
+- K-UNKNOWN 未知发现与机制桥接 → [阶段1/13](stage-1.md#sub-13)
+- K-PROMPT 提示词与知识承接的关系 → [阶段3/31](stage-3.md#sub-31)
+
+<a name="sub-03"></a>
 
 ## 03 委托、学习与授权
 
@@ -164,6 +170,6 @@
 - 无独立主归属文件；必须沿上方实际原件调用，不能误判为没有知识。
 
 ### 跨阶段关系（2个其他子阶段知识节点）
-- K-RECEIPT 知识实际使用的行动收据 → [阶段4/43](stage-4.md#43-运行、交付与工程依赖)
-- K-UI 同源人机工作台 → [阶段6/61](stage-6.md#61-知识组织、索引与承接)
+- K-RECEIPT 知识实际使用的行动收据 → [阶段4/43](stage-4.md#sub-43)
+- K-UI 同源人机工作台 → [阶段6/61](stage-6.md#sub-61)
 

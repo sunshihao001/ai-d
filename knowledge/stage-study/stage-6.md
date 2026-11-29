@@ -4,6 +4,8 @@
 
 [返回阶段总入口](README.md) · [当前专业知识正本](https://github.com/sunshihao001/ai-d/blob/f832000a57fa06ffebe2d13eaff0628dbdec50d2/knowledge/2026-11-27-professional-knowledge-and-leverage.md) · [现行执行入口](https://github.com/sunshihao001/ai-d/blob/f832000a57fa06ffebe2d13eaff0628dbdec50d2/AGENTS.md)
 
+<a name="sub-61"></a>
+
 ## 61 知识组织、索引与承接
 
 **研究范围**：知识组织、索引、关系、版本入口、跨会话状态与工作台。
@@ -100,11 +102,13 @@
 - [docs/knowledge-workbench/professional-knowledge-atlas.html](https://github.com/sunshihao001/ai-d/blob/f832000a57fa06ffebe2d13eaff0628dbdec50d2/docs/knowledge-workbench/professional-knowledge-atlas.html) — 导航投影；当前增量：投影非专业证据
 
 ### 跨阶段关系（5个其他子阶段知识节点）
-- K-HOOK 认知钩子与跨层追溯 → [阶段4/43](stage-4.md#43-运行、交付与工程依赖)
-- K-PROV 主张与证据独立 → [阶段2/23](stage-2.md#23-来源、事实与证据)
-- K-EVOLVE 反馈进化与可复用成果 → [阶段6/62](stage-6.md#62-反馈、失败与认知债务)
-- K-UNKNOWN 未知发现与机制桥接 → [阶段1/13](stage-1.md#13-探索范围与机会选择)
-- K-BUDGET 深度生产与执行预算 → [阶段4/43](stage-4.md#43-运行、交付与工程依赖)
+- K-HOOK 认知钩子与跨层追溯 → [阶段4/43](stage-4.md#sub-43)
+- K-PROV 主张与证据独立 → [阶段2/23](stage-2.md#sub-23)
+- K-EVOLVE 反馈进化与可复用成果 → [阶段6/62](stage-6.md#sub-62)
+- K-UNKNOWN 未知发现与机制桥接 → [阶段1/13](stage-1.md#sub-13)
+- K-BUDGET 深度生产与执行预算 → [阶段4/43](stage-4.md#sub-43)
+
+<a name="sub-62"></a>
 
 ## 62 反馈、失败与认知债务
 
@@ -174,10 +178,12 @@
 - [research/2026-11-27-semantic-activation-v3-execution.md](https://github.com/sunshihao001/ai-d/blob/f832000a57fa06ffebe2d13eaff0628dbdec50d2/research/2026-11-27-semantic-activation-v3-execution.md) — 研究／入口；目录定位；待细粒度语义校勘
 
 ### 跨阶段关系（4个其他子阶段知识节点）
-- K-PROMPT 提示词与知识承接的关系 → [阶段3/31](stage-3.md#31-专业表征与提示词表达)
-- K-EVAL 验证层级与证据门槛 → [阶段5/51](stage-5.md#51-专业指标、独立真值与反证)
-- K-CONT 跨会话状态与知识保全 → [阶段6/61](stage-6.md#61-知识组织、索引与承接)
-- K-PROV 主张与证据独立 → [阶段2/23](stage-2.md#23-来源、事实与证据)
+- K-PROMPT 提示词与知识承接的关系 → [阶段3/31](stage-3.md#sub-31)
+- K-EVAL 验证层级与证据门槛 → [阶段5/51](stage-5.md#sub-51)
+- K-CONT 跨会话状态与知识保全 → [阶段6/61](stage-6.md#sub-61)
+- K-PROV 主张与证据独立 → [阶段2/23](stage-2.md#sub-23)
+
+<a name="sub-63"></a>
 
 ## 63 证据资产、历史与版本
 
@@ -279,7 +285,7 @@
 - [research/AI-D-THOUGHT-EVOLUTION.md](https://github.com/sunshihao001/ai-d/blob/f832000a57fa06ffebe2d13eaff0628dbdec50d2/research/AI-D-THOUGHT-EVOLUTION.md) — 历史综述；当前增量：历史归纳，非现行强制规则
 
 ### 跨阶段关系（3个其他子阶段知识节点）
-- K-GOAL 根本目标与智能资本 → [阶段0/01](stage-0.md#01-价值与能力边界)
-- K-CAP 外部成熟能力吸收与组合 → [阶段4/41](stage-4.md#41-成熟能力与专业成品继承)
-- K-INTENT 意图形成与专业问题表征 → [阶段0/02](stage-0.md#02-意图与目标演化)
+- K-GOAL 根本目标与智能资本 → [阶段0/01](stage-0.md#sub-01)
+- K-CAP 外部成熟能力吸收与组合 → [阶段4/41](stage-4.md#sub-41)
+- K-INTENT 意图形成与专业问题表征 → [阶段0/02](stage-0.md#sub-02)
 

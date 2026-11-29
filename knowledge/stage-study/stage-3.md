@@ -4,6 +4,8 @@
 
 [返回阶段总入口](README.md) · [当前专业知识正本](https://github.com/sunshihao001/ai-d/blob/f832000a57fa06ffebe2d13eaff0628dbdec50d2/knowledge/2026-11-27-professional-knowledge-and-leverage.md) · [现行执行入口](https://github.com/sunshihao001/ai-d/blob/f832000a57fa06ffebe2d13eaff0628dbdec50d2/AGENTS.md)
 
+<a name="sub-31"></a>
+
 ## 31 专业表征与提示词表达
 
 **研究范围**：专业表征、提示词工程、语义表达、示范与反馈优化。
@@ -79,10 +81,12 @@
 - [research/2026-11-27-v23-3-verified-solutions-and-prompt-regression.md](https://github.com/sunshihao001/ai-d/blob/f832000a57fa06ffebe2d13eaff0628dbdec50d2/research/2026-11-27-v23-3-verified-solutions-and-prompt-regression.md) — 研究／入口；有知识点关联；文件级归属
 
 ### 跨阶段关系（4个其他子阶段知识节点）
-- K-SEARCH 上下文筛选与探索权衡 → [阶段1/12](stage-1.md#12-一线实践、文献与搜索)
-- K-INTENT 意图形成与专业问题表征 → [阶段0/02](stage-0.md#02-意图与目标演化)
-- K-DEFECT 提示词失败分析与评价回归 → [阶段5/51](stage-5.md#51-专业指标、独立真值与反证)
-- K-POLLUTE 知识污染与纠偏 → [阶段6/62](stage-6.md#62-反馈、失败与认知债务)
+- K-SEARCH 上下文筛选与探索权衡 → [阶段1/12](stage-1.md#sub-12)
+- K-INTENT 意图形成与专业问题表征 → [阶段0/02](stage-0.md#sub-02)
+- K-DEFECT 提示词失败分析与评价回归 → [阶段5/51](stage-5.md#sub-51)
+- K-POLLUTE 知识污染与纠偏 → [阶段6/62](stage-6.md#sub-62)
+
+<a name="sub-32"></a>
 
 ## 32 知识选择与上下文
 
@@ -109,6 +113,8 @@
 
 ### 跨阶段关系（0个其他子阶段知识节点）
 - 旧卡未列出跨阶段节点；不能据此认定无依赖，按实际对象与原件继续发现。
+
+<a name="sub-33"></a>
 
 ## 33 多轮对话、独立重启与协作
 
@@ -168,5 +174,5 @@
 - [research/artifacts/mobile-chat-continuity/double_outage_results.json](https://github.com/sunshihao001/ai-d/blob/f832000a57fa06ffebe2d13eaff0628dbdec50d2/research/artifacts/mobile-chat-continuity/double_outage_results.json) — 证据／原始产物；目录定位；待细粒度语义校勘
 
 ### 跨阶段关系（1个其他子阶段知识节点）
-- K-INTENT 意图形成与专业问题表征 → [阶段0/02](stage-0.md#02-意图与目标演化)
+- K-INTENT 意图形成与专业问题表征 → [阶段0/02](stage-0.md#sub-02)
 

@@ -4,6 +4,8 @@
 
 [返回阶段总入口](README.md) · [当前专业知识正本](https://github.com/sunshihao001/ai-d/blob/f832000a57fa06ffebe2d13eaff0628dbdec50d2/knowledge/2026-11-27-professional-knowledge-and-leverage.md) · [现行执行入口](https://github.com/sunshihao001/ai-d/blob/f832000a57fa06ffebe2d13eaff0628dbdec50d2/AGENTS.md)
 
+<a name="sub-51"></a>
+
 ## 51 专业指标、独立真值与反证
 
 **研究范围**：专业评价、反证、独立真值、回归与非支配方案。
@@ -73,15 +75,17 @@
 - [research/artifacts/semantic-reorganization/v4-dispatch-regression.json](https://github.com/sunshihao001/ai-d/blob/f832000a57fa06ffebe2d13eaff0628dbdec50d2/research/artifacts/semantic-reorganization/v4-dispatch-regression.json) — 证据／原始产物；目录定位；待细粒度语义校勘
 
 ### 跨阶段关系（9个其他子阶段知识节点）
-- K-PROMPT 提示词与知识承接的关系 → [阶段3/31](stage-3.md#31-专业表征与提示词表达)
-- K-PROV 主张与证据独立 → [阶段2/23](stage-2.md#23-来源、事实与证据)
-- K-TRIANG 理论互证与阶段性认可 → [阶段2/23](stage-2.md#23-来源、事实与证据)
-- K-RECEIPT 知识实际使用的行动收据 → [阶段4/43](stage-4.md#43-运行、交付与工程依赖)
-- K-DATA 源级数据语义与真实可用性 → [阶段5/52](stage-5.md#52-时间、数据与对象契约)
-- K-RESILIENCE 固定决策与事后适应 → [阶段4/42](stage-4.md#42-不同领域实际应用)
-- K-EVOLVE 反馈进化与可复用成果 → [阶段6/62](stage-6.md#62-反馈、失败与认知债务)
-- K-TIME 历史证据与知识可见时点 → [阶段5/52](stage-5.md#52-时间、数据与对象契约)
-- K-CAP 外部成熟能力吸收与组合 → [阶段4/41](stage-4.md#41-成熟能力与专业成品继承)
+- K-PROMPT 提示词与知识承接的关系 → [阶段3/31](stage-3.md#sub-31)
+- K-PROV 主张与证据独立 → [阶段2/23](stage-2.md#sub-23)
+- K-TRIANG 理论互证与阶段性认可 → [阶段2/23](stage-2.md#sub-23)
+- K-RECEIPT 知识实际使用的行动收据 → [阶段4/43](stage-4.md#sub-43)
+- K-DATA 源级数据语义与真实可用性 → [阶段5/52](stage-5.md#sub-52)
+- K-RESILIENCE 固定决策与事后适应 → [阶段4/42](stage-4.md#sub-42)
+- K-EVOLVE 反馈进化与可复用成果 → [阶段6/62](stage-6.md#sub-62)
+- K-TIME 历史证据与知识可见时点 → [阶段5/52](stage-5.md#sub-52)
+- K-CAP 外部成熟能力吸收与组合 → [阶段4/41](stage-4.md#sub-41)
+
+<a name="sub-52"></a>
 
 ## 52 时间、数据与对象契约
 
@@ -130,7 +134,9 @@
 - [research/artifacts/semantic-reorganization/v4-entailment/result.json](https://github.com/sunshihao001/ai-d/blob/f832000a57fa06ffebe2d13eaff0628dbdec50d2/research/artifacts/semantic-reorganization/v4-entailment/result.json) — 证据／原始产物；目录定位；待细粒度语义校勘
 
 ### 跨阶段关系（1个其他子阶段知识节点）
-- K-EVAL 验证层级与证据门槛 → [阶段5/51](stage-5.md#51-专业指标、独立真值与反证)
+- K-EVAL 验证层级与证据门槛 → [阶段5/51](stage-5.md#sub-51)
+
+<a name="sub-53"></a>
 
 ## 53 实际收益与个人学习迁移
 
@@ -182,8 +188,8 @@
 - [research/2026-11-07-human-ai-delegation-performance-learning.md](https://github.com/sunshihao001/ai-d/blob/f832000a57fa06ffebe2d13eaff0628dbdec50d2/research/2026-11-07-human-ai-delegation-performance-learning.md) — 研究／入口；有知识点关联；文件级归属
 
 ### 跨阶段关系（4个其他子阶段知识节点）
-- K-REAL 现实价值及信息价值链 → [阶段0/01](stage-0.md#01-价值与能力边界)
-- K-RECEIPT 知识实际使用的行动收据 → [阶段4/43](stage-4.md#43-运行、交付与工程依赖)
-- K-EVAL 验证层级与证据门槛 → [阶段5/51](stage-5.md#51-专业指标、独立真值与反证)
-- K-DATA 源级数据语义与真实可用性 → [阶段5/52](stage-5.md#52-时间、数据与对象契约)
+- K-REAL 现实价值及信息价值链 → [阶段0/01](stage-0.md#sub-01)
+- K-RECEIPT 知识实际使用的行动收据 → [阶段4/43](stage-4.md#sub-43)
+- K-EVAL 验证层级与证据门槛 → [阶段5/51](stage-5.md#sub-51)
+- K-DATA 源级数据语义与真实可用性 → [阶段5/52](stage-5.md#sub-52)
 

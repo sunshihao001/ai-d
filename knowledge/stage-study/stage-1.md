@@ -4,6 +4,8 @@
 
 [返回阶段总入口](README.md) · [当前专业知识正本](https://github.com/sunshihao001/ai-d/blob/f832000a57fa06ffebe2d13eaff0628dbdec50d2/knowledge/2026-11-27-professional-knowledge-and-leverage.md) · [现行执行入口](https://github.com/sunshihao001/ai-d/blob/f832000a57fa06ffebe2d13eaff0628dbdec50d2/AGENTS.md)
 
+<a name="sub-11"></a>
+
 ## 11 专业关键词与问题空间
 
 **研究范围**：语用、语义解析、领域术语、概念规范化、问题空间。
@@ -36,6 +38,8 @@
 
 ### 跨阶段关系（0个其他子阶段知识节点）
 - 旧卡未列出跨阶段节点；不能据此认定无依赖，按实际对象与原件继续发现。
+
+<a name="sub-12"></a>
 
 ## 12 一线实践、文献与搜索
 
@@ -92,10 +96,12 @@
 - [research/2026-11-16-external-intelligence-layer.md](https://github.com/sunshihao001/ai-d/blob/f832000a57fa06ffebe2d13eaff0628dbdec50d2/research/2026-11-16-external-intelligence-layer.md) — 研究／入口；有知识点关联；文件级归属
 
 ### 跨阶段关系（4个其他子阶段知识节点）
-- K-UNKNOWN 未知发现与机制桥接 → [阶段1/13](stage-1.md#13-探索范围与机会选择)
-- K-PROMPT 提示词与知识承接的关系 → [阶段3/31](stage-3.md#31-专业表征与提示词表达)
-- K-EVAL 验证层级与证据门槛 → [阶段5/51](stage-5.md#51-专业指标、独立真值与反证)
-- K-PROV 主张与证据独立 → [阶段2/23](stage-2.md#23-来源、事实与证据)
+- K-UNKNOWN 未知发现与机制桥接 → [阶段1/13](stage-1.md#sub-13)
+- K-PROMPT 提示词与知识承接的关系 → [阶段3/31](stage-3.md#sub-31)
+- K-EVAL 验证层级与证据门槛 → [阶段5/51](stage-5.md#sub-51)
+- K-PROV 主张与证据独立 → [阶段2/23](stage-2.md#sub-23)
+
+<a name="sub-13"></a>
 
 ## 13 探索范围与机会选择
 
@@ -134,7 +140,7 @@
 - [research/2026-11-07-problem-driven-unknown-discovery.md](https://github.com/sunshihao001/ai-d/blob/f832000a57fa06ffebe2d13eaff0628dbdec50d2/research/2026-11-07-problem-driven-unknown-discovery.md) — 研究／入口；有知识点关联；文件级归属
 
 ### 跨阶段关系（3个其他子阶段知识节点）
-- K-INTENT 意图形成与专业问题表征 → [阶段0/02](stage-0.md#02-意图与目标演化)
-- K-SEARCH 上下文筛选与探索权衡 → [阶段1/12](stage-1.md#12-一线实践、文献与搜索)
-- K-BUDGET 深度生产与执行预算 → [阶段4/43](stage-4.md#43-运行、交付与工程依赖)
+- K-INTENT 意图形成与专业问题表征 → [阶段0/02](stage-0.md#sub-02)
+- K-SEARCH 上下文筛选与探索权衡 → [阶段1/12](stage-1.md#sub-12)
+- K-BUDGET 深度生产与执行预算 → [阶段4/43](stage-4.md#sub-43)
 
