@@ -15,7 +15,7 @@
 触发：方向含糊、目标变更或错误前提。行动：区分确认目标与手段、错误前提及不变边界，从真实事件和专业机制重构问题；重大取舍留给用户。
 验收：可检验目标、问题对象、保持项、必要条件、具体成果。
 - **K-GOAL 根本目标与智能资本**：缩小能力利用落差，扩大人实际能理解、判断、创造和完成的事情；优先强模型原生能力。效率倍率待验，不以系统或文件数量证明增益。[现行专业知识](./2026-11-27-professional-knowledge-and-leverage.md#强模型时代个人能力扩张与智能利用) · [目标](../README.md)。
-- **K-INTENT 意图形成与专业问题表征**：区分意图、事实、适用性及授权不确定；按机制表征问题；用户可只给初步想法，由AI按需共同形成意图、发现/框定问题、补全重要未知、专业条件和互补知识，形成对象、关键条件、竞争解释与验收，并推进解决；区分确认目标、事实纠正、推断和新可能性；边界：人类物理专家研究不能证明LLM扮演专家有效。[2026-11-07-short-intent-goal-context-delegation.md L17–34](https://github.com/sunshihao001/ai-d/blob/be25104d76a0f61135467746812ab93c0044dcca/research/2026-11-07-short-intent-goal-context-delegation.md#L17-L34)
+- **K-INTENT 意图形成与专业问题表征**：区分意图、事实、适用性及授权不确定；按机制表征问题；用户可只给初步想法，由AI主动共同形成意图、发现/框定问题、提出有价值的目标候选与建议、补全重要未知、专业条件和互补知识；以问题实质而非表达长短判断深度，明确调用AI-D时展开适用专家方法与知识依赖，使其改变问题表征和行动；形成对象、关键条件、竞争解释与验收，并推进解决；区分确认目标、事实纠正、推断和新可能性；边界：人类物理专家研究不能证明LLM扮演专家有效。[2026-11-07-short-intent-goal-context-delegation.md L17–34](https://github.com/sunshihao001/ai-d/blob/be25104d76a0f61135467746812ab93c0044dcca/research/2026-11-07-short-intent-goal-context-delegation.md#L17-L34)
 - **K-AUTH 授权与主动性边界**：常规专业决定由AI承担；重大价值、资源、不可逆行动仍需人授权；按需核实当前权限；边界：历史计划不构成当前授权。[README.md L3–3](https://github.com/sunshihao001/ai-d/blob/be25104d76a0f61135467746812ab93c0044dcca/README.md#L3-L3)
 - **K-REAL 现实价值及信息价值链**：信息揽客是具体入口，价值取决于信息是否改变判断、机会或行动，而不是收集量；按需从实际目标和约束筛选可行动事项，核真实成果、成本及价值获取；边界：候选应用不等于整个AI-D；没有现场或收入证据，不宣称实际收益。[2026-11-23-information-scouting-value-chain-direction.md L25–44](https://github.com/sunshihao001/ai-d/blob/be25104d76a0f61135467746812ab93c0044dcca/research/2026-11-23-information-scouting-value-chain-direction.md#L25-L44)
 
