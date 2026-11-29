@@ -91,8 +91,11 @@
 
 **组合与协同**：先由真实目标识别任务缺口和依赖，再选必要资源。共同事实、对象、版本、时点与约束贯穿全程；同一知识按路径/版本/主张去重；不同方法按职责互补，真实前置产物才有顺序依赖；可独立判断的部分在同一模型内分别审视再综合，不能冒称独立智能体；发现新证据可反馈到问题表征、搜索、知识关系、操作及验证。冲突由原始证据、适用条件、现行授权及真实专业标准裁决，不按命令出现顺序或专家地位投票。输出以任务成果为主，不要求列出所有调用步骤；重要资料缺失、方法冲突、权限阻塞和验证边界向人披露。知识重组/持久化须符合实际授权；/aid 本身不授权合并、交易、付费或其他不可逆行为。
 
-**外部成熟参照（本轮官方文档与公开代码页面核查，未安装/执行）**：
-- 主组织参照 [BMad Method How BMad Works](https://docs.bmad-method.org/start/how-bmad-works/) 与 [Skills and Agents](https://docs.bmad-method.org/reference/skills-and-agents/)：总入口、能力发现、上下文引导与专业工作流；不移植固定软件开发角色或阶段。
+**外部成熟参照（2026-11-29 重新表征；文献/项目文档级核查，未安装或独立验证）**：AI-D的主体是供GPT使用的专业知识、认知方法、能力及其条件性组合，而非多智能体编排或执行宿主。暂不确定最终主架构；先比较以下更直接匹配的专业参照，再决定是否调整现有结构。
+- 知识工程主候选：[CommonKADS专业知识模型](https://www.sciencedirect.com/science/article/abs/pii/S0950705198000719)区分领域、推理、任务知识；[UPML原始论文](https://ijcai.org/proceedings/1999/3)区分任务、问题求解方法、领域模型、术语体系，并以桥接和细化实现组合适配；[PROTÉGÉ-II实际医疗决策支持研究](https://pubmed.ncbi.nlm.nih.gov/7581625/)展示领域术语与方法输入的映射。借用知识和方法的组合逻辑，不照搬旧专家系统或强制形式化本体。
+- 直接项目候选：[Commonplace](https://github.com/zby/commonplace)、[方法知识如何衍生技能](https://zby.github.io/commonplace/theory/skills-derive-from-methodology.html)：方法正本、浓缩操作入口、原理回查、知识变更后的技能审查；异常任务回到原始方法，避免固定命令遮蔽专业推理。Markdown/Git和自然语言机制与当前环境匹配；脚本、宿主及自主学习效果不假定可用。
+- 知识组织与装配：[SKOS](https://www.w3.org/TR/skos-reference/)的术语、层级、关联与多概念体系；[DITA地图及键引用](https://docs.oasis-open.org/dita/dita/v1.3/os/part1-base/archSpec/base/purpose-of-ditamaps.html)的跨情境重用；[Ars Contexta](https://github.com/agenticnotetaking/arscontexta)的多尺度导航和知识反向更新；[OpenKnowledge](https://github.com/inkeep/open-knowledge/blob/main/docs/content/workflows/karpathy-llm-wiki.mdx)的来源、候选研究、正式知识与取代链。复用既有正本，不能把知识维护操作等同于专业问题求解。
+- 以下原参照降为局部接口/运行机制参考，不再预设BMad为整体架构： [BMad Method How BMad Works](https://docs.bmad-method.org/start/how-bmad-works/) 与 [Skills and Agents](https://docs.bmad-method.org/reference/skills-and-agents/)：总入口、能力发现、上下文引导与专业工作流；不移植固定软件开发角色或阶段。
 - [Hermes skill_commands.py](https://github.com/NousResearch/hermes-agent/blob/main/agent/skill_commands.py) 与 [skill_bundles.py](https://github.com/NousResearch/hermes-agent/blob/main/agent/skill_bundles.py)：命令解析、组合、缺失及冲突处理；不强制加载组合全部资源。
 - [Agent Skills](https://agentskills.io/specification) 与 [Claude Code 技能说明](https://claude.com/resources/articles/steering-claude-code-skills-hooks-rules-subagents-and-more)：描述/触发、完整方法、引用资料分层加载；不冒称原生技能注册。
 - [OpenCode Commands](https://opencode.ai/docs/commands/)：层级命名、参数传递；不继承shell执行。
