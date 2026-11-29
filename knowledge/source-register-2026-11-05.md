@@ -69,3 +69,19 @@
 | [ACE](https://arxiv.org/html/2510.04618v1) | 条目级增量、反思提炼与去重；提炼失误会引入有害噪声 | 定向读3.1/3.2及局限；继承既有研究，不重复登记为新架构；K-POLLUTE/K-CONT |
 | [Tools for Thought / Promptions](https://www.microsoft.com/en-us/research/project/tools-for-thought/promptions-repository/)、[开源项目](https://github.com/microsoft/Promptions) | 根据问题及历史动态生成情境选择，减少表达负担、促进探索 | 官方原型/研究说明，主观体验不等于专业能力增益；K-INTENT/K-LEARN |
 具体转化及反例见[现行专业知识正本](2026-11-27-professional-knowledge-and-leverage.md#2026-11-30认知增强资源的区分求解关系与动态补充)，不自动采用外部运行框架。
+
+## 2026-11-30｜命令接口历史对标证据归位
+以下原文从专业模块1B迁移，保留当时核查程度及候选状态；只作为研究证据，不是当前调用指令。后续研究以本登记中最新认知增强参照及相关知识正本为准。
+
+**外部成熟参照（2026-11-29 重新表征；文献/项目文档级核查，未安装或独立验证）**：AI-D的主体是供GPT使用的专业知识、认知方法、能力及其条件性组合，而非多智能体编排或执行宿主。暂不确定最终主架构；先比较以下更直接匹配的专业参照，再决定是否调整现有结构。
+- 知识工程主候选：[CommonKADS专业知识模型](https://www.sciencedirect.com/science/article/abs/pii/S0950705198000719)区分领域、推理、任务知识；[UPML原始论文](https://ijcai.org/proceedings/1999/3)区分任务、问题求解方法、领域模型、术语体系，并以桥接和细化实现组合适配；[PROTÉGÉ-II实际医疗决策支持研究](https://pubmed.ncbi.nlm.nih.gov/7581625/)展示领域术语与方法输入的映射。借用知识和方法的组合逻辑，不照搬旧专家系统或强制形式化本体。
+- 直接项目候选：[Commonplace](https://github.com/zby/commonplace)、[方法知识如何衍生技能](https://zby.github.io/commonplace/theory/skills-derive-from-methodology.html)：方法正本、浓缩操作入口、原理回查、知识变更后的技能审查；异常任务回到原始方法，避免固定命令遮蔽专业推理。Markdown/Git和自然语言机制与当前环境匹配；脚本、宿主及自主学习效果不假定可用。
+- 知识组织与装配：[SKOS](https://www.w3.org/TR/skos-reference/)的术语、层级、关联与多概念体系；[DITA地图及键引用](https://docs.oasis-open.org/dita/dita/v1.3/os/part1-base/archSpec/base/purpose-of-ditamaps.html)的跨情境重用；[Ars Contexta](https://github.com/agenticnotetaking/arscontexta)的多尺度导航和知识反向更新；[OpenKnowledge](https://github.com/inkeep/open-knowledge/blob/main/docs/content/workflows/karpathy-llm-wiki.mdx)的来源、候选研究、正式知识与取代链。复用既有正本，不能把知识维护操作等同于专业问题求解。
+- 以下原参照降为局部接口/运行机制参考，不再预设BMad为整体架构： [BMad Method How BMad Works](https://docs.bmad-method.org/start/how-bmad-works/) 与 [Skills and Agents](https://docs.bmad-method.org/reference/skills-and-agents/)：总入口、能力发现、上下文引导与专业工作流；不移植固定软件开发角色或阶段。
+- [Hermes skill_commands.py](https://github.com/NousResearch/hermes-agent/blob/main/agent/skill_commands.py) 与 [skill_bundles.py](https://github.com/NousResearch/hermes-agent/blob/main/agent/skill_bundles.py)：命令解析、组合、缺失及冲突处理；不强制加载组合全部资源。
+- [Agent Skills](https://agentskills.io/specification) 与 [Claude Code 技能说明](https://claude.com/resources/articles/steering-claude-code-skills-hooks-rules-subagents-and-more)：描述/触发、完整方法、引用资料分层加载；不冒称原生技能注册。
+- [OpenCode Commands](https://opencode.ai/docs/commands/)：层级命名、参数传递；不继承shell执行。
+- [Microsoft Agent Framework Handoff](https://learn.microsoft.com/en-us/agent-framework/workflows/orchestrations/handoff) 与 [Orchestrations](https://learn.microsoft.com/en-us/agent-framework/workflows/orchestrations/)：动态交接、共享上下文与产物依赖；手机GPT仅作语义协同，不虚构进程、并行代理或外部运行时。
+
+### 已核外部机制（吸收，不安装）
+[Hermes skill_bundles](https://github.com/NousResearch/hermes-agent/blob/main/agent/skill_bundles.py) 及 [skill_commands](https://github.com/NousResearch/hermes-agent/blob/main/agent/skill_commands.py)：名称解析、组合加载、去重、缺失/禁用状态；其组合加载全部成员及同名bundle优先是宿主策略，AI-D改用显式规范名、按条件选择、不静默覆盖。[Agent Skills规范](https://github.com/agentskills/agentskills/blob/main/docs/specification.mdx)：元数据、完整指令、按需引用分离；当前不是兼容宿主安装包。[OpenCode命令](https://opencode.ai/docs/commands/)：路径命名与参数替换，名称层级不等于执行依赖；不继承shell执行能力。[BMad架构技能](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/skills/method/bmad-architecture/SKILL.md)：明确任务转交、继承上下文、限定产物与实际审核；不移植软件团队角色或强制文档流程。[Ars Contexta reflect](https://github.com/agenticnotetaking/arscontexta/blob/main/skill-sources/reflect/SKILL.md)（blob fe6b1dd6aa5e6ed4a61f1e7ca9e312d9b4b69a07）、[reweave](https://github.com/agenticnotetaking/arscontexta/blob/main/skill-sources/reweave/SKILL.md)（blob 373b418da37e2ebb3512fb391ce88959537d3acb）：真实语义连接必须可解释，后向重审旧主张；不采用强制加工流水线、报告、抽取率指标。[Anthropic run_eval](https://github.com/anthropics/skills/blob/main/skills/skill-creator/scripts/run_eval.py)：用正负例和真实事件判断读取触发，重复运行；此处未运行Claude/独立GPT。
