@@ -97,6 +97,9 @@
 [关键词正本7B](../foundations/expert-concept-navigation-v0.1.md#7b-第11板块纵深知识词汇差异概念边界关系映射与证据反馈2026-11-29)补入Furnas原文别名/消歧、ISO704公开预览的内涵定义、Gentner原文系统性、Klein CDM摘要与Brown等全文的真实事件探问、Militello/Hutton ACTA原始摘要及Manning第9章Rocchio机制。保留已有6主题与11个候选跨阶段ID；02/12/22/31/32按各自知识责任互补，不增加命令。实际应用：以铁路轴承监测失效的官方事故调查核“无告警≠无故障”及与Hummingbot的机制类比边界；另执行6文档合成反馈测试，见[评测](../../evaluation/first-cross-domain-tests.md#2026-11-29第11板块跨行业表征与查询反馈)。原件与适用性状态：Furnas/Gentner/Manning读取相关全文段落，ISO预览非标准全文、Klein及ACTA原论文摘要非全文，Brown方法学全文相关章节；历史私有F01–F07未取得，独立模型增益与个人掌握未验。后续价值优先在真实专业词汇、概念与查询对照上继续，不重复通用组织设计。
 
 
+### 第11板块纵深研究：第三批领域语言与业务语义（2026-11-29）
+[关键词正本7C](../foundations/expert-concept-navigation-v0.1.md#7c-第11板块纵深知识领域分析框架语义术语抽取与本体能力问题2026-11-29)实质补入Hjørland领域分析（摘要）、Fillmore原文及FrameNet实际资源访问/关系、Frantzi等C/NC-value原算法、本体能力问题（Noy/McGuinness与TOVE作者团队）、Broder查询意图；结合LOINC六轴、FHIR R4资源/引用及HAPI实际搜索接口。实际案例以官方示例报告ghp、组合p1、单项o6为对象，区分报告、申请、组合、观察、编码、单位及时间；6项简化JS子集检查，详见[现有评测](../../evaluation/first-cross-domain-tests.md#2026-11-29第11板块领域语义及真实标准样例)。原6主题/11候选跨阶段ID保留，不新增全局命令，不以官方虚构数据代表临床实证。Hjørland全文、TOVE论文全文未取得；术语抽取算法未完整运行，独立模型与行业操作未验证。继续补足真实行业语料术语提取与本体能力问题的独立验证，或按问题进入12；历史私有原件仍待恢复。
+
 <a name="sub-12"></a>
 
 ## 12 一线实践、文献与搜索
