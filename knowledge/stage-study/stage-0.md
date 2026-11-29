@@ -38,7 +38,7 @@
   - 固定原件：[knowledge/2026-11-27-professional-knowledge-and-leverage.md](https://github.com/sunshihao001/ai-d/blob/face4d4636b94d3624fee33087f990ea81fe1fe3/knowledge/2026-11-27-professional-knowledge-and-leverage.md#L13)；[当前基线原件](https://github.com/sunshihao001/ai-d/blob/f832000a57fa06ffebe2d13eaff0628dbdec50d2/knowledge/2026-11-27-professional-knowledge-and-leverage.md)。
   - 关系：K-REAL（与既有知识合并理解）。
 
-- **E01｜Ralph L. Keeney（决策科学）**（具名专家方法 / 历史状态 历史来源与实际作用记录）：价值导向决策00004-5)，先分目的与手段，再创备选方案
+- **E01｜Ralph L. Keeney（决策科学）**（具名专家方法 / 历史状态 历史来源与实际作用记录）：价值导向决策，先分目的与手段，再创备选方案（原始方法见下文归位表）
   - 实际用法：以用户实际专业成果和减少人工负担为目标；网站、提示词、专家机制均是手段，拒绝按界面数量或专家数量评价
   - 边界：不代用户选择重要价值
   - 固定原件：[research/2026-11-27-named-expert-methods-and-defect-audit.md](https://github.com/sunshihao001/ai-d/blob/face4d4636b94d3624fee33087f990ea81fe1fe3/research/2026-11-27-named-expert-methods-and-defect-audit.md#L6)；[当前基线原件](https://github.com/sunshihao001/ai-d/blob/f832000a57fa06ffebe2d13eaff0628dbdec50d2/research/2026-11-27-named-expert-methods-and-defect-audit.md)。
@@ -53,6 +53,20 @@
   - 边界：V2历史条件性归拢；不是新增活动主张或独立外部证据
   - 固定原件：[research/2026-11-27-historical-expert-recovery-mainline-v2.md](https://github.com/sunshihao001/ai-d/blob/5c3e9b59757aac783b33e0c9f4b004b0783c0f50/research/2026-11-27-historical-expert-recovery-mainline-v2.md#L13)；[当前基线原件](https://github.com/sunshihao001/ai-d/blob/f832000a57fa06ffebe2d13eaff0628dbdec50d2/research/2026-11-27-historical-expert-recovery-mainline-v2.md)。
   - 关系：K-GOAL（历史报告关联）；K-HOOK（历史报告关联）。
+
+### 01 资源职责归位（2026-11-30，第一批实际样本）
+以下七条历史导航是七个来源/知识入口，并非七项同性质能力；历史原文、固定版本、ID均保留。按[资源职责规范](../foundations/organization-protocol.md#3c-资源职责分离与单一正本2026-11-30)分辨其实际角色和使用方式。
+| 历史ID | 实际角色 | 当前正本或原件 | 调用时的作用与边界 |
+|---|---|---|---|
+| K-GOAL | 现行目标及智能资本概念的混合入口 | [根本目标](../../README.md)；[专业知识正本](../2026-11-27-professional-knowledge-and-leverage.md#强模型时代个人能力扩张与智能利用) | 以README确认当前目的；以知识正本解释能力扩张；目标不等于实证效果 |
+| K-REAL | 现实价值认识及候选应用 | [信息价值链原件](../../research/2026-11-23-information-scouting-value-chain-direction.md) | 判断发现是否改变机会、行动或结果；信息揽客只是候选应用，不是总目标 |
+| N01 | 专业概念与研究假说 | [专业知识正本](../2026-11-27-professional-knowledge-and-leverage.md#强模型时代个人能力扩张与智能利用) | 判断模型已有能力和当前可利用能力之间的差距；不能从作者观点推定实际生产率 |
+| N04 | 专业概念、实践观点与条件性建议 | 同上；[来源登记](../source-register-2026-11-05.md) | 区分行动力、纵深/广度、成果鉴别；待具体任务验证，非必做步骤 |
+| E01 | 具名专家来源与价值导向求解方法 | [Keeney原方法](https://doi.org/10.1016/0377-2217(96)00004-5)；[专家方法记录](../../research/2026-11-27-named-expert-methods-and-defect-audit.md)；[P1方法入口](../../prompts/professional-task-modules.md#p1-目标重构与专业问题表征) | 目的/手段区分、生成备选；不是专家角色或已验证的独立智能体 |
+| M-C01 | 条件性方法主张及历史反例 | [制造质量条件主张C01](../2026-11-27-conditional-claims-manufacturing-v3.md#c01-p1-p6) | 防止把行业试验当成用户长期方向；案例不证明所有情境 |
+| H-H17 | 历史方法恢复记录 | [目标导航原方法](../../planning/goal-navigation-v0.1.md#2-五层目标只在相关时显示)；[恢复证据](../../research/2026-11-27-historical-expert-recovery-mainline-v2.md) | 目标层级/关系建模按需使用；历史候选不覆盖现行价值决定 |
+
+**使用样本（本轮实际结构审查，不是独立模型实验）**：问题“要不要把AI-D建成智能体系统？”先用README辨别目的、N01分析原生模型与可利用能力的差距，按E01和H-H17组织原生GPT/成熟能力复用/自建的可替代路径；K-REAL及N04用于实际收益及鉴别力判断，M-C01约束不能因某个工具或行业案例改变项目目的。要验证的是某项具体专业工作能否获得更好的产物、成本和用户理解，不是启动了多少代理。需要精确调用时由[统一命令接口](../../prompts/commands.md)访问这些资源；阶段01不是方法、能力或命令本身，也不为七条导航创建七个重复知识文件。若后续问题涉及人类独立学习，沿既有关联查53；若涉及目标演化查02。其他阶段尚未逐条按此表改造，完整知识掌握和实际增益仍待验。
 
 ### 具体原件与当前增量（6路径，含跨阶段）
 - [README.md](https://github.com/sunshihao001/ai-d/blob/f832000a57fa06ffebe2d13eaff0628dbdec50d2/README.md)
