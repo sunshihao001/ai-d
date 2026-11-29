@@ -4,7 +4,7 @@
 > 2026-11-28 现行任务表达已统一转入按需专业模块；原八条候选提示词见[固定历史原件](https://github.com/sunshihao001/ai-d/blob/92f4151186a3c5cfb36bfca4e7444e22482df5de/knowledge/2026-11-27-problem-method-activation-map.md)。方法、专家、来源及验收保留，原固定分支不再作为当前执行入口。
 ## P1 目标与问题形成（19项关联标签）
 情境：目标不清、意图变化、问题表征浅层。专家方法：Keeney、Chi、Klein，查[具名专家方法及来源](../research/2026-11-27-named-expert-methods-and-defect-audit.md)及本轮原始资料。原件：[根本目标及项目历史](../README.md)、[现行执行入口](../AGENTS.md)、[短句意图与认知委托](../research/2026-11-07-short-intent-goal-context-delegation.md)、[专业问题与提示词](../research/2026-11-27-v23-2-problem-formulation-prompt-optimization.md)、[目标变更实际复盘](../research/2026-11-27-anchor-activation-goal-change-replay.md)。
-行动：区分确认目标与手段、错误前提及不变边界，从真实事件和专业机制重构问题；重大取舍留给用户。
+行动：从用户的模糊想法按需协助形成意图、发现并框定问题、补全重要未知与专业条件；区分确认目标、手段、错误前提、AI推断、新可能性及不变边界，从真实事件和专业机制重构问题，关联所需知识与操作；重大取舍留给用户，常规专业选择不转嫁。
 验收：可检验目标、问题对象、保持项、必要条件、具体成果。
 实际任务表达：通过[现行统一入口](../prompts/README.md)调用[专业提示词模块](../prompts/professional-task-modules.md) P1，以本段情境、专家方法、原件及验收为专业输入，不再执行历史固定分支候选提示词。
 
