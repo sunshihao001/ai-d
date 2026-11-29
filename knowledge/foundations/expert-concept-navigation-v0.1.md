@@ -99,6 +99,23 @@ Marcia Bates 1989 的 berrypicking 模型指出，研究者随着新信息不断
 
 建议以后选两个异质任务比较三种条件：普通搜索、只扩词搜索、引入“概念关系＋机制/证据/反证导航”的研究。衡量事实错误、专业概念覆盖、真正改变决策的新认识、无关扩张、时间与成本。**这次尚未做该独立评测**。
 
+## 7A. 第11板块纵深知识：从术语到可区分的专业问题空间（2026-11-29）
+本节是专业知识及其使用条件，不是每次命令的强制步骤。历史F01/F02/F04/F05/F06/F07与A01上文保留；本轮重新读取仓库整合正本、意图研究、具名专家审计及阶段02/11/12/22/31/32导航。个人原件及2026-11-01知识母本未取得，不能冒称已恢复；不公开私人资料。
+
+### 需求形成、表征与概念关系
+- Robert S. Taylor (1968), [Question-Negotiation and Information Seeking in Libraries](https://faculty.washington.edu/harryb/courses/INFO310/Taylor1968.pdf), pp.182–183：四个信息需求层次是连续谱的参考点：未表达需求、意识到的需要、正式表述、针对信息系统条件改写的查询。最后一种会受资料组织与可交付形式影响。专业中介可从已提出的查询反向恢复真实需要，再设计搜索，而不是默认用户输入已充分；也不能把数据库能返回的对象当用户原意。应用02→11：用户说“套利机器人没收益”，可能要经济机会、成交损失或运行故障；保持原对象，证据不足允许条件分析。明确任务不需要重复询问。
+- Belkin、Oddy、Brooks (1982), [ASK Part I](https://surface.syr.edu/istpub/150/)（机构摘要）：信息需求可能源于用户知识结构中的异常，缺失知识本身妨碍准确描述；可从问题叙述尝试恢复结构性缺口。区别“词汇不知道”和“因果机制不知道”；前者术语对齐，后者寻找竞争机制及判别观察。论文完整原件未读，不据摘要推断算法或效果。
+- Chi、Feltovich、Glaser (1981), [Categorization and Representation of Physics Problems by Experts and Novices](https://www.cmu.edu/teaching/resources/Research/cognitive/Chi1981.pdf), Study One/Two及后续解释：第一实验8名高级物理博士生与8名本科初学者按解法相似性分类24道题，类别数量接近而分类根据不同；专家倾向按物理定律，初学者更依赖题面对象。第二实验交叉改变表面对象与解题定律，用同形不同机制反例区分解释。初步分类可能激活与该类问题关联的知识以完成表征。转用：按能改变解法的机制划分，而不是按关键词或抽象深度排序；同一问题的真实工具操作、可观察线索和条件仍须保留。人类物理实验非LLM或交易能力实证。
+- [W3C SKOS规范§10.6](https://www.w3.org/TR/skos-reference/#mapping)：标识对象与名称分离；prefLabel/altLabel用于词汇，broader/narrower用于概念层级，related非层级；exactMatch与closeMatch分别表达较广范围和有限场合的检索可替代性，后者不传递；exactMatch不等于OWL实体同一，也不自动传递其他关系。应用：同一交易对字符串跨交易所不是同一市场实体；订单簿缺失不等于订单簿为空；套利执行器与跨所做市执行器共享某些技术依赖但业务策略不同，不能设exactMatch。词面别名、概念关系、对象身份、证据关系须分别判断。
+
+### 专业搜索的实际机制
+- Marcia Bates (1989), [Berrypicking原文](https://pages.gseis.ucla.edu/faculty/bates/berrypicking.html)：查询会在获取信息时演化，价值来自不同路径取得的部分证据。六种策略为向后查参考文献、向前查引用、扫描核心期刊、浏览相邻主题材料、主题索引检索、按作者追踪。软件研究的类比是从issue跳转修复提交/PR，再定位源码、测试、相邻实现和调用方；不是固定六轮，也不是原文宣称的代码方法。
+- Manning、Raghavan、Schütze (2008), [Introduction to Information Retrieval 第9章](https://www.cambridge.org/highereducation/books/introduction-to-information-retrieval/669D108D20F556C5C30957D63B5AB65C/relevance-feedback-and-query-expansion/5E091B8DB4CFEC80BEFE240208EDFB70)（章节公开概要）：全局扩展独立于本次结果（同义词表、拼写等），局部扩展依据初次结果（相关反馈、伪相关反馈）。检索扩展既可改善召回也可能引入多义/主题漂移；把首轮结果的罕见错误字符串、类/字段名称用于下一次查询，与词典同义扩展区分。对证据先核相关性而非默认排名靠前正确。没有读取完整第9章算法推导，不声称实际使用Rocchio。
+- 实践关系：02恢复真实需求；11建立对象、概念、竞争机制和可判别问题；12搜索并依据证据回改问题；22必要时借具体专业原理；31把已经明确的对象和证据缺口变成可执行专业任务；32按需读取正本和实际上下文。可往返而非流水线。必要时借51/52核证据、身份、时点。
+
+### 具体专业能力：从不明确故障到可检验的问题
+可选地用 /stage/11/apply 调用；例如“套利执行器启动后持续报错”的真正对象可能是执行器初始化而非套利盈利。把竞争解释分成经济（价差、费用、深度、滑点）、数据（未订阅、空簿、过期）、身份（连接器/交易对/市场类型）、执行（初始化入口、配置结构、下单/成交）。先用现象/日志确定哪类值得深查；若是“No order book exists”优先区分订阅与行情内容，而非调整盈利阈值。按接口、字段、报错、调用路径构造搜索；新证据改变表征后，追踪实际修复与回归测试。已完成的真实Hummingbot API案例及边界见[现有评测正本](../../evaluation/first-cross-domain-tests.md#2026-11-29第11板块专业问题表征实际应用)。该能力适用于实际问题具有足够对象线索、可核原件的情况；无日志时保留竞争解释，不宣称已定位故障。无需为每次简单事实问答启动本板块。
+
 ## 8. 原始资料（已核对的公开入口）
 1. ISO 704:2022，Terminology work—Principles and methods：https://www.iso.org/standard/79077.html
 2. Furnas et al. (1987), The vocabulary problem：https://doi.org/10.1145/32206.32212
