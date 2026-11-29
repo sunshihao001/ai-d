@@ -632,3 +632,12 @@ A1b（新增比较组）：与 A1 使用**完全相同的专业来源集合**，
 实际独立测试设计：冻结正负例、命令定义、模型/工具/预算；比较自然语言原生、旧入口、新入口，记录真实资源读取（工具证据）、关键事实与遗漏、误触发/漏调用、冲突及对象保真；复跑并盲评，独立评测保留未见任务。不以本表预期值当实测结果。MODEL_AB=NOT_RUN；AUTO_DISPATCH=NOT_IMPLEMENTED；UPLIFT=UNKNOWN。
 
 补充实际静态诊断：从远程现行阶段入口提取21个真实子阶段ID，从专业模块表提取固定命令名，在本会话用临时JS检查字面接口（不安装、不纳入生产）。12/12符合预期：11/apply、4、01/learn、expert/team、knowledge/reweave、research/search、help为有效；10/apply、64、11/report、unregistered为未知；“解释 /expert/team”无显式命令。这里只验证字面边界，不能判定自然语言意图、参数内引用、跨命令选择或专家协作是否成功；未部署解析器。七个阶段文件各三个真实锚点共21/21存在。专家样本的知识贡献：使用既有具名专家审计中的Chi/Feltovich/Glaser问题分类思想，将表面“模型调用错”分解为名称/实体/优先级机制；用Klein关键决策法的线索—判断—分岔思想，选择注册表、解析路径、实际加载成员、缺失状态、缓存更新为诊断线索；不是专家本人意见或原始论文复验。使用现有关键词正本的名称—概念—对象分离避免把名称相同当实体相同。外部源码提供机制事实，专家方法只辅助问题表征；未模拟独立团队。
+
+## 2026-11-29｜第11板块专业问题表征实际应用
+基线 8cc70f0588a97fee34dec5509846c6c59ddcb4f7。对象为Hummingbot API公开故障，选自从一般套利执行器、利润阈值、订单簿等检索发现的真实开发问题，不是职业套利者全业务研究或真实收益测试。
+- 初始搜索：Hummingbot arbitrage executor cross exchange market making profitability slippage order book github issue；定位不同策略文档及实际执行器。转向查询 site:github.com/hummingbot/hummingbot/issues arbitrage executor profitability arbitrage fees，发现API issue列表中双腿行情订阅故障；再读取[#158](https://github.com/hummingbot/hummingbot-api/issues/158)、[修复提交7ca1934](https://github.com/ipezygj/hummingbot-api/commit/7ca19346429ecada684e73c4680e006c07fbd137)、[PR242](https://github.com/hummingbot/hummingbot-api/pull/242)。这是Bates式局部线索驱动/相邻来源跳转，非独立检索A/B。
+- 原始issue于2026-05-13报告：REST创建双市场执行器后报无订单簿，配置用buying_market/selling_market嵌套ConnectorPair，旧路径只看顶层connector_name/trading_pair，无法准备两腿；策略模式另有初始化路径。HTTP 201只证明创建响应，不证明行情准备或执行成功。2026-09-21关联修复，读取时issue仍开放；不宣称已合并或运行已修复版本。
+- 修复原件中 _executor_markets 枚举顶层和typed_config的ConnectorPair字段，以(connector,pair)去重；create_executor在实例化前逐个准备。新增测试分别涵盖套利、XEMM、单市场兼容及创建路径的模拟调用。来源为源码差异，不代表真实交易或测试已由本会话运行。
+- 具体诊断：核部署版本及REST/策略入口；检查两腿各自的连接器/交易对配置及行情订阅/准备状态；分别确认行情对象存在、是否为空、是否新鲜，最后才查费用/阈值/成交。不得只因两腿ticker相同就将市场合并。若行情已准备仍失败，改查连接器状态、网络或交易对映射；没有运行日志不将此issue归因外部其他故障。风险：不在实盘试错，不提交交易请求。
+- 已实际执行临时JS简化逻辑对照（不是运行Hummingbot/Python原测试）：从修复差异抽取顶层旧逻辑与枚举去重逻辑，输入分别为双市场无顶层、单市场、同交易对不同交易所、同连接器同交易对重复；旧逻辑市场数量0/1/0/1，新逻辑2/1/2/1，与预期2/1/2/1一致（4/4）。只验证构造样例的市场身份与枚举条件，不证明生产修复或独立模型提升。
+- 实质知识贡献：Taylor保留原需求，不把可获取收益资料替代运行故障；Chi等的机制分类区分经济与数据/初始化；SKOS对象/词汇分离阻止同ticker合并；Bates驱动从策略文档到issue、提交和测试；32按需要读取，而不是加载整阶段。命令选择为11/apply、search、verify的同会话语义运用，未执行独立自动路由、多智能体或外部交易。未见用法、误触发率、模型增益和实盘均待验。MODEL_AB=NOT_RUN; AUTO_DISPATCH=NOT_IMPLEMENTED; LIVE_EXECUTION=NOT_RUN。
