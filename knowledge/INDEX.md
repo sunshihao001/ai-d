@@ -19,6 +19,8 @@
 - **K-AUTH 授权与主动性边界**：常规专业决定由AI承担；重大价值、资源、不可逆行动仍需人授权；按需核实当前权限；边界：历史计划不构成当前授权。[README.md L3–3](https://github.com/sunshihao001/ai-d/blob/be25104d76a0f61135467746812ab93c0044dcca/README.md#L3-L3)
 - **K-REAL 现实价值及信息价值链**：信息揽客是具体入口，价值取决于信息是否改变判断、机会或行动，而不是收集量；按需从实际目标和约束筛选可行动事项，核真实成果、成本及价值获取；边界：候选应用不等于整个AI-D；没有现场或收入证据，不宣称实际收益。[2026-11-23-information-scouting-value-chain-direction.md L25–44](https://github.com/sunshihao001/ai-d/blob/be25104d76a0f61135467746812ab93c0044dcca/research/2026-11-23-information-scouting-value-chain-direction.md#L25-L44)
 
+- **K-INTENT 外部对标增量（研究候选）**：[人机共同认知发展与自适应专业研究](../research/2026-11-29-adaptive-human-ai-cognitive-collaboration.md)；渐进引导之外，活动选择、广深双向探索、专家论证、用户知识范围、学习与委托、可纠正交互相互关联。查原件、适用条件及反例；尚无独立模型或账户记忆增益证据，不自动提升为运行指令。
+
 ### P2｜研究与调查
 触发：专业问题、未知机制或真实领域成果。行动：查可改变当前判断的原始证据、竞争机制、反例和已有成果；按实际资源选择有价值的纵深研究。
 验收：新增解释、证据、反例或真实成果；不凭时长判定深度。
