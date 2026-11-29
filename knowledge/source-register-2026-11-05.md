@@ -57,3 +57,15 @@
 | [Knowledge or Calculator?](https://arxiv.org/abs/2610.03564) | 2603时点任务、12子任务；配对8模型整理技能0.366→0.528，临时生成+0.005 | 知识/程序/工具组合，非提示词单独效应、非真实交易回报；K-CAP/K-EVAL |
 | [Anthropic Agent Skills](https://www.anthropic.com/research/equipping-agents-for-the-real-world-with-agent-skills) | 领域专长的可组合资源与渐进披露 | 官方实践说明，非GPT手机端兼容性证明；需检查可信性/许可；K-PROMPT/K-CAP |
 | [Scientific Agent Skills](https://github.com/K-Dense-AI/scientific-agent-skills)；[Qlib](https://github.com/microsoft/qlib)；[RD-Agent](https://github.com/microsoft/RD-Agent) | 外部成熟专业能力候选；科研、量化、研究工作流 | 本次登记线索，未逐技能深读或运行；不能称已吸收；K-CAP |
+
+## 2026-11-30｜认知增强与程序性知识复用直接参照
+实际文档、方法资源及论文摘要/定向正文核查，未安装、复现或独立运行。
+| 来源 | 具体机制 | 证据边界 |
+|---|---|---|
+| [Fabric](https://github.com/danielmiessler/Fabric)、[Contexts/Sessions](https://github.com/danielmiessler/Fabric/blob/main/docs/contexts-and-sessions-tutorial.md)、[extract_patterns](https://github.com/danielmiessler/Fabric/blob/main/data/patterns/extract_patterns/system.md) | 任务模式、推理策略、可复用背景和会话历史分离；模式+背景组合 | 文档/示例及具体模式；不把数量约束及重复频率当专业证据；K-PROMPT/K-CAP |
+| [Thinking Toolkit](https://github.com/ponomr/thinking-toolkit)、[catalog](https://github.com/ponomr/thinking-toolkit/blob/main/references/catalog.md) | 按产物/不确定性选择方法，正负触发及方法间产物传递 | 实际读目录与三方法卡；不移植固定模型数与步骤，非独立增益测试；K-EXPERT/K-PROMPT |
+| [Buffer of Thoughts](https://papers.nips.cc/paper_files/paper/2024/hash/cde328b7bf6358f5ebb91fe9c539745e-Abstract-Conference.html)、[仓库](https://github.com/YangLing0818/buffer-of-thought-llm) | 求解模板提炼、检索、适配及更新 | NeurIPS 2024摘要与作者项目说明；基准不同于真实职业任务；K-CAP |
+| [Reasoning Memory](https://xiaowu0162.github.io/reasoning-memory/)、[Procedural Knowledge at Scale Improves Reasoning](https://arxiv.org/abs/2604.01348) | 子问题—程序性求解方法对、推理过程检索及多样求解先验 | 2026研究摘要及作者项目页；非当前GPT或手机端复现；K-CAP/K-CONT |
+| [ACE](https://arxiv.org/html/2510.04618v1) | 条目级增量、反思提炼与去重；提炼失误会引入有害噪声 | 定向读3.1/3.2及局限；继承既有研究，不重复登记为新架构；K-POLLUTE/K-CONT |
+| [Tools for Thought / Promptions](https://www.microsoft.com/en-us/research/project/tools-for-thought/promptions-repository/)、[开源项目](https://github.com/microsoft/Promptions) | 根据问题及历史动态生成情境选择，减少表达负担、促进探索 | 官方原型/研究说明，主观体验不等于专业能力增益；K-INTENT/K-LEARN |
+具体转化及反例见[现行专业知识正本](2026-11-27-professional-knowledge-and-leverage.md#2026-11-30认知增强资源的区分求解关系与动态补充)，不自动采用外部运行框架。
