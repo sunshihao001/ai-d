@@ -1,5 +1,5 @@
 # AI-D｜当前知识调用入口（V4审查候选）
-以[根本目标](../README.md)和[现行权限与执行规则](../AGENTS.md)为准。这里是当前知识入口，不是研究日志，不自动加载历史。选择问题→取适用主张的具体原文→实际改变判断/操作/验收→按结果修订；简单问题直接做。优先成熟成品及真实价值，不把工具、UI、专家团队、提示词、任何领域项目变成目的。
+以[根本目标](../README.md)和[现行权限与执行规则](../AGENTS.md)为准。这里是当前知识入口，不是研究日志，不自动加载历史。按问题选择适用知识，必要时取具体原文；区分理解、解释、发现、判断、操作及验收贡献；简单问题直接做。优先成熟成品及真实价值，不把工具、UI、专家团队、提示词、任何领域项目变成目的。
 - 当前固定整合基线：be25104d76a0f61135467746812ab93c0044dcca，88项资产/67份Markdown；[28个定向校勘主张和34关系](semantic-map-v4.json)。校勘不是全面外部真值。审查分支另有历史档案及执行产物，不混作已采用知识。
 - [当前台账与唯一接力](../research/ACTIVE-RESEARCH-LEDGER.md) · [提示词入口](../prompts/README.md) · [工作台](../docs/knowledge-workbench/index.html)。
 - 六域=组织，P1–P8=问题入口，[九阶段](foundations/knowledge-lifecycle-nine-stages.md)=生命周期诊断，[跨层锚点](foundations/cross-layer-project-anchors.md)=真实依赖与影响；不是四套并行工作流。按[组织规范](foundations/organization-protocol.md)治理。
@@ -39,7 +39,7 @@
 - **K-FACET 的颗粒度调用（关联P2）**：研究停留宏观、浓缩丢失条件或索引只到文档时，向上查目标/原理、向下查机制/具体操作与验收、横向查依赖；依据决策差异决定拆分或归并。正本：[组织规范3B](foundations/organization-protocol.md#3b-研究与知识颗粒度控制)。这是恢复的条件性方法，不新增独立知识编号；尚无独立模型增益验证。
 - **K-PROV 主张与证据独立**：来源、具体主张支持、适用性和实际验证须分开；按需核原文、版本、支持或反证关系；边界：同源转述不能算独立证据。[organization-protocol.md L13–34](https://github.com/sunshihao001/ai-d/blob/be25104d76a0f61135467746812ab93c0044dcca/knowledge/foundations/organization-protocol.md#L13-L34)
 - **主张变更、失败经验与指令准入（K-PROV/K-HOOK/K-DEFECT）**：新证据或纠偏触发反向复查；无影响主张不改，证据变化必须裁决；区分实现阻塞与根本失败；按真实错误维护常驻指令。[正本4A](foundations/organization-protocol.md#4a-知识变更协调与失败经验复用) · [原始项目机制与证据](../research/2026-11-16-external-intelligence-layer.md#13-成熟项目原始机制审查与实际吸收)。固定V4投影仍为历史快照，现行增量以本索引和正本为准。
-- **K-HOOK 的实际提示词调用**：总锚点由README保持，当前子锚点由最新用户意图及台账确定；复杂任务按[提示词第0/0A节](../prompts/professional-task-modules.md)连接情境、具体知识对象、认知部件、操作和验收，动态双向追溯与回归；不另建知识本体，不把模块选择当作已调用。
+- **K-HOOK 的实际提示词调用**：总锚点由README保持，当前子锚点由最新用户意图及台账确定；存在目标冲突、真实依赖或交接需要时按[提示词第0/0A节](../prompts/professional-task-modules.md)连接情境、具体知识对象、认知部件、操作和验收，动态双向追溯与回归；不另建知识本体，不把模块选择当作已调用。
 - **K-HOOK 认知钩子与跨层追溯**：沿实际依赖分析变更直接影响、保持项及反向验收；按需复查受影响原件和判断，保留不变项；边界：词面相近不构成强制技术依赖。[cross-layer-project-anchors.md L77–93](https://github.com/sunshihao001/ai-d/blob/be25104d76a0f61135467746812ab93c0044dcca/knowledge/foundations/cross-layer-project-anchors.md#L77-L93)
 - **K-CONT 跨会话状态与知识保全**：长期目标/授权、阶段有效状态、原始资产应分层保存；按实际HEAD恢复并回读；按需从短入口查最新原件与状态，重大变化保留旧版本、实际证据、未完事项及下步；边界：保存和同会话恢复不证明独立新会话可接续；缺权限/源则标未知。[2026-11-27-mobile-chat-cognitive-continuity-v1.md L20–22](https://github.com/sunshihao001/ai-d/blob/be25104d76a0f61135467746812ab93c0044dcca/research/2026-11-27-mobile-chat-cognitive-continuity-v1.md#L20-L22)
 - **K-UI 同源人机工作台**：工作台是同源认知投影，不是GPT执行环境；按需统一八问题路由及语义主张入口，标明快照；边界：复制文字不等于模型运行。[2026-11-27-named-expert-full-domain-audit-v2.md L22–25](https://github.com/sunshihao001/ai-d/blob/be25104d76a0f61135467746812ab93c0044dcca/research/2026-11-27-named-expert-full-domain-audit-v2.md#L22-L25)
@@ -57,11 +57,11 @@
 触发：实际行动、工具调用、学习或协作。行动：确定本轮能完成的一项实际交付，调用已有成果与授权工具执行；受阻明确状态，不把专业选择交回用户。
 验收：实际产物、工具结果或真实阻塞，不只给下轮计划。
 - **K-RUNTIME 运行环境与认知责任分离**：认知方法、运行时、行业任务是不同职责；文档和动态指令不保证运行能力；按需核当前宿主真实权限、工具、输入输出及日志；优先成熟原生能力；边界：Hermes非唯一宿主；定时触发不等于持续思考，旧版本不能证明今日可用。[workflow-components-and-boundaries.md L4–31](https://github.com/sunshihao001/ai-d/blob/be25104d76a0f61135467746812ab93c0044dcca/research/workflow-components-and-boundaries.md#L4-L31)
-- **提示词实际调用**：复杂任务按[专业提示词模块](../prompts/professional-task-modules.md)选择既有P1–P8主模块及必要辅助模块，包含适用/不适用、专业动作、原件、否决门槛及组合示范；[外部机制来源](../research/2026-11-16-external-intelligence-layer.md#14-专业提示词分类组合与反馈优化2026-11-28)。不新增知识分类或默认全量提示词；独立增益待验。
+- **提示词实际调用**：需要相关专业方法时按[专业提示词模块](../prompts/professional-task-modules.md)选择既有P1–P8主模块及必要辅助模块，包含适用/不适用、专业动作、原件、否决门槛及组合示范；[外部机制来源](../research/2026-11-16-external-intelligence-layer.md#14-专业提示词分类组合与反馈优化2026-11-28)。不新增知识分类或默认全量提示词；独立增益待验。
 - **K-PROMPT 提示词与知识承接的关系**：提示词是知识向任务规格转换的候选接口；按需条件选择原件、规格、实际产物及验收；边界：更多规则或更长提示词不保证增益。[2026-11-27-knowledge-driven-task-expression-v1.md L4–7](https://github.com/sunshihao001/ai-d/blob/be25104d76a0f61135467746812ab93c0044dcca/research/2026-11-27-knowledge-driven-task-expression-v1.md#L4-L7)
 - K-CAP：参见 P2 的唯一主入口；仅在本问题需要时交叉调用。
 - **K-LEARN 人机认知增强与真实学习**：AI辅助任务表现、独立技能及协作净效益不能相互替代；长期现实收益另验；按需代办、协作、教学按当前目标区分；评价辅助结果与移除AI后的迁移；边界：短期数学实验不证明普遍能力退化；人机组合并非必然胜过最强单方。[2026-11-07-human-ai-delegation-performance-learning.md L24–39](https://github.com/sunshihao001/ai-d/blob/be25104d76a0f61135467746812ab93c0044dcca/research/2026-11-07-human-ai-delegation-performance-learning.md#L24-L39)
-- **K-RECEIPT 知识实际使用的行动收据**：实际使用必须改变对象、判断、行动或验收并留下证据；按需记录情境、实际动作、产物与限制；边界：方向正确无新增交付不能算专业劳动完成。[AGENTS.md L5–9](https://github.com/sunshihao001/ai-d/blob/be25104d76a0f61135467746812ab93c0044dcca/AGENTS.md#L5-L9) [现行专业模块0/0A及1A](../prompts/professional-task-modules.md)；[历史执行条款15章](https://github.com/sunshihao001/ai-d/blob/9755c6f769f7ac8b64ada2359817045ec1e2e845/prompts/master-v1.0.md#L458-L485)、[知识利用19章](https://github.com/sunshihao001/ai-d/blob/9755c6f769f7ac8b64ada2359817045ec1e2e845/prompts/master-v1.0.md#L570-L594)为原方法，不恢复旧总指令默认权威。
+- **K-RECEIPT 知识实际使用的行动收据**：实际利用按任务性质辨认问题发现、解释、判断、行动或验收贡献；重要成果按需保留依据；按需记录情境、实际动作、产物与限制；边界：方向正确无新增交付不能算专业劳动完成。[AGENTS.md L5–9](https://github.com/sunshihao001/ai-d/blob/be25104d76a0f61135467746812ab93c0044dcca/AGENTS.md#L5-L9) [现行专业模块0/0A及1A](../prompts/professional-task-modules.md)；[历史执行条款15章](https://github.com/sunshihao001/ai-d/blob/9755c6f769f7ac8b64ada2359817045ec1e2e845/prompts/master-v1.0.md#L458-L485)、[知识利用19章](https://github.com/sunshihao001/ai-d/blob/9755c6f769f7ac8b64ada2359817045ec1e2e845/prompts/master-v1.0.md#L570-L594)为原方法，不恢复旧总指令默认权威。
 
 ### P7｜验收、修订与经验
 触发：成果验收、回归或真实增益。行动：从真实失败提取规格缺陷，检查评价器，保留旧版本及留出证据；能独立对照时比较相同输入与资源。

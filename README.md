@@ -295,3 +295,5 @@ X 更适合发现最新实践和争议；GitHub 更适合检查可运行机制�
 > 第一阶段不先做能力地图 UI，也不先设计完整整合层。先真实跑通“说一件事 → 系统组织已有能力 → 做成或明确停下来”。其中 **不确定就停、明确解释为什么停、可追溯执行链、不自造目标** 是第一优先级。其余整合机制从真实运行暴露的缺口中逐步长出来。详见 [2026-11-15 系统级设计与纠偏](research/2026-11-15-from-idea-to-open-adaptive-system.md)。
 
 **当前六个知识/系统导航主域：** Human & Goal；Knowledge & Epistemics；Capability & Method；Runtime & Execution；Domain & Reality；Verification & Evolution。它们是知识收拢入口，不是固定工作流，也不新增 P9。
+
+> **2026-11-29｜专项及候选访问：** 当前研究接力以[台账](research/ACTIVE-RESEARCH-LEDGER.md)为准；专业方法与流程按实际需要使用，不因复杂而强制加载。PR5独有知识固定入口见台账E-1129-R2，候选不自动成为执行权威。

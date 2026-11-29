@@ -22,6 +22,10 @@
 ## 当前专项接力（2026-11-29，E-1129-R1）
 当前用户指定AI-D整体知识组织、专业语义保真、访问利用、职责协调与架构适用性，直到验收或改向；旧MEME接力仅在明确恢复该项目时使用。A/B/D第七轮及C最新完成结果已取得，E反馈已接收；C此前未写入。优先复验P4、INDEX、AGENTS与4A语义一致性，继续核P3/P7/3B及其他入口，核PR5完整差异与知识保全，不切换、不合并。研究分支V4固定[f6a57b7](https://github.com/sunshihao001/ai-d/commit/f6a57b7c745bfe1669b5ff1bce07419f89cfb4fd)为资料入口；独立模型NOT_RUN，能力增益UNKNOWN。
 
+
+### E-1129-R2 版本协调（候选知识保全）
+PR5固定HEAD 364fd92c11a0a236f9ff9bf1a1c0ad8816f72e63，共同祖先c5f2ca74c270a313f87ea594603fc6842d0e398c；对R1基线63 ahead/2 behind，21文件，0删除文件但README删287行。19文本补丁及两HTML正文已取得；未逐主张核全部内容。保留PR5独有资源的固定访问入口：[专业能力继承](https://github.com/sunshihao001/ai-d/blob/364fd92c11a0a236f9ff9bf1a1c0ad8816f72e63/knowledge/2026-11-27-professional-knowledge-and-leverage.md)、[思想演变史](https://github.com/sunshihao001/ai-d/blob/364fd92c11a0a236f9ff9bf1a1c0ad8816f72e63/research/AI-D-THOUGHT-EVOLUTION.md)、[全景导航](https://github.com/sunshihao001/ai-d/blob/364fd92c11a0a236f9ff9bf1a1c0ad8816f72e63/docs/knowledge-workbench/professional-knowledge-atlas.html)、[真实任务诊断](https://github.com/sunshihao001/ai-d/blob/364fd92c11a0a236f9ff9bf1a1c0ad8816f72e63/evaluation/first-cross-domain-tests.md)、[来源登记](https://github.com/sunshihao001/ai-d/blob/364fd92c11a0a236f9ff9bf1a1c0ad8816f72e63/knowledge/source-register-2026-11-05.md)。候选非现行权威，不切换或合并；独有主张逐项归并仍待审。R2协调AGENTS、任务入口、0/0A、P3/P7、INDEX、3B、流程映射及工作台内嵌复制入口。静态文本检查非浏览器实测，独立模型NOT_RUN，增益UNKNOWN。
+
 ## 历史接力（保留原文，不再默认）
 **总锚点**：README确认的优秀智能吸收、协同利用与个人长期智能资本，不变。**当前子锚点**：让AI-D已有认知知识真正组织并约束每轮专业提示词和端到端实际交付，以[整体流程关系](../planning/process-architecture.json)检查上游产物、下游接收与反馈回写，而非单独扩展提示词技术或外部行业研究。先使用[专业模块0/0A](../prompts/professional-task-modules.md)与[跨层锚点正本](../knowledge/foundations/cross-layer-project-anchors.md)，核历史总指令7–9、25章及现行索引，进一步按实际工作对象逐项实例化钩子（触发→原文/版本→知识关系→具体判断/操作→验收），检查哪些既有认知未被调用、是否存在关系断点；V2已在仓库专业任务演示启动及交接；用户指定MEME，V3已完成首项领域代码及证据修复；继续以MEME真实业务价值链验证具体产物的下游使用、拒绝与反馈，优先检查已有PR23/27与实际可核数据、执行集群及跨币调查边界；独立宿主或真实数据缺失标阻塞，不转为无关研究或重分类。只修受影响入口和正本，不再重复研究高级提示词分类。完成条件：现有知识可追到具体工作对象、部件互相提供输入和反证、重要条件未丢、下一指令明确继承子锚点和未完成事项；独立宿主不可用标NOT_RUN。此前V5保留为[待恢复整体任务](../prompts/tasks/verified-transfer-and-mainline-v5.md)，当前纠偏未充分验收前不自动切换到外部行业任务。主干合并、调度更改、生产权限仍未授权。
 ## 历史证据（按需，非当前任务）
