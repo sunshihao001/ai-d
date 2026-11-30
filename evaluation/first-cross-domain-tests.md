@@ -794,3 +794,28 @@ A1b（新增比较组）：与 A1 使用**完全相同的专业来源集合**，
   ]
 }
 ```
+
+
+### V3 实际执行结果与资源消融
+从冻结提交 da83786407e039e8970cd10757347e5339c835b1 回读13项输入和判据，实际V8执行局部判断及外部源码（blob 56c26025074cbcf218e3ec4d810662da93f8024e，4.3.0）。固定时钟，外部库先storable再satisfiesWithoutRevalidation。结果：
+| 条件 | 正确/13 | 错误情境 |
+|---|---:|---|
+| A 仅max-age与驻留时间 | 5 | R2 R3 R4 R6 R8 R9 R10 R12 |
+| B 加Age、缓存类型、存储与验证限制 | 10 | R3 R10 R12 |
+| C 加延迟、请求URI和Vary匹配 | 13 | 无 |
+| 外部库原源码 | 12 | R3 |
+逐项从C移除：Age→R2/R3；s-maxage与共享语义→R4；存储限制→R6/R9；no-cache→R8；请求响应延迟→R3；身份匹配→R10/R12。交互重叠不可相加；R0简单任务与R1等号边界不需全套知识。R3固定Age45、请求响应延迟6、驻留10、max-age60；按RFC 9111 §4.2.3 corrected_age_value+resident=61，不能直接复用（无其他允许陈旧响应条件）；成熟库age()仅Age+resident=55，实际返回true。该库API不接收请求起点时刻，此对照定位接口/时间语义差异，非生产事故、完整标准符合性评价或库总体优劣；只在这些输入与局部规则下成立。其他未覆盖：Date时钟偏差、认证、请求缓存指令、条件验证、扩展、字段限定private/no-cache、无显式有效期、异常字段解析。不得部署该子集替代完整缓存实现。
+实际复算代码的核心（简化，输入取冻结JSON）：
+```js
+function decision(f,k){
+ const h=Object.fromEntries(f.cc.split(",").map(x=>{const [a,b]=x.trim().split("=");return [a,b===undefined?true:Number(b)]}));
+ const shared=f.shared!==false;
+ const age=f.resident+(k.age?(f.age||0):0)+(k.delay?(f.delay||0):0);
+ const life=k.shared&&shared&&h["s-maxage"]!==undefined?h["s-maxage"]:h["max-age"];
+ return age<life&&(!k.storage||(!h["no-store"]&&!(shared&&h.private)))&&(!k.validation||!h["no-cache"])&&(!k.identity||((!f.newUrl||f.newUrl==="/")&&(!f.vary||f.oldLang===f.newLang)));
+}
+const A={},B={age:true,shared:true,storage:true,validation:true},C={...B,delay:true,identity:true};
+// 外部源码以 CommonJS module/exports 执行，ClockPolicy继承CachePolicy并覆写now()。
+// 初始化t=100000毫秒，构造原请求及响应后推进resident*1000，调用storable与satisfiesWithoutRevalidation。
+```
+工作台：本轮对固定561a1b3956ea68e395b71af0ef5dca79d7b4ff51的完整生成器源码及其全部六项实际输入在V8执行，文件读写采用内存fs/path适配；458701字符与仓库index.html逐字一致，6控制/8路线/28卡/12 section/1控制区。并行提交eb1c855已记录此前模拟DOM/剪贴板测试及静态检查，本轮未重复模拟，不冒称真实浏览器。容器直接git因DNS失败；V8完整渲染通过，但真实Node文件系统、浏览器及手机未验。跨会话仅实际从固定提交与总控Page恢复V2对象，未测隔离自然语言会话。MODEL_AB=NOT_RUN；UPLIFT=UNKNOWN。
