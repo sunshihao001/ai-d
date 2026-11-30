@@ -130,3 +130,9 @@
 - [七阶段21子阶段完整导航](stage-study/README.md)：同一PR4候选内可打开全部范围，历史131条导航及源快照统计保留；不是知识全集或全量主张验收。按现有P1–P8、专业正本和真实业务依赖选择，不强制阶段顺序。
 - [控制约束保真与专业劳动组合](2026-11-27-professional-knowledge-and-leverage.md#2026-11-30专业知识收敛增量pr4审查候选)：事实/偏好/假设/硬约束分别处理；成熟工具输入契约须携带实际决定变量。关联02/31/33/41/42/43/51/52。
 - [数据库灾难恢复桌面专业工作包](../cases/2026-11-30-database-disaster-recovery-professional-delivery.md)：恢复目标与可观测时点、备份格式与连续WAL、隔离恢复、业务对账、审批与切换依赖。可复用演练规格；真实数据库门禁未运行，独立增益未知。
+
+### 收敛V2：可直接调用的专业增量
+- [人机协作与自适应专业研究](../research/2026-11-29-adaptive-human-ai-cognitive-collaboration.md)：不确定性与焦点形成、查找/学习/调查、意义建构双循环、认知状态及控制、专家论证、学习迁移与独立胜任；实际适用见[专业正本](2026-11-27-professional-knowledge-and-leverage.md#人机协作与学习的条件性专业方法收敛v2)。关联02/03/12/13/22/33/53。明确委托不强制教育；研究数据及边界保留。
+- [知识组织与学习进阶对标](../research/2026-11-29-knowledge-organization-learning-progression-comparative-study.md)与[组织规范3C](foundations/organization-protocol.md#3c-收敛v2学习与专业工作知识的实际装配)：CS2023能力规格、学习状态内外边界、主题—来源矩阵、阶段装配及关系约束；关联21/32/61/63。完整调用不是全库注入或独立理解证明。
+- [专业全景](../docs/knowledge-workbench/professional-knowledge-atlas.html)为固定目录数据的浏览视图；当前访问链接统一至PR4候选，待授权发布时须按真实版本更新；不将旧目录统计当实时资产总数。
+- [局部源码验证与专业交付历史评测](../evaluation/first-cross-domain-tests.md#2026-11-30整体建设续轮核心源码控制保真与可重复生成的实际验收)：区分格式合法、结构正确、专业语义及实际验收；浏览器离线夹具不是实际手机HTTPS部署。

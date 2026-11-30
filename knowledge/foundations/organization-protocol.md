@@ -214,3 +214,6 @@ GitHub维护中区分知识正本、生成输入、生成程序及派生HTML。�
 
 ### 3C 续轮实际引用审查（GH-6/V4）
 从固定PR5 dfd36dac5d593b22e5d62430462dd841fbd324cf 实际取得阶段总览及七个阶段文件；21个子阶段显式锚点与总览对应（23次链接、21唯一编号），历史导航计数131。提取593次固定提交文件链接、去重得241个提交+路径对，逐个对六个固定commit的实际递归树校验，241/241路径存在。某历史文件在当前PR4或PR5树中不存在并不等于固定证据失效；例如默认记忆V5历史研究仍可由其原提交定位。未逐链接校验行号或全部语义，也不将阶段包的旧统计充当现行树数量。现行入口优先同分支相对链接；历史原件使用永久提交链接（[GitHub官方说明](https://docs.github.com/en/repositories/working-with-files/using-files/getting-permanent-links-to-files)、[相对链接语法](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)）。新知识按真实对象归入原正本，阶段覆盖与调用增益分开；不另建平行阶段体系。
+
+### 3C 收敛V2：学习与专业工作知识的实际装配
+[对标研究](../../research/2026-11-29-knowledge-organization-learning-progression-comparative-study.md)及[PR5固定原方法](https://github.com/sunshihao001/ai-d/blob/d9cccd0d7a4de8a9af0dc00bbb113734c656a711/knowledge/foundations/organization-protocol.md)提供具体机制：CS2023的任务、能力陈述、知识、技能、职业素养分离，SWEBOK的主题—来源双向覆盖（核心范围、相邻学科、未含范围、共识/专门/前沿），ALEKS知识状态内外边界以可观察能力判断已掌握及下一可学项；Open edX同时设置完成率与分数才需双满足，但本项目只对真实必要前置设门槛。学习成果、研究成熟、资产采用及实际运行不可同分。SKOS集合不是概念，直接上下位与传递展开、related/closeMatch不传递、exactMatch不等同实体；DITA引用装配支持多范围同一正本。实际应用保留对象、原始证据、必要/互补/候选关系、未读及失败，不用Top-K代替范围盘点；Diátaxis的解释/参考/教程/操作按需盘点内容，非固定四文件。知识新增可源于原创机制、关系及问题发现，即使未有新来源或尚未应用也可保全为候选，不把未证当无效；同义重复归并。只适用于相关研究与维护，不要求每轮执行。

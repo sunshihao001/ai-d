@@ -72,3 +72,105 @@
 
 ## 2026-11-30｜意图形成及混合主动认知研究归并（GH-6/V4续轮）
 - 本轮复核[Kuhlthau ISP](https://wp.comminfo.rutgers.edu/ckuhlthau/information-search-process/)、[不确定性原则](https://wp.comminfo.rutgers.edu/ckuhlthau/principle-of-uncertainty/)原作者网页；[CoQuest CHI 2024](https://arxiv.org/abs/2310.06155)研究摘要与20人实验范围；[InterQuest UIST 2025](https://doi.org/10.1145/3746059.3747753)正式记录的内容/范围不确定性及混合主动机制。其余Perspectra、CoCo-Agent、Marchionini等沿用[PR5固定研究证据](https://github.com/sunshihao001/ai-d/blob/dfd36dac5d593b22e5d62430462dd841fbd324cf/research/2026-11-29-adaptive-human-ai-cognitive-collaboration.md)的实际取得范围，不升级外部验证等级。应用与边界归[短句意图正本](../research/2026-11-07-short-intent-goal-context-delegation.md#2026-11-30问题焦点形成适用范围不确定性与认知活动选择gh-6v4续轮)，不作常驻指令或新的独立框架。
+
+## 2026-11-30｜收敛V2来源保全
+以下为PR5并行来源登记的完整不同章节，保留原阅读等级及时间；重复链接为不同研究时点证据，不是独立互证。当前专业解释以相关正本为准。固定[原登记](https://github.com/sunshihao001/ai-d/blob/d9cccd0d7a4de8a9af0dc00bbb113734c656a711/knowledge/source-register-2026-11-05.md)。
+
+## 2026-11-30｜认知增强与程序性知识复用直接参照
+实际文档、方法资源及论文摘要/定向正文核查，未安装、复现或独立运行。
+| 来源 | 具体机制 | 证据边界 |
+|---|---|---|
+| [Fabric](https://github.com/danielmiessler/Fabric)、[Contexts/Sessions](https://github.com/danielmiessler/Fabric/blob/main/docs/contexts-and-sessions-tutorial.md)、[extract_patterns](https://github.com/danielmiessler/Fabric/blob/main/data/patterns/extract_patterns/system.md) | 任务模式、推理策略、可复用背景和会话历史分离；模式+背景组合 | 文档/示例及具体模式；不把数量约束及重复频率当专业证据；K-PROMPT/K-CAP |
+| [Thinking Toolkit](https://github.com/ponomr/thinking-toolkit)、[catalog](https://github.com/ponomr/thinking-toolkit/blob/main/references/catalog.md) | 按产物/不确定性选择方法，正负触发及方法间产物传递 | 实际读目录与三方法卡；不移植固定模型数与步骤，非独立增益测试；K-EXPERT/K-PROMPT |
+| [Buffer of Thoughts](https://papers.nips.cc/paper_files/paper/2024/hash/cde328b7bf6358f5ebb91fe9c539745e-Abstract-Conference.html)、[仓库](https://github.com/YangLing0818/buffer-of-thought-llm) | 求解模板提炼、检索、适配及更新 | NeurIPS 2024摘要与作者项目说明；基准不同于真实职业任务；K-CAP |
+| [Reasoning Memory](https://xiaowu0162.github.io/reasoning-memory/)、[Procedural Knowledge at Scale Improves Reasoning](https://arxiv.org/abs/2604.01348) | 子问题—程序性求解方法对、推理过程检索及多样求解先验 | 2026研究摘要及作者项目页；非当前GPT或手机端复现；K-CAP/K-CONT |
+| [ACE](https://arxiv.org/html/2510.04618v1) | 条目级增量、反思提炼与去重；提炼失误会引入有害噪声 | 定向读3.1/3.2及局限；继承既有研究，不重复登记为新架构；K-POLLUTE/K-CONT |
+| [Tools for Thought / Promptions](https://www.microsoft.com/en-us/research/project/tools-for-thought/promptions-repository/)、[开源项目](https://github.com/microsoft/Promptions) | 根据问题及历史动态生成情境选择，减少表达负担、促进探索 | 官方原型/研究说明，主观体验不等于专业能力增益；K-INTENT/K-LEARN |
+具体转化及反例见[现行专业知识正本](2026-11-27-professional-knowledge-and-leverage.md#2026-11-30认知增强资源的区分求解关系与动态补充)，不自动采用外部运行框架。
+
+
+## 2026-11-30｜命令接口历史对标证据归位
+以下原文从专业模块1B迁移，保留当时核查程度及候选状态；只作为研究证据，不是当前调用指令。后续研究以本登记中最新认知增强参照及相关知识正本为准。
+
+**外部成熟参照（2026-11-29 重新表征；文献/项目文档级核查，未安装或独立验证）**：AI-D的主体是供GPT使用的专业知识、认知方法、能力及其条件性组合，而非多智能体编排或执行宿主。暂不确定最终主架构；先比较以下更直接匹配的专业参照，再决定是否调整现有结构。
+- 知识工程主候选：[CommonKADS专业知识模型](https://www.sciencedirect.com/science/article/abs/pii/S0950705198000719)区分领域、推理、任务知识；[UPML原始论文](https://ijcai.org/proceedings/1999/3)区分任务、问题求解方法、领域模型、术语体系，并以桥接和细化实现组合适配；[PROTÉGÉ-II实际医疗决策支持研究](https://pubmed.ncbi.nlm.nih.gov/7581625/)展示领域术语与方法输入的映射。借用知识和方法的组合逻辑，不照搬旧专家系统或强制形式化本体。
+- 直接项目候选：[Commonplace](https://github.com/zby/commonplace)、[方法知识如何衍生技能](https://zby.github.io/commonplace/theory/skills-derive-from-methodology.html)：方法正本、浓缩操作入口、原理回查、知识变更后的技能审查；异常任务回到原始方法，避免固定命令遮蔽专业推理。Markdown/Git和自然语言机制与当前环境匹配；脚本、宿主及自主学习效果不假定可用。
+- 知识组织与装配：[SKOS](https://www.w3.org/TR/skos-reference/)的术语、层级、关联与多概念体系；[DITA地图及键引用](https://docs.oasis-open.org/dita/dita/v1.3/os/part1-base/archSpec/base/purpose-of-ditamaps.html)的跨情境重用；[Ars Contexta](https://github.com/agenticnotetaking/arscontexta)的多尺度导航和知识反向更新；[OpenKnowledge](https://github.com/inkeep/open-knowledge/blob/main/docs/content/workflows/karpathy-llm-wiki.mdx)的来源、候选研究、正式知识与取代链。复用既有正本，不能把知识维护操作等同于专业问题求解。
+- 以下原参照降为局部接口/运行机制参考，不再预设BMad为整体架构： [BMad Method How BMad Works](https://docs.bmad-method.org/start/how-bmad-works/) 与 [Skills and Agents](https://docs.bmad-method.org/reference/skills-and-agents/)：总入口、能力发现、上下文引导与专业工作流；不移植固定软件开发角色或阶段。
+- [Hermes skill_commands.py](https://github.com/NousResearch/hermes-agent/blob/main/agent/skill_commands.py) 与 [skill_bundles.py](https://github.com/NousResearch/hermes-agent/blob/main/agent/skill_bundles.py)：命令解析、组合、缺失及冲突处理；不强制加载组合全部资源。
+- [Agent Skills](https://agentskills.io/specification) 与 [Claude Code 技能说明](https://claude.com/resources/articles/steering-claude-code-skills-hooks-rules-subagents-and-more)：描述/触发、完整方法、引用资料分层加载；不冒称原生技能注册。
+- [OpenCode Commands](https://opencode.ai/docs/commands/)：层级命名、参数传递；不继承shell执行。
+- [Microsoft Agent Framework Handoff](https://learn.microsoft.com/en-us/agent-framework/workflows/orchestrations/handoff) 与 [Orchestrations](https://learn.microsoft.com/en-us/agent-framework/workflows/orchestrations/)：动态交接、共享上下文与产物依赖；手机GPT仅作语义协同，不虚构进程、并行代理或外部运行时。
+
+### 已核外部机制（吸收，不安装）
+[Hermes skill_bundles](https://github.com/NousResearch/hermes-agent/blob/main/agent/skill_bundles.py) 及 [skill_commands](https://github.com/NousResearch/hermes-agent/blob/main/agent/skill_commands.py)：名称解析、组合加载、去重、缺失/禁用状态；其组合加载全部成员及同名bundle优先是宿主策略，AI-D改用显式规范名、按条件选择、不静默覆盖。[Agent Skills规范](https://github.com/agentskills/agentskills/blob/main/docs/specification.mdx)：元数据、完整指令、按需引用分离；当前不是兼容宿主安装包。[OpenCode命令](https://opencode.ai/docs/commands/)：路径命名与参数替换，名称层级不等于执行依赖；不继承shell执行能力。[BMad架构技能](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/skills/method/bmad-architecture/SKILL.md)：明确任务转交、继承上下文、限定产物与实际审核；不移植软件团队角色或强制文档流程。[Ars Contexta reflect](https://github.com/agenticnotetaking/arscontexta/blob/main/skill-sources/reflect/SKILL.md)（blob fe6b1dd6aa5e6ed4a61f1e7ca9e312d9b4b69a07）、[reweave](https://github.com/agenticnotetaking/arscontexta/blob/main/skill-sources/reweave/SKILL.md)（blob 373b418da37e2ebb3512fb391ce88959537d3acb）：真实语义连接必须可解释，后向重审旧主张；不采用强制加工流水线、报告、抽取率指标。[Anthropic run_eval](https://github.com/anthropics/skills/blob/main/skills/skill-creator/scripts/run_eval.py)：用正负例和真实事件判断读取触发，重复运行；此处未运行Claude/独立GPT。
+
+
+
+## 2026-11-30｜认知交互控制成品对标
+本轮取得下列固定版本原件并检查所列片段；非完整项目运行、许可证审计或独立效果试验。
+- [Superpowers](https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/brainstorming/SKILL.md#L17-L150)：思想/需求讨论、先读上下文、仅询问改变设计且不能自行恢复的问题、讨论与实施之间审批；不照搬工程设计审批和逐问流程。
+- [Spec Kit / clarify](https://github.com/github/spec-kit/blob/f2010547121b3351e4923fe467205079e4593a32/templates/commands/clarify.md#L56-L95)：不确定性与覆盖扫描，明确前后阶段；原始模板只读了前95行，不迁移五问上限或写规格的默认行为。
+- [Spec Kit / analyze](https://github.com/github/spec-kit/blob/f2010547121b3351e4923fe467205079e4593a32/templates/commands/analyze.md#L52-L95)：明确输入产物、只读审查及权威冲突；不能把审查报告自动当修订授权。
+- [Roo Code](https://github.com/RooCodeInc/Roo-Code/blob/b867ec9145750d0ae1ff7f02d35406e9bf2a0b16/src/shared/modes.ts#L18-L80)：模式与工具组、模式标识及自定义查找分离；手机对话仅能语义约定，不具备代码强制工具隔离。
+- [Co-STORM](https://github.com/stanford-oval/storm/blob/fb951af7744dab086e34962e9bc6fe878e145f83/README.md#L58-L68)：用户可观察/插入方向，主持人探索已发现但未使用信息，共享概念空间；本轮为README机制核对，非引擎深读或运行。
+- [LangGraph](https://github.com/langchain-ai/docs/blob/ba020fb8603ab6480628cad12ef7605a36f89f21/src/oss/langgraph/interrupts.mdx#L24-L102)：状态快照、thread_id定位、恢复可能重跑节点；仅借鉴承接和避免重复副作用，不宣称ChatGPT内部执行检查点。
+- [OpenAI Agents SDK](https://github.com/openai/openai-agents-python/blob/cecd9eb2152c5b1d617bacb7cedbec726cf7ab45/docs/human_in_the_loop.md#L11-L71)：批准具体工具调用与持久批准不同；恢复状态保留批准，嵌套代理可能共享授权；命令停止、授权批准、实际执行分别建模。
+
+
+
+## 2026-11-30｜目标先行的认知协作参照
+- [Co-STORM 论文摘要（EMNLP 2024）](https://aclanthology.org/2024.emnlp-main.554/)；[固定源码 DiscourseManager](https://github.com/stanford-oval/storm/blob/fb951af7744dab086e34962e9bc6fe878e145f83/knowledge_storm/collaborative_storm/engine.py#L398-L499)：实际读发言选择、问题触发、专家集合重建；论文摘要的偏好与质量结果非当前GPT独立验证。
+- [Microsoft Tools for Thought](https://www.microsoft.com/en-us/research/project/tools-for-thought/)；[Promptions 原厂机制与研究说明](https://www.microsoft.com/en-us/research/project/tools-for-thought/promptions-repository/)；[固定README](https://github.com/microsoft/Promptions/blob/df93017c5e6b54ce39b4ba38db15f5660636ea3e/README.md#L7-L49)：情境生成控制选项、原始表达与选择联合输入；体验研究非专业胜任指标；外部应用依赖Node和API，不为当前手机用户部署。
+- [Sensecape 作者项目](https://sensecape.github.io/)，UIST 2023，DOI 10.1145/3586183.3606756：多尺度抽象、信息探索与意义建构往返；仅原作者摘要与项目说明，未读完整论文或实现。
+- [Thinking Toolkit 固定SKILL](https://github.com/ponomr/thinking-toolkit/blob/f90c7748c70ca17639467e95c1255a141521a0c6/SKILL.md)：显式方法与自动选择、产物依赖和适用性；不继承三方法上限或将所有请求框架化。已有登记补充版本证据，不重复建立知识对象。
+
+
+
+## 2026-11-30｜认知增强项目原始机制补证
+- [Co-STORM EMNLP 2024 原文](https://aclanthology.org/2024.emnlp-main.554.pdf) §3.1–3.5、Fig.2：查发言意图、主动权、概念树插入/重组、未引用信息重排序、动态专家更新；核论文方法段及图示，非完整复现实验。此前固定DiscourseManager源码登记保留。
+- [Sensecape UIST 2023 原文](https://sanghosuh.github.io/papers/sensecape_uist.pdf) Fig.2、§4、§6.2：查探索/意义建构双循环、画布/层级、语义缩放/下钻、用户复杂度及研究局限；核原文图示，未实现呈现模式不能当成功能。未运行。
+- [Dynamic Prompt Middleware CHIWORK 2025 原文](https://www.microsoft.com/en-us/research/wp-content/uploads/2025/05/2025-dynamic-prompt-middleware.pdf) Fig.1、§4.2 Fig.4–5、§5–7：核选项生成/呈现/序列化/回答、临时与会话选项、16人对照与限制；非职业能力验证，未运行。
+- [Tools for Thought 研究总览](https://www.microsoft.com/en-us/research/project/tools-for-thought/) Working With Purpose / Thinking By Doing；[Banks/Rintel 2026-03 十策略](https://www.microsoft.com/en-us/research/wp-content/uploads/2026/03/10-Strategies-Handout.pdf) 原始单页核读；[CoExplorer DIS 2024](https://www.microsoft.com/en-us/research/publication/the-coexplorer-technology-probe-a-generative-ai-powered-adaptive-interface-to-support-intentionality-in-planning-and-running-video-meetings/) 官方摘要与总览核读，非源码全文。仅借用目标反思、活动和交互资源联动，不迁移会议场景或默认挑战频率。
+
+
+
+## 2026-11-30｜动态检索交互与产品机制补证
+- [HippoRAG NeurIPS 2024 原论文摘要](https://proceedings.neurips.cc/paper_files/paper/2024/hash/6ddc001d07ca4f319af96a3024f6dbd1-Abstract-Conference.html)：概念图和个性化PageRank，多跳QA；不外推论文性能到当前GPT。
+- [RAPTOR ICLR 2024 原论文摘要](https://proceedings.iclr.cc/paper_files/paper/2024/hash/8a2acd174940dbca361a6398a4f9df91-Abstract-Conference.html)：递归嵌入、聚类、摘要，不同抽象层检索；摘要不是原文。
+- [LightRAG README](https://github.com/HKUDS/LightRAG/blob/main/README.md)、[base.py](https://github.com/HKUDS/LightRAG/blob/main/lightrag/base.py)、[operate.py](https://github.com/HKUDS/LightRAG/blob/main/lightrag/operate.py)：公开网页相关代码片段核对；模式、低/高阶关键词、图上下文构造、空结果、预算；未固定代码版本或运行算法。
+- [Amershi等 CHI 2019](https://doi.org/10.1145/3290605.3300233)、[作者团队官方18项指南](https://www.microsoft.com/en-us/research/articles/guidelines-for-human-ai-interaction-eighteen-best-practices-for-human-centered-ai-design/)：有效调用、取消、纠正、不确定时收缩服务、谨慎更新及全局控制；直接用于活动切换和配置隔离，而非专业能力效果。
+- [OpenAI Projects](https://help.openai.com/en/articles/10169521-projects-in-chatgpt)、[Memory](https://help.openai.com/en/articles/8590148-memory-in-chatgpt)、[Custom Instructions](https://help.openai.com/en/articles/8096356-custom-instructions-for-chatgpt)、[Personality](https://help.openai.com/en/articles/11899719-customizing-your-chatgpt-personality)：2026-11-30 官方说明；项目指令在项目内覆盖全局指令，项目资料可供上下文使用并非自动全库读取，项目记忆范围随设置；风格不等于专业技能。未读取用户账户实际设置。详见[配置候选](../prompts/README.md#gpt原生配置分工与可复制候选)。
+
+
+### V2 来源实际复核（2026-11-30）
+重开HippoRAG与RAPTOR会议摘要，证实图关联/个性化PageRank与递归聚类摘要；两PDF截图工具未成功，全文图文复核未完成。LightRAG base.py QueryParam与operate.py _perform_kg_search及关键词回退片段核对，local/global各自不任意跨存储，mix含图/向量；未固定上游版本或运行算法。Microsoft [HAX指南](https://www.microsoft.com/en-us/haxtoolkit/ai-guidelines/)及[2019作者官方说明](https://www.microsoft.com/en-us/research/blog/guidelines-for-human-ai-interaction-design/)核可停止、纠正。OpenAI [Projects](https://help.openai.com/en/articles/10169521-projects-in-chatgpt)核项目指令覆盖全局；[Memory](https://help.openai.com/en/articles/8590148-memory-in-chatgpt)核记忆摘要与显式指令差别，记忆摘要非完整知识库。不宣称核了用户账户、全部源码或所有配置文档。
+
+
+
+## 2026-11-30｜整体认知协同V1：可能性空间与交互证据
+- [Luminate CHI 2024论文](https://hci.ucsd.edu/papers/luminate.pdf) §3.2.2、§4.1、Fig.4、§7.2.5；[固定README](https://github.com/project-luminate/luminate/blob/5ad81fb3d08db7ef440a57a37ca30e4dcfa9cf18/README.md)，读原始文本、图注及README；截图失败、具体实现源码未取、未运行。
+- [Amershi等 CHI 2019官方18条](https://www.microsoft.com/en-us/research/blog/guidelines-for-human-ai-interaction-design/)，复核早期研究；纠正、近期互动、谨慎适应与控制，不证明AI-D效果。
+- [Lee等 CHI 2025作者摘要](https://www.microsoft.com/en-us/research/publication/the-impact-of-generative-ai-on-critical-thinking-self-reported-reductions-in-cognitive-effort-and-confidence-effects-from-a-survey-of-knowledge-workers/)，319人936自报例，相关非因果。专业机制与本项目选择归[专业正本](2026-11-27-professional-knowledge-and-leverage.md#可能性空间与交互控制的实质吸收v1)。
+
+
+### V3 HTTP缓存专业规范与成熟成品实际对照
+- [RFC 9111](https://www.rfc-editor.org/rfc/rfc9111.html)（Fielding、Nottingham、Reschke，2022，STD98）§3、4、4.1、4.2.1、4.2.3、5.2.2：存储资格、身份、新鲜度、年龄、响应指令；本轮公开HTML相关段核读，未作完整规范符合性验收。
+- [http-cache-semantics](https://github.com/kornelski/http-cache-semantics) README blob de951c15e87b4e21f21d40ac58969e3ea77a2096、package.json blob 06a565ffb7e1e0e13d0e2af5b7ae9a8b55eaffb4（4.3.0）、index.js blob 56c26025074cbcf218e3ec4d810662da93f8024e，真实源码已执行，核storable、satisfiesWithoutRevalidation、age、maxAge、Vary匹配；未运行上游完整测试，猜测测试路径404不表示测试不存在。R3构造差异见评测，非真实生产事故。
+
+
+
+## 2026-11-30｜成品核心实现与条件保真复核
+- [Luminate提示词定义](https://github.com/project-luminate/luminate/blob/5ad81fb3d08db7ef440a57a37ca30e4dcfa9cf18/src/util/prompts.tsx)、[局部生成源码](https://github.com/project-luminate/luminate/blob/5ad81fb3d08db7ef440a57a37ca30e4dcfa9cf18/src/util/space-generation-util.jsx#L283-L381)、[维度界面](https://github.com/project-luminate/luminate/blob/5ad81fb3d08db7ef440a57a37ca30e4dcfa9cf18/src/ui/visualization/axis/dimension-dropdown.tsx)：原件实读，两个原函数模拟UUID及固定随机数执行4/4断言，非真实模型或全应用。专业迁移边界见[正本](2026-11-27-professional-knowledge-and-leverage.md#成熟交互实现的源码复核与认知约束保真)。
+- [Promptions选项服务](https://github.com/microsoft/Promptions/blob/df93017c5e6b54ce39b4ba38db15f5660636ea3e/apps/promptions-chat/src/services/PromptionsService.ts)、[回答服务](https://github.com/microsoft/Promptions/blob/df93017c5e6b54ce39b4ba38db15f5660636ea3e/apps/promptions-chat/src/services/ChatService.ts)、[呈现控制](https://github.com/microsoft/Promptions/blob/df93017c5e6b54ce39b4ba38db15f5660636ea3e/apps/promptions-chat/src/components/ChatOptionsPanel.tsx)：读取关键实现，未调用API或运行全应用。
+
+
+
+## 2026-11-30｜意图形成及混合主动认知研究归并（GH-6/V4续轮）
+- 本轮复核[Kuhlthau ISP](https://wp.comminfo.rutgers.edu/ckuhlthau/information-search-process/)、[不确定性原则](https://wp.comminfo.rutgers.edu/ckuhlthau/principle-of-uncertainty/)原作者网页；[CoQuest CHI 2024](https://arxiv.org/abs/2310.06155)研究摘要与20人实验范围；[InterQuest UIST 2025](https://doi.org/10.1145/3746059.3747753)正式记录的内容/范围不确定性及混合主动机制。其余Perspectra、CoCo-Agent、Marchionini等沿用[PR5固定研究证据](https://github.com/sunshihao001/ai-d/blob/dfd36dac5d593b22e5d62430462dd841fbd324cf/research/2026-11-29-adaptive-human-ai-cognitive-collaboration.md)的实际取得范围，不升级外部验证等级。应用与边界归[短句意图正本](../research/2026-11-07-short-intent-goal-context-delegation.md#2026-11-30问题焦点形成适用范围不确定性与认知活动选择gh-6v4续轮)，不作常驻指令或新的独立框架。
+固定PR4来源：[登记原件](https://github.com/sunshihao001/ai-d/blob/b5766294257dc4f1be675da35dadc93ddc2ae3d9/knowledge/source-register-2026-11-05.md)；本轮核原件内容及转译，不提升历史外部证据等级。
+
+### V4 数据库灾难恢复业务原件
+[GitLab终稿](https://about.gitlab.com/blog/postmortem-of-database-outage-of-january-31/)及[同期通告](https://about.gitlab.com/blog/gitlab-dot-com-database-incident/)实际读关键段，分别保留早期及终稿时间口径；[Google SRE事件管理](https://sre.google/sre-book/managing-incidents/)及[Daniel Rogers等复盘工作手册](https://sre.google/workbook/postmortem-culture/)，角色、状态与整改；[NIST RPO](https://csrc.nist.gov/glossary/term/recovery_point_objective)、[RTO](https://csrc.nist.gov/glossary/term/recovery_time_objective)；[PG17 PITR](https://www.postgresql.org/docs/17/continuous-archiving.html)、[pg_verifybackup](https://www.postgresql.org/docs/17/app-pgverifybackup.html)、[pgBackRest](https://pgbackrest.org/user-guide.html)及[命令参考](https://pgbackrest.org/command.html)，实际核公开相关段或摘要，未运行工具及完整文档校勘；[Nancy Leveson著作出版社概要](https://mitpress.mit.edu/9780262297301/engineering-a-safer-world/)仅控制视角，非完整STAMP/CAST。对应产物见[案例](../cases/2026-11-30-database-disaster-recovery-professional-delivery.md)。
+
+- [Luminate生成及校验源码](https://github.com/project-luminate/luminate/blob/5ad81fb3d08db7ef440a57a37ca30e4dcfa9cf18/src/util/gpt-util.tsx)（L13–98、L272–305）：实读生成/重试与验证，去类型注解执行5例；合法JSON的3个结构负例仍被接纳，非法JSON拒绝。非完整应用或外部模型实测。

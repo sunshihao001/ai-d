@@ -203,3 +203,8 @@
 
 ### V4 完整专业劳动组合：数据库灾难恢复
 [实际专业交付包](../cases/2026-11-30-database-disaster-recovery-professional-delivery.md)基于GitLab真实历史事故、Google SRE实践、NIST业务定义、PG17和pgBackRest官方程序形成完整可复用桌面工作包，不是生产实施。专业知识的独有作用：RPO/RTO区分业务接受目标和观察事实；HA/备份/PITR分别依赖副本、可用备份、连续WAL及时间线；备份校验工具适用特定格式，不替代隔离真实恢复；业务验收需对账、ID、外部依赖及切换授权。成熟工作方法、领域工具、组织分工、业务目标和证据必须通过真实产物依赖组合。Chi/Klein/Gentner及Leveson控制视角帮助问题表征、时点和控制条件；不声称独立专家增益。实际复算公开事故窗口400/365min差35min，早期终点至在线1129min不等于确认RTO；容量敏感性为构造假设，不是现场性能。G1–G8全部未运行，真实恢复环境及权限缺失。原生模型可做综合、计算、起草，领域判断必须查专业文档与数据；不将该工作包的行业流程写入全局指令。
+
+**Luminate格式验证反例（源码执行）**：[gpt-util.tsx L272–305](https://github.com/project-luminate/luminate/blob/5ad81fb3d08db7ef440a57a37ca30e4dcfa9cf18/src/util/gpt-util.tsx#L272-L305) 的原函数只做JSON.parse及记录键数，维度数量检查已注释。仅去除TypeScript类型注解，模拟日志和DatabaseManager.getDimensionSize=3，实测三维合法对象、`{"A":42}`、`[]`、`{"A":[]}`均返回true，非法JSON返回false，三个结构负例被接纳。结构有效也不保证候选符合目的、客观事实或专业约束。迁移：必要结构校验字段、类型、非空性、允许取值与硬条件，之后核专业语义及真实证据；非结构任务无需强制JSON。生成流程有重试及res对象真值检查，不能由重试或status推断完整输出。局部函数执行，非全应用复现。
+
+### 人机协作与学习的条件性专业方法（收敛V2）
+原件：[自适应人机认知协作研究](../research/2026-11-29-adaptive-human-ai-cognitive-collaboration.md)、[知识组织与学习进阶研究](../research/2026-11-29-knowledge-organization-learning-progression-comparative-study.md)。Kuhlthau的ISP允许早期不确定性上升、焦点随信息形成；Marchionini区分查找、学习和调查且可重叠；Pirolli/Russell的搜集与意义建构双循环支持证据反向修订问题表征。CoQuest组内研究中广度与深度优先在不同评价时点表现不同，不应固定最优顺序。InterQuest区分内容、适用范围与置信，二元熵的自评概率未经校准，提问应按真实决策价值、成本和可自行查证性选择。Perspectra的主张/支持/反驳/追问是论证动作而非独立专家身份；CoCoDial外部专家实现仅模型调用，不能替代具名专家原件。认知学徒制示范、指导、支架、表达、反思、探索按学习目标选择；Bastani等数学课堂研究提示辅助成绩不等于移除AI后的独立胜任，不能外推职业收益。明确委托优先交付，学习目标才按需安排独立迁移测验；原始证据、阅读等级和限制见研究原件，本轮未重跑外部实验。
