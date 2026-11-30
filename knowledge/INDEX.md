@@ -1,6 +1,6 @@
-# AI-D｜当前知识调用入口（V4审查候选）
+# AI-D｜当前知识调用入口
 以[根本目标](../README.md)和[现行权限与执行规则](../AGENTS.md)为准。这里是当前知识入口，不是研究日志，不自动加载历史。以全域知识为候选空间，允许关联扩展并深入具体原文；区分理解、解释、发现、判断、操作及验收贡献；提问长短不决定研究深度。优先成熟成品及真实价值，不把工具、UI、专家团队、提示词、任何领域项目变成目的。
-- 当前固定整合基线：be25104d76a0f61135467746812ab93c0044dcca，88项资产/67份Markdown；[28个定向校勘主张和34关系](semantic-map-v4.json)。校勘不是全面外部真值。审查分支另有历史档案及执行产物，不混作已采用知识。
+- 历史整合快照（非实时main HEAD或资产总数）：be25104d76a0f61135467746812ab93c0044dcca，快照88项资产/67份Markdown；[28个定向校勘主张和34关系](semantic-map-v4.json)。校勘不是全面外部真值。审查分支另有历史档案及执行产物，不混作已采用知识。
 - [当前台账与唯一接力](../research/ACTIVE-RESEARCH-LEDGER.md) · [提示词入口](../prompts/README.md) · [工作台](../docs/knowledge-workbench/index.html)。
 - 六域=组织，P1–P8=问题入口，[九阶段](foundations/knowledge-lifecycle-nine-stages.md)=生命周期诊断，[跨层锚点](foundations/cross-layer-project-anchors.md)=真实依赖与影响；不是四套并行工作流。按[组织规范](foundations/organization-protocol.md)治理。
 
@@ -13,6 +13,8 @@
 在开放思想、论证或表达出现认识缺口时，可读[表达作为认知工具：知识构成、知识转化与研究接力](2026-11-27-professional-knowledge-and-leverage.md#2026-11-30表达作为认知工具v4知识构成反思性转化与研究接力)；纯润色和明确交付不强制调用。
 
 [外部认知表征与NIST陶瓷工艺实际案例](2026-11-27-professional-knowledge-and-leverage.md#2026-11-30外部认知表征v5与专业实践)：按具体认知操作选择表征、显化交互与目标冲突；数据分析不是现实生产执行。
+
+[认知指令与知识实质协同V6](2026-11-27-professional-knowledge-and-leverage.md#2026-11-30认知指令与专业知识实质协同v6)：按真实任务判断是否读取、使用和排除知识，含四类实际使用、NIST条件决策及账户候选复核；不是独立模型验证。
 
 **按需专业能力入口**：[成熟专业能力继承与领域专属工作流](2026-11-27-professional-knowledge-and-leverage.md#成熟专业能力继承与领域专属工作流)（K-CAP/K-EXPERT/K-PROMPT）；[强模型利用与学习](2026-11-27-professional-knowledge-and-leverage.md#强模型时代个人能力扩张与智能利用)（K-GOAL/K-LEARN）；[全景阅读导航](COGNITIVE-MAP.md#候选全景阅读结构-v12026-11-28)是固定候选投影，与P1–P8问题入口互补；[思想史](../research/AI-D-THOUGHT-EVOLUTION.md)仅用于历史追溯。无需同时加载。
 
