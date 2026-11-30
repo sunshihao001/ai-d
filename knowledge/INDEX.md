@@ -117,22 +117,22 @@
 - 账户治理/最新实审依据见[专项议题#6](https://github.com/sunshihao001/ai-d/issues/6)与[当前接力](../research/ACTIVE-RESEARCH-LEDGER.md)。
 
 
-**活动控制、动态状态与专业能力适用性（GH-6/V3）**：K-INTENT/K-UNKNOWN/K-CONT/K-CAP/K-EVAL按需查[专业正本](2026-11-27-professional-knowledge-and-leverage.md#2026-11-30活动边界动态认知状态与专业能力适用性gh-6v3)、[HTTP规则消融与复算](../evaluation/first-cross-domain-tests.md#2026-11-30-gh-6v3归并复算)。活动/知识深度/权限分离，状态恢复不等于撤销操作，成熟能力需核接口语义；命令访问已归入[现行语义接口](../prompts/commands.md)，阶段仍为[固定PR5范围候选](https://github.com/sunshihao001/ai-d/blob/dfd36dac5d593b22e5d62430462dd841fbd324cf/knowledge/stage-study/README.md)，不自动切换执行基线。
+**活动控制、动态状态与专业能力适用性（GH-6/V3）**：K-INTENT/K-UNKNOWN/K-CONT/K-CAP/K-EVAL按需查[专业正本](2026-11-27-professional-knowledge-and-leverage.md#2026-11-30活动边界动态认知状态与专业能力适用性gh-6v3)、[HTTP规则消融与复算](../evaluation/first-cross-domain-tests.md#2026-11-30-gh-6v3归并复算)。活动/知识深度/权限分离，状态恢复不等于撤销操作，成熟能力需核接口语义；命令访问已归入[现行语义接口](../prompts/commands.md)，阶段使用[main同分支导航](stage-study/README.md)，固定PR5原件仅为历史证据。
 
 
 **制造质量计量判断（C13）**：当问题涉及“没超标是否稳定”、连续量、顺序与规格能力时，查[条件主张C13](2026-11-27-conditional-claims-manufacturing-v3.md#c13-p1-p2-p5-p6-p7稳定性能力时间顺序与抽样单位2026-11-30-v2)及[公开案例与GH-6/V4复算](../cases/2026-11-27-manufacturing-quality-evidence-v3.md#gh-6v4-重新核对)。不把制造质量条件推广为其他领域规则。
-**阶段32实际缺口补盲、工作台同源维护**：查[组织规范3C实际补盲](foundations/organization-protocol.md#3c-实际补盲32知识选择与上下文gh-6v4)及[7D生成检查](foundations/organization-protocol.md#7d-派生产物同步与实际操作验收gh-6v42026-11-30)，现行工作台与入口在PR4，固定PR5阶段导航仅为范围候选，不改变执行权威。
+**阶段32实际缺口补盲、工作台同源维护**：查[组织规范3C实际补盲](foundations/organization-protocol.md#3c-实际补盲32知识选择与上下文gh-6v4)及[7D生成检查](foundations/organization-protocol.md#7d-派生产物同步与实际操作验收gh-6v42026-11-30)，现行工作台及阶段入口以main为准，固定PR4/PR5版本仅为历史证据。
 
 
 **阶段02、13、33：焦点形成与活动/范围不确定性**：K-INTENT/K-UNKNOWN/K-CONT按需查[短句意图正本续轮](../research/2026-11-07-short-intent-goal-context-delegation.md#2026-11-30问题焦点形成适用范围不确定性与认知活动选择gh-6v4续轮)；Kuhlthau、CoQuest、InterQuest具体机制及证据边界，避免先锁问题、把情境偏好长期化、把提问频率或模拟专家当质量。明确命令调用读[统一接口](../prompts/commands.md)，阶段总览历史源固定；七阶段21锚点、131历史导航及241固定提交+路径对实查见[组织规范](foundations/organization-protocol.md#3c-续轮实际引用审查gh-6v4)。
 
-## 2026-11-30｜统一阶段访问与新专业成果（审查候选）
-- [七阶段21子阶段完整导航](stage-study/README.md)：同一PR4候选内可打开全部范围，历史131条导航及源快照统计保留；不是知识全集或全量主张验收。按现有P1–P8、专业正本和真实业务依赖选择，不强制阶段顺序。
+## 2026-11-30｜统一阶段访问与新专业成果（正式主干；知识证据等级不变）
+- [七阶段21子阶段完整导航](stage-study/README.md)：main内可打开全部范围，历史131条导航及源快照统计保留；不是知识全集或全量主张验收。按现有P1–P8、专业正本和真实业务依赖选择，不强制阶段顺序。
 - [控制约束保真与专业劳动组合](2026-11-27-professional-knowledge-and-leverage.md#2026-11-30专业知识收敛增量pr4审查候选)：事实/偏好/假设/硬约束分别处理；成熟工具输入契约须携带实际决定变量。关联02/31/33/41/42/43/51/52。
 - [数据库灾难恢复桌面专业工作包](../cases/2026-11-30-database-disaster-recovery-professional-delivery.md)：恢复目标与可观测时点、备份格式与连续WAL、隔离恢复、业务对账、审批与切换依赖。可复用演练规格；真实数据库门禁未运行，独立增益未知。
 
 ### 收敛V2：可直接调用的专业增量
 - [人机协作与自适应专业研究](../research/2026-11-29-adaptive-human-ai-cognitive-collaboration.md)：不确定性与焦点形成、查找/学习/调查、意义建构双循环、认知状态及控制、专家论证、学习迁移与独立胜任；实际适用见[专业正本](2026-11-27-professional-knowledge-and-leverage.md#人机协作与学习的条件性专业方法收敛v2)。关联02/03/12/13/22/33/53。明确委托不强制教育；研究数据及边界保留。
 - [知识组织与学习进阶对标](../research/2026-11-29-knowledge-organization-learning-progression-comparative-study.md)与[组织规范3C](foundations/organization-protocol.md#3c-收敛v2学习与专业工作知识的实际装配)：CS2023能力规格、学习状态内外边界、主题—来源矩阵、阶段装配及关系约束；关联21/32/61/63。完整调用不是全库注入或独立理解证明。
-- [专业全景](../docs/knowledge-workbench/professional-knowledge-atlas.html)为固定目录数据的浏览视图；当前访问链接统一至PR4候选，待授权发布时须按真实版本更新；不将旧目录统计当实时资产总数。
+- [专业全景](../docs/knowledge-workbench/professional-knowledge-atlas.html)为固定目录数据的浏览视图；当前访问链接统一至main；不将旧目录统计当实时资产总数。
 - [局部源码验证与专业交付历史评测](../evaluation/first-cross-domain-tests.md#2026-11-30整体建设续轮核心源码控制保真与可重复生成的实际验收)：区分格式合法、结构正确、专业语义及实际验收；浏览器离线夹具不是实际手机HTTPS部署。

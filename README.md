@@ -296,4 +296,6 @@ X 更适合发现最新实践和争议；GitHub 更适合检查可运行机制�
 
 **当前六个知识/系统导航主域：** Human & Goal；Knowledge & Epistemics；Capability & Method；Runtime & Execution；Domain & Reality；Verification & Evolution。它们是知识收拢入口，不是固定工作流，也不新增 P9。
 
-> **2026-11-29｜专项及候选访问：** 当前研究接力以[台账](research/ACTIVE-RESEARCH-LEDGER.md)为准；专业方法与流程按实际需要使用，不因复杂而强制加载。PR5独有知识固定入口见台账E-1129-R2，候选不自动成为执行权威。
+> **历史记录：2026-11-29｜专项及候选访问：** 当前研究接力以[台账](research/ACTIVE-RESEARCH-LEDGER.md)为准；专业方法与流程按实际需要使用，不因复杂而强制加载。PR5独有知识固定入口见台账E-1129-R2，候选不自动成为执行权威。
+
+> **2026-11-30｜正式主干统一发布：** 用户授权以[冻结候选 3c06910](https://github.com/sunshihao001/ai-d/commit/3c06910374148e7d6ee4cd9cfa88eceafc1a1a7c)为基础，非强制快进统一main，保留各历史分支。唯一现行入口是main的[AGENTS](AGENTS.md)、[任务入口](prompts/README.md)、[知识索引](knowledge/INDEX.md)、[阶段导航](knowledge/stage-study/README.md)、[当前台账](research/ACTIVE-RESEARCH-LEDGER.md)；[主干验收](research/2026-11-27-mainline-acceptance-v3.md)记录发布范围和未验证项。停止新增通用架构，以真实专业任务、开放研究、知识继承及反馈修订为重心。文档发布不是运行时部署、全量语义验收或独立能力增益证明。
