@@ -102,3 +102,6 @@
 **全域认知激活（K-UNKNOWN/K-SEARCH/K-FACET/K-PROMPT/K-CAP）**：[关联扩展、全局局部往返、领域表达及成品机制](2026-11-27-professional-knowledge-and-leverage.md#全域知识激活与生成性专业认知2026-11-30)。初始问题不是知识范围上限；此入口连接既有对象，不另建分类。
 
 **目标逆向与认知发展（K-GOAL/K-INTENT/K-UNKNOWN/K-PROMPT/K-CAP/K-EVAL）**：[专业正本](2026-11-27-professional-knowledge-and-leverage.md#目标逆向与认知发展)。
+
+
+**专业问题空间与程序性方法（2026-11-30）**：K-INTENT/K-SEARCH/K-EXPERT/K-PROV 按需使用[关键词正本7A–7C](foundations/expert-concept-navigation-v0.1.md#7a-第11板块纵深知识从术语到可区分的专业问题空间2026-11-29)，区分词汇差异、概念定义、框架角色、机制映射、专家现场线索与查询反馈。K-FACET/K-LEARN 见[组织规范3C](foundations/organization-protocol.md#3c-补充知识覆盖学习进阶与资源装配2026-11-30)，能力任务与知识范围、掌握状态分离。K-CAP/K-PROMPT 按需读[认知增强资源](2026-11-27-professional-knowledge-and-leverage.md#2026-11-30认知增强资源的区分求解关系与动态补充)，区别事实检索与求解程序检索。历史实际案例见[评测正本](../evaluation/first-cross-domain-tests.md#2026-11-29第11板块专业问题表征实际应用)，不是本轮独立模型验证。

@@ -167,3 +167,20 @@
 ## 目标逆向与认知发展
 从用户原始表达及根本目标主动推导潜在需求、必要条件、专业知识与能力缺口；审查前提、发展意图和问题表征，以全域知识为候选空间进行关联探索、专业综合、授权内行动及结果反馈；允许新认识反向修正问题，不把报告或固定流程作为默认认知活动。
 区分确认目标、客观必要条件、派生需求、候选机会和授权。以目标—障碍—必要能力—证据的关系审查缺口；不能由目标直接推出唯一实现。意图理解、前提审查、专业问题表征、知识激活、研究、表达、行动、反馈可相互迭代。开放研究的成果可以是新解释、理论或问题，不强制实际操作。用户确认价值取舍，AI承担常规专业判断。此为用户确认方向的综合表达，非独立效果实证。
+
+
+### 2026-11-30｜认知增强资源的区分、求解关系与动态补充
+用户再次纠正外部项目匹配：AI-D的根本目标是借现有强模型扩大普通人的专业理解、探索、判断、实际工作能力和长期智能资本，而不是另建智能体、知识库或任务编排平台。外部参照按能否直接改变专业认知/成果、是否适合手机GPT、专业内容及边界、实际证据筛选；知识工程和运行宿主仅承担各自局部职责。与思想演变史及本文件成熟专业能力继承保持一致。
+
+**新增或深化的实际认识（不另建知识分类）**：
+- [Fabric README](https://github.com/danielmiessler/Fabric)及[Contexts/Sessions技术说明](https://github.com/danielmiessler/Fabric/blob/main/docs/contexts-and-sessions-tutorial.md)区分具体任务模式、推理策略、可复用背景、对话状态；说明中给出context+pattern组成消息及会话保存示例。可借鉴资源职责和组合，不照搬CLI/system消息权限、全部提示词或固定篇幅。例如[extract_patterns](https://github.com/danielmiessler/Fabric/blob/main/data/patterns/extract_patterns/system.md)按重复频率等选模式，强制数量及长度并不适合证据不足或专业颗粒度不同的任务，重复出现也不是独立证据。
+- [Thinking Toolkit SKILL](https://github.com/ponomr/thinking-toolkit/blob/main/SKILL.md)、[catalog](https://github.com/ponomr/thinking-toolkit/blob/main/references/catalog.md)（实际远端blob 3854a65bab50557d5a5d4f59a6a0fcc314b68485）提供按产物/主要不确定性区分方法、正负触发、组合关系和渐进加载；实际读[抽象阶梯](https://github.com/ponomr/thinking-toolkit/blob/main/references/abstraction-laddering.md) blob 6a350302a5a20c59eed98a8eb18e32bcf8d8a7bc、[问题树](https://github.com/ponomr/thinking-toolkit/blob/main/references/issue-trees.md) blob 5453a00f099ffeb533e15e48a1b1cbbf2bceefe3、[红队](https://github.com/ponomr/thinking-toolkit/blob/main/references/red-teaming.md) blob c9ec4be485e1377c03a7437cdc696c95c898fafc。具体区别：概念图连接语义命题，因果图表达变量方向，问题树覆盖问题空间，五问法追踪具体事件；不按关键词近似选择。抽象阶梯提供选定问题表征供问题树展开，后续反证攻击有依据的具体判断，保持输入输出的含义。关联/互补不等于必经顺序；问题树不适合用严格层级代替强反馈；同一模型只能做反向审视，不能称独立红队。不导入三方法上限、每次外显选择理由、固定产物或强制完整操作。
+- [Buffer of Thoughts](https://papers.nips.cc/paper_files/paper/2024/hash/cde328b7bf6358f5ebb91fe9c539745e-Abstract-Conference.html)（NeurIPS 2024）及[作者仓库](https://github.com/YangLing0818/buffer-of-thought-llm)将高层求解模板与具体问题实例区分，可根据新问题适配并更新模板库；作者基准不能证明强模型在开放职业任务的增益。新发现[Reasoning Memory / Procedural Knowledge at Scale Improves Reasoning](https://arxiv.org/abs/2604.01348)（Wu、Sachan、Yih、Chen，2026；[作者项目](https://xiaowu0162.github.io/reasoning-memory/)）由求解轨迹拆出子问题—程序性求解方法对（作者报告3200万条），在推理过程中检索相关方法并形成多种求解候选。重要迁移是**区分问题/事实检索与求解程序检索，并允许新子问题触发再次取知识**。在手机GPT仅通过可见任务进展、实际资料及工具调用进行动态补充；不控制隐藏推理流，不建海量库，不宣称运行论文算法。
+- [ACE原始论文](https://arxiv.org/html/2510.04618v1)的局部增量、稳定条目、去重与有用/有害反馈，继承已有承接方式研究，不重复归档ACE。反例：反思者提炼不可靠会引入噪声；语义近似不能单独作为删除依据；修正旧知识保留条件/反例/版本及权威状态。只有实际任务反馈才能支持采用决定。
+- [Tools for Thought / Promptions](https://www.microsoft.com/en-us/research/project/tools-for-thought/promptions-repository/)（[实际项目](https://github.com/microsoft/Promptions)）从原问题、对话历史生成情境化可选参数，帮助普通人表达尚未意识到的选择；研究反馈主要涉及体验与感知控制，不等于客观专业能力提高。AI-D只将真正影响人类价值/偏好/授权的选择交还给人，常规方法选择由GPT承担。无需构建新UI或强制菜单。
+
+**实际组合语义**：以已有资源的职责区分为准，不把命令、专业事实、求解方法、案例/成果、会话状态当同类知识。问题表征决定领域及任务；事实/领域知识决定适用条件；专业方法解决具体子问题；有产物依赖的能力使用同一对象、时点、约束、明确传递产物（例如问题表征→证据缺口→证据→专业判断）；出现新子问题可再次发现、读取专业方法和领域原件；反馈改变判断及必要知识，不自动固化为规则。不要求每轮完整执行或增加命令。与[统一命令接口（PR5固定候选）](https://github.com/sunshihao001/ai-d/blob/7a9fdc467501bb2bfc32cbb0c6c80c5a78ffcea1/prompts/commands.md)衔接。
+
+**本轮实用例与验证边界**：用户提出“匹配项目不高”。初始手段是寻找命令编排架构；恢复README及思想史所示根本目的，重新表征为普通人借GPT形成长期可用专业能力；再区分资源模块化、方法选择/组合、程序性知识复用与进化、人机认知支持。由此将Fabric/Thinking Toolkit作为调用层直接参照、BoT/Reasoning Memory作为方法复用研究、ACE作为知识维护候选、Tools for Thought作为目的和用户交互参照；不将Hermes/BMad等定为主体，不以相似项目名证明适合。此为本轮实际查阅与架构选择修订，不是独立模型A/B、完整源码运行、行业胜任或实际能力增益证明。未重新完成全部外部论文全文校勘和项目独立运行。保留不同项目分工，暂不指定统一最终架构。
+
+> 本段由[PR5专业正本固定版本](https://github.com/sunshihao001/ai-d/blob/7a9fdc467501bb2bfc32cbb0c6c80c5a78ffcea1/knowledge/2026-11-27-professional-knowledge-and-leverage.md)继承，外部研究证据状态不升级；适用于真实问题出现新的专业子问题时，不成为默认步骤。

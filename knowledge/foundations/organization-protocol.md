@@ -55,6 +55,12 @@
 本节按现有四维分类及4A维护，不新增分类、强制流程或第二套命令。吸收[PR5职责分离候选原件](https://github.com/sunshihao001/ai-d/blob/7a9fdc467501bb2bfc32cbb0c6c80c5a78ffcea1/knowledge/foundations/organization-protocol.md#3c-资源职责分离与单一正本2026-11-30)中有独立判断价值的区别：知识正本维护专业命题、原理、条件及证据；专业模块承担求解方法；专家是具体来源及方法，不是角色名；领域工作流以真实输入输出及业务依赖为准；命令和阶段只是资源访问、组合或学习范围；来源、历史证据、当前状态及授权分别维护。同一知识只维护一份正文；资源可互相引用，引用不改变权威；包含不等于必须执行，互补不等于前置依赖。仅真实权威冲突或维护需要才拆分文件。按任务需要区分已定位、已读、已用、已验。
 具体访问：[PR5统一命令正本](https://github.com/sunshihao001/ai-d/blob/7a9fdc467501bb2bfc32cbb0c6c80c5a78ffcea1/prompts/commands.md) 与[阶段导航](https://github.com/sunshihao001/ai-d/blob/7a9fdc467501bb2bfc32cbb0c6c80c5a78ffcea1/knowledge/stage-study/README.md)仍为固定审查候选；PR4保留现有AGENTS、INDEX、P1–P8及台账执行边界，不导入未完整校勘的21阶段正文，不自动切换。/aid仅是语义访问接口，不是原生注册命令或授权。阶段编号由候选导航定义（00、10、64无效）；显式限定学习/应用等主意图不能被综合模式覆盖。固定证据定位与动态候选分支导航分开；动态链接的当前HEAD须由实际调用者核实，不能把历史快照标作现行规则。该区分本轮已用于工作台目标链接修订；无独立模型增益结论。
 
+### 3C 补充：知识覆盖、学习进阶与资源装配（2026-11-30）
+来源：[PR5组织规范原件](https://github.com/sunshihao001/ai-d/blob/7a9fdc467501bb2bfc32cbb0c6c80c5a78ffcea1/knowledge/foundations/organization-protocol.md)、[成熟方法对标研究](https://github.com/sunshihao001/ai-d/blob/7a9fdc467501bb2bfc32cbb0c6c80c5a78ffcea1/research/2026-11-29-knowledge-organization-learning-progression-comparative-study.md)。本轮核其仓库记录，外部原件阅读程度沿用该记录，不冒称重新深读。
+- SWEBOK/CS2023：领域、知识单元、主题与参考资料矩阵是内容覆盖；能力规格由任务、能力陈述、知识、技能及职业行为构成，不是主题数量。按实际工作区分解释、应用、评价、开发的可观察成果；未知掌握度不填百分比。OSSU核心/选修/前置与ALEKS知识状态内外边界可用于识别下一项可学内容；仅有真实表现才判断掌握，不将数学自适应测量直接外推至开放研究。
+- SKOS：稳定概念标识与词汇标签分离，每语言至多一个主标签；直接上下位与传递闭包分开，related、closeMatch不传递，exactMatch也不是实体同一。阶段集合是装配视图，不是概念。术语频繁或同名不证明等价；前置、因果、证据关系不能用broader替代。以[关键词正本7A–7C](expert-concept-navigation-v0.1.md#7a-第11板块纵深知识从术语到可区分的专业问题空间2026-11-29)为具体专业方法入口。
+- DITA、Agent Skills：分离原文与引用装配；指定完整阶段时确定性枚举核心、条件资源及未读范围，再按依赖展开，不将Top-K召回或图谱摘要当完整覆盖。Diátaxis的解释/参考/教程/操作对应不同需求，非强制目录。Ars Contexta与roadmap.sh的维护机制仅借稳定ID、反向关联、孤立及过时内容诊断，不自动删除原件。GraphRAG DRIFT的整体到局部探索有助生成新问题，不保证全语义召回。七阶段21子阶段固定[导航候选](https://github.com/sunshihao001/ai-d/blob/7a9fdc467501bb2bfc32cbb0c6c80c5a78ffcea1/knowledge/stage-study/README.md)仍在PR5，阅读范围与实际掌握、项目知识成熟度、运行状态分别验收。未部署外部系统。
+
 ## 4. 知识何时加入、修订或停用？
 - **新内容**：与现有主题不重复，有新来源、真实反例或能改变某项判断；否则先补原文件，不另建同义卡片。
 - **来源冲突**：保留竞争主张、适用条件和差异证据；暂不强行得出统一结论。
