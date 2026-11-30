@@ -15,3 +15,6 @@
 [主干验收](../research/2026-11-27-mainline-acceptance-v3.md)；[V4实际报告](../research/2026-11-27-evidence-grounded-v4-execution.md)；[V4旧入口固定版本](https://github.com/sunshihao001/ai-d/blob/91aaf80554e245b8763793da6ec43847c22bc212/prompts/README.md)。
 
 账户级认知候选参见[全域激活与专业表达](../knowledge/2026-11-27-professional-knowledge-and-leverage.md#全域知识激活与生成性专业认知2026-11-30)，不自动修改账户记忆。报告不是默认认知活动；任务表达应源于具体领域知识与认知关系。
+
+
+**可选命令候选（不切换执行基线）**：PR5的[统一命令正本](https://github.com/sunshihao001/ai-d/blob/7a9fdc467501bb2bfc32cbb0c6c80c5a78ffcea1/prompts/commands.md)和[阶段入口](https://github.com/sunshihao001/ai-d/blob/7a9fdc467501bb2bfc32cbb0c6c80c5a78ffcea1/knowledge/stage-study/README.md)已实际读取；依[资源职责与访问权威分离](../knowledge/foundations/organization-protocol.md#3c-资源职责与访问权威分离2026-11-30局部协调)按需引用其语义访问方法。明确采用该候选时核实际分支、读取所需知识；仅讨论或引用命令不触发执行；PR4的具体任务/整项目接力及权限不变。未建立原生注册命令或独立跨会话增益证据。
