@@ -23,4 +23,4 @@
 ## 整项目接力（仅明确要求继续 AI-D）
 > 核当前获准使用的分支和实际 HEAD，读取 [台账](../research/ACTIVE-RESEARCH-LEDGER.md) 恢复必要状态，依据最新意图与实际价值选择下一步；成果及关键未完成事项按需保存回读。不得自动合并或扩大权限。此减负试验分支仅在明确采用时使用，不代替 PR #4 或 main。
 
-[历史25章](master-v1.0.md)、[旧手机V0.1](mobile-chat-continuation-v0.1.md)、[V0.2](mobile-chat-entry-v0.2.md) 与 [旧执行入口](https://github.com/sunshihao001/ai-d/blob/c5f2ca74c270a313f87ea594603fc6842d0e398c/prompts/README.md) 只作参考。[工作台](../docs/knowledge-workbench/index.html) 为固定知识投影，复制入口与本文件两种任务对应；不自动运行GPT。
+[历史25章](master-v1.0.md)、[旧手机V0.1](mobile-chat-continuation-v0.1.md)、[V0.2](mobile-chat-entry-v0.2.md) 与 [旧执行入口](https://github.com/sunshihao001/ai-d/blob/c5f2ca74c270a313f87ea594603fc6842d0e398c/prompts/README.md) 只作参考。[工作台](../docs/knowledge-workbench/index.html) 为固定知识投影，复制入口按具体任务与整项目接力标题定位，均携带本文件的/aid新对话入口；阶段全景另提供范围调用，引用块数量不决定任务模式；不自动运行GPT。
