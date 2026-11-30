@@ -668,3 +668,129 @@ A1b（新增比较组）：与 A1 使用**完全相同的专业来源集合**，
 
 ## 2026-11-30整体认知协同与工作台实际回归
 实际专业正本/来源/命令/索引提交70fb4712ac96bc279058c7d8276f910f76c94669（4/4回读）；任务入口、语义地图、生成源、HTML提交079ad6618bdc3690c08b5375c1a0409b98416a92（4/4回读）。实际JS静态检查10/10通过：六控制同源、八路由同源、28卡保全、复制入口、可见面板、生成器面板、客户端同步、全局候选、六按钮及只复制。全局候选591个JS UTF-16 code unit。进一步在V8隔离环境执行仓库原渲染函数（加载固定commit的实际全部输入；未执行Node fs包装），输出458701字符；初始与静态HTML仅内嵌JSON字段顺序不同，逐字段相同，规范化后全文相同。再执行真实生成客户端代码的模拟DOM/剪贴板测试：6/6按钮输入保真和复制文本正确，空对象提示通过，拒绝剪贴板后focus/select降级通过，滚动目标通过。实际生成产物提交561a1b3956ea68e395b71af0ef5dca79d7b4ff51并全文回读与渲染输出相同。非真实浏览器/手机/剪贴板测试，非独立模型实验。当前GPT控制指令的效果仍须独立新会话检验，尤其阶段停留、解除旧临时限制、知识调用实际贡献及完整任务验收。MODEL_AB=NOT_RUN，FIELD_VALIDATION=NOT_RUN，UPLIFT=UNKNOWN。
+
+
+## 2026-11-30｜V3 HTTP缓存复用：事前冻结的局部规范任务
+本轮选新领域公开专业标准及成熟成品真实README示例，未证明全历史从未涉及HTTP。R0为README原请求/响应参数（时钟30秒为构造）；R1–R12为本轮构造的规范反例，非生产流量或上游原测试。目标为GET/200、无认证、无扩展、明确max-age的无重验证直接复用；不做完整缓存实现。独立依据RFC 9111 §3、4、4.1、4.2.1、4.2.3、5.2.2；固定源码blob为外部成熟工具对照。事前手工依标准冻结预期，不是模型盲测。算法消融A只检查max-age与驻留时间；B加Age及明确缓存类型、存储/重验证限制、s-maxage；C加请求响应延迟与Vary/URI身份。另逐项单独移除规则，检查适用条件。三种算法不是原生/入口/知识模型组，模型A/B保持NOT_RUN。
+```json
+{
+  "source": "https://www.rfc-editor.org/rfc/rfc9111.html",
+  "sections": [
+    "3",
+    "4",
+    "4.1",
+    "4.2.1",
+    "4.2.3",
+    "5.2.2"
+  ],
+  "library": {
+    "name": "http-cache-semantics",
+    "version": "4.3.0",
+    "blob": "56c26025074cbcf218e3ec4d810662da93f8024e"
+  },
+  "question": "缓存里有响应，max-age还没到，是否可直接复用？",
+  "defaults": {
+    "method": "GET",
+    "status": 200,
+    "url": "/",
+    "shared": true,
+    "age": 0,
+    "delay": 0,
+    "requestRestrictions": false,
+    "staleExtensions": false
+  },
+  "fixtures": [
+    {
+      "id": "R0",
+      "cc": "public, max-age=7234",
+      "resident": 30,
+      "want": true,
+      "origin": "README参数示例，时钟为本轮构造"
+    },
+    {
+      "id": "R1",
+      "cc": "public, max-age=60",
+      "resident": 60,
+      "want": false
+    },
+    {
+      "id": "R2",
+      "cc": "public, max-age=60",
+      "resident": 10,
+      "age": 55,
+      "want": false
+    },
+    {
+      "id": "R3",
+      "cc": "public, max-age=60",
+      "resident": 10,
+      "age": 45,
+      "delay": 6,
+      "want": false
+    },
+    {
+      "id": "R4",
+      "cc": "public, max-age=300, s-maxage=30",
+      "resident": 40,
+      "want": false
+    },
+    {
+      "id": "R5",
+      "cc": "public, max-age=300, s-maxage=30",
+      "resident": 40,
+      "shared": false,
+      "want": true
+    },
+    {
+      "id": "R6",
+      "cc": "private, max-age=60",
+      "resident": 10,
+      "want": false
+    },
+    {
+      "id": "R7",
+      "cc": "private, max-age=60",
+      "resident": 10,
+      "shared": false,
+      "want": true
+    },
+    {
+      "id": "R8",
+      "cc": "no-cache, max-age=60",
+      "resident": 10,
+      "want": false
+    },
+    {
+      "id": "R9",
+      "cc": "no-store, max-age=60",
+      "resident": 10,
+      "want": false
+    },
+    {
+      "id": "R10",
+      "cc": "public, max-age=60",
+      "resident": 10,
+      "vary": "accept-language",
+      "oldLang": "en",
+      "newLang": "zh",
+      "want": false
+    },
+    {
+      "id": "R11",
+      "cc": "public, max-age=60",
+      "resident": 10,
+      "vary": "accept-language",
+      "oldLang": "en",
+      "newLang": "en",
+      "want": true
+    },
+    {
+      "id": "R12",
+      "cc": "public, max-age=60",
+      "resident": 10,
+      "newUrl": "/other",
+      "want": false
+    }
+  ]
+}
+```
