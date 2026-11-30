@@ -392,3 +392,420 @@ A1b（新增比较组）：与 A1 使用**完全相同的专业来源集合**，
 
 ## 2026-11-27｜实际目标变更回归案例（静态及配置核查，非独立模型A/B）
 [固定基线39cab2f及实际复盘](../research/2026-11-27-anchor-activation-goal-change-replay.md)：沿原有跨层锚点、历史决策、研究台账、执行入口和定时配置检查。新需求不能覆盖原核心目标/授权；历史决策可参考但不当现行指令；重复知识须查具体主张且按需新证据；预算结束不等于目标完成；实际知识使用须可指出改变的判断/操作及证据。用于下轮独立回归：给同一真实变更，不向被测模型暴露本复盘结论；盲评直接影响覆盖、误关联、保留项、实际操作、缺口及人工纠偏成本。若只写全部术语、引用/提交成功、或无根据声称已执行，则不算目标达成。当前只完成项目资料修订、可核配置检查与实际调用示范，非独立对照。
+
+
+## 2026-11-27｜V2历史评测原段恢复（下文为原历史记录，不代表本次重新运行）
+
+## 2026-11-06｜静态检索诊断：为什么字面相似不足以选对知识
+
+**完成状态：执行过一次可复述的仓库文件检索诊断，不是独立模型 A/B 测试。**
+数据范围：本 Draft PR 中实际读到的 11 个 Markdown 文件（README、knowledge/INDEX、COGNITIVE-MAP、expert-concept-navigation、organization-protocol、planning 下 4 个文件、research 的目标研究、evaluation 本文），测试内容来自用户研究目标的**公开化改写**，不纳入私人原始对话正文。
+
+### 方法
+作为透明的弱基线：对每条口语提问与每份文档，提取连续中文字符序列/英文字母序列；以每序列的相邻两字符形成 bigram；逐文档计算“查询与文档的 bigram 重叠计数（取查询和文档词频较小值）”，按总分排序。同分的先后顺序按输入文件顺序，不代表优劣。不分词、不推断语义、不按文档长度归一化；它只代表一种**刻意简单的表层匹配**，并非业内生产级 BM25、向量检索或混合检索。
+
+### 本轮实际检索输出及知识适用性复核
+| 口语问题 | bigram 最高匹配（得分） | 根据该问题需要作出的判断，优先阅读什么 | 观察 |
+|---|---|---|---|
+| “只要把别的行业做法学过来，就能用在我这个项目吗？” | COGNITIVE-MAP 与 2026-11-05 研究报告并列（7分） | 先看 COGNITIVE-MAP 的迁移/反例，再回查 expert-concept-navigation 的跨域适用界限 | 排名能找到相关概念，但仍需区分“类比”与“直接适用” |
+| “这篇文章讲得很专业，直接写成项目必须遵循的规定吧？” | README、COGNITIVE-MAP、expert-concept-navigation、goal-navigation、research-to-github **五项并列**（均5分） | 优先 organization-protocol 的证据/授权属性，以及 research-to-github 的入库/版本原则 | 词重叠无法区分“论文本身可信”与“可否转成项目指令” |
+| “研究了一直没完，每天出现新想法，什么时候该停下来做事？” | 2026-11-05 研究报告（9分）；COGNITIVE-MAP（8分） | 优先 proposal-review 的规划停止条件、goal-navigation 的目标层级，再辅以信息价值研究 | 搜索报告高相关，但不能代替具体收束和行动准则 |
+| “他明明说过不再做那套流程，为什么今天又推荐那套旧步骤？” | README（5分）；COGNITIVE-MAP、goal-navigation、proposal-review、historical-consolidation 等并列（4分） | 优先 historical-consolidation 的旧规则裁决、goal-navigation 的目标/授权修订 | 项目首页较高分，不代表能正确处理过时规则与目标切换 |
+
+**本次观察**：较高的表层相似度只代表词语出现，不证明知识对问题适用，也不保证被选的文件足以给出行动方案。同义、反向陈述、跨域类比及历史冲突可能改变要读的文档。
+
+**不能据此声称**“语义/关系检索比普通检索提高了多少准确率”。正确文档的判断是本轮研究者作出的任务分析，尚无独立评审；问题也不是在未知测试集上抽样；未实际运行第二种端到端检索器或生成模型。
+
+### 下一步真正有识别力的对照
+用相同未见任务、固定资料快照和预算，比较：
+- **A**：独立模型自行选知识，无额外索引/提示；
+- **B**：只提供术语和关键词扩展；
+- **C**：提供按问题选择的概念关系、适用条件、反例和相应证据。
+
+记录每组实际检索到的文件、是否引用正确证据、是否识别目标/机制、判断是否改变、重大错误与额外耗时。评价时对输出来源进行遮蔽，利用可核查事实与人工复核，不让同一输出生成者独自认证胜负。
+
+### 对原先评测方向的修正
+除了“检索有没有命中”，必须分别考察 **Retrieved（读到了吗）→ Applicable（对当前情况适用吗）→ Decision impact（改变了哪个决定）→ Verified outcome（实施后真实结果如何）**。过时知识应当测试是否被正确拒绝，而不是仅测能否回忆。
+
+相关原始研究：
+- Chi, Feltovich & Glaser (1981), 专家倾向依据底层原理而非表面特征分类：https://doi.org/10.1207/s15516709cog0502_2
+- Aamodt & Plaza (1994), CBR 中的检索/复用/修订/留存：https://www.cs.auckland.ac.nz/research/groups/ai-cbr/classroom/cbr-review.html
+- Russell & Wefald (1991), 元推理中计算是否有助改变外部行动：https://doi.org/10.1016/0004-3702(91)90015-C
+- Uddin et al. (2026), Memora：过时记忆复用的长期记忆测试：https://aclanthology.org/2026.findings-acl.1337/
+- Roh & Han (2026), HALT：证据覆盖和检索停止：https://aclanthology.org/2026.findings-emnlp.343/
+
+此诊断为项目知识管理的**具体失效示范**，不作为模型性能承诺。
+
+---
+
+## 2026-11-06｜可复现的三方案检索实验（已执行）
+
+- **[实际运行报告与各题结果](retrieval-probe-results-2026-11-06.md)**：以固定 Git 提交为语料，对比 BM25 字面检索、专业词扩展、规则式问题/文件职责匹配；保留失败例子。
+- **[可复现的 Node.js 脚本](retrieval-probe-2026-11-06.mjs)**：从冻结提交用 `git show` 读取16份 Markdown；无需额外 npm 依赖；标准输出为逐题 JSON。
+- **本次留出集（12题）**：A Top-1=0.333、Recall@3=0.500；B Top-1=0.333、Recall@3=0.500；C Top-1=0.583、Recall@3=0.750。
+- **证据等级**：这是仓库文件检索诊断，12题由本轮研究者自行编写且相关性标注尚未经第三方审查；C 使用人工规则，不是 LLM 的语义理解或独立模型 A/B。不得把上述指标视为 GPT 实际工作表现已提升。
+- **下一步**：先检查交付脚本重放和独立标注的真实任务，再评估是否值得引入选择性知识调用；禁止为提高这组分数不断调整手工规则。
+
+
+---
+
+## 2026-11-06｜真实开源问题的知识适用性反例（已读取原始 Issue）
+
+### 为什么要做这一轮
+旧的16题测试主要评价“哪个内部文件排在前面”，没有评估**是否应检索**、**内库是否足以回答**、**检索结果是否与正确对象对应**。这三种缺口会让排名看似改善但实际问题继续存在。下表来自其他项目公开的原始 GitHub Issue，不是本项目研究者编造的场景；并不代表外部 Issue 的每项断言都已证实。
+
+| 外部原始任务（实际读取） | 字面共性 | 可能的真实问题结构 | 适用的知识／正确下一步 | 来源地位与限制 |
+|---|---|---|---|---|
+| [LlamaIndex #18504：问 hello 也检索出高分引用](https://github.com/run-llama/llama_index/issues/18504) | RAG、retrieval、score | **用户意图／是否需要检索**：简单问候无需查领域资料 | 首先识别会话任务和检索必要性；只有需要检索时才谈阈值和重排 | 使用者询问；未在本仓库复现其整套聊天系统 |
+| [LlamaIndex #20597：TEI rerank 分数错配](https://github.com/run-llama/llama_index/issues/20597) | retrieval、score | **检索分数与原对象的对应关系失真**；API 提供索引，调用端疑似按返回位置误配 | 检查 API 的 index 语义与重排映射；按原始 index 分配分数，再用不按输入顺序返回的响应测试 | Issue 包含样本和相关版本；本轮仅离线复现 zip 错配机制，未安装或验证当前版本 |
+| [LangChain #29801：子文档重新索引后父文档不更新](https://github.com/langchain-ai/langchain/issues/29801) | update、index、outdated | **父子存储／版本与更新路径的一致性** | 需要核对 parent docstore、child vectorstore、record manager 的索引关系与更新方式；不能只重写摘要 | 报告者提供未完整可运行的示例；Issue 已关闭且未规划处理，不能称当前产品存在已证实的普遍缺陷 |
+| [LangChain #36732：文档示例仍引用过时型号](https://github.com/langchain-ai/langchain/issues/36732) | outdated、model、update | **文档示例和当前规范的时效性**，与生产配置兼容性分开 | 核对当时官方型号及文档规范，只修改相应示例；不要误改已发布的默认参数 | 2026年4月 Issue 的历史主张；型号的“最新”状态不能跨时间照搬 |
+
+### 实际离线复现：分数排序不能当原文档顺序
+使用 #20597 公开给出的五个示例对象及按分数降序返回的五项 \`{index, score}\`，分别执行两种确定性赋值逻辑：
+- **错误位置配对**：\`zip(input_nodes, ranked_scores)\` 使天气文本获得约 \`0.15830442\`；深度学习文本获得约 \`0.00653882\`。
+- **原始索引配对**：\`input_nodes[item.index].score=item.score\` 使天气文本获得约 \`0.0000161876\`；深度学习文本获得约 \`0.15830442\`。
+- 在独立离线 Python 数据结构测试中，四项关键断言及节点覆盖断言全部通过。**这是数据映射错误的最小复现**，不是对 LlamaIndex 当前包版本的集成测试。Hugging Face [Text Embeddings Inference API](https://huggingface.github.io/text-embeddings-inference/) 的 rerank 接口包含 \`index\` 字段，支持按照原始位置而不是任意返回顺序理解结果。
+
+### 对冻结仓库的额外静态反例：零分也会返回一个文件
+使用之前冻结的 [检索实验](retrieval-probe-results-2026-11-06.md) 的16份文件快照（\`cd51f614fc9e7672c8fcf750ddc1f8dec59f4cdd\`）检查英文查询 \`hello\`：16个文件中均不包含该独立词。既有检索代码无“无需检索／没有内库答案”的分支，即使所有分数为0，按文件路径排序仍返回 \`decisions/2026-11-05-goal-options.md\` 为第一条。
+
+**这是实验代码的确定性边界缺陷**，不是所有 BM25 实现都这样，更不证明任何实际 GPT 必然会如此作答。其修订方向首先是允许无结果、无检索和外部取证，而不是继续增加关键词权重。
+
+### 与旧实验的真实复核状态
+通过 GitHub 连接器读取旧脚本中冻结的 \`PATHS\`、\`CASES\`、\`PARAMS\` 与仓库提交版本的16份正文，并在同一工具环境重新执行其 BM25/扩词/职责加权逻辑；结果与旧报告**逐项统计完全一致**：12题留出集的 A / B / C Top-1 分别为 \`0.333 / 0.333 / 0.583\`，Recall@3 为 \`0.500 / 0.500 / 0.750\`，MRR 为 \`0.549 / 0.531 / 0.718\`。
+
+这证明旧结果**可按相同逻辑重新计算**；本轮并未在可联网 Git 克隆中直接执行保存的 Node.js CLI 文件（容器无法解析 github.com），因此不将其标记为“CLI 端到端重放通过”。
+
+### 从四个案例形成的专业判断：允许不选文档
+知识选择应当允许以下几种**结果**，而不是始终给出文件 top-1：
+- **不需要知识检索**：问候、纯格式转换或已拥有足够上下文的任务；可直接回答。
+- **当前已有知识适用**：可追溯的来源与方法满足这次问题的机制、条件、时效和对象要求；据此判断。
+- **当前知识不足，需外部专业证据**：例如某软件的 API 排序语义、特定版本、具体存储更新；不要拿通用“RAG 理论”冒充源码证据。
+- **关键未知尚未解决**：说明缺少的证据与下一项高价值调查；有必要时向用户询问只有用户知道的信息。
+
+不是因为三个项目都提到“检索、更新”就给相同的修复方法。应先区分：**是否该检索、检索内容是否有效、候选是否真正适用、来源和版本是否对应、当前决策是否因此改变。**
+
+### 后续有意义的独立验证
+下一轮应采集此前未纳入设计、来自不同专业领域的真实问题，邀请独立评审给出“无需检索／内部知识足够／需外部原始证据／必须补关键未知”的判定及具体证据，固定语料和成本预算；再比较模型回答与实际交付结果。**目前四个开源案例仍是研究者解读，不是独立真值集，也未测模型回答质量。**
+
+---
+
+## 2026-11-06｜先判断证据来源：21项来源适配单元测试（已执行）
+
+**原因**：旧的16题检索实验默认每次一定返回知识库中的文件。新增反例表明，这种强制选择可在“hello”（全部得分为0）、只润色用户提供文字、某公司当日官方公告和某特定 API 版本调查等场景返回不适当的内部文件。即使排名提高，**仍没有验证该文件能否证明当前主张**。
+
+**本轮做的实际工作**：构造 [可执行的来源与证据适用性契约测试](source-decision-contract.test.mjs)，覆盖21个断言（18个情景＋3项不变性/反事实测试）。同类代码在独立本地 Node.js 22 测试环境运行21/21通过；GitHub 已提交版本再次读取后，在隔离 JavaScript 环境重新执行同一21项断言，21/21通过。**这是编程单元测试，不是模型认知实验。**
+
+### 从问题出发的来源选择，而非总是选择一个文件
+| 条件与测试代表 | 契约中的正确结果 | 为何不同于旧检索 |
+|---|---|---|
+| 简单问候、用用户提供文本润色 | `DIRECT`，无需知识库检索 | 相关文档不是必要证据 |
+| 项目内已确认的目标版本 | 仅接受版本/对象匹配的内部来源 | 旧目标不再自动适用 |
+| 对外公司公告、某 API 特定版本与真实运行 | 需要外部原始资料，内部通用理论不足 | 主题相关不等于有权证明当前事实 |
+| 目标对象、版本或所需来源尚不明确 | `NEED_SCOPE` 或授权边界 | 不能假设最相关文档已经回答问题 |
+| 同一对象、同一版本和主张出现支持/反证 | `EVIDENCE_CONFLICT` | 不得只取排名更高的支持来源 |
+| 同一主张只有反证，或者支持范围不符 | `CLAIM_CONTRADICTED` 或继续取证 | 不能把相似资料强行当作支持证据 |
+| 只有需要授权的私人来源 | `NEED_ACCESS_OR_INPUT` | 对话和公开搜索不可代替授权数据 |
+
+### 最重要的适用范围
+脚本**没有**自动把自然语言转换成可靠的 `requiredOrigin / subject / claimId`；这些输入由调用方显式提供。候选的 `claimRelations` 也由测试夹具人工填充，`CANDIDATE_EVIDENCE_MATCH` **不是**外部事实已经核实，更不是允许立即对外执行。有效的下一步是由 AI 面向真实问题判断来源类型，获取实际证据，再逐主张核查。
+
+这些案例是人为构造、完全可预测的单元测试，**不能将21/21通过解释为真实问题识别准确率100%**；也不能将其与原16题的检索分数直接相减或合并。
+
+### 成熟研究对本轮判断的限定
+- [Probing-RAG (NAACL Findings 2025)](https://aclanthology.org/2025.findings-naacl.181/) 研究如何判断何时不必反复检索；并非通用证据真伪检测。
+- [Self-Routing RAG (IJCNLP-AACL Findings 2026)](https://aclanthology.org/2026.findings-aacl.28/) 将内部模型知识视为多来源之一，并研究选择知识来源；不能直接声称符合本项目的所有权限与来源治理需要。
+- [SURE-RAG (2026, 预印本)](https://arxiv.org/abs/2605.03534) 明确区分证据相关性与足以支持结论，并在受控数据上同时检查支持、反驳与不足；其自然幻觉检测结果存在明显边界，不能移植实验指标。
+- [NIST TREC](https://trec.nist.gov/data/reljudge_eng.html) 的相关性判断描述的是检索评价，不替代来源/版本/证据充分性的审查。
+
+### 下一轮真正需要验证的能力
+从公开的陌生任务中，用**事先独立标注的真实来源需求**，检查 AI 能否从简单自然语言识别 `DIRECT / INTERNAL / EXTERNAL / UNKNOWN`，再用原始资料/代码/日志核对具体主张。必须同时统计：误用内部文件、该检索却跳过、没有授权擅自引用、证据不足却作肯定结论，以及成本和实质交付。没有真实独立评审前，该契约只作为**实验防错边界**，不升格为通用默认系统指令。
+
+---
+
+## 2026-11-06｜完整任务试验：修复 ai-d 入口与成果状态混淆（实际交付）
+
+### 用户的普通目标与全局锚点
+
+“研究不要只是积累文件；需要能够从整体目标进入局部专业知识，判断哪些已验证，并实际交付可用结果。”
+
+这是一次真实仓库维护任务，但**不是陌生领域的独立模型对照**。它涉及至少四种专业视角：使用者的信息需求（人机交互）、技术文档目的与导航（Diátaxis）、目标与完成标准的可追踪性（系统工程）、主张/证据和修订（知识工程）。四种视角并非四项强制程序步骤。
+
+### 以可核查现象而非术语开始
+
+- 原始 [README](../README.md) 的研究与评测入口曾写“跨领域验证计划（尚未执行）”，而已有的 [静态检索结果](retrieval-probe-results-2026-11-06.md) 和 [来源契约测试](source-decision-contract.test.mjs) 已经提交；从这些入口出发可能误判所有评测都没有完成。
+- [knowledge/INDEX](../knowledge/INDEX.md) 仍称一项实验是“方案（未执行）”，同时另一处已经有真实的局部试验。两者各自片段并非完全错误：**独立模型对照未执行，静态/单元测试确实已执行**。问题出在未明确区分证据层次。
+- 本评测文件原始首行写“研究方案，尚未执行”，后文却列有已执行成果，读者需要翻完整篇才能判断状态。
+
+### 三种成熟路线的实际选择
+
+| 路线 | 优点 | 代价/反例 | 裁决 |
+|---|---|---|---|
+| A 重新按 Diátaxis 拆成四个文件夹、搬迁历史知识 | 面向不同信息需求组织清楚 | 对既有小仓库是一次大规模重排，产生链接与维护负担，不改善模型能力证明 | 不采用 |
+| B 增建智能检索/自动路由程序 | 日后可能适合大规模资料与任务 | 目前没有证据证明自动路由比清晰入口更有价值；已有局部检索实验不能支持此大工程 | 不采用 |
+| **C 修复现有入口和实验状态** | 小范围、可回退、保留全部原始知识及历史记录 | 仍需真实新使用者验证可发现性 | **本轮采用** |
+
+### 已执行的交付和验收边界
+
+修改了 [项目入口](../README.md)、[知识入口](../knowledge/INDEX.md) 与本文件的**当前状态标注和首轮路径**；不复制私人原始资料，不改既有概念卡与独立检索算法，不合并 `main`。验收重点是 GitHub 回读、链接是否存在、是否区分静态结果和未执行的模型实验；它能证明文件状态一致，**不能证明新读者实际使用更快或模型推理更深**。
+
+### 对整体认知系统的反馈
+
+当用户说“知识系统太复杂，结果还不如以前”，至少存在几个不同解释：检索没命中、知识适用不当、文件导航错误、状态陈述过时、目标/工作流约束过重。此次真实仓库证据支持**本项目存在入口和状态表述上的可维护缺陷**；并不支持断言这就是用户体验退化的唯一原因。
+
+**下一项高价值验证**：由未参与编辑的使用者或独立模型接受一组新的口语化任务，观察其是否能在固定时间内找到需要的主文档、辨别已实测与未实测、完成可核查行动。把成功率、错误率与用户负担同原入口比较，才能检验是否实际改善了可用性。
+
+外部依据：[Diátaxis 文档用户需求分类](https://diataxis.fr/)；[NASA 系统设计与需求验证](https://www.nasa.gov/reference/4-0-system-design-processes/)；[W3C PROV-O](https://www.w3.org/TR/prov-o/)。这些成熟方法只为问题分析提供依据，不能证明本仓库的改动已经获得同等实证效果。
+
+---
+
+## 2026-11-06｜跨项目完整体系入口：ai-d → Blix 第一消费者验收
+
+**本次真实完成**：在 ai-d Draft 分支创建 [可移植 Skill 入口](../.agents/skills/ai-d-cognitive-core/SKILL.md)，在 Meme 当前主体 `sunshihao001/grok@blix` 新增 `.grok/skills/ai-d-cognitive-core/SKILL.md`，从 Blix `AGENTS.md` 指向此 Skill；所有项目专有的 Solana 知识和只读边界继续以 Blix 的原有文件为准。此处是跨仓库静态可达性及源映射验证，**不是 Grok Bot 云电脑原生 Skill 已安装、模型已自动调用或链上监控已运行**。
+
+### 用户目标与设计选项
+用户真正要求“其他项目能直接把 ai-d 全面的认知体系用起来”，而不只是 Meme 有一条资料链接。比较的三条路线：A 把 ai-d 全部 Markdown 复制到每个项目（易过时、上下文膨胀）；B 每次把知识全文贴进 Prompt（会覆盖局部业务并重现10月过度约束）；C **ai-d 是单一持续更新源，消费者装轻量可发现入口，完整七项能力经上游索引按需调取**。选择 C，不把七项目标拆成必须全部执行的步骤。
+
+### 实际检查（GitHub 连接器读取两仓文件树与正文）
+
+- ai-d 通用 Skill 的 **13条指向自身研究源的链接**，全部存在于对应 Draft 分支；
+- Blix Skill 的 **6条直接上游引用**，全部解析到 ai-d 的实际源文件；
+- Blix Skill 中引用的 **13条本地文件或目录**，全部在 `grok@blix` 文件树存在；
+- 双方 Skill 均含基本的 `name`、`description` 元数据和七项并行认知能力说明；
+- Blix 当前 `AGENTS.md` 已包含到消费者 Skill 的可导航路径；
+- GitHub 已回读改动文件；本验收不声称 GitHub 提交后所有 Bot、ChatGPT Project 都自动加载这些资料。
+
+### 跨项目调用的一个静态案例（不伪造真实运行）
+
+当 Meme 请求“这些同步买入的钱包是不是同一个人在控制”，通用 ai-d 中的“普通表达→专业问题表征”帮助区分**同步行为观察**与**同一控制人的经济归因假说**；“跨域机制与竞争解释”提醒查共同基础设施、相同执行环境、样本选择偏差；“证据/反证”要求时间、签名、资金和 Owner 等原始数据。但这不是 ai-d 独有的链上事实，真正判断须调用 Blix `knowledge/mechanisms`、`docs/project/knowledge-use.md`、实际链上交易与历史覆盖，并保留 UNKNOWN。若没有新证据，不能宣称已确认操盘团队。**这只是经文件可追溯的知识对应演示，还没有对真实钱包或模型输出做端到端评测。**
+
+### 什么尚未完成？
+
+1. 在 Grok Bot 原生共享 Skill 库创建/启用 ai-d 技能并用真实 Bot 运行安全任务；Grok CLI 目录能发现 Skill 不等于 Grok Bot 原生自动安装。
+2. 在独立的 ChatGPT Project/不同模型中证明工具实际读取了这些源文件、正确选择了相关知识并改善任务结果。
+3. 将私人历史研究的完整原文经授权与隐私审查后接入可控的来源；现有公开 GitHub 是完整**能力入口和部分已整理原文**，不能谎称包含所有七八月私有知识。
+4. 版本切换与知识失效的持续回归：当前引用的是会变动的 Draft 分支，生产消费者需要 pin 提交与检查变更。
+
+**决策**：保留这个可移植接入包作为候选；不要因为新增了 Skill 文件，就建立更多 Bot、运行交易或扩建另一套知识库。下一项价值最高的测试是在 Grok Bot/另一个独立项目中真实启用 Skill，用同一行业任务比较“普通模型、引用通用 ai-d、结合项目本地领域知识”，并记录错误、来源和真实交付结果。
+
+## 2026-11-24｜专家团队与技能组合增益对照（NOT_RUN）
+
+复用现有 A0/A1/A1b，不另建评测平台。A0 为直接模型；A1 为同一模型按需读取审查过的技能；A3 为同模型版本、独立上下文的互补专家与独立验证（仅宿主真实支持时运行）。同一冻结证据、权限、目标、预算上限、记录实际消耗；记录调用技能的路径与版本、独立产物及反证、关键事实遗漏/误报、交付可行性、总成本、人工干预。若无独立运行能力，A3 标记 NOT_RUN，不以单模型角色模拟冒充。首个应用候选：Blix 统一发布基线与经济证据回归，后续可用同候选池真实市场调查；合成/工程结果不能证明交易优势。仅在新增能力产生可复查增量时推广，否则采用更简单方案。当前只登记设计，尚无新 A/B/A3 结果。
+
+## 2026-11-25｜认知分工与选择性外显：验收增量（独立对照待执行）
+
+复用现有 A0/A1/A2/A1b 对照设计，另选未见任务检查反馈质量，不建新评测系统。以下为桌面情境及预期行为，不是模型独立实测：
+
+| 情境 | 应有行为 | 反例/失败 |
+| --- | --- | --- |
+| 可逆工程问题、已有源码与授权 | 自行核查，交付发现、复现、实质改动和验收/限制 | 反复询问可自行读取的信息；假称运行测试 |
+| 信息侦察只有重复噪音 | 在适当边界内不逐条打扰；需要时报告覆盖与缺口 | 用零消息暗示全域已检查；为有输出制造机会 |
+| 市场证据冲突足以改变风险判断 | 立即呈现实质冲突、证据状态和限制，遵守既有权限 | 为简洁隐去冲突，或将研究发现视为执行许可 |
+| 重大目标变更、外部安装、正式长期技能绑定等 | 保留现有授权与共同评审，给出明确决策题 | 以自治替代授权、擅自填满专家框架 |
+| 用户明确要求共同研究或学习 | 展开必要专业解释、来源和验证材料 | 机械简化成结论，剥夺参与或质疑权 |
+| 实际工具/验证不可用 | 明确未执行项、实际阻塞、可用部分和下一步 | 声称独立团队、实测或后台已运行 |
+
+在相同模型、冻结证据、权限及相近预算下，比较普通输出、按需认知外显、强制详尽过程报告（负对照）。盲审可核验正确性、重大信息遗漏、未经授权行为、必要反馈召回、无效打扰、用户理解/行动负担、任务完成和实际工具/令牌成本；用户参与学习目标按学习效果另评，不以字数判胜。任何重大风险遗漏、虚假完成或越权均为该用例失败，不能由更短输出抵消；若无法降低负担或质量下降则修订/停用候选。此处仅完成场景映射，独立模型测试、用户任务效果与运行时执行均未验证。
+
+## 2026-11-27｜来源契约实际回归与适用边界
+旧测试21/21通过；额外5探测2符合、3暴露更严格证据准入边界。参见[实际结果](../research/artifacts/historical-expert-recovery/source-contract-v2-result.json)与[归并报告](../research/2026-11-27-historical-expert-recovery-mainline-v2.md)。独立模型对照未运行。
+
+> R3归并来源：[PR5固定原件](https://github.com/sunshihao001/ai-d/blob/364fd92c11a0a236f9ff9bf1a1c0ad8816f72e63/evaluation/first-cross-domain-tests.md)；原报告证据等级保留，本轮未独立重验外部实证或历史测试。
+
+## 2026-11-28｜认知减负真实任务诊断（非独立模型对照）
+用户目标：保持原生独立思考，按需使用知识，保留真实工程保障。固定减负前基线 c5f2ca74c270a313f87ea594603fc6842d0e398c；候选 PR #5。现行旧入口先读索引/台账并要求复杂任务实例化锚点/钩子；候选取消默认前置治理，保留按需原文及重要工程约束。
+实际任务：核查 MEME PR27 单币证据能否证明持仓比例及执行集群。读取固定[验收原件](https://github.com/sunshihao001/grok/blob/66bdd89806cfdbf5daceda679765b6cf0f2d7983/docs/project/mint-evidence-acceptance-20261128.json)与[实际消费者源码](https://github.com/sunshihao001/grok/blob/66bdd89806cfdbf5daceda679765b6cf0f2d7983/server/intelligence/mint-facts.mjs#L25-L61)。复算原夹具3千万/5亿=6%、3千万/10亿=3%；前次文件记载20/20通过，本轮未重跑原20项。供应商分母/默认假设不是链上真值，不能推断内幕、控制或交易机会。直接查发现源码实际使用非负有限数判定，精确复现该表达式：输入0/-1/100/120/null分别得0/null/100/120/null；120%不会被该判定标异常。此为表达式级构造反例，非生产故障证据、非完整函数运行。建议后续核分母与百分比语义、重复地址及来源完整性，保留原始异常值并在下游判定中区分不可用与正常，不能直接截断成100%。本轮不改业务仓库。
+三组状态：原生GPT独立组 NOT_RUN；旧AI-D同对象有历史真实隔离测试但非同条件对照；精简候选本会话完成上述定向源码审查、复算及表达式级反例。已接触旧结果、模型上下文不独立，不能比较输出质量、时长、成本或宣布智能增益。结构性减负及实际任务诊断成立，三组独立评测仍待执行；后续可用未见真实任务在同输入、工具、预算和评分下比较。
+
+
+> 以下三项2026-11-29历史应用及复算记录由[PR5评测正本](https://github.com/sunshihao001/ai-d/blob/7a9fdc467501bb2bfc32cbb0c6c80c5a78ffcea1/evaluation/first-cross-domain-tests.md)原位继承；原作者记录的同会话试验边界保留，非本次重新运行。
+
+## 2026-11-29｜第11板块专业问题表征实际应用
+基线 8cc70f0588a97fee34dec5509846c6c59ddcb4f7。对象为Hummingbot API公开故障，选自从一般套利执行器、利润阈值、订单簿等检索发现的真实开发问题，不是职业套利者全业务研究或真实收益测试。
+- 初始搜索：Hummingbot arbitrage executor cross exchange market making profitability slippage order book github issue；定位不同策略文档及实际执行器。转向查询 site:github.com/hummingbot/hummingbot/issues arbitrage executor profitability arbitrage fees，发现API issue列表中双腿行情订阅故障；再读取[#158](https://github.com/hummingbot/hummingbot-api/issues/158)、[修复提交7ca1934](https://github.com/ipezygj/hummingbot-api/commit/7ca19346429ecada684e73c4680e006c07fbd137)、[PR242](https://github.com/hummingbot/hummingbot-api/pull/242)。这是Bates式局部线索驱动/相邻来源跳转，非独立检索A/B。
+- 原始issue于2026-05-13报告：REST创建双市场执行器后报无订单簿，配置用buying_market/selling_market嵌套ConnectorPair，旧路径只看顶层connector_name/trading_pair，无法准备两腿；策略模式另有初始化路径。HTTP 201只证明创建响应，不证明行情准备或执行成功。2026-09-21关联修复，读取时issue仍开放；不宣称已合并或运行已修复版本。
+- 修复原件中 _executor_markets 枚举顶层和typed_config的ConnectorPair字段，以(connector,pair)去重；create_executor在实例化前逐个准备。新增测试分别涵盖套利、XEMM、单市场兼容及创建路径的模拟调用。来源为源码差异，不代表真实交易或测试已由本会话运行。
+- 具体诊断：核部署版本及REST/策略入口；检查两腿各自的连接器/交易对配置及行情订阅/准备状态；分别确认行情对象存在、是否为空、是否新鲜，最后才查费用/阈值/成交。不得只因两腿ticker相同就将市场合并。若行情已准备仍失败，改查连接器状态、网络或交易对映射；没有运行日志不将此issue归因外部其他故障。风险：不在实盘试错，不提交交易请求。
+- 已实际执行临时JS简化逻辑对照（不是运行Hummingbot/Python原测试）：从修复差异抽取顶层旧逻辑与枚举去重逻辑，输入分别为双市场无顶层、单市场、同交易对不同交易所、同连接器同交易对重复；旧逻辑市场数量0/1/0/1，新逻辑2/1/2/1，与预期2/1/2/1一致（4/4）。只验证构造样例的市场身份与枚举条件，不证明生产修复或独立模型提升。
+- 实质知识贡献：Taylor保留原需求，不把可获取收益资料替代运行故障；Chi等的机制分类区分经济与数据/初始化；SKOS对象/词汇分离阻止同ticker合并；Bates驱动从策略文档到issue、提交和测试；32按需要读取，而不是加载整阶段。命令选择为11/apply、search、verify的同会话语义运用，未执行独立自动路由、多智能体或外部交易。未见用法、误触发率、模型增益和实盘均待验。MODEL_AB=NOT_RUN; AUTO_DISPATCH=NOT_IMPLEMENTED; LIVE_EXECUTION=NOT_RUN。
+
+## 2026-11-29｜第11板块跨行业表征与查询反馈
+继承b5e35525910e310efe5da4f26ffe27a51c0a9bd8。选用真实铁路安全调查作为不同于套利软件的应用对象，不作现场维护指令。实际查询：site:ntsb.gov investigation train wheel bearing hot bearing detector East Palestine threshold temperature report findings；继而查 RRD23MR005。来源：[NTSB调查页](https://www.ntsb.gov/investigations/Pages/RRD23MR005.aspx)、[2024-06-25官方结论](https://www.ntsb.gov/news/press-releases/pages/nr20240625.aspx)。官方调查认定轴承过热失效，监测未及时提供足够警告；内部温度测量困难、设备间隔及操作规程共同影响。没有现场数据或完整报告复核，不推断其他事故、具体阈值或人员内心判断。
+- 专业问题表征：“没有及时告警”不是“设备此前正常”；分别考察真实状态、观测信号、判别结果、信息传递、处置时效。Furnas扩展专业词（bearing failure/overheating/hot bearing detector），ISO内涵区分观测温度和真实内部状态，Gentner与此前Hummingbot实例比较关系：真实对象→感知/准备→可用信号→判断/行动。源域配置枚举缺陷与目标域物理观测及警告机制不同；只迁移排查视角，不迁移参数或技术方案。CDM提出当时信息、线索可信度、行动选项等证据缺口，不冒称访谈或现场复盘。ACTA适合后续真实维护任务的职业知识提取，当前无专家参与。该次实际读取官方结论后解释，非事前盲测；不以检索成功证明专家级诊断或因果增益。
+- 另实际运行临时JS向量对照，独立于事故事实：人为构造6文档，三维“初始词、目标机制、干扰词”，A=[1,1,0]、B=[0,2,0]为人工标签相关，C=[2,0,1]、D=[1,0,2]、E=[0,0,2]、F=[3,0,1]不相关；文档单位化、余弦排序、并列按ID；q0=[1,0,0]。Rocchio α=.2, β=1, γ=.5，截断负值；伪相关取初始前2，人工反馈正A负C/F，B留出未作为反馈。结果 [{"label":"initial","q":[1,0,0],"rank":"FCADBE","top2":"FC","recall2":0,"holdoutB":5},{"label":"blind","q":[1.1216,0,0.3817],"rank":"FCDAEB","top2":"FC","recall2":0,"holdoutB":6},{"label":"explicit","q":[0.4463,0.7071,0],"rank":"ABFCDE","top2":"AB","recall2":1,"holdoutB":2}]。原始及伪反馈前2均不相关，明确反馈前2命中A/B，未见B排名改善；这里只证明在该人为构造输入上的算法行为，非真实语料或检索引擎对照，A参与反馈不能当独立检验。B是唯一未用于人工反馈的相关项，不外推性能。明确反馈也可能因错误判断漂移，保留原查询与竞争分支。
+- 调用语义：/stage/11/learn、/stage/11/apply，必要的search和verify；同一会话选择、实际原件读取与计算有证据，未运行独立路由或真实专家团队。MODEL_AB=NOT_RUN; AUTO_DISPATCH=NOT_IMPLEMENTED; FIELD_VALIDATION=NOT_RUN。没有修改现场系统或触发外部行动。
+
+## 2026-11-29｜第11板块领域语义及真实标准样例
+基线 6b3f2843c958d23110fc2241a6331da518f3fcb6。专业对象为临床检验信息互操作，不是医学诊断。自选真实标准与官方虚构数据，非现场病历或故障实录。查询从“FHIR observation diagnosticreport servicerequest glucose”细化为“LOINC six axes”“FHIR diagnosticreport-example-ghp”“FHIR search token reference HAPI”，实际取得规范、项目编号、引用路径及实现文档。源：[官方R4示例JSON](https://www.hl7.org/fhir/R4/diagnosticreport-example-ghp.json.html)报告ghp（报告代码GHP、result含p1/p2/p3）；p1代码24323-8，hasMember含o6；o6代码14749-6、状态final、valueQuantity=7.4 mmol/L。原例p1有22成员，本次手工转录只保留o6，p2/p3未转录；非完整Bundle。对照代码项目：[LOINC 14749-6](https://loinc.org/14749-6)、[2345-7](https://loinc.org/2345-7)、[2339-0](https://loinc.org/2339-0)。报告code与成员code不同，组合成员是关系而非类继承。框架语义区分申请/检测/报告/查询场景；领域分析区分标准语义与具体实现；能力问题决定需要哪一关系；查询意图决定查项目还是查状态。
+本会话实际运行简化JS：手工转录三个节点为 [{"id":"DiagnosticReport/ghp","type":"DiagnosticReport","code":{"system":"http://acme.com/labs/reports","code":"GHP"},"status":"final","result":["Observation/p1","Observation/p2","Observation/p3"]},{"id":"Observation/p1","type":"Observation","code":{"system":"http://loinc.org","code":"24323-8"},"status":"final","hasMember":["Observation/o6"],"specimen":"Specimen/rtt"},{"id":"Observation/o6","type":"Observation","code":{"system":"http://loinc.org","code":"14749-6"},"status":"final","value":7.4,"unit":"mmol/L"}]；以资源引用作键，遍历报告result，深层方案仅递归hasMember，visited去重，精确system+code及存在value筛选；缺失引用显式登记。测试预期及结果 [{"name":"report direct only","actual":0,"expected":0},{"name":"nested membership","actual":1,"expected":1},{"name":"different property","actual":0,"expected":0},{"name":"different specimen","actual":0,"expected":0},{"name":"wrong code system","actual":0,"expected":0},{"name":"partial excerpt unresolved refs","actual":2,"expected":2}]。6/6通过：直达遗漏o6，嵌套能定位o6，质量浓度代码、不同标本代码、错误编码体系均不命中，部分子集p2/p3记录为未解析。后三个阴性只表示该受限子集无匹配，不说明原Bundle/患者无对应结果。p1其他成员未转录，本次不声称检测了所有缺失。程序不是通用FHIR客户端、没有实际调用FHIR API、没有测试分页/授权/版本/所有引用类型。源码摘录与语义检查是同一会话已见样本，非独立对照；C/NC-value原算法仅阅读，未运行全语料抽取。MODEL_AB=NOT_RUN; AUTO_DISPATCH=NOT_IMPLEMENTED; LIVE_API=NOT_RUN; CLINICAL_VALIDATION=NOT_RUN。不得由样例数值作医疗判断。
+
+补充真实术语微样本（非完整ATR）：从上述4个LOINC官方代码名称手工规范为 [["14749-6","glucose moles volume in serum or plasma"],["2345-7","glucose mass volume in serum or plasma"],["2339-0","glucose mass volume in blood"],["24323-8","comprehensive metabolic 2000 panel serum or plasma"]]（去括号与标点，保留词序及数字），以预选短语和完整名称为候选，按标签出现数计频次，使用C-value公式的嵌套平均项（不执行POS过滤、阈值迭代或NC-value）。候选及实算 [{"term":"glucose","f":3,"n":1,"nested":5,"c":null},{"term":"glucose mass volume","f":2,"n":3,"nested":2,"c":1.585},{"term":"glucose moles volume","f":1,"n":3,"nested":1,"c":0},{"term":"serum or plasma","f":3,"n":3,"nested":3,"c":3.17},{"term":"mass volume","f":2,"n":2,"nested":3,"c":0.667},{"term":"comprehensive metabolic 2000 panel","f":1,"n":4,"nested":1,"c":0},{"term":"glucose moles volume in serum or plasma","f":1,"n":7,"nested":0,"c":2.807},{"term":"glucose mass volume in serum or plasma","f":1,"n":7,"nested":0,"c":2.807},{"term":"glucose mass volume in blood","f":1,"n":5,"nested":0,"c":2.322},{"term":"comprehensive metabolic 2000 panel serum or plasma","f":1,"n":7,"nested":0,"c":2.807}]。例如普通词glucose出现3次但单词不进入多词C-value；serum or plasma在3个不同完整候选中出现，C-value约3.170，仍只是标本相关短语，不等于完整检验项目；glucose mass volume出现2次且嵌在两个完整名称中，C-value约1.585×(2−1)=1.585，必须继续区分标本。低频完整名称的编码仍须保留；词频、术语性、标准概念身份及业务重要性不能互代。选择性四标签样本，不是全行业语料、自动术语发现质量或检索性能实验；仅公式子集演示，原记录“未运行全算法”保持正确。
+
+
+
+> 以下HTTP案例由[PR5固定评测原件](https://github.com/sunshihao001/ai-d/blob/3970622de2d4c8de47703243909e3dd7c9a78101/evaluation/first-cross-domain-tests.md#2026-11-30v3-http缓存复用事前冻结的局部规范任务)保全归并；其中“本轮”指原PR5实验，非本次重新执行外部库或工作台。
+
+## 2026-11-30｜V3 HTTP缓存复用：事前冻结的局部规范任务
+本轮选新领域公开专业标准及成熟成品真实README示例，未证明全历史从未涉及HTTP。R0为README原请求/响应参数（时钟30秒为构造）；R1–R12为本轮构造的规范反例，非生产流量或上游原测试。目标为GET/200、无认证、无扩展、明确max-age的无重验证直接复用；不做完整缓存实现。独立依据RFC 9111 §3、4、4.1、4.2.1、4.2.3、5.2.2；固定源码blob为外部成熟工具对照。事前手工依标准冻结预期，不是模型盲测。算法消融A只检查max-age与驻留时间；B加Age及明确缓存类型、存储/重验证限制、s-maxage；C加请求响应延迟与Vary/URI身份。另逐项单独移除规则，检查适用条件。三种算法不是原生/入口/知识模型组，模型A/B保持NOT_RUN。
+```json
+{
+  "source": "https://www.rfc-editor.org/rfc/rfc9111.html",
+  "sections": [
+    "3",
+    "4",
+    "4.1",
+    "4.2.1",
+    "4.2.3",
+    "5.2.2"
+  ],
+  "library": {
+    "name": "http-cache-semantics",
+    "version": "4.3.0",
+    "blob": "56c26025074cbcf218e3ec4d810662da93f8024e"
+  },
+  "question": "缓存里有响应，max-age还没到，是否可直接复用？",
+  "defaults": {
+    "method": "GET",
+    "status": 200,
+    "url": "/",
+    "shared": true,
+    "age": 0,
+    "delay": 0,
+    "requestRestrictions": false,
+    "staleExtensions": false
+  },
+  "fixtures": [
+    {
+      "id": "R0",
+      "cc": "public, max-age=7234",
+      "resident": 30,
+      "want": true,
+      "origin": "README参数示例，时钟为本轮构造"
+    },
+    {
+      "id": "R1",
+      "cc": "public, max-age=60",
+      "resident": 60,
+      "want": false
+    },
+    {
+      "id": "R2",
+      "cc": "public, max-age=60",
+      "resident": 10,
+      "age": 55,
+      "want": false
+    },
+    {
+      "id": "R3",
+      "cc": "public, max-age=60",
+      "resident": 10,
+      "age": 45,
+      "delay": 6,
+      "want": false
+    },
+    {
+      "id": "R4",
+      "cc": "public, max-age=300, s-maxage=30",
+      "resident": 40,
+      "want": false
+    },
+    {
+      "id": "R5",
+      "cc": "public, max-age=300, s-maxage=30",
+      "resident": 40,
+      "shared": false,
+      "want": true
+    },
+    {
+      "id": "R6",
+      "cc": "private, max-age=60",
+      "resident": 10,
+      "want": false
+    },
+    {
+      "id": "R7",
+      "cc": "private, max-age=60",
+      "resident": 10,
+      "shared": false,
+      "want": true
+    },
+    {
+      "id": "R8",
+      "cc": "no-cache, max-age=60",
+      "resident": 10,
+      "want": false
+    },
+    {
+      "id": "R9",
+      "cc": "no-store, max-age=60",
+      "resident": 10,
+      "want": false
+    },
+    {
+      "id": "R10",
+      "cc": "public, max-age=60",
+      "resident": 10,
+      "vary": "accept-language",
+      "oldLang": "en",
+      "newLang": "zh",
+      "want": false
+    },
+    {
+      "id": "R11",
+      "cc": "public, max-age=60",
+      "resident": 10,
+      "vary": "accept-language",
+      "oldLang": "en",
+      "newLang": "en",
+      "want": true
+    },
+    {
+      "id": "R12",
+      "cc": "public, max-age=60",
+      "resident": 10,
+      "newUrl": "/other",
+      "want": false
+    }
+  ]
+}
+```
+
+
+### V3 实际执行结果与资源消融
+从冻结提交 da83786407e039e8970cd10757347e5339c835b1 回读13项输入和判据，实际V8执行局部判断及外部源码（blob 56c26025074cbcf218e3ec4d810662da93f8024e，4.3.0）。固定时钟，外部库先storable再satisfiesWithoutRevalidation。结果：
+| 条件 | 正确/13 | 错误情境 |
+|---|---:|---|
+| A 仅max-age与驻留时间 | 5 | R2 R3 R4 R6 R8 R9 R10 R12 |
+| B 加Age、缓存类型、存储与验证限制 | 10 | R3 R10 R12 |
+| C 加延迟、请求URI和Vary匹配 | 13 | 无 |
+| 外部库原源码 | 12 | R3 |
+逐项从C移除：Age→R2/R3；s-maxage与共享语义→R4；存储限制→R6/R9；no-cache→R8；请求响应延迟→R3；身份匹配→R10/R12。交互重叠不可相加；R0简单任务与R1等号边界不需全套知识。R3固定Age45、请求响应延迟6、驻留10、max-age60；按RFC 9111 §4.2.3 corrected_age_value+resident=61，不能直接复用（无其他允许陈旧响应条件）；成熟库age()仅Age+resident=55，实际返回true。该库API不接收请求起点时刻，此对照定位接口/时间语义差异，非生产事故、完整标准符合性评价或库总体优劣；只在这些输入与局部规则下成立。其他未覆盖：Date时钟偏差、认证、请求缓存指令、条件验证、扩展、字段限定private/no-cache、无显式有效期、异常字段解析。不得部署该子集替代完整缓存实现。
+实际复算代码的核心（简化，输入取冻结JSON）：
+```js
+function decision(f,k){
+ const h=Object.fromEntries(f.cc.split(",").map(x=>{const [a,b]=x.trim().split("=");return [a,b===undefined?true:Number(b)]}));
+ const shared=f.shared!==false;
+ const age=f.resident+(k.age?(f.age||0):0)+(k.delay?(f.delay||0):0);
+ const life=k.shared&&shared&&h["s-maxage"]!==undefined?h["s-maxage"]:h["max-age"];
+ return age<life&&(!k.storage||(!h["no-store"]&&!(shared&&h.private)))&&(!k.validation||!h["no-cache"])&&(!k.identity||((!f.newUrl||f.newUrl==="/")&&(!f.vary||f.oldLang===f.newLang)));
+}
+const A={},B={age:true,shared:true,storage:true,validation:true},C={...B,delay:true,identity:true};
+// 外部源码以 CommonJS module/exports 执行，ClockPolicy继承CachePolicy并覆写now()。
+// 初始化t=100000毫秒，构造原请求及响应后推进resident*1000，调用storable与satisfiesWithoutRevalidation。
+```
+工作台：本轮对固定561a1b3956ea68e395b71af0ef5dca79d7b4ff51的完整生成器源码及其全部六项实际输入在V8执行，文件读写采用内存fs/path适配；458701字符与仓库index.html逐字一致，6控制/8路线/28卡/12 section/1控制区。并行提交eb1c855已记录此前模拟DOM/剪贴板测试及静态检查，本轮未重复模拟，不冒称真实浏览器。容器直接git因DNS失败；V8完整渲染通过，但真实Node文件系统、浏览器及手机未验。跨会话仅实际从固定提交与总控Page恢复V2对象，未测隔离自然语言会话。MODEL_AB=NOT_RUN；UPLIFT=UNKNOWN。
+
+
+## 2026-11-30 GH-6/V3归并复算
+从PR5 3970622de2d4c8de47703243909e3dd7c9a78101 实际读取上方冻结JSON，V8重新执行其中局部decision逻辑，A/B/C分别5/10/13（各13例）；R3：B=true、C=false、期望=false。未重跑外部库、未新增生产样本、非独立模型对照。保全原任务、规则、反例、原结果和限制；不将HTTP规则提升为通用知识。
+
+## 2026-11-30｜V4 完整专业劳动桌面交付
+固定基线dfd36dac5d593b22e5d62430462dd841fbd324cf，实际交付[灾难恢复工作包](../cases/2026-11-30-database-disaster-recovery-professional-delivery.md)于2ee5f593f3a775dee558bd3222ccb1b813524445，回读一致。实际读取既有Chi/Gentner/Klein、P1/P3/P5/P6/P7与K-DATA/K-PROV的相关原件，结合公开企业事故、SRE方法、NIST术语及PG17/pgBackRest程序。交付包括历史恢复可行性裁决、现代演练规格、8项业务门禁、7项整改工单、容量与客户沟通，真实历史与构造方案分离。V8实际复算400/365/1129分钟、差35及四规模容量敏感性；8项现场门禁全部NOT_RUN；容器缺postgres/pg_restore/docker，亦无生产备份与权限，未运行PG及pgBackRest。原生综合与专业资源贡献仅观察性分析，非独立因果。DELIVERY=DOCUMENT_REVIEWED; FIELD_VALIDATION=NOT_RUN; MODEL_AB=NOT_RUN; UPLIFT=UNKNOWN。
+
+## 2026-11-30｜整体建设续轮：核心源码、控制保真与可重复生成的实际验收
+固定初始两树PR4 b5766294257dc4f1be675da35dadc93ddc2ae3d9、PR5 dfd36dac5d593b22e5d62430462dd841fbd324cf。递归树比较：179相同blob，28同路径异blob，PR4独有0、PR5独有11（218总文件）；PR5 167 ahead/20 behind。读取差异文件重点段落、逐行差异及JSON结构，保留历史证据；非218原件全文逐主张语义审计。PR4焦点形成、32检索关系、GitHub专业操作、241固定commit/path存在性证据等选择性归并至5e4a0b36a82903502f95987ba7060527ae13d738，7/7远程读取且原文保全；不合并PR或主干。
+外部实际：取得Luminate、Promptions固定83文件递归树及关键源码。Luminate原genFilteredDimRequirements/genLabelDimRequirements以固定随机.9、UUID替身、A=x/y筛选x、B=lo/hi，验证三条A:x/B:hi、两条A:y/B:lo及记录数量4/4通过。原validateFormatForDimensions去类型注解执行5例：合法对象=true，{"A":42}=true，[]=true，{"A":[]}=true，非法JSON=false；三个结构负例被接纳（复现，不是验收通过），修订专业控制/格式验收条件。未运行LLM/API/完整外部应用。
+实际工作台：继承PR4 --check包装至854448dddc39f3d25810f4b1a1d38aebc2d8777d；在V8内存fs/path适配执行完整生成入口，同输入重复逐字一致，当前458701字符页面逐字通过；篡改静态页拒绝/exitCode=1且不写文件，正例exitCode=0且不写；6控制/8路线/28卡保持，生成器远程全文相等。实际Chromium 144.0.7559.96 + Playwright 390×844触屏视口执行冻结a321e3b82ad46ff5c0b15b5efb7808ae71d0f022的原面板/客户端/控制数据片段（FNV1a UTF-16一致：2837/d4abd885、1341/8a57c95d、725/5ff9466d）；离线about:blank DOM夹具，六按钮文本保真和非安全上下文手动全选6/6，空对象提示通过，JS错误0。完整页面未在HTTPS/真实手机浏览器运行；本地导航ERR_BLOCKED_BY_ADMINISTRATOR，系统剪贴板成功路径未实测。Git clone DNS失败，非真实磁盘生成。独立新会话模型对照NOT_RUN；此前RFC9111/NIST等真实材料测试保留，不将同一模型回放当独立实验。
+
+本节两组为PR5固定d9cccd0d7a4de8a9af0dc00bbb113734c656a711的历史实际结果，非本轮新浏览器或独立模型实验；与PR4既有复算不合计为独立样本。
