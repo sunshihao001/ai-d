@@ -117,3 +117,5 @@
 
 
 - **HTTP缓存复用的条件性知识与贡献消融（V3）**：[实际评测](../evaluation/first-cross-domain-tests.md#2026-11-30v3-http缓存复用事前冻结的局部规范任务)、[专业正本](2026-11-27-professional-knowledge-and-leverage.md#v3-专业知识的边际贡献与成熟能力适用边界)。适用“缓存存在/有效时间未到是否可直接复用”“成熟成品与规范不一致”“知识贡献如何拆分”等问题；先核缓存类型、身份、时间语义与标准，区分局部规则消融与模型增益。
+
+- [32条件关系与检索成本](stage-study/stage-3.md#32-条件关系与检索成本实际补盲)；[焦点形成与适用范围不确定性](../research/2026-11-07-short-intent-goal-context-delegation.md#2026-11-30问题焦点形成适用范围不确定性与认知活动选择gh-6v4续轮)；[成熟实现与认知约束保真](2026-11-27-professional-knowledge-and-leverage.md#成熟交互实现的源码复核与认知约束保真)。这些是知识与专业方法，非自动执行授权。

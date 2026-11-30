@@ -133,3 +133,13 @@
 ### V3 HTTP缓存专业规范与成熟成品实际对照
 - [RFC 9111](https://www.rfc-editor.org/rfc/rfc9111.html)（Fielding、Nottingham、Reschke，2022，STD98）§3、4、4.1、4.2.1、4.2.3、5.2.2：存储资格、身份、新鲜度、年龄、响应指令；本轮公开HTML相关段核读，未作完整规范符合性验收。
 - [http-cache-semantics](https://github.com/kornelski/http-cache-semantics) README blob de951c15e87b4e21f21d40ac58969e3ea77a2096、package.json blob 06a565ffb7e1e0e13d0e2af5b7ae9a8b55eaffb4（4.3.0）、index.js blob 56c26025074cbcf218e3ec4d810662da93f8024e，真实源码已执行，核storable、satisfiesWithoutRevalidation、age、maxAge、Vary匹配；未运行上游完整测试，猜测测试路径404不表示测试不存在。R3构造差异见评测，非真实生产事故。
+
+
+## 2026-11-30｜成品核心实现与条件保真复核
+- [Luminate提示词定义](https://github.com/project-luminate/luminate/blob/5ad81fb3d08db7ef440a57a37ca30e4dcfa9cf18/src/util/prompts.tsx)、[局部生成源码](https://github.com/project-luminate/luminate/blob/5ad81fb3d08db7ef440a57a37ca30e4dcfa9cf18/src/util/space-generation-util.jsx#L283-L381)、[维度界面](https://github.com/project-luminate/luminate/blob/5ad81fb3d08db7ef440a57a37ca30e4dcfa9cf18/src/ui/visualization/axis/dimension-dropdown.tsx)：原件实读，两个原函数模拟UUID及固定随机数执行4/4断言，非真实模型或全应用。专业迁移边界见[正本](2026-11-27-professional-knowledge-and-leverage.md#成熟交互实现的源码复核与认知约束保真)。
+- [Promptions选项服务](https://github.com/microsoft/Promptions/blob/df93017c5e6b54ce39b4ba38db15f5660636ea3e/apps/promptions-chat/src/services/PromptionsService.ts)、[回答服务](https://github.com/microsoft/Promptions/blob/df93017c5e6b54ce39b4ba38db15f5660636ea3e/apps/promptions-chat/src/services/ChatService.ts)、[呈现控制](https://github.com/microsoft/Promptions/blob/df93017c5e6b54ce39b4ba38db15f5660636ea3e/apps/promptions-chat/src/components/ChatOptionsPanel.tsx)：读取关键实现，未调用API或运行全应用。
+
+
+## 2026-11-30｜意图形成及混合主动认知研究归并（GH-6/V4续轮）
+- 本轮复核[Kuhlthau ISP](https://wp.comminfo.rutgers.edu/ckuhlthau/information-search-process/)、[不确定性原则](https://wp.comminfo.rutgers.edu/ckuhlthau/principle-of-uncertainty/)原作者网页；[CoQuest CHI 2024](https://arxiv.org/abs/2310.06155)研究摘要与20人实验范围；[InterQuest UIST 2025](https://doi.org/10.1145/3746059.3747753)正式记录的内容/范围不确定性及混合主动机制。其余Perspectra、CoCo-Agent、Marchionini等沿用[PR5固定研究证据](https://github.com/sunshihao001/ai-d/blob/dfd36dac5d593b22e5d62430462dd841fbd324cf/research/2026-11-29-adaptive-human-ai-cognitive-collaboration.md)的实际取得范围，不升级外部验证等级。应用与边界归[短句意图正本](../research/2026-11-07-short-intent-goal-context-delegation.md#2026-11-30问题焦点形成适用范围不确定性与认知活动选择gh-6v4续轮)，不作常驻指令或新的独立框架。
+固定PR4来源：[登记原件](https://github.com/sunshihao001/ai-d/blob/b5766294257dc4f1be675da35dadc93ddc2ae3d9/knowledge/source-register-2026-11-05.md)；本轮核原件内容及转译，不提升历史外部证据等级。
