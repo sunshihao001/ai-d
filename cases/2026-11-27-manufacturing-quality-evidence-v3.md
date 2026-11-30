@@ -70,3 +70,8 @@
 | 构造新批次反例 | 原10批冻结，下一批56>55.80409；将56混入重拟合，UCL=56.81373308，0越界 | Phase II监测不可随待判断点重拟合掩盖信号；Phase I探索重估另标 |
 原始观察、模拟问题、构造反例、实际计算与外部标准分开。实际业务判断：先核工序/测量系统/抽样顺序及单位、规格来源；按计数或连续数据选图、确认分组、基线及时间；检查个体与变差图、趋势、相关性及其他信号；只有适当稳定且模型/样本支持时评价能力；异常调查设备、材料、环境、量具、记录等竞争解释，不预先归因或放行。NIST [光刻样本](https://www.itl.nist.gov/div898/handbook/pmc/section6/pmc611.htm)的30盒×3晶圆×5位置显示多层变差，不能把450读数直接当450独立工件；本轮只读对象及数据说明，不分析完整450行。移动极差常数见[Minitab方法](https://support.minitab.com/en-us/minitab/help-and-how-to/quality-and-process-improvement/control-charts/how-to/variables-charts-for-individuals/moving-range-chart/methods-and-formulas/methods-and-formulas-for-moving-range-chart/)。稳定性与时间相关见[NIST稳定性](https://www.itl.nist.gov/div898/handbook/ppc/section4/ppc45.htm)。
 活动边界回放（同一会话设计检查）：idea阶段交付成熟认识并停在判断，不做现场处置；继续保留原问题并深化时间/规格区别；返回比较时保留原始流量，排序仅作为构造反例；明确进入完整执行才计算并写入本任务授权内仓库。不是四个独立会话或实测用户控制遵循率。结论来自公开标准及计算，不归功于AI-D独立增益。下一次独立任务应冻结输入、对照原生及AI-D、同工具与预算，以外部真值评判，不把本题答案给模型。
+
+
+### GH-6/V4 重新核对
+本轮实际打开NIST个体图及能力指数原页，固定原10值及另一能力例，分别复算：原顺序均值50.81、MR均值1.87777778、LCL=45.81591017、UCL=55.80408983、越界0；排序MR=0.66666667、越界1、2、9、10；冻结基线下一点56超限，混入重拟合UCL=56.81373308、越界0；独立能力示例Cp=1、Cpk=0.66666667。7项确定性断言通过。NIST能力说明还要求适当稳定性、样本及分布假设，不能将流量样本的控制限当规格限。公开教学数据和构造反例，非生产验证或独立模型对照。
+[固定PR4复核原件](https://github.com/sunshihao001/ai-d/blob/b5766294257dc4f1be675da35dadc93ddc2ae3d9/cases/2026-11-27-manufacturing-quality-evidence-v3.md)。保全同一公开教学数据的再次计算，不冒称新生产或独立模型样本。

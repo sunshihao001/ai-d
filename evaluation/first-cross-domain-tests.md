@@ -822,3 +822,14 @@ const A={},B={age:true,shared:true,storage:true,validation:true},C={...B,delay:t
 
 ## 2026-11-30｜V4 完整专业劳动桌面交付
 固定基线dfd36dac5d593b22e5d62430462dd841fbd324cf，实际交付[灾难恢复工作包](../cases/2026-11-30-database-disaster-recovery-professional-delivery.md)于2ee5f593f3a775dee558bd3222ccb1b813524445，回读一致。实际读取既有Chi/Gentner/Klein、P1/P3/P5/P6/P7与K-DATA/K-PROV的相关原件，结合公开企业事故、SRE方法、NIST术语及PG17/pgBackRest程序。交付包括历史恢复可行性裁决、现代演练规格、8项业务门禁、7项整改工单、容量与客户沟通，真实历史与构造方案分离。V8实际复算400/365/1129分钟、差35及四规模容量敏感性；8项现场门禁全部NOT_RUN；容器缺postgres/pg_restore/docker，亦无生产备份与权限，未运行PG及pgBackRest。原生综合与专业资源贡献仅观察性分析，非独立因果。DELIVERY=DOCUMENT_REVIEWED; FIELD_VALIDATION=NOT_RUN; MODEL_AB=NOT_RUN; UPLIFT=UNKNOWN。
+
+
+## 2026-11-30 GH-6/V3归并复算
+从PR5 3970622de2d4c8de47703243909e3dd7c9a78101 实际读取上方冻结JSON，V8重新执行其中局部decision逻辑，A/B/C分别5/10/13（各13例）；R3：B=true、C=false、期望=false。未重跑外部库、未新增生产样本、非独立模型对照。保全原任务、规则、反例、原结果和限制；不将HTTP规则提升为通用知识。
+PR4固定复算来源：https://github.com/sunshihao001/ai-d/blob/b5766294257dc4f1be675da35dadc93ddc2ae3d9/evaluation/first-cross-domain-tests.md；非本轮再次执行，不与原PR5试验合计样本。
+
+
+## 2026-11-30｜整体建设续轮：核心源码、控制保真与可重复生成的实际验收
+固定初始两树PR4 b5766294257dc4f1be675da35dadc93ddc2ae3d9、PR5 dfd36dac5d593b22e5d62430462dd841fbd324cf。递归树比较：179相同blob，28同路径异blob，PR4独有0、PR5独有11（218总文件）；PR5 167 ahead/20 behind。读取差异文件重点段落、逐行差异及JSON结构，保留历史证据；非218原件全文逐主张语义审计。PR4焦点形成、32检索关系、GitHub专业操作、241固定commit/path存在性证据等选择性归并至5e4a0b36a82903502f95987ba7060527ae13d738，7/7远程读取且原文保全；不合并PR或主干。
+外部实际：取得Luminate、Promptions固定83文件递归树及关键源码。Luminate原genFilteredDimRequirements/genLabelDimRequirements以固定随机.9、UUID替身、A=x/y筛选x、B=lo/hi，验证三条A:x/B:hi、两条A:y/B:lo及记录数量4/4通过。原validateFormatForDimensions去类型注解执行5例：合法对象=true，{"A":42}=true，[]=true，{"A":[]}=true，非法JSON=false；三个结构负例被接纳（复现，不是验收通过），修订专业控制/格式验收条件。未运行LLM/API/完整外部应用。
+实际工作台：继承PR4 --check包装至854448dddc39f3d25810f4b1a1d38aebc2d8777d；在V8内存fs/path适配执行完整生成入口，同输入重复逐字一致，当前458701字符页面逐字通过；篡改静态页拒绝/exitCode=1且不写文件，正例exitCode=0且不写；6控制/8路线/28卡保持，生成器远程全文相等。实际Chromium 144.0.7559.96 + Playwright 390×844触屏视口执行冻结a321e3b82ad46ff5c0b15b5efb7808ae71d0f022的原面板/客户端/控制数据片段（FNV1a UTF-16一致：2837/d4abd885、1341/8a57c95d、725/5ff9466d）；离线about:blank DOM夹具，六按钮文本保真和非安全上下文手动全选6/6，空对象提示通过，JS错误0。完整页面未在HTTPS/真实手机浏览器运行；本地导航ERR_BLOCKED_BY_ADMINISTRATOR，系统剪贴板成功路径未实测。Git clone DNS失败，非真实磁盘生成。独立新会话模型对照NOT_RUN；此前RFC9111/NIST等真实材料测试保留，不将同一模型回放当独立实验。
