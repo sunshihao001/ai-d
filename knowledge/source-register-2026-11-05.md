@@ -59,3 +59,12 @@
 | [Knowledge or Calculator?](https://arxiv.org/abs/2610.03564) | 2603时点任务、12子任务；配对8模型整理技能0.366→0.528，临时生成+0.005 | 知识/程序/工具组合，非提示词单独效应、非真实交易回报；K-CAP/K-EVAL |
 | [Anthropic Agent Skills](https://www.anthropic.com/research/equipping-agents-for-the-real-world-with-agent-skills) | 领域专长的可组合资源与渐进披露 | 官方实践说明，非GPT手机端兼容性证明；需检查可信性/许可；K-PROMPT/K-CAP |
 | [Scientific Agent Skills](https://github.com/K-Dense-AI/scientific-agent-skills)；[Qlib](https://github.com/microsoft/qlib)；[RD-Agent](https://github.com/microsoft/RD-Agent) | 外部成熟专业能力候选；科研、量化、研究工作流 | 本次登记线索，未逐技能深读或运行；不能称已吸收；K-CAP |
+
+
+## 2026-11-30｜全域认知激活成品机制登记
+固定源码已取得并定位函数与相关行；仅静态机制审查，未运行、未完整许可证审计、未独立复验实验。以下为研究/迁移候选而非运行依赖。
+- [HippoRAG 2](https://github.com/OSU-NLP-Group/HippoRAG/blob/d5c8329422e0a0b834a15874545cb6a74b4f9b26/src/hipporag/HippoRAG.py#L704-L795)：事实检索、图传播与段落排序；另有dense及IRCoT路径，关联得分不是事实真值。
+- [LightRAG](https://github.com/HKUDS/LightRAG/blob/c1949dcd7837b2c2319202aa81a8d501e933bcfa/lightrag/operate.py#L848-L912)：关系关键词抽取与实体关系表示；双尺度检索来自公开方法说明，本次未深读查询实现。
+- [STORM](https://github.com/stanford-oval/storm/blob/fb951af7744dab086e34962e9bc6fe878e145f83/knowledge_storm/storm_wiki/modules/knowledge_curation.py#L85-L147)：视角条件化提问，利用对话历史；模拟角色不是独立专家，报告目标不迁移。
+- [RAPTOR](https://github.com/parthsarthi03/raptor/blob/7da1d48a7e1d7dec61a63c9d9aae84e2dfaa5767/raptor/tree_retriever.py#L158-L251)：折叠树与层级检索入口；已有来源补充，不重复建知识对象。
+- [GraphRAG DRIFT](https://github.com/microsoft/graphrag/blob/bc7c828d23f50f030f048eaf6d2b3ebe5e537958/packages/graphrag/graphrag/query/structured_search/drift_search/search.py#L111-L262)：初始答案和后续问题、查询状态与迭代；全局社区报告到局部探索见官方文档 https://microsoft.github.io/graphrag/query/drift_search/。

@@ -97,3 +97,6 @@
 
 
 按需参阅[任务对象保真与程序性专业能力](2026-11-27-professional-knowledge-and-leverage.md#2026-11-30任务对象保真与程序性专业能力)；V5为研究候选，不是账户记忆或执行授权。
+
+
+**全域认知激活（K-UNKNOWN/K-SEARCH/K-FACET/K-PROMPT/K-CAP）**：[关联扩展、全局局部往返、领域表达及成品机制](2026-11-27-professional-knowledge-and-leverage.md#全域知识激活与生成性专业认知2026-11-30)。初始问题不是知识范围上限；此入口连接既有对象，不另建分类。
