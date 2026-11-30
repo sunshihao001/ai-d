@@ -642,3 +642,160 @@ A1b（新增比较组）：与 A1 使用**完全相同的专业来源集合**，
 
 补充真实术语微样本（非完整ATR）：从上述4个LOINC官方代码名称手工规范为 [["14749-6","glucose moles volume in serum or plasma"],["2345-7","glucose mass volume in serum or plasma"],["2339-0","glucose mass volume in blood"],["24323-8","comprehensive metabolic 2000 panel serum or plasma"]]（去括号与标点，保留词序及数字），以预选短语和完整名称为候选，按标签出现数计频次，使用C-value公式的嵌套平均项（不执行POS过滤、阈值迭代或NC-value）。候选及实算 [{"term":"glucose","f":3,"n":1,"nested":5,"c":null},{"term":"glucose mass volume","f":2,"n":3,"nested":2,"c":1.585},{"term":"glucose moles volume","f":1,"n":3,"nested":1,"c":0},{"term":"serum or plasma","f":3,"n":3,"nested":3,"c":3.17},{"term":"mass volume","f":2,"n":2,"nested":3,"c":0.667},{"term":"comprehensive metabolic 2000 panel","f":1,"n":4,"nested":1,"c":0},{"term":"glucose moles volume in serum or plasma","f":1,"n":7,"nested":0,"c":2.807},{"term":"glucose mass volume in serum or plasma","f":1,"n":7,"nested":0,"c":2.807},{"term":"glucose mass volume in blood","f":1,"n":5,"nested":0,"c":2.322},{"term":"comprehensive metabolic 2000 panel serum or plasma","f":1,"n":7,"nested":0,"c":2.807}]。例如普通词glucose出现3次但单词不进入多词C-value；serum or plasma在3个不同完整候选中出现，C-value约3.170，仍只是标本相关短语，不等于完整检验项目；glucose mass volume出现2次且嵌在两个完整名称中，C-value约1.585×(2−1)=1.585，必须继续区分标本。低频完整名称的编码仍须保留；词频、术语性、标准概念身份及业务重要性不能互代。选择性四标签样本，不是全行业语料、自动术语发现质量或检索性能实验；仅公式子集演示，原记录“未运行全算法”保持正确。
 
+
+
+> 以下HTTP案例由[PR5固定评测原件](https://github.com/sunshihao001/ai-d/blob/3970622de2d4c8de47703243909e3dd7c9a78101/evaluation/first-cross-domain-tests.md#2026-11-30v3-http缓存复用事前冻结的局部规范任务)保全归并；其中“本轮”指原PR5实验，非本次重新执行外部库或工作台。
+
+## 2026-11-30｜V3 HTTP缓存复用：事前冻结的局部规范任务
+本轮选新领域公开专业标准及成熟成品真实README示例，未证明全历史从未涉及HTTP。R0为README原请求/响应参数（时钟30秒为构造）；R1–R12为本轮构造的规范反例，非生产流量或上游原测试。目标为GET/200、无认证、无扩展、明确max-age的无重验证直接复用；不做完整缓存实现。独立依据RFC 9111 §3、4、4.1、4.2.1、4.2.3、5.2.2；固定源码blob为外部成熟工具对照。事前手工依标准冻结预期，不是模型盲测。算法消融A只检查max-age与驻留时间；B加Age及明确缓存类型、存储/重验证限制、s-maxage；C加请求响应延迟与Vary/URI身份。另逐项单独移除规则，检查适用条件。三种算法不是原生/入口/知识模型组，模型A/B保持NOT_RUN。
+```json
+{
+  "source": "https://www.rfc-editor.org/rfc/rfc9111.html",
+  "sections": [
+    "3",
+    "4",
+    "4.1",
+    "4.2.1",
+    "4.2.3",
+    "5.2.2"
+  ],
+  "library": {
+    "name": "http-cache-semantics",
+    "version": "4.3.0",
+    "blob": "56c26025074cbcf218e3ec4d810662da93f8024e"
+  },
+  "question": "缓存里有响应，max-age还没到，是否可直接复用？",
+  "defaults": {
+    "method": "GET",
+    "status": 200,
+    "url": "/",
+    "shared": true,
+    "age": 0,
+    "delay": 0,
+    "requestRestrictions": false,
+    "staleExtensions": false
+  },
+  "fixtures": [
+    {
+      "id": "R0",
+      "cc": "public, max-age=7234",
+      "resident": 30,
+      "want": true,
+      "origin": "README参数示例，时钟为本轮构造"
+    },
+    {
+      "id": "R1",
+      "cc": "public, max-age=60",
+      "resident": 60,
+      "want": false
+    },
+    {
+      "id": "R2",
+      "cc": "public, max-age=60",
+      "resident": 10,
+      "age": 55,
+      "want": false
+    },
+    {
+      "id": "R3",
+      "cc": "public, max-age=60",
+      "resident": 10,
+      "age": 45,
+      "delay": 6,
+      "want": false
+    },
+    {
+      "id": "R4",
+      "cc": "public, max-age=300, s-maxage=30",
+      "resident": 40,
+      "want": false
+    },
+    {
+      "id": "R5",
+      "cc": "public, max-age=300, s-maxage=30",
+      "resident": 40,
+      "shared": false,
+      "want": true
+    },
+    {
+      "id": "R6",
+      "cc": "private, max-age=60",
+      "resident": 10,
+      "want": false
+    },
+    {
+      "id": "R7",
+      "cc": "private, max-age=60",
+      "resident": 10,
+      "shared": false,
+      "want": true
+    },
+    {
+      "id": "R8",
+      "cc": "no-cache, max-age=60",
+      "resident": 10,
+      "want": false
+    },
+    {
+      "id": "R9",
+      "cc": "no-store, max-age=60",
+      "resident": 10,
+      "want": false
+    },
+    {
+      "id": "R10",
+      "cc": "public, max-age=60",
+      "resident": 10,
+      "vary": "accept-language",
+      "oldLang": "en",
+      "newLang": "zh",
+      "want": false
+    },
+    {
+      "id": "R11",
+      "cc": "public, max-age=60",
+      "resident": 10,
+      "vary": "accept-language",
+      "oldLang": "en",
+      "newLang": "en",
+      "want": true
+    },
+    {
+      "id": "R12",
+      "cc": "public, max-age=60",
+      "resident": 10,
+      "newUrl": "/other",
+      "want": false
+    }
+  ]
+}
+```
+
+
+### V3 实际执行结果与资源消融
+从冻结提交 da83786407e039e8970cd10757347e5339c835b1 回读13项输入和判据，实际V8执行局部判断及外部源码（blob 56c26025074cbcf218e3ec4d810662da93f8024e，4.3.0）。固定时钟，外部库先storable再satisfiesWithoutRevalidation。结果：
+| 条件 | 正确/13 | 错误情境 |
+|---|---:|---|
+| A 仅max-age与驻留时间 | 5 | R2 R3 R4 R6 R8 R9 R10 R12 |
+| B 加Age、缓存类型、存储与验证限制 | 10 | R3 R10 R12 |
+| C 加延迟、请求URI和Vary匹配 | 13 | 无 |
+| 外部库原源码 | 12 | R3 |
+逐项从C移除：Age→R2/R3；s-maxage与共享语义→R4；存储限制→R6/R9；no-cache→R8；请求响应延迟→R3；身份匹配→R10/R12。交互重叠不可相加；R0简单任务与R1等号边界不需全套知识。R3固定Age45、请求响应延迟6、驻留10、max-age60；按RFC 9111 §4.2.3 corrected_age_value+resident=61，不能直接复用（无其他允许陈旧响应条件）；成熟库age()仅Age+resident=55，实际返回true。该库API不接收请求起点时刻，此对照定位接口/时间语义差异，非生产事故、完整标准符合性评价或库总体优劣；只在这些输入与局部规则下成立。其他未覆盖：Date时钟偏差、认证、请求缓存指令、条件验证、扩展、字段限定private/no-cache、无显式有效期、异常字段解析。不得部署该子集替代完整缓存实现。
+实际复算代码的核心（简化，输入取冻结JSON）：
+```js
+function decision(f,k){
+ const h=Object.fromEntries(f.cc.split(",").map(x=>{const [a,b]=x.trim().split("=");return [a,b===undefined?true:Number(b)]}));
+ const shared=f.shared!==false;
+ const age=f.resident+(k.age?(f.age||0):0)+(k.delay?(f.delay||0):0);
+ const life=k.shared&&shared&&h["s-maxage"]!==undefined?h["s-maxage"]:h["max-age"];
+ return age<life&&(!k.storage||(!h["no-store"]&&!(shared&&h.private)))&&(!k.validation||!h["no-cache"])&&(!k.identity||((!f.newUrl||f.newUrl==="/")&&(!f.vary||f.oldLang===f.newLang)));
+}
+const A={},B={age:true,shared:true,storage:true,validation:true},C={...B,delay:true,identity:true};
+// 外部源码以 CommonJS module/exports 执行，ClockPolicy继承CachePolicy并覆写now()。
+// 初始化t=100000毫秒，构造原请求及响应后推进resident*1000，调用storable与satisfiesWithoutRevalidation。
+```
+工作台：本轮对固定561a1b3956ea68e395b71af0ef5dca79d7b4ff51的完整生成器源码及其全部六项实际输入在V8执行，文件读写采用内存fs/path适配；458701字符与仓库index.html逐字一致，6控制/8路线/28卡/12 section/1控制区。并行提交eb1c855已记录此前模拟DOM/剪贴板测试及静态检查，本轮未重复模拟，不冒称真实浏览器。容器直接git因DNS失败；V8完整渲染通过，但真实Node文件系统、浏览器及手机未验。跨会话仅实际从固定提交与总控Page恢复V2对象，未测隔离自然语言会话。MODEL_AB=NOT_RUN；UPLIFT=UNKNOWN。
+
+
+## 2026-11-30 GH-6/V3归并复算
+从PR5 3970622de2d4c8de47703243909e3dd7c9a78101 实际读取上方冻结JSON，V8重新执行其中局部decision逻辑，A/B/C分别5/10/13（各13例）；R3：B=true、C=false、期望=false。未重跑外部库、未新增生产样本、非独立模型对照。保全原任务、规则、反例、原结果和限制；不将HTTP规则提升为通用知识。
