@@ -103,3 +103,10 @@
 - [Microsoft Tools for Thought](https://www.microsoft.com/en-us/research/project/tools-for-thought/)；[Promptions 原厂机制与研究说明](https://www.microsoft.com/en-us/research/project/tools-for-thought/promptions-repository/)；[固定README](https://github.com/microsoft/Promptions/blob/df93017c5e6b54ce39b4ba38db15f5660636ea3e/README.md#L7-L49)：情境生成控制选项、原始表达与选择联合输入；体验研究非专业胜任指标；外部应用依赖Node和API，不为当前手机用户部署。
 - [Sensecape 作者项目](https://sensecape.github.io/)，UIST 2023，DOI 10.1145/3586183.3606756：多尺度抽象、信息探索与意义建构往返；仅原作者摘要与项目说明，未读完整论文或实现。
 - [Thinking Toolkit 固定SKILL](https://github.com/ponomr/thinking-toolkit/blob/f90c7748c70ca17639467e95c1255a141521a0c6/SKILL.md)：显式方法与自动选择、产物依赖和适用性；不继承三方法上限或将所有请求框架化。已有登记补充版本证据，不重复建立知识对象。
+
+
+## 2026-11-30｜认知增强项目原始机制补证
+- [Co-STORM EMNLP 2024 原文](https://aclanthology.org/2024.emnlp-main.554.pdf) §3.1–3.5、Fig.2：查发言意图、主动权、概念树插入/重组、未引用信息重排序、动态专家更新；核论文方法段及图示，非完整复现实验。此前固定DiscourseManager源码登记保留。
+- [Sensecape UIST 2023 原文](https://sanghosuh.github.io/papers/sensecape_uist.pdf) Fig.2、§4、§6.2：查探索/意义建构双循环、画布/层级、语义缩放/下钻、用户复杂度及研究局限；核原文图示，未实现呈现模式不能当成功能。未运行。
+- [Dynamic Prompt Middleware CHIWORK 2025 原文](https://www.microsoft.com/en-us/research/wp-content/uploads/2025/05/2025-dynamic-prompt-middleware.pdf) Fig.1、§4.2 Fig.4–5、§5–7：核选项生成/呈现/序列化/回答、临时与会话选项、16人对照与限制；非职业能力验证，未运行。
+- [Tools for Thought 研究总览](https://www.microsoft.com/en-us/research/project/tools-for-thought/) Working With Purpose / Thinking By Doing；[Banks/Rintel 2026-03 十策略](https://www.microsoft.com/en-us/research/wp-content/uploads/2026/03/10-Strategies-Handout.pdf) 原始单页核读；[CoExplorer DIS 2024](https://www.microsoft.com/en-us/research/publication/the-coexplorer-technology-probe-a-generative-ai-powered-adaptive-interface-to-support-intentionality-in-planning-and-running-video-meetings/) 官方摘要与总览核读，非源码全文。仅借用目标反思、活动和交互资源联动，不迁移会议场景或默认挑战频率。
