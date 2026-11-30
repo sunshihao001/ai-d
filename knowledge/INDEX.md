@@ -94,3 +94,6 @@
 - [旧索引完整版本](https://github.com/sunshihao001/ai-d/blob/5c3e9b59757aac783b33e0c9f4b004b0783c0f50/knowledge/INDEX.md)（旧入口和历史章节；不默认加载）。所有研究原件继续保留。若旧链接使用本索引旧章节锚点，按固定版本查原段；不把旧优先级带入当前。
 
 - [主干归并验收](../research/2026-11-27-mainline-acceptance-v3.md)：版本选择、43原件保全、固定候选树和回归证据；不是新的研究任务。
+
+
+按需参阅[任务对象保真与程序性专业能力](2026-11-27-professional-knowledge-and-leverage.md#2026-11-30任务对象保真与程序性专业能力)；V5为研究候选，不是账户记忆或执行授权。
