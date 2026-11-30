@@ -1,5 +1,5 @@
 # 既有P1–P8 问题—方法—原件—行动导航 V2.0
-固定基线 7f536867a19669be4675aa946353d8ef479b43a5。72项路径全量；11项本轮定向原文/结构/相关段落核查，其余目录/既有索引级，不冒充全量语义整理。此为[现行索引](INDEX.md)的补充，非新本体和强制流程。完整路径、中文标题、标签、类型、版本及来源见[清单](../research/artifacts/expert-audit-v2/knowledge-map.json)、[静态导航](../docs/ai-d-prompt/knowledge-map-v2.html)、[实证](../research/2026-11-27-named-expert-full-domain-audit-v2.md)。当前任务先核实际HEAD，按需选择，不要求加载全部专家或原件。
+固定基线 7f536867a19669be4675aa946353d8ef479b43a5。72项路径全量；11项本轮定向原文/结构/相关段落核查，其余目录/既有索引级，不冒充全量语义整理。此为[现行索引](INDEX.md)的补充历史导航，非新本体和强制流程。2026-11-30：本页保留固定基线的情境、专家和证据定位；现行操作方法以[专业模块](../prompts/professional-task-modules.md)为准，命令以[唯一接口](../prompts/commands.md)为准，历史行动描述不独立获得执行权威。完整路径、中文标题、标签、类型、版本及来源见[清单](../research/artifacts/expert-audit-v2/knowledge-map.json)、[静态导航](../docs/ai-d-prompt/knowledge-map-v2.html)、[实证](../research/2026-11-27-named-expert-full-domain-audit-v2.md)。当前任务先核实际HEAD，按需选择，不要求加载全部专家或原件。
 
 > 2026-11-28 现行任务表达已统一转入按需专业模块；原八条候选提示词见[固定历史原件](https://github.com/sunshihao001/ai-d/blob/92f4151186a3c5cfb36bfca4e7444e22482df5de/knowledge/2026-11-27-problem-method-activation-map.md)。方法、专家、来源及验收保留，原固定分支不再作为当前执行入口。
 ## P1 目标与问题形成（19项关联标签）
