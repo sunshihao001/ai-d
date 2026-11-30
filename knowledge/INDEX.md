@@ -136,3 +136,6 @@
 - [知识组织与学习进阶对标](../research/2026-11-29-knowledge-organization-learning-progression-comparative-study.md)与[组织规范3C](foundations/organization-protocol.md#3c-收敛v2学习与专业工作知识的实际装配)：CS2023能力规格、学习状态内外边界、主题—来源矩阵、阶段装配及关系约束；关联21/32/61/63。完整调用不是全库注入或独立理解证明。
 - [专业全景](../docs/knowledge-workbench/professional-knowledge-atlas.html)为固定目录数据的浏览视图；当前访问链接统一至main；不将旧目录统计当实时资产总数。
 - [局部源码验证与专业交付历史评测](../evaluation/first-cross-domain-tests.md#2026-11-30整体建设续轮核心源码控制保真与可重复生成的实际验收)：区分格式合法、结构正确、专业语义及实际验收；浏览器离线夹具不是实际手机HTTPS部署。
+
+
+**专业语义保真（K-PROV/K-EVAL/K-FACET/K-POLLUTE，GH-6/V5候选）**：浓缩、主张归并或转译时，按需查[4A补充](foundations/organization-protocol.md#4a-补充命题粒度必要条件覆盖与关系保真gh-6v5候选)及[13项实际输入反例](../evaluation/first-cross-domain-tests.md#2026-11-30-gh-6v5-语义保真实际反例)。区分原子事实支持、必要知识覆盖、带条件的对象关系、执行权威与实际程序结果；适用阶段23/21/32/51/61，不成为每轮固定评分。

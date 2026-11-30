@@ -208,3 +208,7 @@
 
 ### 人机协作与学习的条件性专业方法（收敛V2）
 原件：[自适应人机认知协作研究](../research/2026-11-29-adaptive-human-ai-cognitive-collaboration.md)、[知识组织与学习进阶研究](../research/2026-11-29-knowledge-organization-learning-progression-comparative-study.md)。Kuhlthau的ISP允许早期不确定性上升、焦点随信息形成；Marchionini区分查找、学习和调查且可重叠；Pirolli/Russell的搜集与意义建构双循环支持证据反向修订问题表征。CoQuest组内研究中广度与深度优先在不同评价时点表现不同，不应固定最优顺序。InterQuest区分内容、适用范围与置信，二元熵的自评概率未经校准，提问应按真实决策价值、成本和可自行查证性选择。Perspectra的主张/支持/反驳/追问是论证动作而非独立专家身份；CoCoDial外部专家实现仅模型调用，不能替代具名专家原件。认知学徒制示范、指导、支架、表达、反思、探索按学习目标选择；Bastani等数学课堂研究提示辅助成绩不等于移除AI后的独立胜任，不能外推职业收益。明确委托优先交付，学习目标才按需安排独立迁移测验；原始证据、阅读等级和限制见研究原件，本轮未重跑外部实验。
+
+
+### GH-6/V5 专业知识的条件保真与边际贡献（候选）
+对上述HTTP成熟能力案例补充RFC9111 §4.2.3精确边界：corrected_age_value=age_value+response_delay；允许将它作为corrected_initial_age，更保守方式取其与apparent_age的最大值，再加resident_time。既有R3局部构造未覆盖Date时钟差异、允许陈旧响应等其他条件，不能把61秒等局部结果外推至完整实现。实际再运行同13个冻结情境，删除延迟错R3，删除身份匹配错R10/R12，删除共享/私有区分错R4。认知贡献按对象和必要条件观察，不把知识数量、事实支持率或历史分支更新当成实际能力；[评测](../evaluation/first-cross-domain-tests.md#2026-11-30-gh-6v5-语义保真实际反例)、[组织规范4A](foundations/organization-protocol.md#4a-补充命题粒度必要条件覆盖与关系保真gh-6v5候选)。不新增全局常驻规则。
