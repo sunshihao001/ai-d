@@ -174,3 +174,13 @@
 [GitLab终稿](https://about.gitlab.com/blog/postmortem-of-database-outage-of-january-31/)及[同期通告](https://about.gitlab.com/blog/gitlab-dot-com-database-incident/)实际读关键段，分别保留早期及终稿时间口径；[Google SRE事件管理](https://sre.google/sre-book/managing-incidents/)及[Daniel Rogers等复盘工作手册](https://sre.google/workbook/postmortem-culture/)，角色、状态与整改；[NIST RPO](https://csrc.nist.gov/glossary/term/recovery_point_objective)、[RTO](https://csrc.nist.gov/glossary/term/recovery_time_objective)；[PG17 PITR](https://www.postgresql.org/docs/17/continuous-archiving.html)、[pg_verifybackup](https://www.postgresql.org/docs/17/app-pgverifybackup.html)、[pgBackRest](https://pgbackrest.org/user-guide.html)及[命令参考](https://pgbackrest.org/command.html)，实际核公开相关段或摘要，未运行工具及完整文档校勘；[Nancy Leveson著作出版社概要](https://mitpress.mit.edu/9780262297301/engineering-a-safer-world/)仅控制视角，非完整STAMP/CAST。对应产物见[案例](../cases/2026-11-30-database-disaster-recovery-professional-delivery.md)。
 
 - [Luminate生成及校验源码](https://github.com/project-luminate/luminate/blob/5ad81fb3d08db7ef440a57a37ca30e4dcfa9cf18/src/util/gpt-util.tsx)（L13–98、L272–305）：实读生成/重试与验证，去类型注解执行5例；合法JSON的3个结构负例仍被接纳，非法JSON拒绝。非完整应用或外部模型实测。
+
+
+### 2026-11-30｜概念转变与知识建构（本轮登记）
+| 来源 | 取得层级与具体贡献 | 边界 |
+|---|---|---|
+| Chi与Roscoe 2002 https://doi.org/10.1007/0-306-47637-1_1 | 出版社摘要；类别错置与替代类别 | 科学学习案例；非所有误解 |
+| Schwartz等2011 https://doi.org/10.1037/a0025140 | AAPT索引摘要 https://psrc.aapt.org/items/detail.cfm?ID=11526；对比案例、结构迁移 | 青少年物理教学；未复验 |
+| Scardamalia与Bereiter 2022 https://doi.org/10.1017/9781108888295.024 | 出版社章节摘要；思想改进、公共认识产物、Knowledge Forum | 群体学习不等同个人AI对话；未运行工具 |
+| Hatchuel与Weil 2009 https://doi.org/10.1007/s00163-008-0043-4 及 https://doi.org/10.1016/j.ejdp.2022.100016 | 搜索节选；扩张性/限制性分割 | 全文跳转失败；未核形式证明 |
+具体转译见[专业正本](2026-11-27-professional-knowledge-and-leverage.md#2026-11-30思想形成认知能动性与现实可能性扩张)。
