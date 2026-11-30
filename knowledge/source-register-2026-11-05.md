@@ -68,3 +68,7 @@
 - [STORM](https://github.com/stanford-oval/storm/blob/fb951af7744dab086e34962e9bc6fe878e145f83/knowledge_storm/storm_wiki/modules/knowledge_curation.py#L85-L147)：视角条件化提问，利用对话历史；模拟角色不是独立专家，报告目标不迁移。
 - [RAPTOR](https://github.com/parthsarthi03/raptor/blob/7da1d48a7e1d7dec61a63c9d9aae84e2dfaa5767/raptor/tree_retriever.py#L158-L251)：折叠树与层级检索入口；已有来源补充，不重复建知识对象。
 - [GraphRAG DRIFT](https://github.com/microsoft/graphrag/blob/bc7c828d23f50f030f048eaf6d2b3ebe5e537958/packages/graphrag/graphrag/query/structured_search/drift_search/search.py#L111-L262)：初始答案和后续问题、查询状态与迭代；全局社区报告到局部探索见官方文档 https://microsoft.github.io/graphrag/query/drift_search/。
+
+
+## 2026-11-30｜意图形成及混合主动认知研究归并（GH-6/V4续轮）
+- 本轮复核[Kuhlthau ISP](https://wp.comminfo.rutgers.edu/ckuhlthau/information-search-process/)、[不确定性原则](https://wp.comminfo.rutgers.edu/ckuhlthau/principle-of-uncertainty/)原作者网页；[CoQuest CHI 2024](https://arxiv.org/abs/2310.06155)研究摘要与20人实验范围；[InterQuest UIST 2025](https://doi.org/10.1145/3746059.3747753)正式记录的内容/范围不确定性及混合主动机制。其余Perspectra、CoCo-Agent、Marchionini等沿用[PR5固定研究证据](https://github.com/sunshihao001/ai-d/blob/dfd36dac5d593b22e5d62430462dd841fbd324cf/research/2026-11-29-adaptive-human-ai-cognitive-collaboration.md)的实际取得范围，不升级外部验证等级。应用与边界归[短句意图正本](../research/2026-11-07-short-intent-goal-context-delegation.md#2026-11-30问题焦点形成适用范围不确定性与认知活动选择gh-6v4续轮)，不作常驻指令或新的独立框架。

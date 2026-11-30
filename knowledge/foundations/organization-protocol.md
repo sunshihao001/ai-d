@@ -53,7 +53,7 @@
 
 ## 3C. 资源职责与访问权威分离（2026-11-30，局部协调）
 本节按现有四维分类及4A维护，不新增分类、强制流程或第二套命令。吸收[PR5职责分离候选原件](https://github.com/sunshihao001/ai-d/blob/7a9fdc467501bb2bfc32cbb0c6c80c5a78ffcea1/knowledge/foundations/organization-protocol.md#3c-资源职责分离与单一正本2026-11-30)中有独立判断价值的区别：知识正本维护专业命题、原理、条件及证据；专业模块承担求解方法；专家是具体来源及方法，不是角色名；领域工作流以真实输入输出及业务依赖为准；命令和阶段只是资源访问、组合或学习范围；来源、历史证据、当前状态及授权分别维护。同一知识只维护一份正文；资源可互相引用，引用不改变权威；包含不等于必须执行，互补不等于前置依赖。仅真实权威冲突或维护需要才拆分文件。按任务需要区分已定位、已读、已用、已验。
-具体访问：[PR5统一命令正本](https://github.com/sunshihao001/ai-d/blob/7a9fdc467501bb2bfc32cbb0c6c80c5a78ffcea1/prompts/commands.md) 与[阶段导航](https://github.com/sunshihao001/ai-d/blob/7a9fdc467501bb2bfc32cbb0c6c80c5a78ffcea1/knowledge/stage-study/README.md)仍为固定审查候选；PR4保留现有AGENTS、INDEX、P1–P8及台账执行边界，不导入未完整校勘的21阶段正文，不自动切换。/aid仅是语义访问接口，不是原生注册命令或授权。阶段编号由候选导航定义（00、10、64无效）；显式限定学习/应用等主意图不能被综合模式覆盖。固定证据定位与动态候选分支导航分开；动态链接的当前HEAD须由实际调用者核实，不能把历史快照标作现行规则。该区分本轮已用于工作台目标链接修订；无独立模型增益结论。
+具体访问：[现行统一命令接口](../../prompts/commands.md)已由GH-6/V4续轮在PR4选择性归并，取代此前仅固定PR5命令候选的访问方式；[阶段导航](https://github.com/sunshihao001/ai-d/blob/dfd36dac5d593b22e5d62430462dd841fbd324cf/knowledge/stage-study/README.md)仍为固定范围候选。现行执行坐标由[任务入口](../../prompts/README.md)确定，AGENTS、INDEX、P1–P8与台账职责不变，不导入未完整校勘的21阶段正文。/aid仅语义访问，不是原生注册命令或授权。有效阶段编号由固定范围定义（00、10、64无效）；显式限定活动及权限不能被综合模式覆盖。固定证据定位与同分支相对导航分开。旧命令和旧组织规范通过Git历史保全，不再作为当前权威；无独立模型增益结论。
 
 ### 3C 补充：知识覆盖、学习进阶与资源装配（2026-11-30）
 来源：[PR5组织规范原件](https://github.com/sunshihao001/ai-d/blob/7a9fdc467501bb2bfc32cbb0c6c80c5a78ffcea1/knowledge/foundations/organization-protocol.md)、[成熟方法对标研究](https://github.com/sunshihao001/ai-d/blob/7a9fdc467501bb2bfc32cbb0c6c80c5a78ffcea1/research/2026-11-29-knowledge-organization-learning-progression-comparative-study.md)。本轮核其仓库记录，外部原件阅读程度沿用该记录，不冒称重新深读。
@@ -210,3 +210,7 @@ GitHub维护中区分知识正本、生成输入、生成程序及派生HTML。�
 
 ### 3C 实际补盲：32知识选择与上下文（GH-6/V4）
 [PR5阶段32固定原件](https://github.com/sunshihao001/ai-d/blob/dfd36dac5d593b22e5d62430462dd841fbd324cf/knowledge/stage-study/stage-3.md#sub-32)实际仅1条历史RAG导航、0主归属文件、0旧卡跨阶段节点、5个原件路径；这是导航稀疏而非知识为空。按实际问题分辨所求资源及缺口：K-INTENT(02)提供问题表征；K-SEARCH(12)和K-UNKNOWN(13)处理专业检索及未覆盖机制；K-PROV(23)核支持/反驳、时点和版本；K-PROMPT(31)将专业条件转译为任务表达；K-CONT/K-FACET(61)处理状态、关系与引用装配；K-POLLUTE(62)核旧规则与负迁移；K-CAP(41)寻找可直接复用的程序或成品；K-EVAL(51)判断实际贡献。上述为有具体职责的条件关联，不是必经流程或已证检索边。当前[局部检索实测](../../evaluation/retrieval-multiscale-v3-results.json)12留出题，conditional recall@3=.75/平均19542字符，section .583/1615字符，fusion .625/1803字符，lexical .5/17661字符；条件路线覆盖较高但成本不同，段落较短可能漏必要条件，不能将排名解释为知识已理解或模型能力增益。整体阶段调用先枚举主题、原件与必要/可选依赖；具体任务只扩展能改变判断的条件与反例。使用已有正本，保留PR5原件与候选身份，不建立第二阶段32。
+
+
+### 3C 续轮实际引用审查（GH-6/V4）
+从固定PR5 dfd36dac5d593b22e5d62430462dd841fbd324cf 实际取得阶段总览及七个阶段文件；21个子阶段显式锚点与总览对应（23次链接、21唯一编号），历史导航计数131。提取593次固定提交文件链接、去重得241个提交+路径对，逐个对六个固定commit的实际递归树校验，241/241路径存在。某历史文件在当前PR4或PR5树中不存在并不等于固定证据失效；例如默认记忆V5历史研究仍可由其原提交定位。未逐链接校验行号或全部语义，也不将阶段包的旧统计充当现行树数量。现行入口优先同分支相对链接；历史原件使用永久提交链接（[GitHub官方说明](https://docs.github.com/en/repositories/working-with-files/using-files/getting-permanent-links-to-files)、[相对链接语法](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)）。新知识按真实对象归入原正本，阶段覆盖与调用增益分开；不另建平行阶段体系。
