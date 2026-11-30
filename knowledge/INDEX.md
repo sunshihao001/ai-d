@@ -114,3 +114,6 @@
 - **制造计量质量 V2 真实样本**：对“数据没超标所以质量稳定”查[C13 条件主张](2026-11-27-conditional-claims-manufacturing-v3.md#c13-p1-p2-p5-p6-p7稳定性能力时间顺序与抽样单位2026-11-30-v2)与[专业成果](../cases/2026-11-27-manufacturing-quality-evidence-v3.md#2026-11-30v2-动态认知协同计量型质量判断与实际复算)。P1/P3/P5/P6/P7；先辨数据类型、时间、控制限/规格限、样本和测量层级；统计信号非原因；排序/基线污染反例用于保护时间语义。不把领域规则全局化。
 
 - [可能性空间与交互控制](2026-11-27-professional-knowledge-and-leverage.md#可能性空间与交互控制的实质吸收v1)：K-INTENT/K-UNKNOWN/K-EXPERT/K-PROMPT/K-LEARN；领域维度、竞争解释、发散收敛及学习验收。七阶段范围与活动控制不等同。
+
+
+- **HTTP缓存复用的条件性知识与贡献消融（V3）**：[实际评测](../evaluation/first-cross-domain-tests.md#2026-11-30v3-http缓存复用事前冻结的局部规范任务)、[专业正本](2026-11-27-professional-knowledge-and-leverage.md#v3-专业知识的边际贡献与成熟能力适用边界)。适用“缓存存在/有效时间未到是否可直接复用”“成熟成品与规范不一致”“知识贡献如何拆分”等问题；先核缓存类型、身份、时间语义与标准，区分局部规则消融与模型增益。
