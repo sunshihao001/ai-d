@@ -122,3 +122,9 @@
 
 ### V2 来源实际复核（2026-11-30）
 重开HippoRAG与RAPTOR会议摘要，证实图关联/个性化PageRank与递归聚类摘要；两PDF截图工具未成功，全文图文复核未完成。LightRAG base.py QueryParam与operate.py _perform_kg_search及关键词回退片段核对，local/global各自不任意跨存储，mix含图/向量；未固定上游版本或运行算法。Microsoft [HAX指南](https://www.microsoft.com/en-us/haxtoolkit/ai-guidelines/)及[2019作者官方说明](https://www.microsoft.com/en-us/research/blog/guidelines-for-human-ai-interaction-design/)核可停止、纠正。OpenAI [Projects](https://help.openai.com/en/articles/10169521-projects-in-chatgpt)核项目指令覆盖全局；[Memory](https://help.openai.com/en/articles/8590148-memory-in-chatgpt)核记忆摘要与显式指令差别，记忆摘要非完整知识库。不宣称核了用户账户、全部源码或所有配置文档。
+
+
+## 2026-11-30｜整体认知协同V1：可能性空间与交互证据
+- [Luminate CHI 2024论文](https://hci.ucsd.edu/papers/luminate.pdf) §3.2.2、§4.1、Fig.4、§7.2.5；[固定README](https://github.com/project-luminate/luminate/blob/5ad81fb3d08db7ef440a57a37ca30e4dcfa9cf18/README.md)，读原始文本、图注及README；截图失败、具体实现源码未取、未运行。
+- [Amershi等 CHI 2019官方18条](https://www.microsoft.com/en-us/research/blog/guidelines-for-human-ai-interaction-design/)，复核早期研究；纠正、近期互动、谨慎适应与控制，不证明AI-D效果。
+- [Lee等 CHI 2025作者摘要](https://www.microsoft.com/en-us/research/publication/the-impact-of-generative-ai-on-critical-thinking-self-reported-reductions-in-cognitive-effort-and-confidence-effects-from-a-survey-of-knowledge-workers/)，319人936自报例，相关非因果。专业机制与本项目选择归[专业正本](2026-11-27-professional-knowledge-and-leverage.md#可能性空间与交互控制的实质吸收v1)。
