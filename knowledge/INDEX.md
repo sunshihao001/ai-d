@@ -1,7 +1,7 @@
 # AI-D｜当前知识调用入口（V4审查候选）
 以[根本目标](../README.md)和[现行权限与执行规则](../AGENTS.md)为准。这里是当前知识入口，不是研究日志，不自动加载历史。仅当当前问题确需外部认知资源时查相关条目；无需逐项遍历、登记调用或先完成索引映射。自主选择来源和方法，允许不用任何条目。优先成熟成品及真实价值，不把工具、UI、专家团队、提示词、任何领域项目变成目的。
 
-**专业能力入口（优先阅读）**：[成熟专业能力继承与领域专属工作流](2026-11-27-professional-knowledge-and-leverage.md#成熟专业能力继承与领域专属工作流)；从真实任务或已有专业成果定位专业知识、技能/提示词、组件、领域工作流和验收标准。K-CAP/K-EXPERT/K-PROMPT 是核心资源入口，K-EVAL用于实际效果判断；P1–P8为通用辅助，不替代领域方法。
+**专业能力入口（优先阅读）**：[成熟专业能力继承与领域专属工作流](2026-11-27-professional-knowledge-and-leverage.md#成熟专业能力继承与领域专属工作流)；从真实任务或已有专业成果定位专业知识、技能/提示词、组件、领域工作流和验收标准。K-CAP/K-EXPERT/K-PROMPT 是相关知识入口（能力复用、专家来源、提示词知识分别承担职责），K-EVAL用于实际效果判断；P1–P8为通用辅助，不替代领域方法。
 - 当前固定整合基线：be25104d76a0f61135467746812ab93c0044dcca，88项资产/67份Markdown；[28个定向校勘主张和34关系](semantic-map-v4.json)。校勘不是全面外部真值。审查分支另有历史档案及执行产物，不混作已采用知识。
 - [当前台账（仅项目接力）](../research/ACTIVE-RESEARCH-LEDGER.md) · [提示词入口](../prompts/README.md) · [工作台](../docs/knowledge-workbench/index.html)。
 - 六域=组织，P1–P8=问题入口，[九阶段](foundations/knowledge-lifecycle-nine-stages.md)=生命周期诊断，[跨层锚点](foundations/cross-layer-project-anchors.md)=真实依赖与影响；不是四套并行工作流。组织规范仅用于实际知识库维护，不是普通思考约束；各导航均为参考。
@@ -12,7 +12,7 @@
 
 **阶段整体研究入口**：[阶段学习与整体知识调用](stage-study/README.md)；[知识组织正本3C](foundations/organization-protocol.md#3c-阶段知识组织学习进阶与调用装配2026-11-29审查分支采用的知识维护方法)规定阶段集合与知识正本分离、跨阶段引用、实际能力及学习进度；深层吸收V1补充主题—来源矩阵、语义关系约束、学习边界、资源装配及反向维护，[11组织试点](stage-study/stage-1.md#sub-11)提供实际应用样本。选择阶段/子阶段时按其完整导航包盘点知识、来源、关联与缺口，研究成熟度与个人学习状态分开；复杂研究可在阶段内持续深化，按依赖跨阶段。与按问题索引互补，不替代独立探索。
 
-**资源按职责选择**：本索引定位专业知识正本与来源；[专业方法](../prompts/professional-task-modules.md)用于实际求解；[统一命令](../prompts/commands.md)只定义访问与组合；[阶段导航](stage-study/README.md)只界定研究和学习范围；[来源登记](source-register-2026-11-05.md)保留证据及外部对标；[台账](../research/ACTIVE-RESEARCH-LEDGER.md)恢复项目状态；[资源职责分离规范](foundations/organization-protocol.md#3c-资源职责分离与单一正本2026-11-30)用于实际维护。不要因某资源出现在同一导航表中，就将其当作同一种知识或现行指令。一个对象按职责只维护一份正文。
+**资源按职责选择**：本索引定位专业知识正本与来源；[专业方法](../prompts/professional-task-modules.md)用于实际求解；[统一命令](../prompts/commands.md)只定义访问与组合；[阶段导航](stage-study/README.md)只界定研究和学习范围；[来源登记](source-register-2026-11-05.md)保留证据及外部对标；[台账](../research/ACTIVE-RESEARCH-LEDGER.md)恢复项目状态；[资源职责分离规范](foundations/organization-protocol.md#3c-资源职责分离与单一正本2026-11-30)用于实际维护。不要因某资源出现在同一导航表中，就将其当作同一种知识或现行指令。一个对象按职责只维护一份正文。区分历史导航与现行正本；[制造质量实际资源组合](../cases/2026-11-27-manufacturing-quality-evidence-v3.md#2026-11-30职责分离后的专业能力组合样本同一公开案例)示范事实、专业方法、专家认知、工具、结果和调用入口的真实连接。
 
 ## 一、按“实际要解决什么问题”导航
 ### P1｜目标与问题形成
