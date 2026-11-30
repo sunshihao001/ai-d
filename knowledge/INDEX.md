@@ -1,5 +1,5 @@
 # AI-D｜当前知识调用入口（V4审查候选）
-以[根本目标](../README.md)和[现行权限与执行规则](../AGENTS.md)为准。这里是当前知识入口，不是研究日志，不自动加载历史。按问题选择适用知识，必要时取具体原文；区分理解、解释、发现、判断、操作及验收贡献；简单问题直接做。优先成熟成品及真实价值，不把工具、UI、专家团队、提示词、任何领域项目变成目的。
+以[根本目标](../README.md)和[现行权限与执行规则](../AGENTS.md)为准。这里是当前知识入口，不是研究日志，不自动加载历史。以全域知识为候选空间，允许关联扩展并深入具体原文；区分理解、解释、发现、判断、操作及验收贡献；提问长短不决定研究深度。优先成熟成品及真实价值，不把工具、UI、专家团队、提示词、任何领域项目变成目的。
 - 当前固定整合基线：be25104d76a0f61135467746812ab93c0044dcca，88项资产/67份Markdown；[28个定向校勘主张和34关系](semantic-map-v4.json)。校勘不是全面外部真值。审查分支另有历史档案及执行产物，不混作已采用知识。
 - [当前台账与唯一接力](../research/ACTIVE-RESEARCH-LEDGER.md) · [提示词入口](../prompts/README.md) · [工作台](../docs/knowledge-workbench/index.html)。
 - 六域=组织，P1–P8=问题入口，[九阶段](foundations/knowledge-lifecycle-nine-stages.md)=生命周期诊断，[跨层锚点](foundations/cross-layer-project-anchors.md)=真实依赖与影响；不是四套并行工作流。按[组织规范](foundations/organization-protocol.md)治理。
@@ -10,7 +10,7 @@
 
 ## 一、按“实际要解决什么问题”导航
 ### P1｜目标与问题形成
-触发：方向含糊、目标变更或错误前提。行动：区分确认目标与手段、错误前提及不变边界，从真实事件和专业机制重构问题；重大取舍留给用户。
+触发：目标形成、潜在需求、必要条件、方向含糊、目标变更或错误前提。行动：区分确认目标与手段、错误前提及不变边界，从真实事件和专业机制重构问题；重大取舍留给用户。
 验收：可检验目标、问题对象、保持项、必要条件、具体成果。
 - **K-GOAL 根本目标与智能资本**：效率倍率是待验证目标；实际专业与现实能力优先；按需真实价值选任务，不以系统建设为目的；边界：不能用文件数量或UI证明价值。[README.md L1–5](https://github.com/sunshihao001/ai-d/blob/be25104d76a0f61135467746812ab93c0044dcca/README.md#L1-L5)
 - **K-INTENT 意图形成与专业问题表征**：区分意图、事实、适用性及授权不确定；按机制表征问题；按需形成对象、关键条件、竞争解释与验收；边界：人类物理专家研究不能证明LLM扮演专家有效。[2026-11-07-short-intent-goal-context-delegation.md L17–34](https://github.com/sunshihao001/ai-d/blob/be25104d76a0f61135467746812ab93c0044dcca/research/2026-11-07-short-intent-goal-context-delegation.md#L17-L34)
@@ -35,7 +35,7 @@
 - **K-BUDGET 深度生产与执行预算**：运行时长不能证明具体资源限制或停止原因；按需保留可恢复阶段和真实日志缺口；边界：R38运行50.656608秒、V1.3运行48.238269秒，属不同记录；缺少完整工具、模型和退出原因日志，不能推断一分钟硬上限或唯一根因。[2026-11-27-deep-cognitive-production-and-execution-budget.md L3–5](https://github.com/sunshihao001/ai-d/blob/be25104d76a0f61135467746812ab93c0044dcca/research/2026-11-27-deep-cognitive-production-and-execution-budget.md#L3-L5)；[V1.3原记录L5](https://github.com/sunshihao001/ai-d/blob/be25104d76a0f61135467746812ab93c0044dcca/research/2026-11-27-knowledge-driven-task-expression-v1.md#L5)。
 
 ### P4｜知识组织和检索
-触发：知识遗漏、调用、归并或上下文冲突。行动：沿既有问题轴、对象类型和证据状态定位原件；只读取相关知识，区分导航与经验证的语义关系。
+触发：知识遗漏、调用、归并或上下文冲突。行动：沿既有问题轴、对象类型和证据状态定位原件；允许直接、间接、弱关联与跨领域知识候选，区分导航与经验证的语义关系。
 验收：原件与版本可读，按任务性质辨认知识的解释、判断或行动贡献；未取得必要原文及上下文不称充分理解。
 - **K-FACET 多轴知识组织**：六域、P1–P8、K1–K9及跨层锚点是不同观察轴；按需复用原分类并整合入口，不新增分类；边界：标签非语义证据或执行顺序。[2026-11-27-named-expert-full-domain-audit-v2.md L4–5](https://github.com/sunshihao001/ai-d/blob/be25104d76a0f61135467746812ab93c0044dcca/research/2026-11-27-named-expert-full-domain-audit-v2.md#L4-L5)
 - **K-FACET 的颗粒度调用（关联P2）**：研究停留宏观、浓缩丢失条件或索引只到文档时，向上查目标/原理、向下查机制/具体操作与验收、横向查依赖；依据决策差异决定拆分或归并。正本：[组织规范3B](foundations/organization-protocol.md#3b-研究与知识颗粒度控制)。这是恢复的条件性方法，不新增独立知识编号；尚无独立模型增益验证。
@@ -100,3 +100,5 @@
 
 
 **全域认知激活（K-UNKNOWN/K-SEARCH/K-FACET/K-PROMPT/K-CAP）**：[关联扩展、全局局部往返、领域表达及成品机制](2026-11-27-professional-knowledge-and-leverage.md#全域知识激活与生成性专业认知2026-11-30)。初始问题不是知识范围上限；此入口连接既有对象，不另建分类。
+
+**目标逆向与认知发展（K-GOAL/K-INTENT/K-UNKNOWN/K-PROMPT/K-CAP/K-EVAL）**：[专业正本](2026-11-27-professional-knowledge-and-leverage.md#目标逆向与认知发展)。
