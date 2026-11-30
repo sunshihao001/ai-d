@@ -45,3 +45,7 @@
 - 2026-11-28 专业知识体系初步可视化：以专业知识驱动提示词工程为研究方向，在现行[全景知识图](../knowledge/COGNITIVE-MAP.md)增加7阶段/21子阶段/11专业领域阅读视角；[全景页面](../docs/knowledge-workbench/professional-knowledge-atlas.html)依据固定205文件源快照及现有正本构造131导航记录。全文件索引是目录级；主张级来源范围、重叠和验证边界均保留。与原工作台相连，未改变原执行入口、权限或定时任务。页面本身不是模型执行器，独立增益和全部历史原件逐主张校勘待验。
 ## 历史证据（按需，非当前任务）
 [完整旧台账](https://github.com/sunshihao001/ai-d/blob/5c3e9b59757aac783b33e0c9f4b004b0783c0f50/research/ACTIVE-RESEARCH-LEDGER.md)（含全部旧章节、研究状态、原始证据链接及当时优先级）；[V3报告](2026-11-27-semantic-activation-v3-execution.md)；[历史原件归并V2](2026-11-27-historical-expert-recovery-mainline-v2.md)；[V4实际报告](2026-11-27-evidence-grounded-v4-execution.md)。原历史版本可按SHA查证，不删除。
+
+
+### 2026-11-30｜认知活动控制成品逆向与原位修订
+固定基线 7a9fdc467501bb2bfc32cbb0c6c80c5a78ffcea1；取得Superpowers、Spec Kit两模板、Roo模式源码、Co-STORM说明、LangGraph及Agents SDK固定片段，来源登记与专业正本原位补充，唯一命令接口新增/idea与/plan的活动边界并复用既有命令，任务入口同步。保留现有阶段知识与其他分支，不部署运行时。静态语义用例仅设计规格；工作台未重新生成、外部项目未运行、独立跨会话未验。候选分支不自动替代PR4/main。

@@ -85,3 +85,14 @@
 
 ### 已核外部机制（吸收，不安装）
 [Hermes skill_bundles](https://github.com/NousResearch/hermes-agent/blob/main/agent/skill_bundles.py) 及 [skill_commands](https://github.com/NousResearch/hermes-agent/blob/main/agent/skill_commands.py)：名称解析、组合加载、去重、缺失/禁用状态；其组合加载全部成员及同名bundle优先是宿主策略，AI-D改用显式规范名、按条件选择、不静默覆盖。[Agent Skills规范](https://github.com/agentskills/agentskills/blob/main/docs/specification.mdx)：元数据、完整指令、按需引用分离；当前不是兼容宿主安装包。[OpenCode命令](https://opencode.ai/docs/commands/)：路径命名与参数替换，名称层级不等于执行依赖；不继承shell执行能力。[BMad架构技能](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/skills/method/bmad-architecture/SKILL.md)：明确任务转交、继承上下文、限定产物与实际审核；不移植软件团队角色或强制文档流程。[Ars Contexta reflect](https://github.com/agenticnotetaking/arscontexta/blob/main/skill-sources/reflect/SKILL.md)（blob fe6b1dd6aa5e6ed4a61f1e7ca9e312d9b4b69a07）、[reweave](https://github.com/agenticnotetaking/arscontexta/blob/main/skill-sources/reweave/SKILL.md)（blob 373b418da37e2ebb3512fb391ce88959537d3acb）：真实语义连接必须可解释，后向重审旧主张；不采用强制加工流水线、报告、抽取率指标。[Anthropic run_eval](https://github.com/anthropics/skills/blob/main/skills/skill-creator/scripts/run_eval.py)：用正负例和真实事件判断读取触发，重复运行；此处未运行Claude/独立GPT。
+
+
+## 2026-11-30｜认知交互控制成品对标
+本轮取得下列固定版本原件并检查所列片段；非完整项目运行、许可证审计或独立效果试验。
+- [Superpowers](https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/brainstorming/SKILL.md#L17-L150)：思想/需求讨论、先读上下文、仅询问改变设计且不能自行恢复的问题、讨论与实施之间审批；不照搬工程设计审批和逐问流程。
+- [Spec Kit / clarify](https://github.com/github/spec-kit/blob/f2010547121b3351e4923fe467205079e4593a32/templates/commands/clarify.md#L56-L95)：不确定性与覆盖扫描，明确前后阶段；原始模板只读了前95行，不迁移五问上限或写规格的默认行为。
+- [Spec Kit / analyze](https://github.com/github/spec-kit/blob/f2010547121b3351e4923fe467205079e4593a32/templates/commands/analyze.md#L52-L95)：明确输入产物、只读审查及权威冲突；不能把审查报告自动当修订授权。
+- [Roo Code](https://github.com/RooCodeInc/Roo-Code/blob/b867ec9145750d0ae1ff7f02d35406e9bf2a0b16/src/shared/modes.ts#L18-L80)：模式与工具组、模式标识及自定义查找分离；手机对话仅能语义约定，不具备代码强制工具隔离。
+- [Co-STORM](https://github.com/stanford-oval/storm/blob/fb951af7744dab086e34962e9bc6fe878e145f83/README.md#L58-L68)：用户可观察/插入方向，主持人探索已发现但未使用信息，共享概念空间；本轮为README机制核对，非引擎深读或运行。
+- [LangGraph](https://github.com/langchain-ai/docs/blob/ba020fb8603ab6480628cad12ef7605a36f89f21/src/oss/langgraph/interrupts.mdx#L24-L102)：状态快照、thread_id定位、恢复可能重跑节点；仅借鉴承接和避免重复副作用，不宣称ChatGPT内部执行检查点。
+- [OpenAI Agents SDK](https://github.com/openai/openai-agents-python/blob/cecd9eb2152c5b1d617bacb7cedbec726cf7ab45/docs/human_in_the_loop.md#L11-L71)：批准具体工具调用与持久批准不同；恢复状态保留批准，嵌套代理可能共享授权；命令停止、授权批准、实际执行分别建模。
