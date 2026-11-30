@@ -110,3 +110,11 @@
 - [Sensecape UIST 2023 原文](https://sanghosuh.github.io/papers/sensecape_uist.pdf) Fig.2、§4、§6.2：查探索/意义建构双循环、画布/层级、语义缩放/下钻、用户复杂度及研究局限；核原文图示，未实现呈现模式不能当成功能。未运行。
 - [Dynamic Prompt Middleware CHIWORK 2025 原文](https://www.microsoft.com/en-us/research/wp-content/uploads/2025/05/2025-dynamic-prompt-middleware.pdf) Fig.1、§4.2 Fig.4–5、§5–7：核选项生成/呈现/序列化/回答、临时与会话选项、16人对照与限制；非职业能力验证，未运行。
 - [Tools for Thought 研究总览](https://www.microsoft.com/en-us/research/project/tools-for-thought/) Working With Purpose / Thinking By Doing；[Banks/Rintel 2026-03 十策略](https://www.microsoft.com/en-us/research/wp-content/uploads/2026/03/10-Strategies-Handout.pdf) 原始单页核读；[CoExplorer DIS 2024](https://www.microsoft.com/en-us/research/publication/the-coexplorer-technology-probe-a-generative-ai-powered-adaptive-interface-to-support-intentionality-in-planning-and-running-video-meetings/) 官方摘要与总览核读，非源码全文。仅借用目标反思、活动和交互资源联动，不迁移会议场景或默认挑战频率。
+
+
+## 2026-11-30｜动态检索交互与产品机制补证
+- [HippoRAG NeurIPS 2024 原论文摘要](https://proceedings.neurips.cc/paper_files/paper/2024/hash/6ddc001d07ca4f319af96a3024f6dbd1-Abstract-Conference.html)：概念图和个性化PageRank，多跳QA；不外推论文性能到当前GPT。
+- [RAPTOR ICLR 2024 原论文摘要](https://proceedings.iclr.cc/paper_files/paper/2024/hash/8a2acd174940dbca361a6398a4f9df91-Abstract-Conference.html)：递归嵌入、聚类、摘要，不同抽象层检索；摘要不是原文。
+- [LightRAG README](https://github.com/HKUDS/LightRAG/blob/main/README.md)、[base.py](https://github.com/HKUDS/LightRAG/blob/main/lightrag/base.py)、[operate.py](https://github.com/HKUDS/LightRAG/blob/main/lightrag/operate.py)：公开网页相关代码片段核对；模式、低/高阶关键词、图上下文构造、空结果、预算；未固定代码版本或运行算法。
+- [Amershi等 CHI 2019](https://doi.org/10.1145/3290605.3300233)、[作者团队官方18项指南](https://www.microsoft.com/en-us/research/articles/guidelines-for-human-ai-interaction-eighteen-best-practices-for-human-centered-ai-design/)：有效调用、取消、纠正、不确定时收缩服务、谨慎更新及全局控制；直接用于活动切换和配置隔离，而非专业能力效果。
+- [OpenAI Projects](https://help.openai.com/en/articles/10169521-projects-in-chatgpt)、[Memory](https://help.openai.com/en/articles/8590148-memory-in-chatgpt)、[Custom Instructions](https://help.openai.com/en/articles/8096356-custom-instructions-for-chatgpt)、[Personality](https://help.openai.com/en/articles/11899719-customizing-your-chatgpt-personality)：2026-11-30 官方说明；项目指令在项目内覆盖全局指令，项目资料可供上下文使用并非自动全库读取，项目记忆范围随设置；风格不等于专业技能。未读取用户账户实际设置。详见[配置候选](../prompts/README.md#gpt原生配置分工与可复制候选)。
