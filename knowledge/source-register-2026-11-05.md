@@ -128,3 +128,8 @@
 - [Luminate CHI 2024论文](https://hci.ucsd.edu/papers/luminate.pdf) §3.2.2、§4.1、Fig.4、§7.2.5；[固定README](https://github.com/project-luminate/luminate/blob/5ad81fb3d08db7ef440a57a37ca30e4dcfa9cf18/README.md)，读原始文本、图注及README；截图失败、具体实现源码未取、未运行。
 - [Amershi等 CHI 2019官方18条](https://www.microsoft.com/en-us/research/blog/guidelines-for-human-ai-interaction-design/)，复核早期研究；纠正、近期互动、谨慎适应与控制，不证明AI-D效果。
 - [Lee等 CHI 2025作者摘要](https://www.microsoft.com/en-us/research/publication/the-impact-of-generative-ai-on-critical-thinking-self-reported-reductions-in-cognitive-effort-and-confidence-effects-from-a-survey-of-knowledge-workers/)，319人936自报例，相关非因果。专业机制与本项目选择归[专业正本](2026-11-27-professional-knowledge-and-leverage.md#可能性空间与交互控制的实质吸收v1)。
+
+
+### V3 HTTP缓存专业规范与成熟成品实际对照
+- [RFC 9111](https://www.rfc-editor.org/rfc/rfc9111.html)（Fielding、Nottingham、Reschke，2022，STD98）§3、4、4.1、4.2.1、4.2.3、5.2.2：存储资格、身份、新鲜度、年龄、响应指令；本轮公开HTML相关段核读，未作完整规范符合性验收。
+- [http-cache-semantics](https://github.com/kornelski/http-cache-semantics) README blob de951c15e87b4e21f21d40ac58969e3ea77a2096、package.json blob 06a565ffb7e1e0e13d0e2af5b7ae9a8b55eaffb4（4.3.0）、index.js blob 56c26025074cbcf218e3ec4d810662da93f8024e，真实源码已执行，核storable、satisfiesWithoutRevalidation、age、maxAge、Vary匹配；未运行上游完整测试，猜测测试路径404不表示测试不存在。R3构造差异见评测，非真实生产事故。
