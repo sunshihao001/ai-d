@@ -118,3 +118,7 @@
 
 
 **活动控制、动态状态与专业能力适用性（GH-6/V3）**：K-INTENT/K-UNKNOWN/K-CONT/K-CAP/K-EVAL按需查[专业正本](2026-11-27-professional-knowledge-and-leverage.md#2026-11-30活动边界动态认知状态与专业能力适用性gh-6v3)、[HTTP规则消融与复算](../evaluation/first-cross-domain-tests.md#2026-11-30-gh-6v3归并复算)。活动/知识深度/权限分离，状态恢复不等于撤销操作，成熟能力需核接口语义；命令、阶段仍为[固定PR5候选](https://github.com/sunshihao001/ai-d/blob/3970622de2d4c8de47703243909e3dd7c9a78101/prompts/commands.md)，不自动切换执行基线。
+
+
+**制造质量计量判断（C13）**：当问题涉及“没超标是否稳定”、连续量、顺序与规格能力时，查[条件主张C13](2026-11-27-conditional-claims-manufacturing-v3.md#c13-p1-p2-p5-p6-p7稳定性能力时间顺序与抽样单位2026-11-30-v2)及[公开案例与GH-6/V4复算](../cases/2026-11-27-manufacturing-quality-evidence-v3.md#gh-6v4-重新核对)。不把制造质量条件推广为其他领域规则。
+**阶段32实际缺口补盲、工作台同源维护**：查[组织规范3C实际补盲](foundations/organization-protocol.md#3c-实际补盲32知识选择与上下文gh-6v4)及[7D生成检查](foundations/organization-protocol.md#7d-派生产物同步与实际操作验收gh-6v42026-11-30)，现行工作台与入口在PR4，固定PR5阶段导航仅为范围候选，不改变执行权威。

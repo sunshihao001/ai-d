@@ -203,3 +203,10 @@ ai-d 当前是 **Public**，因此仅放合法可公开的原始来源链接、�
 AI-D分支列表实际返回10个；main=f89a300d154e6c85cbb61d81ca511664926b9725；PR4候选=e17e84cdd4fd9b26e517ec52846619f32fe1b5cc（比较main ahead141/behind0）；PR5=b34297f504f67f72b08ff9ce987f956c8fb59a9c，与PR4共同祖先c5f2ca74c270a313f87ea594603fc6842d0e398c，比较为ahead146/behind10、38个变更文件（PR5 API显示不可合并）。这说明候选版本不能凭更新日期覆盖彼此。对PR5的README、AGENTS、阶段学习原件、专业正本、命令和导航逐项区分独有知识与旧权威；读取两边实际快照，而不以三点差异替代语义核对。现有台账规定归并前PR4实际HEAD为候选，main获授权验收归并后才切换；本指南遵从这一边界。未做全部38文件逐主张裁决、全账户代码/权限审计或调度真实消费核验。
 
 实际操作登记：[GitHub专项议题 #6](https://github.com/sunshihao001/ai-d/issues/6)。本节是现有组织规范的候选增量，按需导航，不扩大常驻指令。当前仅有远程读取、比较及文档修订证据；不宣称工具能力或跨会话效果已独立提升。
+
+
+### 7D. 派生产物同步与实际操作验收（GH-6/V4，2026-11-30）
+GitHub维护中区分知识正本、生成输入、生成程序及派生HTML。固定commit获取真实tree及所有输入；先生成并比较第一个差异、具体字段及语义，不凭文件存在判为最新。相同输入连续重算应一致；检查模式只读取并返回非零失配状态，不覆盖任何文件；正例应通过，旧产物与故意改坏的产物应拒绝。已实际用于[生成器](../../docs/knowledge-workbench/generate-workbench.cjs)：`node docs/knowledge-workbench/generate-workbench.cjs --check`，需同步时审差异再不带--check生成；手机端AI可利用可用执行环境，无须用户安装Node。V8内存文件系统重算不同于真实Node磁盘、浏览器或独立模型运行。参见[可重复构建排障](https://reproducible-builds.org/docs/reproducibility-troubleshooting/)及[Git差异退出码](https://git-scm.com/docs/git-diff)。有依赖的入口、生成器和生成物以同一tree/commit及expected_sha非强制快进保护；写后回读并再次核同源。不要将本项变成所有对话强制流程。当前专项只限AI-D；其他仓库最多必要只读参照。
+
+### 3C 实际补盲：32知识选择与上下文（GH-6/V4）
+[PR5阶段32固定原件](https://github.com/sunshihao001/ai-d/blob/dfd36dac5d593b22e5d62430462dd841fbd324cf/knowledge/stage-study/stage-3.md#sub-32)实际仅1条历史RAG导航、0主归属文件、0旧卡跨阶段节点、5个原件路径；这是导航稀疏而非知识为空。按实际问题分辨所求资源及缺口：K-INTENT(02)提供问题表征；K-SEARCH(12)和K-UNKNOWN(13)处理专业检索及未覆盖机制；K-PROV(23)核支持/反驳、时点和版本；K-PROMPT(31)将专业条件转译为任务表达；K-CONT/K-FACET(61)处理状态、关系与引用装配；K-POLLUTE(62)核旧规则与负迁移；K-CAP(41)寻找可直接复用的程序或成品；K-EVAL(51)判断实际贡献。上述为有具体职责的条件关联，不是必经流程或已证检索边。当前[局部检索实测](../../evaluation/retrieval-multiscale-v3-results.json)12留出题，conditional recall@3=.75/平均19542字符，section .583/1615字符，fusion .625/1803字符，lexical .5/17661字符；条件路线覆盖较高但成本不同，段落较短可能漏必要条件，不能将排名解释为知识已理解或模型能力增益。整体阶段调用先枚举主题、原件与必要/可选依赖；具体任务只扩展能改变判断的条件与反例。使用已有正本，保留PR5原件与候选身份，不建立第二阶段32。
