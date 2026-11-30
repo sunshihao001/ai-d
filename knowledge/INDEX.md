@@ -12,6 +12,8 @@
 
 在开放思想、论证或表达出现认识缺口时，可读[表达作为认知工具：知识构成、知识转化与研究接力](2026-11-27-professional-knowledge-and-leverage.md#2026-11-30表达作为认知工具v4知识构成反思性转化与研究接力)；纯润色和明确交付不强制调用。
 
+[外部认知表征与NIST陶瓷工艺实际案例](2026-11-27-professional-knowledge-and-leverage.md#2026-11-30外部认知表征v5与专业实践)：按具体认知操作选择表征、显化交互与目标冲突；数据分析不是现实生产执行。
+
 **按需专业能力入口**：[成熟专业能力继承与领域专属工作流](2026-11-27-professional-knowledge-and-leverage.md#成熟专业能力继承与领域专属工作流)（K-CAP/K-EXPERT/K-PROMPT）；[强模型利用与学习](2026-11-27-professional-knowledge-and-leverage.md#强模型时代个人能力扩张与智能利用)（K-GOAL/K-LEARN）；[全景阅读导航](COGNITIVE-MAP.md#候选全景阅读结构-v12026-11-28)是固定候选投影，与P1–P8问题入口互补；[思想史](../research/AI-D-THOUGHT-EVOLUTION.md)仅用于历史追溯。无需同时加载。
 
 ## 一、按“实际要解决什么问题”导航
