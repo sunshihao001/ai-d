@@ -96,3 +96,10 @@
 - [Co-STORM](https://github.com/stanford-oval/storm/blob/fb951af7744dab086e34962e9bc6fe878e145f83/README.md#L58-L68)：用户可观察/插入方向，主持人探索已发现但未使用信息，共享概念空间；本轮为README机制核对，非引擎深读或运行。
 - [LangGraph](https://github.com/langchain-ai/docs/blob/ba020fb8603ab6480628cad12ef7605a36f89f21/src/oss/langgraph/interrupts.mdx#L24-L102)：状态快照、thread_id定位、恢复可能重跑节点；仅借鉴承接和避免重复副作用，不宣称ChatGPT内部执行检查点。
 - [OpenAI Agents SDK](https://github.com/openai/openai-agents-python/blob/cecd9eb2152c5b1d617bacb7cedbec726cf7ab45/docs/human_in_the_loop.md#L11-L71)：批准具体工具调用与持久批准不同；恢复状态保留批准，嵌套代理可能共享授权；命令停止、授权批准、实际执行分别建模。
+
+
+## 2026-11-30｜目标先行的认知协作参照
+- [Co-STORM 论文摘要（EMNLP 2024）](https://aclanthology.org/2024.emnlp-main.554/)；[固定源码 DiscourseManager](https://github.com/stanford-oval/storm/blob/fb951af7744dab086e34962e9bc6fe878e145f83/knowledge_storm/collaborative_storm/engine.py#L398-L499)：实际读发言选择、问题触发、专家集合重建；论文摘要的偏好与质量结果非当前GPT独立验证。
+- [Microsoft Tools for Thought](https://www.microsoft.com/en-us/research/project/tools-for-thought/)；[Promptions 原厂机制与研究说明](https://www.microsoft.com/en-us/research/project/tools-for-thought/promptions-repository/)；[固定README](https://github.com/microsoft/Promptions/blob/df93017c5e6b54ce39b4ba38db15f5660636ea3e/README.md#L7-L49)：情境生成控制选项、原始表达与选择联合输入；体验研究非专业胜任指标；外部应用依赖Node和API，不为当前手机用户部署。
+- [Sensecape 作者项目](https://sensecape.github.io/)，UIST 2023，DOI 10.1145/3586183.3606756：多尺度抽象、信息探索与意义建构往返；仅原作者摘要与项目说明，未读完整论文或实现。
+- [Thinking Toolkit 固定SKILL](https://github.com/ponomr/thinking-toolkit/blob/f90c7748c70ca17639467e95c1255a141521a0c6/SKILL.md)：显式方法与自动选择、产物依赖和适用性；不继承三方法上限或将所有请求框架化。已有登记补充版本证据，不重复建立知识对象。
