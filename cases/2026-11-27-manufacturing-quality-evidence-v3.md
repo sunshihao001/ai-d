@@ -44,3 +44,16 @@
 过程控制限不等于规格限；单点越界规则不等于完整稳定性研究，未越界不证明达标。比较前确认统一产品/工序、抽样、判定、独立性、量具重复性/再现性、基线与实际可用时间；异常信号只提示调查，不能直接认定人员或机器原因。若有相关性、过度离散、稀少事件须重选方法。不要自动删除异常或擅自处置。
 [ERPNext质检](https://docs.frappe.io/erpnext/quality-inspection)支持引用单据、样本量、模板/读数、检查人、复核人、状态及人工判断。质检单接受率不等于工件合格率。授权分析导出至少区分工单/批次/工序、抽检单位数、不合格单位数、缺陷事件数、检验定义版本、实际检查/可用时间、复检与返工关联及缺失；不可补造。现场授权人员确认测量与处置。
 [输入](../research/artifacts/manufacturing-quality-v3/input.json)｜[程序](../research/artifacts/manufacturing-quality-v3/analyze.cjs)｜[结果](../research/artifacts/manufacturing-quality-v3/results.json)｜[手机阅读页](../docs/ai-d-prompt/manufacturing-quality-v3.html)。14项断言及独立SciPy复算；未部署ERP或qcc，无现场/真人/模型增益试验。
+
+## 2026-11-30｜职责分离后的专业能力组合样本（同一公开案例）
+本案例仍是原始实际作品，不将项目级治理指令、专家姓名或历史结果当作制造业专业方法。复用既有知识，不复制或改写原数表。
+| 资源 | 实际原件及用途 | 专业边界 |
+|---|---|---|
+| 对象与事实 | [输入](../research/artifacts/manufacturing-quality-v3/input.json)：批次、抽检单位、不合格单位、历史比例；三个公开示例独立 | 不能用质检单接受率或缺陷事件替代不合格单位率 |
+| 专业原理与方法 | 上文NIST比例控制图、单侧检验、区间原件；条件主张[C04/C05/C07/C09](../knowledge/2026-11-27-conditional-claims-manufacturing-v3.md) | 样本口径、基线可用时点、统计模型及适用性决定方法；不能凭越界定位根因 |
+| 专家认知 | Shewhart控制图判断、Deming关于过程变化与原因辨析，见C05原件及[原制造案例](2026-11-07-manufacturing-novice-to-ai-augmented-professional.md) | 不将专家名字或角色模拟作为证据 |
+| 领域工具与实际操作 | [分析程序](../research/artifacts/manufacturing-quality-v3/analyze.cjs)、上文ERPNext数据契约 | 程序输入与输出是可复用组件；没有现场授权或数据不实施ERP、不放行 |
+| 成果、证据和验证 | [已保存结果](../research/artifacts/manufacturing-quality-v3/results.json)、本页逐批表及原14项断言 | 原评测证据独立保留；本轮仅复算已见30批结果，不冒充独立模型/现场验证 |
+| 组合方法与入口 | [专业方法P1/P5/P6/P7](../prompts/professional-task-modules.md)、[统一命令](../prompts/commands.md)；按任务读取原件 | 命令只访问资源；不用原案例的历史数值代替当前数据，不需要执行全部方法 |
+
+**本轮实际再组合及复算**：以“30批是否存在单点控制图信号”为任务，先固定对象与原样本，不读取无关的两组公开示例进行合并；从结果文件的30行重新求和 n=1500、d=347，加权比例 0.231333333333，逐批按 p±3√(p(1−p)/n_i) 计算并截断至[0,1]，所得越界批次 15、23，与既有结果一致。反例：若将超限解释为员工原因、将其他示例合并进基线、将该历史输出用于新产线或当作个人胜任证据，则违反对象、专业机制或证据职责。该复算仅使用既有结果文件中的逐批计数；未重取NIST原网页，非独立数据采集、独立模型或新业务实施。
