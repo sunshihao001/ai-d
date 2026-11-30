@@ -46,6 +46,8 @@
 - **K-CONT 跨会话状态与知识保全**：长期目标/授权、阶段有效状态、原始资产应分层保存；按实际HEAD恢复并回读；按需从短入口查最新原件与状态，重大变化保留旧版本、实际证据、未完事项及下步；边界：保存和同会话恢复不证明独立新会话可接续；缺权限/源则标未知。[2026-11-27-mobile-chat-cognitive-continuity-v1.md L20–22](https://github.com/sunshihao001/ai-d/blob/be25104d76a0f61135467746812ab93c0044dcca/research/2026-11-27-mobile-chat-cognitive-continuity-v1.md#L20-L22)
 - **K-UI 同源人机工作台**：工作台是同源认知投影，不是GPT执行环境；按需统一八问题路由及语义主张入口，标明快照；边界：复制文字不等于模型运行。[2026-11-27-named-expert-full-domain-audit-v2.md L22–25](https://github.com/sunshihao001/ai-d/blob/be25104d76a0f61135467746812ab93c0044dcca/research/2026-11-27-named-expert-full-domain-audit-v2.md#L22-L25)
 
+- **GitHub 专业操作与个人仓库治理（关联K-PROV/K-CONT/K-CAP/K-EVOLVE）**：需要调查外部仓库、定位当前知识版本、协调分支或安全修订时，按需读[现有组织规范第7节](foundations/organization-protocol.md#7-github-专业操作指南2026-11-30issue-6-候选知识)。区分移动ref、固定证据、实际调用版本及语义采用；以真实差异、远程回读和权限为准，不将提交等同于知识习得。候选操作方法，独立增益未验；专项进度见 [Issue #6](https://github.com/sunshihao001/ai-d/issues/6)。
+
 ### P5｜证据与可靠性
 触发：数据、证据与适用条件不确定。行动：固定实际任务、源版本、事实时点与获知时点；比较同路径异版本、后续补充、真实读取与未知。
 验收：可复核原始证据及反例，不把现在知道的内容当过去已知。
