@@ -208,3 +208,30 @@
 
 ### 人机协作与学习的条件性专业方法（收敛V2）
 原件：[自适应人机认知协作研究](../research/2026-11-29-adaptive-human-ai-cognitive-collaboration.md)、[知识组织与学习进阶研究](../research/2026-11-29-knowledge-organization-learning-progression-comparative-study.md)。Kuhlthau的ISP允许早期不确定性上升、焦点随信息形成；Marchionini区分查找、学习和调查且可重叠；Pirolli/Russell的搜集与意义建构双循环支持证据反向修订问题表征。CoQuest组内研究中广度与深度优先在不同评价时点表现不同，不应固定最优顺序。InterQuest区分内容、适用范围与置信，二元熵的自评概率未经校准，提问应按真实决策价值、成本和可自行查证性选择。Perspectra的主张/支持/反驳/追问是论证动作而非独立专家身份；CoCoDial外部专家实现仅模型调用，不能替代具名专家原件。认知学徒制示范、指导、支架、表达、反思、探索按学习目标选择；Bastani等数学课堂研究提示辅助成绩不等于移除AI后的独立胜任，不能外推职业收益。明确委托优先交付，学习目标才按需安排独立迁移测验；原始证据、阅读等级和限制见研究原件，本轮未重跑外部实验。
+
+
+## 2026-11-30｜思想形成、认知能动性与现实可能性扩张
+性质：用户确认的目标深化及三轮定向研究，非模型增益或完整认知覆盖证明。原目标、专业学习、成熟劳动继承、实际工作及权限边界保留。历史已包含意图发展，缺陷在其未充分用于选择外部参照；用户实际使用 DBS 的正面体验是选题证据，非因果实验。
+
+### 第一轮：前求解认知、概念与问题的区别
+实际取得 [DBS概念解构](https://github.com/dontbesilent2025/dbskill/blob/main/skills/dbs-deconstruct/SKILL.md) blob 6a0cfd9e6d72b1bd84c54c4c34687e7b6b3cd0c8、[好问题](https://github.com/dontbesilent2025/dbskill/blob/main/skills/dbs-good-question/SKILL.md) blob 6beff9f40bc3fe0d08b49041b15a744197fd2421、[对标](https://github.com/dontbesilent2025/dbskill/blob/main/skills/dbs-benchmark/SKILL.md) blob b040559326d1b70e10c3eef510a2f308e1220bb0、[调度](https://github.com/dontbesilent2025/dbskill/blob/main/skills/dbs/SKILL.md) blob 656424cd399617daaed1b5dde2cee8a9b5ba7a59。以上为本次取得的内容blob，链接指现行分支而非冻结提交；未运行脚本。
+- 概念解构：词语的实际用法、说话者/对象/行动/结果、概念混用和错误预设可分别辨析。去掉术语重述并核是否保留对象、行动与结果，是语义保真的具体检验；不将所有专业概念判为包装，也不以语言哲学取代领域定义。问题可能因错误预设而消解，不一定需要解决方案。
+- 好问题：可观察现象、预期冲突、对象、目标、变量、约束、反馈入口分别影响解释质量。低证据时给候选机制及可观察差异而非确定归因；明确交付不重复澄清。开放思想、审美、理论研究未必有可观察业务冲突，不强制五项打分或固定数量。
+- 对标：候选先查可观察结果、完整做事链及复现条件；区分可学能力与独占渠道、特殊资质、不可承受资源及关闭窗口。原件的利润唯一性、十倍经验阈值、模仿优先和排除个人偏好属特定商业主张，不能升级为全局目标，也无独立效果证据。
+- 调度：description判断相关；handoff描述接手状态→交出对象以及不承担职责。由所需产物反向定位缺失前件，已有产物跳过，依赖步骤顺序、独立步骤可并行、竞争假设有比较依据。读取正文判断实际条件，不能靠标签冒充执行。不把局部方法结束当作整体认知活动结束，不把讨论自动变成行动。不复制宿主脚本、固定流程或商业角色。
+
+### 第二轮：问题框定与人的认知能动性
+[Magistretti等，2025，问题框定综述](https://doi.org/10.1111/jpim.12783)（取得正文相关节）：问题表征沿清晰度、原创性、时间流动性变化，目标、假设、障碍、求解路径未必同时清晰。迁移：区分尚待形成的目的、可改假设、必要条件，允许并存的框定及新知识改变问题；不要求开放思想立即变成可执行规格。
+[Microsoft Tools for Thought](https://www.microsoft.com/en-us/research/project/tools-for-thought/)及[CHI 2025工作坊](https://doi.org/10.1145/3706599.3706745)（项目/摘要）：认知支持不仅生成内容，也可提供替代视角、批评、反思和共同审查。[Tankelevitch等，CHI 2024](https://doi.org/10.1145/3613904.3642902)（摘要）指出使用GenAI涉及能力边界判断、信心调整和工作方式适配。[Buçinca、Malaya、Gajos，2021](https://doi.org/10.1145/3449287)（摘要/作者页）认知强制干预在特定辅助决策实验中可减轻过度依赖，但不是所有任务都应提高人类负担。[Lee等，CHI 2025](https://www.microsoft.com/en-us/research/publication/the-impact-of-generative-ai-on-critical-thinking-self-reported-reductions-in-cognitive-effort-and-confidence-effects-from-a-survey-of-knowledge-workers/)为知识工作者自报调查，不据此推定长期能力退化。[Productive vs Reflective，CHI 2025](https://doi.org/10.1145/3706598.3713649)、[Partnering with GenAI，CHI 2026](https://doi.org/10.1145/3772318.3791185)本轮仅获摘要/索引，前者全文403；保留待核。
+- 专业操作：明确委托且可做时直接交付；尚在发展思想时可提供有依据的不同框定、反例、侧向机会及有区分力的反思问题；学习或重要价值判断时保留人的思考参与。选择依据是对当前活动的贡献、打断成本与人的真实意图，而非强制苏格拉底式问答。人能理解、能独立迁移、借AI完成、AI独立完成是不同价值结果。
+
+### 第三轮：机会发现与机会形成（新研究入口）
+[Alvarez、Barney，2007](https://doi.org/10.1002/sej.4)（作者资料库/摘要）区分机会发现与机会创造；[Sarasvathy effectuation比较研究](https://doi.org/10.1007/s11187-019-00153-w)（摘要/节选）提供现有手段盘点、可承受损失及与他人互动形成新选择的候选方法。对于个人智能增强，机会不必都预先存在且能通过信息检索发现；新的知识/能力组合和实际反馈也可能创造原无的选择。须区分构想、客观可用机会、必要资源、风险、许可及实际收益；商业理论不是一切思想的评价标准。
+- 与既有C-K、Luminate、IdeaSynth、Co-STORM、Sensecape互补：概念与知识相互发展，新的概念属性或专业关系可能生成新问题；保留非工具化的好奇、理解与创造价值。外部证据不足时保留候选并注明缺口，不假称机会成立。
+
+### 真实对话对象的桌面复核（非独立模型实验）
+对象：“为什么以前没有想到 DBS 这一方向？”原先容易表征为提示词方法遗漏，追加技能即可；复核后至少有三种竞争解释：参照选择按技术分类而非认知活动、未使用个人有效实践作反向需求证据、原有意图发展虽写入却没有影响搜索词/候选评价。可见项目README与用户反馈支持第三种存在的可能性；没有完整历史搜索日志，不能断言唯一原因。新选择改变检索入口：problem construction / reflective AI / opportunity creation，而非继续只搜Agent、Skill、Workflow。上面三个研究入口和四份DBS原件为本轮实际新产物。测试下一轮应观察是否发现实际可用的思想发展方法，而非项目数或术语量。
+
+### 专项接力（非全局指令、非自动任务）
+保留高价值未结项：DBS（理论接地、JTBD、对标边界、技能契约及真实想法案例）；Thinking Toolkit/Fabric（方法适配、互补、产物依赖）；C-K（扩张性分割与设计固着）、Luminate/IdeaSynth/SciMON（候选分面、新颖性与约束）；Co-STORM/Sensecape（未知发现、多尺度交互）；PAI/TELOS（目标及能力空间）；Reasoning Memory/Skill-DisCo/AWM/Voyager/ExpeL（程序性抽象与迁移）；EvoScientist/EvoSkills（创意与验证经验分离）；MAST/MetaGPT（相关错误与协同失败）；GEPA/DSPy（对照消融）；新增 Tools for Thought、Magistretti问题框定、CHI 2025/2026反思式交互、机会形成理论。旧研究只保留候选定位，不冒称本次全文复核。
+下一优先：用真实开放想法、明确委托、专业学习三种输入对照DBS的概念解构/问题形成、反思式交互及强模型直接回答；记录实际新增认识、原意保真、主动性、非必要追问与越界，必要时局部修订V0.7自定义指令候选。暂不把全部研究常驻账户，不建立新知识分类，不修改自动调度。MODEL_AB=NOT_RUN，UPLIFT=UNKNOWN。
