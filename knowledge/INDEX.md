@@ -35,6 +35,8 @@
 - **K-RESILIENCE 固定决策与事后适应**：固定选址跨情景共享，故障后流量可重分配；在固定服务距离下总容量不能补救局部不可达；按需保持原对象、容量与距离，逐情景检查需求守恒、容量与可达性；边界：仅原公开数据和情景设定；未估计真实故障概率、企业成本或效益。[2026-11-27-v23-6-composed-professional-work-network-resilience.md L11–25](https://github.com/sunshihao001/ai-d/blob/be25104d76a0f61135467746812ab93c0044dcca/research/2026-11-27-v23-6-composed-professional-work-network-resilience.md#L11-L25)
 
 ### P3｜搜索与信息获取
+
+**专业知识驱动的多轮搜索（2026-12-01 PR11候选，K-SEARCH/K-UNKNOWN/K-CAP/K-PROV）**：[阶段12专业检索程序、工具和实际检索轨迹](stage-study/stage-1.md#2026-12-01v2-专业检索程序成熟工具与技能装配pr11候选)；[复合搜索技能候选](../prompts/skills/professional-search/SKILL.md)。区分封闭证据搜寻、开放探索与一线调查，按语义和实际检索机制组合差集诊断、已知对象覆盖、引用追踪、语料词汇发现、策略审查与证据分层；不把系统综述规则移植为所有搜索流程。已进行公开源调查，未部署技能、未运行外部数据库/工具依赖、未完成独立模型对照。
 触发：缺少外部证据、搜索过窄或成本高。行动：根据具体证据缺口建立搜索路径，查原始论文、源码和负例，先对照既有资产。
 验收：明确来源版本、覆盖范围、关键未知，不将搜索数量当深度。
 - **K-SEARCH 上下文筛选与探索权衡**：筛选相关性、成本、事实正确率与开放报告偏好各异；漏掉陌生机制是待检验解释；按需任务比较检索与探索范围，保留可能改变判断的弱线索，独立验收未知发现；边界：8道开放题、同家族模型评审不证明未知机制发现率；不能推导全部全文注入。[2026-11-07-gpt-researcher-context-selection-audit.md L38–68](https://github.com/sunshihao001/ai-d/blob/be25104d76a0f61135467746812ab93c0044dcca/research/2026-11-07-gpt-researcher-context-selection-audit.md#L38-L68)
