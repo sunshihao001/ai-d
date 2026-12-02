@@ -1,0 +1,140 @@
+# Claude 学习资源来源登记（统一索引）
+ 
+创建：2026-12-02。基线 cefadb6adb15840a7259d355e30dc95a321721b4。本次为历史资料归档与学习范围修订，不开展新的外部搜索、工程实验或部署。以下证据状态依据已保存的 V1/V2 学习笔记，不代表本轮再次打开原文。标题中文为检索标签，不声称是逐字原题。保存原帖 URL 和足够的内容笔记，不违规复制整站或受限原文。
+
+## 使用规则
+- 本文件是来源的统一定位索引；[community-evidence.md](community-evidence.md) 保留帖子、评论、具体案例、观点、争议、作者/日期/环境及补读记录；[engineering-learning.md](engineering-learning.md) 承载专业知识和方法。编号跨文件保持稳定，不重复创设同一来源。旧有 C/F 编号继承，补充 X/M/H/A/B/D/E 编号仅用于定位。
+- 允许多标签：平台、内容类型、专业主题、应用领域、证据状态、搜索批次。按问题查相关行，再读详细笔记和原件；对版本敏感信息核当时/当前版本。不将用户自述当普遍事实，不将链接存在当正文已取得。
+- 证据状态：R=历史笔记记载原帖及部分真实回复已读；P=历史笔记记载取得原帖/部分正文或课程文字，回复/全文不完整；S=仅历史检索摘要；H=历史/关联候选，未深读；B=原始访问受阻或过滤；M=转存可读，非独立原件；E=入口，非帖子。所有这些状态均未于本次归档重新核对。独立验证另记。
+- 后续每次搜索必须以实际返回的本主题帖子为单位登记（包括已读、待读、反对意见、重复来源及未采用的相关帖子）；保留实际 URL、题名、平台/社区、作者、发布时间（可得时）、实际访问时间、搜索批次、类型、主题、版本/环境、读取范围及状态，关联具体评论 ID/楼层或可得永久链接、作者和结论。区分原帖与转述/镜像、回复与作者主张、事实与推断。缺字段写未知，不补造。完全无关结果无需全文保存，但若纳入筛选则记排除原因。
+- 同一帖多次检索不复制主体：保留同一 ID，追加批次、访问时间、具体新增回复/修改和状态变化；删帖/403/失效保留历史和已合法取得的笔记，标记失效，不虚构可访问镜像。关联源码以仓库及固定 commit/path 定位，移动链接只作为入口。
+- 学习阶段默认不运行新工程实验或自行构建智能体；阅读课程已有实验、原始配置、真实日志及失败经验，提炼可操作知识和专业判断。只有明确切换至实际实施并取得权限/环境才另行验证。
+
+## 搜索批次（历史恢复与未来登记）
+| 批次 | 已知时间及范围 | 查询词及局限 | 资料位置 |
+|---|---|---|---|
+| 历史 | V1 前对话的一线社区发现；具体查询/时间未完整留存 | 未知，不还原为虚构查询 | H 系列与历史关联成品 |
+| V1 | 2026-12-02，官方文档与 Reddit、LINUX DO、V2EX、GitHub Issues | 原始逐条查询日志未保存；仅据 d34a549 的资料恢复 | C01–C09、F01–F08、C10 转述、C11/C12 等 |
+| V2 | 2026-12-02，技能课程/源码、一线实践追踪、故障补读 | 原始逐条查询日志未保存；X 直接访问受阻，部分镜像可读 | C04/C09/C10/C13、F01/F02、D14 等 |
+| REG-01 | 2026-12-02，读取分支三个文件并分类登记 | 本次没有新外部检索；非重新核验 | 本文件；保持旧证据正文 |
+
+未来批次采用日期+序号（例如 YYYYMMDD-01），记录真实检索平台、逐条查询语句/入口、访问时间、结果 ID、筛选理由、读取程度、失败及关联来源。多轮搜索逐批追加，禁止仅留下最终综合结论。
+
+## 来源清单（按平台分组）
+### Reddit（16）
+
+| ID / 来源 | 类型 | 主题标签 | 状态 / 批次 | 作者、日期、关联与笔记 |
+|---|---|---|---|---|
+| C01 [实际为何创建 Skills](https://www.reddit.com/r/ClaudeAI/comments/1t2h8g6/what_i_actually_create_skills_for/) | 实践经验 | 技能工程；经验学习；输入输出 | R / V1 | rebelytics；AnotherSarthak；[C01](community-evidence.md#c01--what-i-actually-create-skills-for) |
+| C02 [Skills 与 Subagents 的错位](https://www.reddit.com/r/ClaudeAI/comments/1qbc30u/claude_code_skills_subagents_feel_misaligned_what/) | 问题讨论 | 技能发现；上下文；子代理 | R / V1 | never_a_good_idea；原笔记 C02；历史版本 |
+| C03 [千小时 Claude 使用者建议](https://www.reddit.com/r/ClaudeAI/comments/1y69iyt/for_professionals_with_1000_hours_of_claude/) | 求助讨论 | 专业使用；任务组织；能力获取 | P / V1 | Far-Tomatillo-4712；原帖有自动摘要，具体回复待追 |
+| C05 [跨项目知识失效](https://www.reddit.com/r/ClaudeAI/comments/1y3lm5z/claude_forgets_everything_and_acts_clueless_in/) | 失败经验 | 记忆；上下文；模板；知识调用 | P / V1 | International_Train8；评论具体修复待核 |
+| C06 [规格驱动工作流的负担](https://www.reddit.com/r/ClaudeAI/comments/1y7qhf4/how_do_you_use_claude_claude_code_for_projects_do/) | 争议讨论 | 规格；工作流；成本 | P / V1 | Ok-Craft-9553；原帖与观点待进一步展开 |
+| C07 [科研工作规模化](https://www.reddit.com/r/ClaudeAI/comments/1qas3bd/using_claude_code_for_academic_research_at_scale/) | 实践线索 | 科研；团队；评价 | P / V1 | PleasantKey；入口已记录，配置及评论待深读 |
+| C09 [Boris 配置分享转述](https://www.reddit.com/r/ClaudeAI/comments/1q2c0ne/claude_code_creator_boris_shares_his_setup_with/) | 转载讨论 | 配置；工作流；Hooks | B / V1 | 帖子被过滤；评论入口；关联 X01/M01 |
+| C10 [七个月日常使用：实际 Harness](https://www.reddit.com/r/ClaudeCode/comments/1w666so/my_claude_code_setup_after_7_months_of_daily_use/) | 实践与失败 | Hooks；Windows；模型费用；运维；审计 | R / V2 | SIGH_I_CALL；JDE-Projects/onFilm/Hydronix2731；关联 M02/A07/B01；数据自述 |
+| M02 [七个月使用的 TLDR](https://www.reddit.com/r/ClaudeCodeTLDR/comments/1w6ohxp/tldr_my_claude_code_setup_after_7_months_of_daily/) | 二次摘要 | Hooks；模型路由 | S / V1 | 对应 C10；不是独立原始证据 |
+| C11 [技能、Hooks 与命令分享](https://www.reddit.com/r/ClaudeAI/comments/1s01ey3/my_claude_code_skills_hooks_and_slash_commands/) | 配置线索 | 技能；Hooks；命令 | S / V1 | 关联 A03；全文及代码未读 |
+| C12 [Claude Code 工作流指南](https://www.reddit.com/r/ClaudeWorkflows/comments/1xng88q/workflow_claude_code_a_practical_guide_to/) | 教程线索 | 技能；子代理；插件 | S / V1 | 全文待读 |
+| H01 [技能质量争议](https://www.reddit.com/r/ClaudeAI/comments/1uhed8x/why_are_all_the_claude_code_skill_files_i_see/) | 历史讨论线索 | 技能工程 | H / 历史 | 前序对话保留，未重新核实 |
+| H02 [小企业的 Claude 实践](https://www.reddit.com/r/ClaudeAI/comments/1vftrri/claude_from_a_small_business_perspective/) | 历史讨论线索 | 非编码；专业应用 | H / 历史 | 前序对话保留，未重新核实 |
+| H03 [AI 写代码后人的技能](https://www.reddit.com/r/ClaudeAI/comments/1vqrauh/if_claude_writes_all_my_code_what_exactly_is_my/) | 历史讨论线索 | 人机协同；学习 | H / 历史 | 前序对话保留，未重新核实 |
+| H04 [Claude/Codex 产品工作](https://www.reddit.com/r/ProductManagement/comments/1uw4gau/has_claudecodex_helped_you_with_actually_getting/) | 历史讨论线索 | 产品；工作流 | H / 历史 | 前序对话保留，未重新核实 |
+| H05 [非程序员使用 AI](https://www.reddit.com/r/ArtificialInteligence/comments/1s7vngf/how_are_noncoders_using_ai/) | 历史讨论线索 | 能力获取；领域知识 | H / 历史 | 前序对话保留，未重新核实 |
+
+### LINUX DO（1）
+
+| ID / 来源 | 类型 | 主题标签 | 状态 / 批次 | 作者、日期、关联与笔记 |
+|---|---|---|---|---|
+| C04 [Claude Code/Codex 最佳工作流程](https://linux.do/t/topic/2531061) | 工作流分享 | 技能组合；PRD；TDD；Trellis；审查 | R / V1,V2 | satosh1，2026-07-06；回复 #2/#4/#7–#12/#15/#16；见 C04 两次笔记 |
+
+### V2EX（3）
+
+| ID / 来源 | 类型 | 主题标签 | 状态 / 批次 | 作者、日期、关联与笔记 |
+|---|---|---|---|---|
+| C08 [别再让 AI Agent 乱读规则了](https://www.v2ex.com/t/1210954) | 架构实践 | 技能路由；知识拆分；上下文 | P / V1 | WoJi；关联 A02 |
+| C13 [Larder：跨宿主配置维护](https://www.v2ex.com/t/1252575) | 工具实践 | 配置；软链接；备份；回滚 | P / V2 | yongyang599，2026-10-28；回复无可恢复实质正文；关联 A08 |
+| H06 [深度使用 Codex（Claude 对照）](https://www.v2ex.com/t/1222745) | 历史讨论线索 | 组织技能；工作流 | B / 历史,V1 | V1 打开失败 |
+
+### GitHub（19）
+
+| ID / 来源 | 类型 | 主题标签 | 状态 / 批次 | 作者、日期、关联与笔记 |
+|---|---|---|---|---|
+| F01 [云端 routine / Project thread 技能未加载](https://github.com/anthropics/claude-code/issues/103851) | 故障 Issue | 技能发现；Hooks；云端；进程 | R / V1,V2 | eandrada，2026-10-20/21；启动顺序竞争假设 |
+| F02 [Projects threads 忽略项目配置](https://github.com/anthropics/claude-code/issues/103909) | 故障 Issue | 配置作用域；权限；Hooks；云端 | R / V1,V2 | jaylcm，2026-10-21；2.1.306 与 2.1.304 对照报告 |
+| F03 [清单已加载但模型不可见](https://github.com/anthropics/claude-code/issues/100813) | 故障 Issue | 上下文注入；技能发现；缓存 | R / V1 | voidfreud；2.1.295；报告者自述 |
+| F04 [云端技能菜单缺项](https://github.com/anthropics/claude-code/issues/95105) | 故障 Issue | 云端；技能发现 | S / V1 | 摘要 |
+| F05 [多仓库项目配置与 CLAUDE_PROJECT_DIR](https://github.com/anthropics/claude-code/issues/78505) | 故障 Issue | 配置作用域；云端；工作目录 | S / V1 | 摘要 |
+| F06 [子目录启动与项目 Hooks](https://github.com/anthropics/claude-code/issues/36793) | 故障 Issue | Hooks；工作目录 | S / V1 | 摘要 |
+| F07 [云端私有插件 marketplace](https://github.com/anthropics/claude-code/issues/78119) | 故障 Issue | 插件；云端；认证 | S / V1 | 摘要 |
+| F08 [用户级及项目级设置加载](https://github.com/anthropics/claude-code/issues/19312) | 故障 Issue | 配置作用域 | S / V1 | 摘要 |
+| A01 [Matt Pocock Skills](https://github.com/mattpocock/skills) | 开源配置/成品 | 技能；领域建模；工作流 | H / V1 | C04 关联候选 |
+| A02 [Skill-based architecture](https://github.com/WoJiSama/skill-based-architecture) | 开源配置/成品 | 技能路由；知识组织 | H / V1 | C08 公开成品 |
+| A03 [Claude Code Skills](https://github.com/JalelTounsi/claude-code-skills) | 开源配置/成品 | 技能；Hooks；命令 | H / V1 | C11 公开成品 |
+| A04 [CipherPowers](https://github.com/cipherstash/cipherpowers) | 开源配置/成品 | 技能；子代理 | H / 历史 | 历史候选 |
+| A05 [Superpowers](https://github.com/obra/superpowers) | 开源配置/成品 | 工作流；设计；测试 | H / 历史 | 历史候选 |
+| A06 [Compound Engineering](https://github.com/EveryInc/compound-engineering-plugin) | 开源配置/成品 | 工作流；经验学习 | H / 历史 | 历史候选 |
+| A07 [Claude Harness](https://github.com/ucsandman/claude-harness) | 开源配置/成品 | Hooks；配置；运行维护 | H / V2 | C10 作者仓库 |
+| A08 [Larder](https://github.com/599yongyang/larder) | 开源配置/成品 | 配置；跨宿主；备份 | H / V2 | C13 作者仓库 |
+| D10 [Anthropic Skills](https://github.com/anthropics/skills) | 官方示例仓库 | 技能；源码 | H / V1 | 详见 engineering-learning.md；课程全文/视频、当前运行效果未因此确认 |
+| D11 [Claude Code](https://github.com/anthropics/claude-code) | 官方仓库 | 宿主；Issues | H / V1 | 详见 engineering-learning.md；课程全文/视频、当前运行效果未因此确认 |
+| D14 [skill-creator @6e83444](https://github.com/anthropics/skills/tree/6e83444ffacecd38b93d1be8381967de84a427f6/skills/skill-creator) | 固定版本官方源码 | 技能；校验；打包；评价 | P / V2 | 详见 engineering-learning.md；课程全文/视频、当前运行效果未因此确认 |
+
+### X（1）
+
+| ID / 来源 | 类型 | 主题标签 | 状态 / 批次 | 作者、日期、关联与笔记 |
+|---|---|---|---|---|
+| X01 [Boris 的 Claude Code 使用方式](https://x.com/bcherny/status/2007179832300581177) | 作者线程 | 工作流；命令；子代理；验证 | B / V2 | bcherny，2026-01-02；直接访问失败；镜像 M01 |
+
+### Thread Reader（1）
+
+| ID / 来源 | 类型 | 主题标签 | 状态 / 批次 | 作者、日期、关联与笔记 |
+|---|---|---|---|---|
+| M01 [Boris 线程转存](https://threadreaderapp.com/thread/2007179832300581177.html) | 作者线程镜像 | 工作流；命令；Hooks | M / V2 | 对应 X01；不含全部评论 |
+
+### LessWrong（1）
+
+| ID / 来源 | 类型 | 主题标签 | 状态 / 批次 | 作者、日期、关联与笔记 |
+|---|---|---|---|---|
+| H07 [Sector 科研工作与判断力](https://www.lesswrong.com/posts/jBZStdgC3wz9Mzqxz/sector-de-slopping-ai-driven-research) | 科研实践线索 | 研究；评价；认知 | H / 历史 | 非 Claude 专属；待原件复核 |
+
+### Practical Systems（1）
+
+| ID / 来源 | 类型 | 主题标签 | 状态 / 批次 | 作者、日期、关联与笔记 |
+|---|---|---|---|---|
+| B01 [Harness：Hooks、Skills 与规则](https://www.practicalsystems.io/blog/my-claude-code-harness-hooks-skills-rules-that-became-code) | 作者博客 | Hooks；故障；配置 | H / V2 | C10 作者关联文章，未深读 |
+
+### Claude Academy（2）
+
+| ID / 来源 | 类型 | 主题标签 | 状态 / 批次 | 作者、日期、关联与笔记 |
+|---|---|---|---|---|
+| D01 [Build with Claude](https://academy.claude.com/collections/build-with-claude) | 课程目录 | 课程；工程 | P / V1 | 详见 engineering-learning.md；课程全文/视频、当前运行效果未因此确认 |
+| D02 [Introduction to Agent Skills](https://academy.claude.com/courses/introduction-to-agent-skills) | 课程 | 技能；故障诊断 | P / V2 | 详见 engineering-learning.md；课程全文/视频、当前运行效果未因此确认 |
+
+### Claude Code Docs（7）
+
+| ID / 来源 | 类型 | 主题标签 | 状态 / 批次 | 作者、日期、关联与笔记 |
+|---|---|---|---|---|
+| D03 [运行原理](https://code.claude.com/docs/en/how-claude-code-works) | 官方文档 | 运行时；工具 | P / V1 | 详见 engineering-learning.md；课程全文/视频、当前运行效果未因此确认 |
+| D04 [Settings](https://code.claude.com/docs/en/settings) | 官方文档 | 配置作用域；权限 | P / V1,V2 | 详见 engineering-learning.md；课程全文/视频、当前运行效果未因此确认 |
+| D05 [Skills](https://code.claude.com/docs/en/skills) | 官方文档 | 技能；上下文 | P / V1,V2 | 详见 engineering-learning.md；课程全文/视频、当前运行效果未因此确认 |
+| D06 [云端 Claude Code](https://code.claude.com/docs/en/claude-code-on-the-web) | 官方文档 | 云端；运行环境 | P / V1,V2 | 详见 engineering-learning.md；课程全文/视频、当前运行效果未因此确认 |
+| D07 [Memory](https://code.claude.com/docs/en/memory) | 官方文档 | 记忆；项目指令 | P / V1 | 详见 engineering-learning.md；课程全文/视频、当前运行效果未因此确认 |
+| D08 [Hooks](https://code.claude.com/docs/en/hooks) | 官方文档 | 事件；权限；故障 | P / V1,V2 | 详见 engineering-learning.md；课程全文/视频、当前运行效果未因此确认 |
+| D09 [MCP](https://code.claude.com/docs/en/mcp) | 官方文档 | 工具；接口；认证 | P / V1 | 详见 engineering-learning.md；课程全文/视频、当前运行效果未因此确认 |
+
+### Anthropic（2）
+
+| ID / 来源 | 类型 | 主题标签 | 状态 / 批次 | 作者、日期、关联与笔记 |
+|---|---|---|---|---|
+| D12 [Building Effective Agents](https://www.anthropic.com/engineering/building-effective-agents) | 官方工程文章 | 工作流；智能体 | H / V1 | 详见 engineering-learning.md；课程全文/视频、当前运行效果未因此确认 |
+| D13 [Effective Context Engineering](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents) | 官方工程文章 | 上下文；知识 | H / V1 | 详见 engineering-learning.md；课程全文/视频、当前运行效果未因此确认 |
+
+## 主题调用示例
+- 技能加载/上下文故障：D05 → F01/F03/F04 → C02/C05/C08；具体解决方案先读真实版本与评论。
+- 配置作用域、Hooks 与维护：D04/D08 → F02/F05/F06/F08 → C10/C13 → A07/A08；核实际文件与行为边界。
+- 完整工作流与成熟劳动：C04/C06/C09/X01/M01 → A01/A05/A06；原件未读先补读，恢复输入输出与专业判断。
+- 非技术人士、专业学习和认知：C03/C07/H01–H05/H07；注意专业工作与个人独立胜任的差别。
+- 官方技能创建、包结构、评价：D02/D05/D10/D14；回到固定源码、课程已有案例和专业证据。
+ 
+本次登记 54 个独立 URL（含帖子、Issue、镜像、官方课程/文档、开源仓库、博客及入口；不是 54 篇已读帖子）。原有两个正文共提取 54 个唯一 HTTP(S) URL，全部映射；新增历史链接数 0，如有仅是已知线索。所有历史记录原位保留。未来每轮以实际来源为准持续完善标签与详细笔记，不强制研究每个候选。
