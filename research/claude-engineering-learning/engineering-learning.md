@@ -1,4 +1,6 @@
-# Claude Code 工程学习：第一轮可操作知识
+# Claude Code 工程学习：可操作知识
+
+**现行范围修订（2026-12-02）：** 以学习现成专业知识和成熟劳动为主，掌握官方课程已有实验、源码、真实配置及专业判断。不再以 GPT 对话内新建实验、模拟运行或自行工程研究为学习验收。下文第4/7节是历史实验记录，旧接力的实际运行优先级已暂停；保留历史，不宣称 Claude 宿主实测。当前优先按 [来源登记](source-register.md) 查阅真实材料并深化知识正文。
 
 ## 原件与当前进度
 已打开官方课程总目录 https://academy.claude.com/collections/build-with-claude （Claude Code 101、Code in action、Platform 101 等）；课程视频、全部实验未完成。官方文档读取入口：
