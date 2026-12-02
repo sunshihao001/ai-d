@@ -66,3 +66,16 @@ voidfreud，2.1.295；作者报告 /skills、/context 显示22项技能，主会
 - 后续入口：r/ClaudeAI、r/ClaudeCode、r/ClaudeWorkflows、GitHub anthropics/claude-code Issues、LINUX DO、V2EX、Hacker News、LessWrong、X。按实际职业/操作/故障/文件词检索，不仅围绕既有概念搜索。
 
 新增条目尽量保留原帖、关键回复编号/作者、具体环境、动作、结果、争议、可复现输入、适用条件、未验证边界。后续按任务回查真实原件，避免把论坛建议直接写成全局指令。
+
+## 2026-12-02 V2：实际原帖与回复校勘、经验转工程
+### C10 更新：事故驱动的 Hook，而不是先设计大量规则
+原帖 https://www.reddit.com/r/ClaudeCode/comments/1w666so/my_claude_code_setup_after_7_months_of_daily_use/ ，作者 SIGH_I_CALL；本轮实际取得原帖及评论（区别于此前 TLDR）。作者报告 Windows 11 上进程误杀、后台子进程资源泄漏、子代理默认模型费用、批处理低效，因事故逐步编制 Hooks；并主动披露单工具约两秒开销、审计器未匹配任何154项判定却报告零反驳的失败。数字均属自述。评论 JDE-Projects 分享更小的针对 Python/Windows IT 工作的配置；onFilm 质疑跨项目复制价值；Hydronix2731 追问究竟是技能质量还是迁移问题。作者在评论给出 https://github.com/ucsandman/claude-harness 与 https://www.practicalsystems.io/blog/my-claude-code-harness-hooks-skills-rules-that-became-code 。原帖和回复已读部分；作者仓库及博客尚未深读。提取：事故→具体约束→事件/工具匹配→真实正负例→开销及回归；审计器必须报告实际匹配覆盖率，不可将零匹配当零错误。
+### C04 补读后续回复（原帖链接见上）
+#4 iTsawaysu 组合 grill-with-docs 与 Trellis 等；#10 nnn 与 #11 freeze 直接询问产物如何接入 Trellis；#12 denovochen 报告 implement + 测试/审查耗时；#15 Elizabeth_Tidwell 自述以 AGENTS.md 路由、docs/Linear 保持状态、CLI 承载重复自动化、轻量技能；#16 scyang 自述可自动创建 Trellis 任务。这些不是同一配置或独立测量。研究应核 PRD/Issue/任务路径与字段、实际传递调用、测试重复及人工审核耗时；先查原件，不能只连接技能名。
+### C09 更新：Boris 公开实践原线索
+原 X https://x.com/bcherny/status/2007179832300581177 本轮直接访问失败；镜像 https://threadreaderapp.com/thread/2007179832300581177.html 可读，2026-01-02 线程。作者自述重复操作用项目内 commands，动态 shell 预取 Git 信息，常见验证委托子代理；用 PostToolUse 进行格式化，强调端到端验证。镜像是转存，不等于读取 X 全部评论；历史命令机制需与现行文档对照。镜像作者后续 July 17 线程还讨论通过实际瓶颈与保护机制发展更大规模协作，不可从用量推出产出。
+### C13 新增：跨宿主配置维护
+https://www.v2ex.com/t/1252575 ，yongyang599，2026-10-28，Larder。作者报告重复技能、失效软链接和错误配置，提出 Agent Inspector、来源扫描、写前快照和回滚；链接 https://github.com/599yongyang/larder 。帖子已读，唯一可见回复没有可恢复的实质正文；项目源码、运行效果未验。研究先厘清静态可见性与真实注入/调用的差异，并评估凭证及备份边界。
+### F01/F02 修订
+https://github.com/anthropics/claude-code/issues/103851 ：eandrada 10月21日补充 Default 与独立环境表现相同；两种启动/检出顺序均未加载项目 Hook。作者以不存在的 git tag 探针观察到预期拒绝未发生；此为报告者测试，不在真实仓库复现删除命令。
+https://github.com/anthropics/claude-code/issues/103909 ：jaylcm 10月21日补充单仓库、checkout 早于线程进程11小时仍跳过配置；不能将故障归结为 clone 时间。两条记录未提供本轮可独立验证的确定根因；真实当前版本与修复状态仍待查。结合工程正文第7/8节，以固定输入及无害事件探针区分配置、cwd、进程和宿主层。
