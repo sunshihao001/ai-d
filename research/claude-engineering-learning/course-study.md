@@ -7,7 +7,7 @@
 |---|---|---|---|
 | D01 Claude Academy Build with Claude | L01/L05–L08 | V1目录笔记，未逐课 | 官方课程目录与产品分工；后续实际确认各课URL及单元 |
 | Claude 101（此前对话提出，入口待核并登记） | L01/L02 | 待学 | 模型与产品、Projects、Artifacts、Research、连接器；knowledge/model-and-products.md |
-| D19 AI Fluency Framework and Foundations | L02/L03 | 中断轮报告曾读部分文字，当前仅候选，待回读 | 4D：委托/表达/鉴别/负责，实际含义以原课为准；knowledge/thinking-and-learning.md |
+| D19 AI Fluency Framework and Foundations | L02/L03 | 20261203-01 已读目录及第6–12课公开页面中的文字/练习；未视频与认证 | 4D：委托/表达/鉴别/负责，实际含义以原课为准；knowledge/thinking-and-learning.md |
 | D20/D21/D22 AI Fluency 学生及教育者课程 | L03 | 候选 | 人自身学习与协作反馈 |
 | Claude Code 101（此前对话提出，入口待核） | L01/L07 | 待学 | 真实安装、终端、项目文件、版本、工具、权限、配置及运行状态；engineering-learning.md |
 | Claude Code in Action（此前对话提出，入口待核） | L06–L08 | 待学 | 实际任务与工程协作、工作流、运行控制；工程/技能正文 |
@@ -36,3 +36,16 @@
 
 ## 新增课程记录的最低字段
 课程名称/官方URL及版本或访问时间；章节名称/链接；实际取得的文字、视频、字幕、源码或练习范围；具体新增知识和去向；未读与冲突；先决关系及相关案例。可用自然 Markdown；同一单元重复学习原位追加，不重复目录。人的独立掌握另记，不以课程阅读完成推定。
+
+## D19 实际课程学习（20261203-01）
+课程目录明确14课、约4小时、1测验；课程由 Rick Dakan、Joseph Feller 与 Anthropic 共同制作（2025版权，CC BY-NC-SA 4.0）；本项目保存独立概括和知识迁移，不复制课程全文。目录还列三种协作方式 Automation / Augmentation / Agency。课程未学完。
+| 单元 | 实际取得的知识及原有练习 | 专业归属 |
+|---|---|---|
+| D26 第6课 Delegation | 认识任务/平台/分工；从日常小任务讨论成功结果及人的专业判断，生成委托计划 | L02/L03 |
+| D40 第7课 Project planning and Delegation | 约一小时规模项目，讨论愿景、关键任务、各任务所需能力与人机分工，保存计划供后续单元使用 | L03/L06 |
+| D27 第8课 Description | 成果、方法、交互行为分开表述；课程原有差提示词双向改写练习 | L02 |
+| D41 第9课 Effective prompting | 背景、范例、约束、复杂任务分解、思考及角色/语气；与AI协同修订表达 | L02 |
+| D28 第10课 Discernment | 在熟悉领域比较三种解释，分别判断事实/逻辑/术语和互动，反馈并修订 | L03 |
+| D29 第11课 循环 | 依次为项目任务表达、鉴别、反馈，纳入人的专业判断及最终决定；课程练习交叉引用Lesson 5，与目录第7课编号不一致，以实际章节标题为准 | L02/L03 |
+| D39 第12课 Diligence | 选择系统及数据安全、披露AI贡献、对实际使用/共享负责；原有练习记录具体贡献与审核 | L03 |
+上述为课程公开视频摘要、教学要点和配套练习文字，不是视频逐字稿、完成练习或获得证书。知识正本见 [thinking-and-learning](knowledge/thinking-and-learning.md)。尚未读第1–5课、后续结语/其他活动和测验；D20–D22未补读。后续按原件学习，不把全部课程强制变成每次对话固定流程。
