@@ -32,3 +32,34 @@ F. 连续性：写任务状态与产物，创建新会话/恢复会话，比较�
 G. 真实专业工作流：以实际任务规格、独立验收和领域知识为基础，先完成一个端到端工作，再按真实复用价值装配技能；不因学习课程强制多代理。
 
 证据分层：官方规范（已取得部分正文）、公开故障（作者自述）、静态配置（尚未创建探针）、宿主原生运行（未执行）、真实项目效果（未验证）。当前状态 DOCS_PARTIAL / COMMUNITY_REVIEW_PARTIAL / CLAUDE_RUNTIME_NOT_RUN / EVAL_NOT_RUN。继续参见 community-evidence.md，优先恢复 C04 实际技能原件、F01-F03 可区分的验证程序及官方云端文档。
+
+## 2026-12-02 V2：从配置及技能规范恢复求解程序
+基线 d34a5490e319610a394ce4801f15b598cba3df95。以下为本轮独立取得的资料及实验，不把 V1 所有记录自动视为本轮已核实。
+### 5. Claude Academy 六课与现行文档交叉校勘
+课程入口 https://academy.claude.com/courses/introduction-to-agent-skills 。已取得六课页面及正文段落：what-are-skills、creating-your-first-skill、configuration-and-multi-file-skills、skills-vs-other-claude-code-features、sharing-skills、troubleshooting-skills。未观看视频、登录或完成课程认证。
+- Lesson 1：课程文字特别纠正旧视频关于 slash commands 的描述：commands 已并入 skills；需要用户控制时设 disable-model-invocation。
+- Lesson 2：PR 描述技能实验依赖 git diff 的真实比较基线；默认分支不同要修订命令，先验证技能清单再测匹配。不要把错误基线导致的空 diff 归因于模型。
+- Lesson 3：重复数据转换、环境检测等交给可测试脚本，专业判断与参考材料保持分离；按需读取。
+- Lesson 4：全局项目事实与标准用 CLAUDE.md，任务方法用技能，事件自动处理用 Hook，工具接口用 MCP，独立上下文委托用子代理；不能因技能生态流行而强行将所有能力放入 Skill。
+- Lesson 5：fresh 子代理不自动继承主会话已调用技能的正文；自定义代理 skills 字段可预加载完整正文，另需核 Skill 工具是否可用。fork 与 fresh 不同。插件分发、企业部署各有不同作用域。
+- Lesson 6：名称冲突、错误路径、描述近似、YAML 解析、插件清单、依赖和权限分别诊断；可核 claude plugin validate 与 --debug 的版本支持性。
+现行 https://code.claude.com/docs/en/skills 补充：allowed-tools 是调用当轮预授权，不是工具白名单；限制工具需查 disallowed-tools、deny 及运行时权限。技能指令留在会话并不等于预授权持续；压缩可能截断或移除旧技能。描述清单受预算限制；诊断使用 /context、/doctor、/skill-doctor（核版本/连接支持），显式调用与自动匹配分开测试。YAML 错误时正文可能仍可手工调用，不能据此推断描述正确加载。使用新会话隔离残留上下文；通过 skillOverrides 关闭个人/项目技能，插件评价需采用对应机制。当前文档明确触发正确性与产物质量应分别比较。
+https://code.claude.com/docs/en/settings ：配置分层见 V1；列表通常合并，特定模型键例外，环境变量与设置键逐对解析。/status 查真实来源，claude doctor 查拒绝条目。非交互 -p 可能跳过无效配置并在 stderr 报告；其中 hooks、权限和 sandbox 也可能随错误文件不生效。不要以 JSON 合法或提交成功为验收；移除某些运行时限制需重新启动会话。云端差异参见 https://code.claude.com/docs/en/claude-code-on-the-web ，尚未实测。
+https://code.claude.com/docs/en/hooks ：PreToolUse 的文件工具 file_path 为绝对路径，Windows 分隔符有别；命令 Hook 从 stdin 接受事件 JSON，退出码/结构化响应需按事件语义解析。多数事件中异常或超时默认不阻断；command/http hook 的 onFailure:block 自 v2.1.295 支持（mcp_tool 自 v2.1.328）；不能用 PostToolUse 事后处理冒充事前防护。Bash 变更 diff 只是 best-effort 审查线索，不是权限真值。将安全限制交给真实权限/沙箱，不以单一 Hook 覆盖所有写入路径。
+### 6. 官方 skill-creator 源码恢复
+固定 anthropics/skills@6e83444ffacecd38b93d1be8381967de84a427f6：
+https://github.com/anthropics/skills/tree/6e83444ffacecd38b93d1be8381967de84a427f6/skills/skill-creator
+实际取得 SKILL.md（阅读前段）、scripts/quick_validate.py、scripts/package_skill.py、references/schemas.md（阅读前段）。
+- SKILL.md 将需求、真实试题、带技能/不带技能的产物、定性反馈和定量评价关联；按任务价值选择评测程度，非所有创作都强制定量。
+- quick_validate.py 读取 SKILL.md YAML，检查字段集合、name 格式和长度、description/compatibility。白名单不含 Claude Code 扩展 disable-model-invocation 等；源码对空字符串采用 if 检查，因此仅有空值的字段并非必然被拒绝。不能以该脚本 PASS 证明宿主加载或完整规范合规；用目标宿主校验器及实测。
+- package_skill.py 调用 validate_skill；ZIP 保留技能根目录，排除 __pycache__、node_modules、*.pyc、.DS_Store 及根 evals。可执行脚本、配置和凭证需另外人工审查；打包不等于安全。
+- schemas.md：evals.json 绑定 prompt、files、expectations；grading.json 记录每项证据、实际工具和失败；benchmark.json 分组记录有/无技能及方差、成本。仅有关键词或文件存在不证明成果正确。源码读取不等于执行了官方脚本或完整学习所有文件。
+### 7. 可复现的隔离 Hook 契约实验
+实际当前 ChatGPT 隔离 Linux 容器 Python 3.13.5；command -v claude 无返回，未取得可用 Claude 宿主或用户账户。自编两个小脚本（不是官方脚本）位于 [lab-v2](lab-v2/)；不安装自动运行配置。执行 python test_probe.py，创建临时目录，使用构造的 PreToolUse JSON 直接驱动子进程。实际 9/9 退出码断言通过：
+edit allowed=0, write allowed=0, protected=2, outside=2, symlink=2, relative=2, malformed=2, wrong tool=2, missing field=2；受保护样本 SHA256 不变。测试不执行真实 Edit/Write；未验证宿主是否会阻断，不能称真实安全隔离已验。测试文件在临时目录自动清理。
+本地执行文件 SHA256: pre_edit_probe.py 4dd484e08062078dfea962d0e86cf58c5a6e8bcd5d38a6462ec7bceb78ce24a7；test_probe.py c85417ef4429a79bcda611174db1278ff9cb9bbbcffd9335bb41559d4b85ebab。
+限制：Linux 专用、固定一个实验文件，非通用安全组件；未覆盖 Bash、MCP、硬链接、并发改名、TOCTOU、Windows 路径或任意程序执行。不部署至业务项目；测试脚本本身不写入真实业务文件。
+未来实测：在获得 Claude 环境后先复制到临时独立项目，核版本及 Python，按当前 hooks schema 配置 PreToolUse matcher Edit|Write，仅测试用途并确保 lab root 指向临时目录。对允许/拒绝的真实工具调用分别检查事件、宿主输出和文件差异；再核独立项目不受影响。检查 onFailure:block 支持性，模拟脚本崩溃；最终移除探针并恢复配置。不要在正式项目修改 ~/.claude 或启用广泛授权。
+### 8. 故障竞争假设更新
+社区 F01/F02 后续评论否定简单 clone 时间解释的充分性：F02 报告 checkout 先于线程进程约11小时；F01 报告进程在 checkout 前后启动均未加载 Hooks；见 community-evidence.md 的 V2 校勘。优先固定相同提交、会话类型、cwd、版本、环境，再收集 init 工具/技能列表、实际 Hook 事件、真实工具调用及无害文件结果，对照新 CLI 进程；仅根据证据裁决。未确认官方根因或修复。
+状态：COURSE_TEXT_PARTIAL / DOCS_SELECTED / OFFICIAL_SOURCE_READ_PARTIAL / FIXTURE_TEST_9_OF_9 / CLAUDE_RUNTIME_NOT_RUN / MODEL_AB_NOT_RUN。下一步把上述探针放入经授权的真实隔离 Claude Code 会话，验证 native Skill/tool event、配置作用域和恢复；并深入 C04 实际工作流文件，不将本次小测试升级为通用能力。
