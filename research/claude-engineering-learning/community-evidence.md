@@ -1,0 +1,68 @@
+# Claude 一线使用者、工程实践与故障记录
+
+观察日期 2026-12-02。以下为本轮重新打开原件或取得检索摘要的来源；历史链接另列待复核。保留原链接而非整帖复制，注明证据类型。所有用户自述均未独立复现；相对发布时间不强行换算。优先回到作者、真实配置及评论/嵌套回复，不用聚合摘要冒充原话。
+
+## 已重新打开的讨论及评论
+
+### C01 — [What I actually create skills for](https://www.reddit.com/r/ClaudeAI/comments/1t2h8g6/what_i_actually_create_skills_for/)
+r/ClaudeAI，rebelytics。作者自述约40项技能：重复工作先实际完成一次再固化；按客户/项目保存技术栈、业务分区与交付语言；以 meta-skill 观察会话，周期性处理改进候选，人工审查后采用。评论 AnotherSarthak 强调多模型输出统一及 JSON/语言契约。研究：经验提取与运行任务分离；维护技能版本；用输入输出验证，不用技能数量评价。
+
+### C02 — [Skills & subagents feel misaligned](https://www.reddit.com/r/ClaudeAI/comments/1qbc30u/claude_code_skills_subagents_feel_misaligned_what/)
+never_a_good_idea；主帖讨论动态技能发现与子智能体预加载之间的差异，领域知识技能包含框架惯例、测试模式与组件案例；评论对 CLAUDE.md 与技能的取舍有分歧，并链接 Boris 使用经验。属于当时版本的真实疑问。验证：比较主会话、内建与自定义子智能体的实际技能可见性、预加载与动态选择；不要假设如今仍有同一限制。
+
+### C03 — [For professionals with 1,000+ hours of Claude experience](https://www.reddit.com/r/ClaudeAI/comments/1y69iyt/for_professionals_with_1000_hours_of_claude/)
+Far-Tomatillo-4712；重新取得原帖，求助专业工作习惯、任务组织及长期使用经验。页面存在自动评论摘要，不能作为逐条人工评论的独立证据。历史归纳中有关任务分解、验收和工程专长的具体评论待定位原回复、作者及上下文。
+
+### C04 — [Claude Code/Codex 最佳工作流程](https://linux.do/t/topic/2531061)
+LINUX DO，satosh1，2026-07-06。#2 a1980881039 自述 Claude 规划/实施、Codex 审查的交替方式；#7 fom 给出 Matt Pocock 技能组合：grill-with-docs → to-prd → to-issues → implement + tdd → improve-codebase-architecture；#8 Marsjue 与 #9 satosh1 认为文档审查负担大。直接研究：各阶段的真实输入输出、设计决策、Issue 颗粒度、测试依据及人工审查成本；不可仅复制技能名。原件候选 https://github.com/mattpocock/skills ，本轮未深读。
+
+### C05 — [Claude forgets everything and acts clueless in every new project](https://www.reddit.com/r/ClaudeAI/comments/1y3lm5z/claude_forgets_everything_and_acts_clueless_in/)
+International_Train8；复杂重复技术工作中，已有记忆、技能与文件访问却不能从首轮可靠遵循既有模板。研究：区分文件存在、加载、模型可见、实际遵守与成果验收；评论提出的具体解决办法仍须逐条核对与验证。
+
+### C06 — [SDD feels heavy](https://www.reddit.com/r/ClaudeAI/comments/1y7qhf4/how_do_you_use_claude_claude_code_for_projects_do/)
+Ok-Craft-9553；规格驱动流程的负担与价值之争。研究：按需求复杂性、风险和可逆性选规格颗粒度，比较整体时间与成果，不强制每项任务完整计划。
+
+### C07 — [Using Claude Code for academic research at scale](https://www.reddit.com/r/ClaudeAI/comments/1qas3bd/using_claude_code_for_academic_research_at_scale/)
+PleasantKey；已取得原帖入口。待深读实际研究室配置、科研分工、实验结果和评论反例；不认定存在独立能力增益。
+
+### C08 — [别再让 AI Agent 乱读规则了](https://www.v2ex.com/t/1210954)
+V2EX WoJi；作者因长技能文件出现理解问题而拆分、组织路由；公开成品 https://github.com/WoJiSama/skill-based-architecture 。后续阅读实际源码、配置、触发路径、历史演化及失败案例，不能据自述认定适用所有宿主。
+
+### C09 — [Claude Code creator Boris shares his setup](https://www.reddit.com/r/ClaudeAI/comments/1q2c0ne/claude_code_creator_boris_shares_his_setup_with/)
+Reddit 转述帖已被过滤，仍有评论入口。应追溯 Boris 原始 X 帖及实际版本；不得把自动摘要、转述或评论当成作者原文。
+
+## 有详细复现记录的 GitHub Issues（已读正文/部分评论）
+
+### F01 — [#103851: 云端 routine / Project thread 技能未加载](https://github.com/anthropics/claude-code/issues/103851)
+eandrada，2026-10-20；私有单仓库、云端定时任务与 Projects beta 线程、Opus 5.5。作者记录仓库存在技能，项目 Hooks 已运行，但 /lead 或 /coder 未实际调用 Skill 而是 Bash 查找、读取文件。作者补充同日有一个线程成功调用 Skill，故为间歇性问题。其关于预启动进程早于 clone 的解释仅是假设。诊断：固定提交、版本、cwd、启动入口；记录技能清单、真实 Skill tool_use、Hook 事件；对照相同仓库的新会话。手工读文件不可计作原生加载成功。
+
+### F02 — [#103909: Projects threads 忽略项目配置](https://github.com/anthropics/claude-code/issues/103909)
+2026-10-21，报告版本 2.1.306，作者称 2.1.304 同仓库会话正常；CLAUDE.md/无作用域 rules 仍加载，但项目 hooks、deny、agents、skills、MCP 被跳过。报告对照为同一容器内从仓库目录启动 claude -p，init 清单及 hooks 正常；怀疑预启动进程 cwd，未证实。使用无害探针比较实际 deny、hook 和技能/代理发现，不以配置写入作为安全边界已生效的证明。独立 OS 沙箱仍重要。按今日文档重新确认不同云端线程支持范围，不把旧报告外推。
+
+### F03 — [#100813: 技能清单显示已加载但模型不可见](https://github.com/anthropics/claude-code/issues/100813)
+voidfreud，2.1.295；作者报告 /skills、/context 显示22项技能，主会话未见清单而子智能体可见，后续工具调用后清单才出现；/reload-plugins 后再次出现。作者提议比对期望上下文与真实交付内容；模型自报仍不能替代可信运行轨迹。诊断关注发现/注册/注入/调用各层，复测首次请求、压缩、恢复与子任务。
+
+## 本轮仅检索摘要（待全文、评论和配置）
+- F04 https://github.com/anthropics/claude-code/issues/95105 — 云端会话技能菜单缺项。
+- F05 https://github.com/anthropics/claude-code/issues/78505 — 多仓库云端会话项目配置与 CLAUDE_PROJECT_DIR。
+- F06 https://github.com/anthropics/claude-code/issues/36793 — 子目录启动与项目 hooks。
+- F07 https://github.com/anthropics/claude-code/issues/78119 — 云端私有插件 marketplace；文档与用户期望需对照。
+- F08 https://github.com/anthropics/claude-code/issues/19312 — 用户级与项目级设置加载。
+- C10 https://www.reddit.com/r/ClaudeCodeTLDR/comments/1w6ohxp/tldr_my_claude_code_setup_after_7_months_of_daily/ — 事故驱动 hooks、技能及模型路由；需找到原帖与公开仓库，不把摘要当独立证据。
+- C11 https://www.reddit.com/r/ClaudeAI/comments/1s01ey3/my_claude_code_skills_hooks_and_slash_commands/ — 实践积累与 https://github.com/JalelTounsi/claude-code-skills ；尚未深读仓库。
+- C12 https://www.reddit.com/r/ClaudeWorkflows/comments/1xng88q/workflow_claude_code_a_practical_guide_to/ — 技能、子代理与插件职责。
+
+## 前序对话线索（保留，不声称本轮已核验）
+- https://www.reddit.com/r/ClaudeAI/comments/1uhed8x/why_are_all_the_claude_code_skill_files_i_see/ — 技能质量。
+- https://www.reddit.com/r/ClaudeAI/comments/1vftrri/claude_from_a_small_business_perspective/ — 小企业。
+- https://www.reddit.com/r/ClaudeAI/comments/1vqrauh/if_claude_writes_all_my_code_what_exactly_is_my/ — 人的学习。
+- https://www.reddit.com/r/ProductManagement/comments/1uw4gau/has_claudecodex_helped_you_with_actually_getting/ — 产品工作。
+- https://www.reddit.com/r/ArtificialInteligence/comments/1s7vngf/how_are_noncoders_using_ai/ — 非程序员。
+- https://www.v2ex.com/t/1222745 — 本轮打开失败。
+- https://github.com/cipherstash/cipherpowers — 技能与子代理协同候选。
+- https://github.com/obra/superpowers 、https://github.com/EveryInc/compound-engineering-plugin — 成熟工作流候选。
+- https://www.lesswrong.com/posts/jBZStdgC3wz9Mzqxz/sector-de-slopping-ai-driven-research — 科研工作与判断力候选。
+- X 原帖及回复：Boris Cherny、Matt Pocock、Kieran Klaassen、Matt Van Horn、Simon Willison 等公开实践。待从作者真实账号/博客反向定位具体帖子、日期及评论；不编造链接或摘录。
+- 后续入口：r/ClaudeAI、r/ClaudeCode、r/ClaudeWorkflows、GitHub anthropics/claude-code Issues、LINUX DO、V2EX、Hacker News、LessWrong、X。按实际职业/操作/故障/文件词检索，不仅围绕既有概念搜索。
+
+新增条目尽量保留原帖、关键回复编号/作者、具体环境、动作、结果、争议、可复现输入、适用条件、未验证边界。后续按任务回查真实原件，避免把论坛建议直接写成全局指令。
