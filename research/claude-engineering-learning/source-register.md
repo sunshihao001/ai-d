@@ -144,8 +144,8 @@
 
 ### Claude Code Docs（9）
 
-| D42 [Create custom subagents](https://code.claude.com/docs/en/sub-agents) | 官方工程文档 | 子代理；上下文；权限 | P / 20261203-01 | 读取导言、内建角色与目录，未全读 |
-| D43 [Common workflows](https://code.claude.com/docs/en/common-workflows) | 官方工程文档 | 程序理解；Git；调试；非代码知识 | P / 20261203-01 | 读取实际开发与非代码目录示例 |
+| D42 [Create custom subagents](https://code.claude.com/docs/en/sub-agents) | 官方工程文档 | 子代理；上下文；权限 | P / 20261203-01 | 读取导言、内建角色、配置字段、worktree及启动上下文，未全读 |
+| D43 [Common workflows](https://code.claude.com/docs/en/common-workflows) | 官方工程文档 | 程序理解；Git；调试；非代码知识 | P / 20261203-01 | 读取实际开发、非代码目录、恢复会话、worktree、plan与非交互示例 |
 
 | ID / 来源 | 类型 | 主题标签 | 状态 / 批次 | 作者、日期、关联与笔记 |
 |---|---|---|---|---|
@@ -234,3 +234,4 @@ PLAN-01 从现有54条来源及上一轮中断草稿恢复 38 条新URL，共 92
 2026-12-03。本轮采用已登记URL定向打开、原课内部链接跟进、页内作者/评论定位及关联帖子/成品追踪；未执行关键词搜索，故无新增搜索词。实际时分未取得。按真实工具返回记录，非把历史候选全部提升。
 - 第一批直接打开 D19、D15、C14、B02；第二批从 D19 课程目录打开 D26/D27/D28/D29/D39；再读 D39练习、D15结果与限制、C14指定评论、B02实际组合。第三批从目录打开 D40/D41，直接打开 C15，从 C14 相关链接跟进 C17，读取 C17部分嵌套评论、D41要点、D15成功测量及 B02关联 A14。第四批直接打开 D42/D43 官方工程文档；GitHub 固定 A09 commit 读取三个新技能文件（见 artifact-cases.md）。页面推荐列表未逐条打开或纳入本轮筛选，不当新增已读条目。未观看视频、登录课程、执行练习或部署。C16、D25等未补读，原状态保留。
 本轮 7 个新URL、10个原条目补读（含A09）；当前来源表99项。Reddit原帖可见相对时间，精确发帖时刻未知；作者自述、评论争议与公开研究证据分别处理。R/P 在本批指实际读取范围，不表示完整原件或独立实证。
+补读 D42 的 isolation/frontmatter/startup context 及 D43 的 worktree/resume/plan/非交互章节；仅既有URL追加读取范围，无新增来源。
