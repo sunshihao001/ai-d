@@ -24,10 +24,12 @@
 未来批次采用日期+序号（例如 YYYYMMDD-01），记录真实检索平台、逐条查询语句/入口、访问时间、结果 ID、筛选理由、读取程度、失败及关联来源。多轮搜索逐批追加，禁止仅留下最终综合结论。
 
 ## 来源清单（按平台分组）
-### Reddit（19）
+### Reddit（20）
 
-| C14 [非程序员日常使用 Claude](https://www.reddit.com/r/ClaudeAI/comments/1vw0m4p/claude_in_your_daily_work_if_your_are_not_a/) | 职业实践讨论 | 非编码；专业工作；领域专长 | H / V3-interrupted | 上轮可见回答及中断草稿；原评论本轮未复核 |
-| C15 [营销人员将 Claude Code 用作连接系统](https://www.reddit.com/r/ClaudeCode/comments/1t52grr/marketers_using_claude_code_as_a_connected_system/) | 需求讨论 | 营销；业务关系；工作流 | H / V3-interrupted | 中断草稿；待核主帖与回复 |
+| C17 [Non coders what are you using claude for?](https://www.reddit.com/r/ClaudeAI/comments/1xzvltr/non_coders_what_are_you_using_claude_for/) | 职业与学习讨论 | 法律工作流；学习笔记；非编码 | R / 20261203-01 | LonelyImpact6986；可见部分嵌套回复；相对日期不转换 |
+
+| C14 [非程序员日常使用 Claude](https://www.reddit.com/r/ClaudeAI/comments/1vw0m4p/claude_in_your_daily_work_if_your_are_not_a/) | 职业实践讨论 | 非编码；专业工作；领域专长 | R / V3-interrupted,20261203-01 | BOOMCHACKALACK；原帖与部分真实评论，含反例；详见本轮笔记 |
+| C15 [营销人员将 Claude Code 用作连接系统](https://www.reddit.com/r/ClaudeCode/comments/1t52grr/marketers_using_claude_code_as_a_connected_system/) | 需求讨论 | 营销；业务关系；工作流 | R / V3-interrupted,20261203-01 | vendettavalley；原帖、Reebzy与作者回复；需求而非成熟系统；详见本轮笔记 |
 | C16 [零编程经验使用 Claude Code](https://www.reddit.com/r/ClaudeAI/comments/1s0krn2/can_someone_with_zero_coding_experience_actually/) | 求助与争议 | 原型；能力发展；维护 | H / V3-interrupted | 中断草稿；待复核 |
 
 | ID / 来源 | 类型 | 主题标签 | 状态 / 批次 | 作者、日期、关联与笔记 |
@@ -65,7 +67,7 @@
 
 ### GitHub（24）
 
-| A09 [Matt Pocock Skills @fe3b143](https://github.com/mattpocock/skills/tree/fe3b143d813e0d9f0b22531e4e4c5f239745d643) | 固定版本源码 | 技能；领域建模；任务依赖 | P / V3-interrupted | 上一轮真实 GitHub 返回，文件及范围见 artifact-cases.md |
+| A09 [Matt Pocock Skills @fe3b143](https://github.com/mattpocock/skills/tree/fe3b143d813e0d9f0b22531e4e4c5f239745d643) | 固定版本源码 | 技能；领域建模；任务依赖 | P / V3-interrupted,20261203-01 | 固定版本追加 tdd/code-review/implement-spec 三个原件；详见本轮笔记 |
 | A10 [Course Video Manager CONTEXT.md](https://github.com/mattpocock/course-video-manager/blob/076a5a7a182db0fe1e62971dd7a68bcadf010f1c/CONTEXT.md) | 真实领域文档 | 领域建模；业务对象；状态 | P / V3-interrupted | 上一轮真实 GitHub 返回，前8500字符 |
 | A11 [GamePointAnalytics 衍生文档](https://github.com/GamePointAnalytics/matt-pocock-skills/blob/main/docs/engineering/grill-with-docs.md) | 第三方整理候选 | 工作流；版本 | H / V3-interrupted | 中断草稿，不当作者原件 |
 | A12 [standylam 衍生文档](https://github.com/standylam/Matt-Pocock-skills/blob/main/docs/engineering/grill-with-docs.md) | 第三方整理候选 | 工作流；版本 | H / V3-interrupted | 中断草稿，不当作者原件 |
@@ -117,26 +119,33 @@
 |---|---|---|---|---|
 | B01 [Harness：Hooks、Skills 与规则](https://www.practicalsystems.io/blog/my-claude-code-harness-hooks-skills-rules-that-became-code) | 作者博客 | Hooks；故障；配置 | H / V2 | C10 作者关联文章，未深读 |
 
-### Claude Academy（13）
+### Claude Academy（16）
 
-| D19 [AI Fluency Framework and foundations](https://academy.claude.com/courses/ai-fluency-framework-foundations) | 课程/单元候选 | 协作；学习 | H / V3-interrupted | 中断轮报告/草稿；本轮未核原课；见课程台账 |
+| D39 [A closer look at Diligence](https://academy.claude.com/courses/ai-fluency-framework-foundations/a-closer-look-at-diligence) | 课程第12课 | 责任；透明；使用 | P / 20261203-01 | 公开要点及练习 |
+| D40 [Project planning and Delegation](https://academy.claude.com/courses/ai-fluency-framework-foundations/project-planning-and-delegation) | 课程第7课 | 委托；项目 | P / 20261203-01 | 公开项目练习 |
+| D41 [Effective prompting techniques](https://academy.claude.com/courses/ai-fluency-framework-foundations/effective-prompting-techniques) | 课程第9课 | 表达；反馈 | P / 20261203-01 | 公开摘要及要点 |
+
+| D19 [AI Fluency Framework and foundations](https://academy.claude.com/courses/ai-fluency-framework-foundations) | 课程/单元候选 | 协作；学习 | P / V3-interrupted,20261203-01 | 课程目录、作者及教学说明；详见本轮笔记 |
 | D20 [AI Fluency for students](https://academy.claude.com/courses/ai-fluency-for-students) | 课程/单元候选 | 学习；职业 | H / V3-interrupted | 中断轮报告/草稿；本轮未核原课；见课程台账 |
 | D21 [Teaching AI Fluency](https://academy.claude.com/courses/teaching-ai-fluency) | 课程/单元候选 | 教学；反馈 | H / V3-interrupted | 中断轮报告/草稿；本轮未核原课；见课程台账 |
 | D22 [AI Fluency for educators](https://academy.claude.com/courses/ai-fluency-for-educators) | 课程/单元候选 | 教学 | H / V3-interrupted | 中断轮报告/草稿；本轮未核原课；见课程台账 |
 | D23 [Collaborating with AI](https://academy.claude.com/collections/collaborating-with-ai) | 课程/单元候选 | 课程集合 | H / V3-interrupted | 中断轮报告/草稿；本轮未核原课；见课程台账 |
 | D24 [AI Fluency](https://academy.claude.com/collections/ai-fluency) | 课程/单元候选 | 课程集合 | H / V3-interrupted | 中断轮报告/草稿；本轮未核原课；见课程台账 |
 | D25 [Introduction to AI Fluency](https://academy.claude.com/courses/ai-fluency-framework-foundations/introduction-to-ai-fluency) | 课程/单元候选 | 课程单元 | H / V3-interrupted | 中断轮报告/草稿；本轮未核原课；见课程台账 |
-| D26 [A closer look at Delegation](https://academy.claude.com/courses/ai-fluency-framework-foundations/a-closer-look-at-delegation) | 课程/单元候选 | 委托 | H / V3-interrupted | 中断轮报告/草稿；本轮未核原课；见课程台账 |
-| D27 [A closer look at Description](https://academy.claude.com/courses/ai-fluency-framework-foundations/a-closer-look-at-description) | 课程/单元候选 | 表达 | H / V3-interrupted | 中断轮报告/草稿；本轮未核原课；见课程台账 |
-| D28 [A closer look at Discernment](https://academy.claude.com/courses/ai-fluency-framework-foundations/a-closer-look-at-discernment) | 课程/单元候选 | 鉴别 | H / V3-interrupted | 中断轮报告/草稿；本轮未核原课；见课程台账 |
-| D29 [The Description-Discernment loop](https://academy.claude.com/courses/ai-fluency-framework-foundations/the-description-discernment-loop) | 课程/单元候选 | 反馈 | H / V3-interrupted | 中断轮报告/草稿；本轮未核原课；见课程台账 |
+| D26 [A closer look at Delegation](https://academy.claude.com/courses/ai-fluency-framework-foundations/a-closer-look-at-delegation) | 课程/单元候选 | 委托 | P / V3-interrupted,20261203-01 | 第6课公开摘要、要点、练习；详见本轮笔记 |
+| D27 [A closer look at Description](https://academy.claude.com/courses/ai-fluency-framework-foundations/a-closer-look-at-description) | 课程/单元候选 | 表达 | P / V3-interrupted,20261203-01 | 第8课公开摘要、要点、练习；详见本轮笔记 |
+| D28 [A closer look at Discernment](https://academy.claude.com/courses/ai-fluency-framework-foundations/a-closer-look-at-discernment) | 课程/单元候选 | 鉴别 | P / V3-interrupted,20261203-01 | 第10课公开摘要、要点、练习；详见本轮笔记 |
+| D29 [The Description-Discernment loop](https://academy.claude.com/courses/ai-fluency-framework-foundations/the-description-discernment-loop) | 课程/单元候选 | 反馈 | P / V3-interrupted,20261203-01 | 第11课公开项目练习；详见本轮笔记 |
 
 | ID / 来源 | 类型 | 主题标签 | 状态 / 批次 | 作者、日期、关联与笔记 |
 |---|---|---|---|---|
 | D01 [Build with Claude](https://academy.claude.com/collections/build-with-claude) | 课程目录 | 课程；工程 | P / V1 | 详见 engineering-learning.md；课程全文/视频、当前运行效果未因此确认 |
 | D02 [Introduction to Agent Skills](https://academy.claude.com/courses/introduction-to-agent-skills) | 课程 | 技能；故障诊断 | P / V2 | 详见 engineering-learning.md；课程全文/视频、当前运行效果未因此确认 |
 
-### Claude Code Docs（7）
+### Claude Code Docs（9）
+
+| D42 [Create custom subagents](https://code.claude.com/docs/en/sub-agents) | 官方工程文档 | 子代理；上下文；权限 | P / 20261203-01 | 读取导言、内建角色与目录，未全读 |
+| D43 [Common workflows](https://code.claude.com/docs/en/common-workflows) | 官方工程文档 | 程序理解；Git；调试；非代码知识 | P / 20261203-01 | 读取实际开发与非代码目录示例 |
 
 | ID / 来源 | 类型 | 主题标签 | 状态 / 批次 | 作者、日期、关联与笔记 |
 |---|---|---|---|---|
@@ -150,7 +159,7 @@
 
 ### Anthropic（14）
 
-| D15 [Agentic coding and persistent returns to expertise](https://www.anthropic.com/research/claude-code-expertise) | 官方文章候选 | 领域专长；委托 | H / V3-interrupted | 中断草稿；本轮未取原文；PDF未读 |
+| D15 [Agentic coding and persistent returns to expertise](https://www.anthropic.com/research/claude-code-expertise) | 官方文章候选 | 领域专长；委托 | P / V3-interrupted,20261203-01 | 2026-06-16；原文主要结果、会话成功定义、限制；详见本轮笔记 |
 | D16 [Reflect with Claude](https://www.anthropic.com/news/reflect-with-claude) | 官方文章候选 | 反思；人的选择 | H / V3-interrupted | 中断草稿；本轮未取原文；PDF未读 |
 | D17 [How AI is transforming work at Anthropic](https://www.anthropic.com/research/how-ai-is-transforming-work-at-anthropic) | 官方文章候选 | 专业劳动；学习 | H / V3-interrupted | 中断草稿；本轮未取原文；PDF未读 |
 | D18 [Claude Code Best Practices](https://www.anthropic.com/research/claude-code-best-practices) | 官方文章候选 | 工程；工作流 | H / V3-interrupted | 中断草稿；本轮未取原文；PDF未读 |
@@ -168,11 +177,13 @@
 | D12 [Building Effective Agents](https://www.anthropic.com/engineering/building-effective-agents) | 官方工程文章 | 工作流；智能体 | H / V1 | 详见 engineering-learning.md；课程全文/视频、当前运行效果未因此确认 |
 | D13 [Effective Context Engineering](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents) | 官方工程文章 | 上下文；知识 | H / V1 | 详见 engineering-learning.md；课程全文/视频、当前运行效果未因此确认 |
 
-### Simon Willison（2）
+### Simon Willison（3）
+
+| A14 [OCR PDFs and images directly in your browser](https://tools.simonwillison.net/ocr) | 公开工具 | 浏览器；PDF；OCR；成熟劳动组合 | P / 20261203-01 | 实际取得工具页面，未执行；B02关联 |
 
 | ID / 来源 | 类型 | 主题标签 | 状态 / 批次 | 作者、日期、关联与笔记 |
 |---|---|---|---|---|
-| B02 [Hoard things you know how to do](https://simonwillison.net/guides/agentic-engineering-patterns/hoard-things-you-know-how-to-do/) | 作者指南 | 程序性知识；能力储备；组合 | H / V3-interrupted | 中断草稿，待回读 |
+| B02 [Hoard things you know how to do](https://simonwillison.net/guides/agentic-engineering-patterns/hoard-things-you-know-how-to-do/) | 作者指南 | 程序性知识；能力储备；组合 | P / V3-interrupted,20261203-01 | Simon Willison；原文含 PDF.js/Tesseract.js组合及后续应用；详见本轮笔记 |
 | B03 [Agentic Engineering Patterns](https://simonwillison.net/guides/agentic-engineering-patterns/) | 指南目录 | 工程；工作方法 | H / V3-interrupted | B02关联，待回读 |
 
 ### Claude Platform Docs（1）
@@ -219,3 +230,7 @@ PLAN-01 从现有54条来源及上一轮中断草稿恢复 38 条新URL，共 92
 - Matt Pocock grill-with-docs skills domain modelling decision records to-prd tdd interview
 - Claude AI fluency course delegation description discernment diligence AI for students learning Claude
 草稿中另列排除链接 https://www.anthropic.com/news/claude-3-7-sonnet 、https://ipo.anthropic.com/documents/us/prospectus.pdf 、https://www-cdn.anthropic.com/files/4zrzovbb/website/34783bca828d7fa331f515ced26f1c9232151b2c.pdf ，不计当前主题资料条目，未读。原始搜索完整返回/实际时间缺失。以后以实际工具返回为准。主题调用扩展见 [learning-map.md](learning-map.md)；不重复建立索引。
+## 20261203-01 实际检索批次
+2026-12-03。本轮采用已登记URL定向打开、原课内部链接跟进、页内作者/评论定位及关联帖子/成品追踪；未执行关键词搜索，故无新增搜索词。实际时分未取得。按真实工具返回记录，非把历史候选全部提升。
+- 第一批直接打开 D19、D15、C14、B02；第二批从 D19 课程目录打开 D26/D27/D28/D29/D39；再读 D39练习、D15结果与限制、C14指定评论、B02实际组合。第三批从目录打开 D40/D41，直接打开 C15，从 C14 相关链接跟进 C17，读取 C17部分嵌套评论、D41要点、D15成功测量及 B02关联 A14。第四批直接打开 D42/D43 官方工程文档；GitHub 固定 A09 commit 读取三个新技能文件（见 artifact-cases.md）。页面推荐列表未逐条打开或纳入本轮筛选，不当新增已读条目。未观看视频、登录课程、执行练习或部署。C16、D25等未补读，原状态保留。
+本轮 7 个新URL、10个原条目补读（含A09）；当前来源表99项。Reddit原帖可见相对时间，精确发帖时刻未知；作者自述、评论争议与公开研究证据分别处理。R/P 在本批指实际读取范围，不表示完整原件或独立实证。
