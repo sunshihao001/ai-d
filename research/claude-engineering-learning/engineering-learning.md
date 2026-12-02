@@ -65,3 +65,12 @@ edit allowed=0, write allowed=0, protected=2, outside=2, symlink=2, relative=2, 
 ### 8. 故障竞争假设更新
 社区 F01/F02 后续评论否定简单 clone 时间解释的充分性：F02 报告 checkout 先于线程进程约11小时；F01 报告进程在 checkout 前后启动均未加载 Hooks；见 community-evidence.md 的 V2 校勘。优先固定相同提交、会话类型、cwd、版本、环境，再收集 init 工具/技能列表、实际 Hook 事件、真实工具调用及无害文件结果，对照新 CLI 进程；仅根据证据裁决。未确认官方根因或修复。
 状态：COURSE_TEXT_PARTIAL / DOCS_SELECTED / OFFICIAL_SOURCE_READ_PARTIAL / FIXTURE_TEST_9_OF_9 / CLAUDE_RUNTIME_NOT_RUN / MODEL_AB_NOT_RUN。下一步把上述探针放入经授权的真实隔离 Claude Code 会话，验证 native Skill/tool event、配置作用域和恢复；并深入 C04 实际工作流文件，不将本次小测试升级为通用能力。
+
+## 20261203-01｜真实工程知识：子代理配置、上下文与工作目录
+D42 https://code.claude.com/docs/en/sub-agents 与 D43 https://code.claude.com/docs/en/common-workflows ，实际读取指定章节与原有示例；非安装版本或云端实测。
+- Custom subagent 是独立上下文的工作者，描述用于选择，Markdown正文为该代理的系统提示，配置用YAML frontmatter；必需 name、description，多词字段区分大小写（如 disallowedTools、maxTurns）。示例项目文件 .claude/agents/code-reviewer.md；限制 tools 为 Read、Glob、Grep。用户 ~/.claude/agents/ 与项目目录的文件通常自动重载，--add-dir 引入的额外目录及 --disable-slash-commands 会话有例外。未知字段可能被忽略，按版本用 claude --debug 和 ~/.claude/debug/<session-id>.txt 查未识别或未应用字段；不把文件合法当生效。
+- Fresh代理初始上下文含其自身指令、委托消息、适用项目指令、Git状态、预载技能等；不含父会话历史、已经调用的技能或已读文件内容。Explore/Plan及web-fetch跳过部分项目指令，具体例外见D42 What loads at startup；fork是另一机制。skills 字段预注入正文，当前文档说最多32个不同名称；并非仅允许访问该列表，需限制时查工具权限。避免默认复制所有知识；必要专业事实和证据用清晰委托及实际文件/版本指针交接。独立上下文不是独立真值。
+- isolation: worktree 指定Git独立工作目录。当前D42说明默认从仓库默认分支而不是父会话HEAD建立，正是A09 implement-spec要求明确确认集成分支基线的理由。若复用该技能需核实际checkout、branch、commit、未提交修改与集成依赖；不将worktree当操作系统沙箱。具体Git重定向限制及权限按当前宿主确认，不能推断隔离所有文件/网络/凭证。
+- D43 的实际CLI示例：claude --continue 恢复当前目录最近会话；claude --resume 或 /resume 选择；claude --worktree feature-auth 另开工作树（Git仓库至少有一提交）；claude --permission-mode plan 用于编辑前规划；git log --oneline -20 | claude -p "summarize these recent commits" 示范非交互输入。命令为文档示例，未在当前环境执行。与代码不同，普通知识文件夹或笔记库也可成为工作目录：文档说明读取工具重新访问文件时能看到新内容；不等于模型自动重新注入所有旧上下文。
+- 程序理解原有示例按项目概览→相关文件→调用链深入；调试使用实际命令、堆栈、复现步骤及偶发/稳定条件；重构关注原有行为与测试。与AI-D K-RUNTIME/K-CAP及A09的双轴审查、任务依赖图相互补充；详细成熟工作流归 [skills-and-workflows](knowledge/skills-and-workflows.md)。
+本轮只学文档和源文件，不新建测试、不运行Claude CLI、不部署。未取得用户账户、实际版本/环境；D42/D43其他章节仍待学习。
