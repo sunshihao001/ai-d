@@ -35,3 +35,14 @@
 固定 anthropics/skills@6e83444ffacecd38b93d1be8381967de84a427f6 的 SKILL.md、scripts/quick_validate.py、scripts/package_skill.py、references/schemas.md 已有 V2 原件读取记录。技术细节与边界的现行正文在 [engineering-learning.md](engineering-learning.md) 第6节；这里仅作成品定位，不重复维护。未执行官方脚本或完整评价。
 ## 后续候选
 A02/A03/A04/A05/A06/A07/A08 等均在来源登记。先核真实版本与目录、具体文件和工作链；取得充分材料才在此增加档案。
+
+## 20261203-01｜A09 追加固定版本专业文件
+仍为 mattpocock/skills@fe3b143d813e0d9f0b22531e4e4c5f239745d643，实际GitHub返回三份完整内容；原档案“未读”中对应三项已补读，其他未读边界不变。
+| 文件 | blob / 范围 | 具体机制 |
+|---|---|---|
+| skills/engineering/tdd/SKILL.md | 01eadaa34e7c9a63a67d6dc3cce1cc81b0e49985 / 3621字符 | 以公共接口seam观察行为；独立预期；单个垂直切片红→绿；拒绝实现耦合与同义测试；重构归后续评审 |
+| skills/engineering/code-review/SKILL.md | 83183e0ad36fd0eef25d37c7e483284b7e34c1f0 / 6691字符 | 固定点解析、git diff <fixed-point>...HEAD、git log <fixed-point>..HEAD；规格定位顺序：提交issue、用户指定路径、分支匹配文档；无规格跳过；仓库标准与规格两轴分别由fresh子代理审查 |
+| skills/engineering/implement-spec/SKILL.md | 73d36c23958bd04423ba3ded1c90ff0d0b858b72 / 2835字符 | spec+带阻塞关系的tickets；integration branch、每任务独立worktree与分支、合并最新集成结果、merger合并及推进frontier、最终code-review、按tracker关闭任务、清理 |
+具体迁移与边界见 [skills-and-workflows](knowledge/skills-and-workflows.md)。未调用这些技能，未创建PR或worktree；tdd引用的tests.md、mocking.md及codebase-design和宿主适配尚待深读。
+## B02/A14｜Simon Willison 的成熟功能组合
+B02文章 https://simonwillison.net/guides/agentic-engineering-patterns/hoard-things-you-know-how-to-do/ ，20261203-01实际打开正文并追踪 A14 https://tools.simonwillison.net/ocr （页面取得，未执行）。作者回顾2024年3月使用Claude 3 Opus，将已有PDF.js逐页渲染示例与Tesseract.js浏览器OCR示例作为输入，组合扫描PDF工具。文中示例包含pdfjsLib.getDocument、逐页getPage、canvas render/dataURL和OCR worker；旧示例库版本及接口不得直接当作现行API。实际复用边界为浏览器内的PDF页面图像转换与文字识别；作者报告原型成功并后续迭代，未在本项目复现。作者后来把可运行示例、博客/TIL及公开仓库作为agent可取的参考材料；文中区分WebFetch摘要与需要原始HTML时的读取方式，具体宿主行为需按版本确认。不复制全文/代码，不把历史作者使用方式直接提升为通用工程规范。知识迁移归 [professional-applications](knowledge/professional-applications.md)。
