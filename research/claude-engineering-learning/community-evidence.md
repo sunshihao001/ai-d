@@ -81,3 +81,10 @@ https://www.v2ex.com/t/1252575 ，yongyang599，2026-10-28，Larder。作者报�
 ### F01/F02 修订
 https://github.com/anthropics/claude-code/issues/103851 ：eandrada 10月21日补充 Default 与独立环境表现相同；两种启动/检出顺序均未加载项目 Hook。作者以不存在的 git tag 探针观察到预期拒绝未发生；此为报告者测试，不在真实仓库复现删除命令。
 https://github.com/anthropics/claude-code/issues/103909 ：jaylcm 10月21日补充单仓库、checkout 早于线程进程11小时仍跳过配置；不能将故障归结为 clone 时间。两条记录未提供本轮可独立验证的确定根因；真实当前版本与修复状态仍待查。结合工程正文第7/8节，以固定输入及无害事件探针区分配置、cwd、进程和宿主层。
+
+## V3 中断资料保全（PLAN-01，待原件校勘）
+上轮向用户呈现 D15 领域专长研究及 C14 职业实践摘要，但当前无法核对其原始 Web 返回。为不丢失学习方向，以下保留可恢复线索，不称本轮已读，也不将作者、数字和案例当已核事实。登记状态 H，后续先取得原帖及评论再原位校勘。
+- C14 非程序员日常工作：先前回答提及 Vegetable-Fennel7457（音响租赁客户信息转结构化活动）、Opposite_Ladder_7585（电子表格与数据库）、iamthe0ther0ne（科研R脚本与判断）、2_Banes（销售任务与工作简报）、mapsedge（Blender情境学习）、bubblesculptor（专业软件功能组合）；中断草稿还列 jrandom_42、PrimalDaddyDom69、Electronic-Award6150 的原型与生产维护争议。保留为查找评论的候选，不认定用户名和业务细节已复核。
+- C15 营销系统：草稿提到 DTC 品牌人员 vendettavalley、Shopify/Klaviyo/广告/创意、Reebzy 回复；待核其主帖、回复和成熟成品，区分需求与已实现。
+- C16 非程序员：草稿提到 TroubleH、Altruistic_Grass6108、CheesyBreadMunchyMon、bdixisndniz 等，围绕个人原型、生产架构与专业学习；先查原回复，不作定论。
+实际可核的 A09/A10 GitHub 原件读取证据已归 [artifact-cases.md](artifact-cases.md)，不混入论坛自述。学习议题按 [learning-map.md](learning-map.md) 及对应专业正文归并。
