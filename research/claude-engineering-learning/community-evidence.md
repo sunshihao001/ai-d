@@ -88,3 +88,17 @@ https://github.com/anthropics/claude-code/issues/103909 ：jaylcm 10月21日补�
 - C15 营销系统：草稿提到 DTC 品牌人员 vendettavalley、Shopify/Klaviyo/广告/创意、Reebzy 回复；待核其主帖、回复和成熟成品，区分需求与已实现。
 - C16 非程序员：草稿提到 TroubleH、Altruistic_Grass6108、CheesyBreadMunchyMon、bdixisndniz 等，围绕个人原型、生产架构与专业学习；先查原回复，不作定论。
 实际可核的 A09/A10 GitHub 原件读取证据已归 [artifact-cases.md](artifact-cases.md)，不混入论坛自述。学习议题按 [learning-map.md](learning-map.md) 及对应专业正文归并。
+
+## 20261203-01 原帖及评论实质校勘
+### C14 原帖复核
+r/ClaudeAI 作者 BOOMCHACKALACK，原帖 https://www.reddit.com/r/ClaudeAI/comments/1vw0m4p/claude_in_your_daily_work_if_your_are_not_a/ ，页面相对时间3mo ago，精确日期未知。商业分析人员询问非程序员如何将Claude/Cowork变成日常协作者。已取得原帖及部分实际评论，排除自动摘要作为独立证据。
+- Vegetable-Fennel7457：音响租赁及演出服务，客户邮件经API结构化成内部演出页，页面变化经邮件通知；电话后语音录入新信息，由API更新业务页。不是公开源码或已验系统；业务实体是演出/客户/变更/通知，身份匹配、重复事件和权限仍未知。
+- iamthe0ther0ne：科研数据分析，规划分析、R脚本、审核结果及后续步骤，保存决定与输出文件；另一回复抱怨论文文字重写成本及数字假设。dl064自述旧论文改投其他期刊格式较省时，与前者形成条件差异，不能泛化写作质量。
+- Opposite_Ladder_7585：会计人员自述用50–60份五年报表形成两个数据库、约300万记录，减少手工筛选复制。数据库类型、去重/对账与质量未公开；数据数量为自述。
+- bubblesculptor：定制产品及艺术制作，常用Excel、AutoCAD、Maya、Photoshop、Resolve中少数功能，试图合并成应用，减少导入导出。其自述过去当过程序员，因此不能称零技术背景；时间收益未验。
+- 反面/嵌套回复：jrandom_42 指出静态HTML报表分享的安全问题；PrimalDaddyDom69 指出原型转定期刷新、托管、自动化与安全的数据管线负担；Electronic-Award6150 自述能制作原型却没有托管、自动化。后续 jrandom_42 提议 Azure Static Web App 与 Azure Functions（构想，未证明已实现）；diskent 自述品牌团队制作可复用组件。专业可用原型与持续生产服务是不同交付物。
+原始评论永久链接本轮未取得，保留公开作者及原帖定位；其他评论仍未全部读。
+### C15 营销系统需求复核
+https://www.reddit.com/r/ClaudeCode/comments/1t52grr/marketers_using_claude_code_as_a_connected_system/ ，vendettavalley（DTC食品品牌独立营销人员）称已用Claude Chat及Code做Shopify Liquid区块，希望将品牌、客户、历史表现及营销框架连接至跨研究、文案、布局与邮件生产的工作区。Reebzy回复认为缺少整合且部分技能编写者不懂营销，自己正在建；原作者回复也在尝试。没有公开成熟系统、配置或产出，归为未满足需求和专业问题发现，不算已解决方案。
+### C17 新关联讨论
+https://www.reddit.com/r/ClaudeAI/comments/1xzvltr/non_coders_what_are_you_using_claude_for/ ，LonelyImpact6986，页面相对时间显示数小时前，但抓取/真实发布时间不明，不换算。Shark_Atl3201 自述人身伤害律师通过Artifact跟踪案件索赔到解决的业务、计算和客户数据邮件；not-the-shark追问实例，bb0110提出客户隐私，作者称本地私有运行（未经技术核验，不能推断合法/安全）。MajesticKittyPaws称用讲义与转录生成注释笔记，blackshadow称Claude Code接入Obsidian并关联作业相关笔记；讨论还提及语音与NotebookLM替代方式。学习对象是情境学习、领域文档及隐私边界，尚无公开源码或学习成效验证。仅部分评论已读，未把自动摘要当人工观点。
