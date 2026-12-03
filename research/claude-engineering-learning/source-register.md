@@ -324,3 +324,22 @@ A运行178d2f01-3278-8321-bb91-4a1b7fe75bc4，2026-12-03 06:06 CST完成，基�
 
 ## 20261203-05｜定向原件阅读
 2026-12-03；既有A18/A09/D56定向读取，无新增关键词搜索或来源ID。A18 GitHub mriffle 固定ac9f37d0a90c47ac9e46825f5fae1bbfd983da00，递归树及6份文件范围见artifact-cases，P；A09 Matt Pocock 固定fe3b143d813e0d9f0b22531e4e4c5f239745d643，2份参考全文，P；D56 Anthropic访谈Ussama Baggili，公开正文第14–94行，P，日期未显示，厂商/受访者自述，未取得插件或独立结果。A18/A09许可证正文未核；无运行、安装、实验。04批次Haytham已有固定版本及档案，保留原记录，不重复计数。
+
+## 20261203-06｜全球学习生态 V1 首批
+实际检索词：Claude Code learning journey lessons learned Simon Willison 2025 2026 agentic engineering；Claude Code 学習 使い方 振り返り Zenn 実践；Claude Code опыт обучения ошибки практика Habr；Claude Code 学习 复盘 实践 知乎 掘金 B站；Claude learning workflow non coding professional experience Substack Reddit YouTube X；site:simonwillison.net agentic engineering patterns learning code understanding cognitive debt；site:zhihu.com Claude Code 学习 复盘 经验；site:juejin.cn Claude Code 实践 复盘 学习；site:x.com Claude Code learning workflow Boris Cherny；site:substack.com Claude learning AI Ethan Mollick expertise learning。2026-12-03，时分未知。新增定位采用 LE06-xx 批次键，非另建体系；既有B03/D15重复不新增。
+| 来源键 | 原件 | 作者/日期/平台 | 状态及范围 |
+|---|---|---|---|
+| LE06-01 | https://zenn.dev/yasutomo7974/articles/from-claude-code-dependency-to-self-reliant-git | YASU 2026-08-05 Zenn | P 正文14–60行，个人自述 |
+| LE06-02 | https://zenn.dev/mika_and_coco/articles/claude-code-diary-15-summary | mika_and_coco 2026-08-23 Zenn | P 18–72行，系列总结，前14篇未读 |
+| LE06-03 | https://habr.com/en/articles/1017110/ | Maslennikovig 2026-03-30 Habr | P 18–153行，作者自述，仓库/评论未核 |
+| LE06-04 | https://zenn.dev/eiger_inc/articles/3aaff2ae68942c | mrstsgk 2026-08-27 Zenn | P 15–122行，学习日志案例 |
+| LE06-05 | https://feeds.simonwillison.net/guides/agentic-engineering-patterns/interactive-explanations/ | Simon Willison 博客 日期未知 | S 检索摘录，B03子章，原文待补 |
+| LE06-06 | https://www.reddit.com/r/ClaudeAI/comments/1s5vsz7/tutorials_to_support_non_coding_use_cases/ | Reddit 2026-03-28 作者未知 | B 原帖打开失败，搜索返回主帖及2回复，医疗业务学习需求非成果 |
+| LE06-07 | https://www.bilibili.com/video/BV1oHNv6kEqM/ | 大力Thinking 2026-07-15 B站 | S 简介，视频/评论/仓库待核 |
+| LE06-08 | https://www.youtube.com/watch?v=kZu1eC72bqk | Tenex 2026-03-27 YouTube | S 简介/章节，非编码技能，未看视频 |
+| LE06-09 | https://www.youtube.com/watch?v=Hth_tLaC2j8 | Claude 2026-06-08 YouTube | S 简介/章节，开发者访谈 |
+| LE06-10 | https://juejin.cn/post/7640861434298466354 | 刘琦472 2026-05-19 掘金 | S 失败与工具候选，未核源码 |
+| LE06-11 | https://juejin.cn/post/7621905728757284910 | 进击的尘埃 2026-03-28 掘金 | S 配置经验候选 |
+| LE06-12 | https://x.com/Av1dlive/status/2063593645404791277 | Avid 6月7日 X | S 二手访谈片段，非Boris原帖 |
+| LE06-13 | https://arnoldkling.substack.com/p/ai-links492026?action=share | Arnold Kling 2026-04-09 Substack | S 转引Mollick，待原文 |
+其他相关候选（S，作者/日期以页面为准，未深读）：https://zenn.dev/biglat80/articles/claude-code-first-night-setup-log；https://zenn.dev/cscloud_blog/articles/csc-claude-code-study-session-02；https://zenn.dev/appare/articles/claude-code-101-01-what-is-claude-code；https://zenn.dev/appare/articles/claude-code-in-action-course-japanese；https://zenn.dev/frontendflat/articles/acc1095edc0d6d；https://habr.com/en/articles/1101360/；https://habr.com/ru/amp/publications/1033416/；https://post.smzdm.com/p/am9xdlx4/；https://x.com/i/trending/2025964423219704319（自动摘要，不作原帖）；https://feeds.simonwillison.net/guides/agentic-engineering-patterns/better-code/；https://feeds.simonwillison.net/guides/agentic-engineering-patterns/what-is-agentic-engineering/；https://feeds.simonwillison.net/guides/agentic-engineering-patterns/code-is-cheap/；https://simonwillison.net/guides/agentic-engineering-patterns/how-coding-agents-work/。D15及其PDF派生重复。未获得知乎直接结果、视频字幕、X原作者正文或独立效果；未重新检索HN、科研教育。许可证未核。未重算全库来源总数。
