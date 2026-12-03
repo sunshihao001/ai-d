@@ -112,3 +112,7 @@ Haytham c00da8d583ec0e5fb2e9093120aeca1c9a92ce89：report-synthesizer 8000–950
 
 ## 20261203-LE-V1｜真实AI学习者认知逆向
 LE-V1-YJ Yue-Jiang/transformer-tutorial@7e8f32d962be427ad6dc03d448fe453fc7fc8bf1：README、PROGRESS、day01/03/07/10/reflection.md 正文读取；目录核查含exercise/test/skeleton/check，未读检查器实现。README规定手打、限制高层API、已学组件可复用、30分钟卡住问提示、测试后Claude审查与why问题。进度1–10完成、11未勾选；loss 3.4→0.106为记录非独立复现。LE-V1-Atlas armanakh/atlas-of-intelligence@26a17c5cc313e1cd6c8e10db20a7c7ebf8396cde：README网页、backend/app/schemas/curriculum.py、learner_api.py 全文；5 tracks/17 phases/334 topics为README声明，ZIP未解包。Topic稳定ID、多个track、单phase、objectives、prerequisite_groups requires_all、related/exercise/project/resource IDs；学习状态、confidence1–5、scope、notes、updated_at分离。README声明组间OR组内AND、Solid满足先决、缺评估unknown、相关关系不影响准备度、准备度不阻断探索；运行实现尚未核。MIT页面声明，未安装。
+
+
+## 20261203-LE-V2｜依赖机制与认知反馈
+Atlas@26a17c5cc313e1cd6c8e10db20a7c7ebf8396cde backend/app/dependency.py 全文：release与learner绑定，no_autoflush只读，Solid满足、缺失/null未知、其他状态不满足；组内AND组间OR，无组ready，空组报错；直接先决/后续、递归祖先/后续、横向related分离，visited限制循环。祖先为替代路径并集非必修集合。ZIP blob d6659555c923f45fd803d854b9a962f413318c53 40976字节，GitHub Fetch拒绝非UTF8，未解包。姜岳@7e8f32d962be427ad6dc03d448fe453fc7fc8bf1 day02/04/05/06/08/09 reflection各前3500字符，check.py前3500/6351字符：组件映射、pytest按类执行-x、返回码0 pass、输出含NotImplementedError todo否则fail；未核后段或运行。

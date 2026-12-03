@@ -374,3 +374,7 @@ D56证据纠正：05批次原始网页读取记录不足，不能追认当时已
 
 ## 20261203-LE-V1｜真实AI学习者认知逆向
 LE-V1 2026-12-03：定向重开 https://www.reddit.com/r/learnmachinelearning/comments/1xhn0oz/my_self_study_progress_bar_so_far/ 0–454行，https://www.reddit.com/user/Charming-Ad-4323/ 相关公开学习记录79–386行，https://www.reddit.com/r/learnmachinelearning/comments/1xxpj44/ml_curriculum/ 0–109行；查询 "Charming-Ad-4323" machine learning self study ChatGPT reddit 无额外有效结果；沿作者链接 https://github.com/armanakh/atlas-of-intelligence README 190–310行及固定源码见artifact-cases。Reddit相对日期缓存不一致，不强定绝对日期，许可未核。姜岳2026-07-15 https://yuejiang.org/2026/07/15/transformer-implementation/ 0–43行，固定GitHub原件范围见artifact-cases，许可未核。作者自述、文件设计与迁移推论分离。A/B/D/E本轮未核新run。
+
+
+## 20261203-LE-V2｜依赖机制与认知反馈
+20261203-LE-V2 定向GitHub读取Atlas固定树、dependency.py全文及ZIP blob访问失败（非UTF8）；姜岳固定六日反思及checker各前3500字符，原件坐标见artifact-cases。无新增外部人物搜索、未核许可、未运行、未接收新A/B/D/E。
