@@ -382,3 +382,7 @@ LE-V1 2026-12-03：定向重开 https://www.reddit.com/r/learnmachinelearning/co
 
 ## 20261203-LE-V3｜实际专业学习
 LE-V3 2026-12-03：定向打开 Anthropic Applied AI团队2025-09-29 https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents 正文42–132行；Lewis等2020/2021 v4 https://arxiv.org/abs/2005.11401 摘要16–19行，未读论文全文。GitHub固定原件路径及读取范围见artifact-cases；raw ZIP拒绝二进制。许可未核；无新增学习者搜索，A/B/D/E未核，未运行。
+
+
+## 20261203-LE-V4｜知识增强与专业证据
+LE-V4 2026-12-03：Lewis等 arXiv:2005.11401v4 2021-04-12 https://arxiv.org/html/2005.11401 61–75、86–135、175–245行摘录及PDF首页/图1，非全文；页面arXiv perpetual non-exclusive license。查询 site:reddit.com learnmachinelearning "ChatGPT" "self study" learning machine learning project；实际返回评论摘录 https://www.reddit.com/r/learnmachinelearning/comments/1k8hi6a (2025-04-29)、https://www.reddit.com/r/learnmachinelearning/comments/1l31oz1 (2025-06-04)、https://www.reddit.com/r/learnmachinelearning/comments/1r8aovv/mastering_math_and_cs_geared_toward_ml/ (2026-02-18/19)，匿名自述，未核作者历史/成品/许可。GitHub定向固定原件见artifact-cases，容器raw ZIP DNS失败。A/B/D/E未核新run。

@@ -120,3 +120,7 @@ Atlas@26a17c5cc313e1cd6c8e10db20a7c7ebf8396cde backend/app/dependency.py 全文�
 
 ## 20261203-LE-V3｜实际专业学习
 LE-V3：Atlas固定26a17c5cc313e1cd6c8e10db20a7c7ebf8396cde raw ZIP再试仍拒绝二进制；tests/test_dependency_engine.py前8500字符，fixture覆盖Solid低信心仍ready、高信心Learning不满足、缺失unknown、AND/OR、祖先并集、related隔离、循环终止、空组异常；真实课程集成测试路径由环境变量指定，缺包skip，未运行。姜岳固定7e8f32d962be427ad6dc03d448fe453fc7fc8bf1六日反思及check.py剩余3500字符后全部补读；checker默认首失败或todo停止，--all继续，reset确认y后覆盖练习，全部通过提示Claude审查。day08/exercise.py与day09/test_day09.py全文读取；后者检查token往返、窗口位移、随机复现、参数变化、200步固定batch损失<1；未运行，不证明泛化。
+
+
+## 20261203-LE-V4｜知识增强与专业证据
+Atlas@26a17c5cc313e1cd6c8e10db20a7c7ebf8396cde tests/test_dependency_engine.py剩余8500字符后补齐：release隔离、不autoflush、真实包缺失skip。backend/app/importer.py前12500及末10500字符：六文件契约、压缩及解压25MiB限制、CRC、UTF8、ID引用、双registry一致、显式先决决定、事务导入、重复digest策略、退役ID禁止复用、已有学习状态冲突回滚。中段未读。容器curl raw ZIP DNS失败，仍未解包。A16@e975426b0050eb98b88b7afb3f3705d2cba5abca demo-analysis/findings/0001-group-aliased-with-cohort.md全文返回（尾有接口杂文），scripts/figures/plot_group_x_cohort_confound.py前8500/10562，results/confounding_stats.json全208及results/crosstab_group_x_cohort.csv全95。图脚本从metadata筛40样本、检查列/来源标签/总数、重排列联表，V从JSON读取而非重算；原始统计生成程序及metadata未读。A18@ac9f37d0a90c47ac9e46825f5fae1bbfd983da00 hooks/guard_findings.py 12000至末尾补读：状态读取失败时签署gate拒绝，布局缺标记跳过，Write/Edit片段模式匹配，检查图例/图/链接/路径；非科学有效性验证。未运行。

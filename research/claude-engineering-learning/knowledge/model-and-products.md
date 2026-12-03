@@ -14,3 +14,7 @@ D16 反思功能为2026-07-09官方发布时的beta能力及条件说明；报�
 
 ## 20261203-LE-V3｜实际专业学习
 LE-V3：姜岳day08/exercise.py实际GPT forward：idx(B,T)→embed→blocks→ln_f→lm_head logits(B,T,V)，targets可选，提供时展平计算交叉熵；forward不执行参数更新。实际代码未绑定embedding与lm_head权重，不能将反思中的weight tying当实现。参数知识、输入条件、外部存储及宿主检索分别表征。Lewis等RAG 2020/2021 v4摘要：预训练seq2seq参数记忆与Wikipedia密集索引非参数记忆，序列级/逐token检索条件两方案；不等于所有现代RAG。Anthropic 2025-09-29上下文工程原文：运行时按需读取、预检索混合、摘要、外部笔记及子代理；不等于ChatGPT闭源实现。推论：固定参数下新增上下文改变条件概率而非自动训练；保存、检索、装入、理解、应用、验收分别检查。
+
+
+## 20261203-LE-V4｜知识增强与专业证据
+RAG原论文v4 §2、3开头、4.4–4.5：DPR双编码器内积MIPS，BART-large 400M，训练负边缘对数似然，固定文档编码器及索引、更新query encoder与generator；Sequence对整序列按文档边缘化，Token对每token边缘化同一候选集合，非逐token联网。2018-12 Wikipedia切100词约2100万段，FAISS HNSW，训练k=5/10。Table6 RAG-Token NQ BM25/冻结/学习29.7/37.8/43.5，FEVER2 91.6/89.4/90.6；实体词匹配可能更适合，非普遍排名。82职位索引替换2016/2018匹配70%/68%，错配12%/4%；外部更新不保证正确。相关性、证据支持、方法适用性分开；精确标识符与语义检索按任务选择是迁移推论。
