@@ -321,3 +321,6 @@ A运行178d2f01-3278-8321-bb91-4a1b7fe75bc4，2026-12-03 06:06 CST完成，基�
 
 ## 20261203-04｜Haytham 专业劳动吸收
 20261203-04：前轮通过 GitHub 定向读取（无关键词搜索），Haytham arslan70，固定 c00da8d583ec0e5fb2e9093120aeca1c9a92ce89，提交2026-07-27，README声明MIT；读取README、VISION前12000字符、idea-analyst前6500字符、idea-scout及feasibility-screener正文、invoice-reconciler报告前6500字符。路径及URL见artifact-cases；作者自述、设计规范、案例报告与本项目推论分开，未独立核市场或运行。
+
+## 20261203-05｜定向原件阅读
+2026-12-03；既有A18/A09/D56定向读取，无新增关键词搜索或来源ID。A18 GitHub mriffle 固定ac9f37d0a90c47ac9e46825f5fae1bbfd983da00，递归树及6份文件范围见artifact-cases，P；A09 Matt Pocock 固定fe3b143d813e0d9f0b22531e4e4c5f239745d643，2份参考全文，P；D56 Anthropic访谈Ussama Baggili，公开正文第14–94行，P，日期未显示，厂商/受访者自述，未取得插件或独立结果。A18/A09许可证正文未核；无运行、安装、实验。04批次Haytham已有固定版本及档案，保留原记录，不重复计数。
