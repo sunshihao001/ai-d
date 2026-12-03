@@ -364,3 +364,7 @@ D56证据纠正：05批次原始网页读取记录不足，不能追认当时已
 
 ## 20261203-10｜论文与数字人文
 2026-12-03，定向打开LE07-01/02及检索 David M Berry vibe decoding critical code studies workbench ELIZA original github。STORM https://aclanthology.org/2024.naacl-long.347/ 摘要57–60行，PDF访问BLOCKED；Co-STORM https://arxiv.org/abs/2408.15232 v2摘要及https://arxiv.org/pdf/2408.15232 实际返回0–212行（39页中前3页部分），Yucheng Jiang等2024-10-17，未读全。Anthropic LE07-02补读52–64及204–299行，附录未取得。LE10-01 David M Berry 2026-02-08 https://stunlaw.blogspot.com/2026/02/vibe-decoding-building-critical-code.html 搜索摘录，直接打开BLOCKED；作者LinkedIn https://www.linkedin.com/posts/dmberry_vibe-decoding-building-the-critical-code-activity-7426408489813606400-iCjS 搜索正文及一条短评论。LE10-02 https://vector-humanities.github.io/ 项目团队公开页面搜索正文，ELIZA/Melville/Spacewar/SHRDLU研究台，未核源码。LE10-03 https://link.springer.com/article/10.1007/s00146-026-03086-7 Marino等2026-06-11，同行评议论文摘要及部分引言（另PDF搜索首页），全文未读。LE10-04 https://critical-code-studies.github.io/ 项目方法及作品列表搜索正文。许可未核；不将搜索摘录标为全文。Co-STORM三个源码范围见artifact-cases。
+
+
+## 20261203-V3｜真实学习者定向复核
+本轮直接打开既有URL，无新增关键词搜索。LE-V3-01 姜岳，2026-07-15，个人博客 https://yuejiang.org/2026/07/15/transformer-implementation/ ，实际取得0–43行，作者自述Claude Code自学GPT式Transformer；链接成品 https://github.com/Yue-Jiang/transformer-tutorial ，本轮未重核源码版本、许可、截图或评论。LE-V3-02 gautai96及John6666，2025-06-18，Hugging Face论坛 https://discuss.huggingface.co/t/feeling-lost-when-starting-this-course/159823 ，实际取得0–40行，原帖及回复2；学习目标与课程深度错配，非独立能力评价，许可未核。A/B/D/E新运行正文未取得，BLOCKED。此前未归档材料不追认已读。
