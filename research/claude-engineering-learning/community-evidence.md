@@ -102,3 +102,17 @@ r/ClaudeAI 作者 BOOMCHACKALACK，原帖 https://www.reddit.com/r/ClaudeAI/comm
 https://www.reddit.com/r/ClaudeCode/comments/1t52grr/marketers_using_claude_code_as_a_connected_system/ ，vendettavalley（DTC食品品牌独立营销人员）称已用Claude Chat及Code做Shopify Liquid区块，希望将品牌、客户、历史表现及营销框架连接至跨研究、文案、布局与邮件生产的工作区。Reebzy回复认为缺少整合且部分技能编写者不懂营销，自己正在建；原作者回复也在尝试。没有公开成熟系统、配置或产出，归为未满足需求和专业问题发现，不算已解决方案。
 ### C17 新关联讨论
 https://www.reddit.com/r/ClaudeAI/comments/1xzvltr/non_coders_what_are_you_using_claude_for/ ，LonelyImpact6986，页面相对时间显示数小时前，但抓取/真实发布时间不明，不换算。Shark_Atl3201 自述人身伤害律师通过Artifact跟踪案件索赔到解决的业务、计算和客户数据邮件；not-the-shark追问实例，bb0110提出客户隐私，作者称本地私有运行（未经技术核验，不能推断合法/安全）。MajesticKittyPaws称用讲义与转录生成注释笔记，blackshadow称Claude Code接入Obsidian并关联作业相关笔记；讨论还提及语音与NotebookLM替代方式。学习对象是情境学习、领域文档及隐私边界，尚无公开源码或学习成效验证。仅部分评论已读，未把自动摘要当人工观点。
+
+## 20261203-02｜科研与非编码实践补读
+### C07 科研工作规模化讨论
+原帖作者 PleasantKey，自述CS博士生，页面显示约10个月前（准确日期未知）。其拟建的研究团队是构想，不是已完成的系统。作者实际问题：探索性科研代码与生产软件的质量目标不同；需要明确研究假设、可追溯性、易改动与探索速度，避免模型在未确定问题时直接做复杂实现。其角色分工设想不证明已经运行。
+实际回复（部分，评论永久链接可从原帖回查）：
+- RemarkableGuidance44 自述用docs/tasks及按请求分类的文件夹做触发式工作组织；作者回复表示希望与已有类似实践的人合作，从小范围起步。
+- blackholesun_79 社会科学研究者自述用Dust组织研究角色；报告模型下架、Claude对话压缩、文档管理及长文搜索限制使团队分散到多个平台。作者据此区分研究环境建设与研究代码质量两个问题。具体配置未公开在已读段落。
+- SkillNo8523 自述用Claude Code在VS Code编辑LaTeX/Markdown硕士论文；没有公开论文或独立效率数据。BidWestern1056 指出LLM在异常处理时生成随意填充值会损害研究数据，关联A28；不能把防崩溃等同数据正确。
+- Due_Pickle1627 推荐A15/A17，指出它们只覆盖部分角色；Initial_Jury7138自述创意职业前端A29并推荐A30/A31。均非独立验证。
+其他关联链接见来源登记X02/X03、B04、D53/D54、H08。原帖和上述回复真实取得；未读完全部评论及关联成品。
+### C16 零编程经验能否建设项目
+TroubleH原帖询问完全无代码背景能否建设小项目；不是作者已成功案例。Altruistic_Grass6108强调分布式系统、架构与生产质量，CheesyBreadMunchyMon提出把可操作原型作为真实需求表达交给工程师；bdixisndniz建议借实际项目组件和安全审查学习。
+hucareshokiesrul自述有开发经验、通过讨论应用机制和未知约束学习，也担忧未被AI主动发现、自己又不会问的问题；firetruckpilot自述系统架构背景，以数据流/用户流图、任务讨论、Linear issue及专业代理配合，强调CLAUDE.md指令冲突与分文件规格；iThunderclap自述UX背景、借多个AI与教程学习云端、Git分支及文档，不会写代码，但未提供可核源码于所读段落。专业背景不是零知识。评论者要求实际GitHub证据的质疑须保留，不以赞同数量当成普遍结论。
+本轮不读取或依赖自动TLDR的总结，不测试评论者网站，不把上述自述当生产安全或独立能力证明。学习归professional-applications。
