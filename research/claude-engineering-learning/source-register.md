@@ -378,3 +378,7 @@ LE-V1 2026-12-03：定向重开 https://www.reddit.com/r/learnmachinelearning/co
 
 ## 20261203-LE-V2｜依赖机制与认知反馈
 20261203-LE-V2 定向GitHub读取Atlas固定树、dependency.py全文及ZIP blob访问失败（非UTF8）；姜岳固定六日反思及checker各前3500字符，原件坐标见artifact-cases。无新增外部人物搜索、未核许可、未运行、未接收新A/B/D/E。
+
+
+## 20261203-LE-V3｜实际专业学习
+LE-V3 2026-12-03：定向打开 Anthropic Applied AI团队2025-09-29 https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents 正文42–132行；Lewis等2020/2021 v4 https://arxiv.org/abs/2005.11401 摘要16–19行，未读论文全文。GitHub固定原件路径及读取范围见artifact-cases；raw ZIP拒绝二进制。许可未核；无新增学习者搜索，A/B/D/E未核，未运行。

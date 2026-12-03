@@ -116,3 +116,7 @@ LE-V1-YJ Yue-Jiang/transformer-tutorial@7e8f32d962be427ad6dc03d448fe453fc7fc8bf1
 
 ## 20261203-LE-V2｜依赖机制与认知反馈
 Atlas@26a17c5cc313e1cd6c8e10db20a7c7ebf8396cde backend/app/dependency.py 全文：release与learner绑定，no_autoflush只读，Solid满足、缺失/null未知、其他状态不满足；组内AND组间OR，无组ready，空组报错；直接先决/后续、递归祖先/后续、横向related分离，visited限制循环。祖先为替代路径并集非必修集合。ZIP blob d6659555c923f45fd803d854b9a962f413318c53 40976字节，GitHub Fetch拒绝非UTF8，未解包。姜岳@7e8f32d962be427ad6dc03d448fe453fc7fc8bf1 day02/04/05/06/08/09 reflection各前3500字符，check.py前3500/6351字符：组件映射、pytest按类执行-x、返回码0 pass、输出含NotImplementedError todo否则fail；未核后段或运行。
+
+
+## 20261203-LE-V3｜实际专业学习
+LE-V3：Atlas固定26a17c5cc313e1cd6c8e10db20a7c7ebf8396cde raw ZIP再试仍拒绝二进制；tests/test_dependency_engine.py前8500字符，fixture覆盖Solid低信心仍ready、高信心Learning不满足、缺失unknown、AND/OR、祖先并集、related隔离、循环终止、空组异常；真实课程集成测试路径由环境变量指定，缺包skip，未运行。姜岳固定7e8f32d962be427ad6dc03d448fe453fc7fc8bf1六日反思及check.py剩余3500字符后全部补读；checker默认首失败或todo停止，--all继续，reset确认y后覆盖练习，全部通过提示Claude审查。day08/exercise.py与day09/test_day09.py全文读取；后者检查token往返、窗口位移、随机复现、参数变化、200步固定batch损失<1；未运行，不证明泛化。
