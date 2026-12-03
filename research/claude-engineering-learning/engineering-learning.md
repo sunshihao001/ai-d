@@ -74,3 +74,11 @@ D42 https://code.claude.com/docs/en/sub-agents 与 D43 https://code.claude.com/d
 - D43 的实际CLI示例：claude --continue 恢复当前目录最近会话；claude --resume 或 /resume 选择；claude --worktree feature-auth 另开工作树（Git仓库至少有一提交）；claude --permission-mode plan 用于编辑前规划；git log --oneline -20 | claude -p "summarize these recent commits" 示范非交互输入。命令为文档示例，未在当前环境执行。与代码不同，普通知识文件夹或笔记库也可成为工作目录：文档说明读取工具重新访问文件时能看到新内容；不等于模型自动重新注入所有旧上下文。
 - 程序理解原有示例按项目概览→相关文件→调用链深入；调试使用实际命令、堆栈、复现步骤及偶发/稳定条件；重构关注原有行为与测试。与AI-D K-RUNTIME/K-CAP及A09的双轴审查、任务依赖图相互补充；详细成熟工作流归 [skills-and-workflows](knowledge/skills-and-workflows.md)。
 本轮只学文档和源文件，不新建测试、不运行Claude CLI、不部署。未取得用户账户、实际版本/环境；D42/D43其他章节仍待学习。
+
+## 20261203-02｜实际科研工作流的工程条件与失败证据
+A16 uw-maccosslab/manuscript-findings-workflow@e975426b0050eb98b88b7afb3f3705d2cba5abca；真实文件、版本和读入范围见artifact-cases。
+- 工程与项目数据分离：demo-analysis/CLAUDE.md由插件init写入；插件作者声明agents/skills/commands/hooks/lib在findings-workflow插件，项目保留数据与研究产物。state/workflow.json记录stage4、完整性签署、具体data_version、QC报告及project-uv环境（Python最低3.11、.venv/bin/python）。历史会话开头显示Python3.12.3、Claude Code2.1.273、插件0.5.1。不能由文件声明推出所有运行条件已满足。
+- 真实失败：findings-workflow-transcript-part1.txt 1–110行返回显示init阶段PreToolUse:Bash、PreToolUse:Write、PostToolUse:Write多次ENOENT/posix_spawn，标记non-blocking，后续Write仍成功。事实是Hook命令启动失败、工作继续；根因（路径、缺失文件、解释器、插件安装、权限等）未定位，不能断言哪项保护失效或后来已修复。故障诊断需核当时实际配置来源、事件、命令路径、工作目录、可执行文件及退出/失败策略，重现具体事件并回读真实效果。当前只学习该公开记录，不运行修复。
+- 配置/运行/结果证据分离：CLAUDE.md可要求逐次验证和数据完整性控制；实际签署记录不等于科学结论已复现。findings/0001保留未提交脚本及部分空provenance，三类复现状态未尝试；不能将工作流预期当实际结果。专业数据知识和限制传递见professional-applications，实际技能与依赖见skills-and-workflows。
+- 上下文及计算装配：项目指导按图族分派代理、只返回简洁判定和文件路径，预处理结果在共享位置保存后供下游载入，避免重复计算与上下文膨胀。此为实际项目指导中的设计，未核完整运行记录。A18插件实现、依赖锁及完整会话后续选读。
+本轮不新建实验、运行Claude、安装插件或修改用户环境。
