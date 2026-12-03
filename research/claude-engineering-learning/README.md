@@ -31,3 +31,5 @@
 
 ## 当前接力
 20261203-02 实质学习：D19基础第1–5课及D20五个教学单元公开文字、D16反思发布说明、C07/C16原帖及部分回复、A09四份工程参考文件、A15科研构想/创造/记录部分原件、A16真实科研项目与历史运行记录。新增39项来源（含候选），累计138；更新7项旧来源。专业知识原位深化，现行进度与接力见 [learning-map.md](learning-map.md)，证据位置见 [source-register.md](source-register.md) 与 [artifact-cases.md](artifact-cases.md)。后续优先真实专业成品及具体学习缺口；保留开放思想与成熟劳动学习，不自行实验、不合并main、不改账户或调度。
+
+20261203-03 接收归并：动态学习情境作用域、Haytham专业产物职责、A18科研证据依赖归入既有正本；课程台账状态修正。具体来源与未核边界见source-register、artifact-cases及learning-map。不新增平行体系。

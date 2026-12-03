@@ -316,3 +316,5 @@ PLAN-01 从现有54条来源及上一轮中断草稿恢复 38 条新URL，共 92
 - Claude Code non coding professional workflow actual case study scientist researcher Claude Anthropic blog
 实际返回的相关来源已登记A16/A19–A27、D55–D59、Y03/Y04；D15的语言/区域参数URL与D37/D38 PDF页内命中、D18、A21/A23 README路径为同一已登记来源的派生/重复，不另建来源ID。PDF仅登记搜索命中，未打开或分析。进一步通过GitHub连接器读取A16固定提交及实际项目文件、会话选段，见artifact-cases。A18为README直接关联插件，未读。C07评论中的A17/A28–A31、D53/D54、X02/X03、B04、H08为实际关联线索，未打开原件；推荐区其他帖子未纳入筛选，不计已读。保留相对日期，不推算精确发布日期；无视频、实验或部署。
 本轮新增39条来源（包括原课、已读成品及待读候选），更新7项旧条目，累计138项。源状态以本轮真实读取范围为准；不把搜索摘要或原作者自述当作独立证据。
+## 20261203-03｜接收批次（非新增外部搜索）
+A运行178d2f01-3278-8321-bb91-4a1b7fe75bc4，2026-12-03 06:06 CST完成，基线e58c9b60；B运行0adf75ca-59c8-8330-a1af-fb2277f22935，06:17完成；D运行02c24b0a-5e6c-8322-995b-754af2f7548c，06:49完成，无新增理论；E运行2ee8f36b-9ce8-8332-897b-19e5332386ec，08:01完成，正文截断BLOCKED。前序C实际取得A/B/D结果，B在汇总输出中截断，故不声称本次完整复核B。现行基线ec5a0bcd；D20已有正本，接收动态情境作用域增量。A任务批次20261203-A-D20-03定向读取D48/D49/D52公开摘要/练习，作者Rick Dakan、Joseph Feller、Anthropic，2025版权CC BY-NC-SA 4.0；非视频/认证。Haytham README为A报告的读取证据，MIT声明、固定版本未核；agents及AI-Research-SKILLs/21-research-ideation访问失败。A18 README为前序C报告，blob及许可见artifact-cases；本轮未重新打开外部原件，保持来源主张与独立核验区别。不增加重复来源ID，不重算来源数量。下一步核Haytham实际产物及A18实现。

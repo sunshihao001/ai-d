@@ -80,3 +80,7 @@ https://github.com/uw-maccosslab/manuscript-findings-workflow 固定e975426b0050
 | findings-workflow-transcript-part1.txt | fba1abf84b7bf84c78162b3d6f10a79d0e098556 / 1–110行返回4787字符 | v2.1.273/Opus4.8历史会话、init及实际非阻断Hook ENOENT |
 具体案例：manifest 1–5为限制，7为高分类表现但受混杂限制；发现0001保存三个偏差校正Cramér's V（0.515/0.620/0.828），对应总体、主要及次要比较；统计/列联表指向results/confounding_stats.json与results/crosstab_group_x_cohort.csv，图指向scripts/figures/plot_group_x_cohort_confound.py，脚本commit标uncommitted、environment/result_id为空，计算复现、分析复现、数据复现均not_attempted；integrity_signoff仅表示已有数据完整性签署，不是独立效度。以上数字仅为项目文件记载，未重算。
 专业工作流机制：真实研究对象及数据语义先于分析；候选主张关联限制、版本及证据，后续发现保留上游限定；CLAUDE.md将科学决策交给科学家，保留开放探索结束权，按图族委托隔离代理并共享预处理结果。真实运行轨迹说明配置失效仍可能继续执行，不凭项目规则推定自动控制生效。研究成果的证据结构和运行机制分别归专业应用与工程正文。未读完整会话、原始数据、脚本、插件A18实现或论文，未复现结论、未运行Claude。
+
+## 20261203-03｜Haytham 与 A18 的接收档案
+Haytham https://github.com/arslan70/haytham ：A任务20261203-A-D20-03报告读取README，声明MIT，固定提交未核。concept-anchor.json保留构想不变量，research-brief.md综合研究，validation-report.md承载价值判断，capabilities.json定义功能与非功能能力，build-buy.json比较自建/采购/混合，architecture-decisions.json保存设计取舍，research-directives.json记录待研究未知，openspec/承载实施规格。仅接收README报告，实际JSON、生成规则及agents目录未取得，不认定运行链。
+A18 https://github.com/mriffle/findings-ai-collab-workflow ：前序C报告读取README，报告blob d90034dabd1929776d345825ceaff29fad7c88cf，声明Apache-2.0；本次未独立回读原件或核固定提交。报告描述研究背景、metadata、数据状态、载入/质量控制、发现、验证、报告的依赖，以及commands/agents/skills/hooks/lib/conventions与项目CLAUDE.md/state/findings的职责区别。结合A16已归档实际文件，发现0001的脚本uncommitted、环境及结果ID缺项、三种复现not_attempted；完整性签署不是科学效度。A18实现、验证命令、Hooks及真实运行仍待核，不安装或复现。知识迁移见skills-and-workflows。

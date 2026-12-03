@@ -7,8 +7,9 @@
 |---|---|---|---|
 | D01 Claude Academy Build with Claude | L01/L05–L08 | V1目录笔记，未逐课 | 官方课程目录与产品分工；后续实际确认各课URL及单元 |
 | Claude 101（此前对话提出，入口待核并登记） | L01/L02 | 待学 | 模型与产品、Projects、Artifacts、Research、连接器；knowledge/model-and-products.md |
-| D19 AI Fluency Framework and Foundations | L02/L03 | 20261203-01 已读目录及第6–12课公开页面中的文字/练习；未视频与认证 | 4D：委托/表达/鉴别/负责，实际含义以原课为准；knowledge/thinking-and-learning.md |
-| D20/D21/D22 AI Fluency 学生及教育者课程 | L03 | 候选 | 人自身学习与协作反馈 |
+| D19 AI Fluency Framework and Foundations | L02/L03 | 20261203-01/02 已读第1–12课公开文字及可见练习；结语/活动、视频与认证未完成 | 4D：委托/表达/鉴别/负责，实际含义以原课为准；knowledge/thinking-and-learning.md |
+| D20 AI Fluency for Students | L03 | 五单元公开文字已读，部分练习未完整取得 | 人自身学习与协作反馈 |
+| D21/D22 AI Fluency 教育者课程 | L03 | 待学 | 教育者专业协作 |
 | Claude Code 101（此前对话提出，入口待核） | L01/L07 | 待学 | 真实安装、终端、项目文件、版本、工具、权限、配置及运行状态；engineering-learning.md |
 | Claude Code in Action（此前对话提出，入口待核） | L06–L08 | 待学 | 实际任务与工程协作、工作流、运行控制；工程/技能正文 |
 | D02 Introduction to Agent Skills | L05/L06/L08 | V2记录六课页面/部分正文，未观看视频、未认证 | 技能结构、描述、触发、配置、共享、故障；按技能设计与宿主机制分归正文 |
