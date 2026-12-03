@@ -42,3 +42,6 @@ Haytham能力分解以输入、输出、异常差异为依据，同一用户行�
 
 ## 20261203-V3.2｜专业能力可达性与成熟劳动
 A18 guard_findings 前段：完整性门、promoted脚本、图表与frontmatter双向登记、发现编号链接、图例双向登记、按structured标记启用目录约束。正则与路径归一化不是科学效度判断；局部Edit等fail-open，图表覆盖及解释由专业审查判断。实际入口后段未读，不宣称所有路径强制。Haytham OpenSpec以能力ID关联Given/When/Then场景，系统traits决定基础设施选择，规格不是运行证据。
+
+## 20261203-C101｜Claude 专属学习 V5.0
+C101-07：Claude Chat Skills 是动态加载的指令、资源、可选脚本目录；内置文档技能自动调用（Excel/Word/PowerPoint/PDF），自定义技能用于反复专业活动，非所有知识都做成skill。课程网页/桌面路径Settings > Features 开启文件创建/代码执行，Your skills或Browse skills添加/启用；组织设置及界面版本有差异。创建可在对话中描述任务、质量、示例，提供参考材料，Claude生成结构化技能文件，保存至技能列表；用户不必手写代码。Chat上传文件创建新版本，不原位改原件；可下载或保存Drive，Docs/Slides也可能转artifact。第三方skill可能执行代码，先审内容、来源及权限，不能仅凭名称信任。MCP提供外部连接，skill提供专业操作知识；项目背景、账户/项目指令、技能加载及实际工具权限分开。课程称所有套餐支持Skills，具体开关和可用性按账号核。未安装、未运行。

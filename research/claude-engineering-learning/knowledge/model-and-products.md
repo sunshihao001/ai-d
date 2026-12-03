@@ -18,3 +18,6 @@ LE-V3：姜岳day08/exercise.py实际GPT forward：idx(B,T)→embed→blocks→l
 
 ## 20261203-LE-V4｜知识增强与专业证据
 RAG原论文v4 §2、3开头、4.4–4.5：DPR双编码器内积MIPS，BART-large 400M，训练负边缘对数似然，固定文档编码器及索引、更新query encoder与generator；Sequence对整序列按文档边缘化，Token对每token边缘化同一候选集合，非逐token联网。2018-12 Wikipedia切100词约2100万段，FAISS HNSW，训练k=5/10。Table6 RAG-Token NQ BM25/冻结/学习29.7/37.8/43.5，FEVER2 91.6/89.4/90.6；实体词匹配可能更适合，非普遍排名。82职位索引替换2016/2018匹配70%/68%，错配12%/4%；外部更新不保证正确。相关性、证据支持、方法适用性分开；精确标识符与语义检索按任务选择是迁移推论。
+
+## 20261203-C101｜Claude 专属学习 V5.0
+C101-05/06：经典 Projects 的名称/描述不提供给模型，重要目标写指令；项目知识跨项目内聊天使用，临时聊天附件不自动加入知识库；不同聊天完整上下文不自动共享。现行帮助中心新增项目记忆，账户记忆可通过 Use account memory 控制，单聊Memory可关闭；故不能将经典课程的上下文不共享理解为完全不能跨聊引用。付费项目接近上下文限制自动RAG，官方称容量最多10倍，非质量保证；新版 Projects beta 分批面向 Pro/Max/Ultra 及组织可控套餐，统一对话、云端并行线程、项目指令及文件/仓库/记忆、Context收集成果，不能假设账号已获得或全部线程云端。经典免费项目最多5个；实际资格待核。Artifacts 与聊天输出、可下载文件不同：在Claude中持续编辑/评论/对话修改，Docs/Slides/Design有专门界面与导出（Docs docx/Google Docs，Slides pptx/Google Slides/PDF，Design pptx/PDF/html）；连接数据为快照非实时，手机可编辑但课程称分享对象管理需网页/桌面。分享权限依产品/套餐/组织配置；未实测。教学迁移：项目保存领域背景，artifact承载持续发展的成品，skill提供专业方法，当前对话表达具体目标；不保证自动同步或调用。

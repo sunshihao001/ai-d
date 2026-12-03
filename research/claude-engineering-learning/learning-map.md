@@ -91,3 +91,6 @@ LE-V3：L01实际学习参数知识、上下文条件、外部知识与宿主检
 
 ## 20261203-LE-V4｜知识增强与专业证据
 LE-V4：L01深化RAG原始机制及实验，L02/L03 Atlas测试补齐/导入首尾、三社区自述对照，L04/L06/L08 A16真实列联表/统计JSON/绘图代码及A18 guard尾段。下一步优先A16统计生成程序与metadata/0007限制传播、RAG与真实专业检索实现对照、学习者长期原件；Atlas ZIP仍阻塞，导入中段未读。人的掌握未知，未运行实验。
+
+## 20261203-C101｜Claude 专属学习 V5.0
+20261203｜Claude 专属学习 V5.0 现行接力：依据用户明确纠偏，LE-V4后续RAG/科研/Atlas源码任务降为按需辅助，不作为主线。核实际HEAD及README/地图/课程/产品正本。Claude101第5–7课公开正文选段实际读，L01/L05深化经典/新版beta Projects、Artifacts、Chat Skills 使用与区别，详见course-study。下一单元优先Claude101第1–4课补齐具体交互及Chat/Cowork/Code工作入口，再学第8–10课 Connectors/Enterprise Search/Research，按实际用户疑问调整；不重读已学第5–7课，尾段按需补。人的掌握未判断，未操作Claude或改调度。
