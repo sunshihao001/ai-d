@@ -52,3 +52,6 @@
 
 ## 20261203-05｜L04/L06/L08 深化
 A18固定版本验证命令、技能、代理、Hooks配置及晋升源码已读，规则映射部分；A09两份设计参考全文已读；D56职业服务访谈正文已读。知识归skills-and-workflows、professional-applications，证据归artifact-cases/source-register。04批次Haytham已有档案及专业正文，不再重复归档。下一步优先A18 findings schema、guard_findings、实际数据/脚本/结果链及插件manifest；D56教练插件原件未公开取得，选择其他有公开职业成品的案例。人的掌握未判断；独立运行NOT_RUN。E-1130-01独立任务接收未核。
+
+## 20261203-06｜全球学习生态 V1 首批
+L02/L03/L09补充日本Zenn三个学习案例、俄语Habr长期使用者架构反思；原件部分阅读及候选见LE06来源登记，专业认识归thinking-and-learning，原帖笔记归community-evidence。当前仍是生态发现与初步纵向恢复，未完成全平台覆盖或人物历史/源码核查；不改变PLAN-01。下一步追踪Maslennikovig旧新仓库及评论、YASU与mika系列实际早期记录、Simon Willison交互解释原文及成品；补X原帖、HN、中文、非编码职业及科研教育。人的掌握未判断，不自行实验。
