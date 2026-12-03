@@ -6,7 +6,7 @@
 | 课程/资料 | 模块 | 当前阅读状态 | 学习内容与产物去向 |
 |---|---|---|---|
 | D01 Claude Academy Build with Claude | L01/L05–L08 | V1目录笔记，未逐课 | 官方课程目录与产品分工；后续实际确认各课URL及单元 |
-| Claude 101（此前对话提出，入口待核并登记） | L01/L02 | 待学 | 模型与产品、Projects、Artifacts、Research、连接器；knowledge/model-and-products.md |
+| Claude 101（C101-00） | L01/L02及关联领域 | 官方入口已核；覆盖以最新有据记录为准 | 模型与产品、Projects、Artifacts、Research、连接器；knowledge/model-and-products.md |
 | D19 AI Fluency Framework and Foundations | L02/L03 | 20261203-01/02 已读第1–12课公开文字及可见练习；结语/活动、视频与认证未完成 | 4D：委托/表达/鉴别/负责，实际含义以原课为准；knowledge/thinking-and-learning.md |
 | D20 AI Fluency for Students | L03 | 五单元公开文字已读，部分练习未完整取得 | 人自身学习与协作反馈 |
 | D21/D22 AI Fluency 教育者课程 | L03 | 待学 | 教育者专业协作 |
@@ -71,3 +71,6 @@ D20学生课目录5课、约3小时、1测验；以下全部5个教学单元公�
 
 ## 20261204-C101-01–04｜初识Claude与工作形态
 第1课 What is Claude? 中文原课8–75行；第2课 Your first conversation with Claude，视频文字与更新说明33–57、正文58–150行（与并行C已读8–155合并为公开文字覆盖）；第3课 Getting better results 21–99、103–129行，含Rio案例和评估、缺100–102及课首；第4课 How you'll work with Claude on your desktop 30–105行，结合并行C西语8–53，公开核心正文已覆盖；实际标题以本轮官方目录37–63行为准。课程第1课5分钟，第2课15分钟；不冒称观看视频、执行练习/评估、取得认证或人的掌握。第1–4课核心公开正文已读（选段），5–7已有，8–13待读。并行基线8b958915含C101-02/04、MCP/API知识与A/B/D/E接收记录，保留而不重复计数。知识见model-and-products、thinking-and-learning、engineering-learning；下一单元以地图§0.5为准。
+
+## 20261203-C101-08–13｜公开核心文字收尾
+08连接器8–104行（A另读中文8–118）；09企业搜索8–99；10研究8–99（后段待补）；11职业用例8–72；12其他入口8–147；13结语8–65。URL见source-register同批。第11课为用例索引而非真实职业运行记录；第12课覆盖Code、Tag、Design、Excel/PowerPoint/Word/Outlook、Chrome；第13课指向进阶课程及实践。至此13课均有公开核心文字或选段记录，不等于完整视频、练习、测验、认证或个人掌握。后续优先Cowork专业工作与真实职业案例；保留第10课后段及此前选段缺口。
