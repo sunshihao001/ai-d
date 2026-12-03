@@ -49,3 +49,6 @@
 
 ## 20261203-04｜Haytham 专业劳动吸收
 20261203-04：归并前轮 Haytham 意图深化、机会发现、行业问题重表征及旧愿景退役知识。下一单元 capability-modeler、report-synthesizer、MVP案例及A15生成性认知原件比较；人的掌握未判断。
+
+## 20261203-05｜L04/L06/L08 深化
+A18固定版本验证命令、技能、代理、Hooks配置及晋升源码已读，规则映射部分；A09两份设计参考全文已读；D56职业服务访谈正文已读。知识归skills-and-workflows、professional-applications，证据归artifact-cases/source-register。04批次Haytham已有档案及专业正文，不再重复归档。下一步优先A18 findings schema、guard_findings、实际数据/脚本/结果链及插件manifest；D56教练插件原件未公开取得，选择其他有公开职业成品的案例。人的掌握未判断；独立运行NOT_RUN。E-1130-01独立任务接收未核。
