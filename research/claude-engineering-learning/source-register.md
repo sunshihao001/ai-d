@@ -357,3 +357,7 @@ D56证据纠正：05批次原始网页读取记录不足，不能追认当时已
 
 ## 20261203-08｜能力与生成性认知归档
 20261203-08 定向读取既有Haytham/A15，无新增关键词搜索。GitHub原件路径、版本、blob及范围见artifact-cases；Haytham作者arslan70，固定提交2026-07-27，README声明MIT；A15 Orchestra Research，日期未核，frontmatter MIT。前轮同chat正文可读，非独立任务接口；本轮未取得新A/B/D/E run_id及完整正文，接收BLOCKED，不推定无成果。未运行、未独立核市场或理论实证。
+
+
+## 20261203-09｜知识发现与科研专业活动
+20261203-09 定向补读LE07-01/02，无新增关键词查询。STORM固定版本、文件blob及范围见artifact-cases；作者Stanford OVAL，提交日期未核，MIT。https://arxiv.org/html/2408.15232 BLOCKED（页面不可访问）。https://www.anthropic.com/research/how-researchers-use-claude ，Anthropic Economics，Johannes Hermle、Ben Jones、Lukas Althoff等，2026-11-05，厂商观察研究，实际取得52–160行，后文及附录未读，许可未核；非独立实验。A/B/D/E新run_id及完整正文未取得，BLOCKED，不推定无成果。
