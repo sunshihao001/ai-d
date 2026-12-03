@@ -368,3 +368,6 @@ D56证据纠正：05批次原始网页读取记录不足，不能追认当时已
 
 ## 20261203-V3｜真实学习者定向复核
 本轮直接打开既有URL，无新增关键词搜索。LE-V3-01 姜岳，2026-07-15，个人博客 https://yuejiang.org/2026/07/15/transformer-implementation/ ，实际取得0–43行，作者自述Claude Code自学GPT式Transformer；链接成品 https://github.com/Yue-Jiang/transformer-tutorial ，本轮未重核源码版本、许可、截图或评论。LE-V3-02 gautai96及John6666，2025-06-18，Hugging Face论坛 https://discuss.huggingface.co/t/feeling-lost-when-starting-this-course/159823 ，实际取得0–40行，原帖及回复2；学习目标与课程深度错配，非独立能力评价，许可未核。A/B/D/E新运行正文未取得，BLOCKED。此前未归档材料不追认已读。
+
+## 20261203-V3.2｜专业能力可达性与成熟劳动
+20261203-V3.2：GitHub定向补读Haytham/A15/A18，路径版本blob范围见artifact-cases；Haytham 2026-07-27 MIT README声明，A15 MIT frontmatter，A18 Michael Riffle manifest Apache-2.0，提交日期未核。Web查询 Hutchins distributed cognition cockpit cognition 1995 Cohen Levinthal absorptive capacity 1990 Hatano Inagaki adaptive expertise end user software engineering Ko 2011；Andrew Ko state of the art end user software engineering 2011 pdf；Hatano Inagaki two courses expertise 1986 adaptive routine expertise pdf。实际取得原文摘录：Hollan等2000 pp174–175 https://doi.org/10.1145/353485.353487 ；Cohen/Levinthal1990 p128 https://doi.org/10.2307/2393553 ；Hatano/Inagaki1984 目录及正文第1、5页 https://hdl.handle.net/2115/25206 ；Ko等2011 pp21:1,2,4 https://faculty.washington.edu/ajko/papers/Ko2011EndUserSoftwareEngineering.pdf 。均非全文深读，许可未逐项核，不复制原文。A/B/D/E本轮未核新run，未接收新正文。
