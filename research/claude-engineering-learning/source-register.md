@@ -353,3 +353,7 @@ V3实际查询：AI deep research agent knowledge acquisition STORM Stanford per
 - LE07-04 https://deep-research-survey.github.io/static/doc/Deep-Research-Survey.pdf#page=6 S搜索摘录，未打开PDF；https://doi.org/10.20944/preprints202511.2077.v1 S可能相关版本，未核同一性。
 - LE07-05 https://www.mdpi.com/3043-0097/1/2/8 S综述摘录，未深读。
 D56证据纠正：05批次原始网页读取记录不足，不能追认当时已读。本轮实际直接打开https://claude.com/customers/pwc-qa ，取得14–94行，核实Ussama Baggili访谈、400人培训、RFP/规格/原型、CLI/VS Code教练插件、6周至2.5天遗留代码分析均为厂商/受访者自述，发布日期未显示；未独立验证。现P状态由本轮实际读取支持。未重算总数。
+
+
+## 20261203-08｜能力与生成性认知归档
+20261203-08 定向读取既有Haytham/A15，无新增关键词搜索。GitHub原件路径、版本、blob及范围见artifact-cases；Haytham作者arslan70，固定提交2026-07-27，README声明MIT；A15 Orchestra Research，日期未核，frontmatter MIT。前轮同chat正文可读，非独立任务接口；本轮未取得新A/B/D/E run_id及完整正文，接收BLOCKED，不推定无成果。未运行、未独立核市场或理论实证。

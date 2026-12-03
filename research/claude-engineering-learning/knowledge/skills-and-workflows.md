@@ -35,3 +35,7 @@ A09 DEEPENING：依赖分类决定封装及测试接缝：进程内计算直接�
 
 ## 20261203-07｜Template Bridge V2恢复
 固定版本及文件见artifact-cases。任务状态、专业方法、按需专业代理分工；blocks是执行先决，parent-child是组成，related是关联，discovered-from是发现来源，不混用。SessionStart/PreCompact配置调用bd prime；行为提醒与真实强制执行分开。其全任务TDD/epic规则针对软件开发，不迁入开放学习；npx latest需考虑供应链与版本，未运行。
+
+
+## 20261203-08｜能力与生成性认知归档
+Haytham能力分解以输入、输出、异常差异为依据，同一用户行为不必过拆；能力追溯到scope与flow，跨切机制可为验收条件而非独立能力。系统traits与能力分别建模；人读gate-summary解释取舍与未决问题，机器读JSON，需保持一致。报告区分主张证据等级与会改变建议的承重假设，给证伪条件；风险、建议、行动一致性比评分数字更重要。默认browser/cloud/multi-user及固定MVP限制属于作者情境，不移植。
