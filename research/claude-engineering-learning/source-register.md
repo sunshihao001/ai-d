@@ -399,3 +399,16 @@ C101-00/05/06/07 2026-12-03 Anthropic Claude Academy 官方课程（许可未核
 
 ## 20261204-C101-01–04｜初识Claude与工作形态
 2026-12-04（用户学习时区；网页读取当次）Anthropic Claude Academy 官方目录 https://academy.claude.com/courses/claude-101 19–63行；查询 site:academy.claude.com/zh-CN/courses/claude-101 Claude 第一次 对话 更好的 结果 Cowork Code；C101-01 https://academy.claude.com/zh-CN/courses/claude-101/what-is-claude 8–75行；C101-02 https://academy.claude.com/zh-CN/courses/claude-101/your-first-conversation-with-claude 33–150行；C101-03 https://academy.claude.com/zh-CN/courses/claude-101/getting-better-results 21–99及103–129行；C101-04 https://academy.claude.com/zh-CN/courses/claude-101/claude-desktop-app-chat-cowork-code 30–105行；补核查询 site:support.claude.com Cowork cloud mobile start tasks phone Claude，C101-H5 https://support.claude.com/en/articles/15520349-use-claude-cowork-on-web-desktop-and-mobile 搜索正文含云端/各端矩阵/本地依赖及10-06迁移；D03 https://code.claude.com/docs/en/how-claude-code-works 89–150行。许可未核、独立概括；无新增外部项目/学习者搜索，C14/C16与D56用现有档案不冒充本轮重开；8b958915并行接收原样保留，本轮未另核A/B/D/E。无视频播放、账户实测、实验。
+
+## 20261203-C101-08–13｜官方课程补齐及HUB-1接收
+2026-12-03 UTC，定向打开官方目录及第8–10课，由目录链接进入11–13课；无新增关键词搜索。作者/平台 Anthropic / Claude Academy，官方教学，发布日期、固定版本、许可未核；无独立实测、视频或练习。课程关联 C14/C16/D56/A16 为已有材料。
+- C101-08 https://academy.claude.com/courses/claude-101/connecting-your-tools ，8–104行；A另报告中文 https://academy.claude.com/zh-CN/courses/claude-101/connecting-your-tools 8–118行。
+- C101-09 https://academy.claude.com/courses/claude-101/enterprise-search ，8–99行。
+- C101-10 https://academy.claude.com/courses/claude-101/research-mode-for-deep-dives ，8–99行，后段待补。
+- C101-11 https://academy.claude.com/courses/claude-101/claude-in-action-use-cases-by-role ，8–72行。
+- C101-12 https://academy.claude.com/courses/claude-101/other-ways-to-work-with-claude ，8–147行。
+- C101-13 https://academy.claude.com/courses/claude-101/what-s-next ，8–65行。
+- A 949cd3fc-c768-8331-8a74-f92ad385e1e1，2026-12-03T18:03:05Z，基线 2aaf8dfbcc388bba466967ff97133f22b6f59a95，完整已完成正文接收；查询 site:academy.claude.com/courses/claude-101 "Research" "use cases"；候选 https://academy.claude.com/cowork/use-cases 及 https://academy.claude.com/tutorials/using-factset-for-comprehensive-financial-research 、https://academy.claude.com/tutorials/using-pitchbook-for-investment-research 、https://academy.claude.com/tutorials/using-the-biorxiv-and-medrxiv-connector-in-claude 、https://academy.claude.com/tutorials/using-the-open-targets-connector-in-claude ；A报告目录/教程选段，C未重开，待按需深读，作者Anthropic，日期/许可/版本未核，无实际成品核验。
+- B b3224fd9-e974-832c-af4f-c0927628f2ac，18:16:19Z，同基线，完整接收；课程总览旧待学状态校正。
+- D d118eeeb-ed18-8332-9c90-69ac1f235971，17:54:07Z，同基线，完整接收；Rio类别遗漏与A16混杂的区别，归专业应用，非新原件。
+- E 2ee8f36b-9ce8-8332-897b-19e5332386ec，00:01:41Z，正文截断 BLOCKED，不消费。A/B/D接收来自实际独立任务结果，非同chat推定。
