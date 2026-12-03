@@ -46,3 +46,37 @@ A02/A03/A04/A05/A06/A07/A08 等均在来源登记。先核真实版本与目录�
 具体迁移与边界见 [skills-and-workflows](knowledge/skills-and-workflows.md)。未调用这些技能，未创建PR或worktree；tdd引用的tests.md、mocking.md及codebase-design和宿主适配尚待深读。
 ## B02/A14｜Simon Willison 的成熟功能组合
 B02文章 https://simonwillison.net/guides/agentic-engineering-patterns/hoard-things-you-know-how-to-do/ ，20261203-01实际打开正文并追踪 A14 https://tools.simonwillison.net/ocr （页面取得，未执行）。作者回顾2024年3月使用Claude 3 Opus，将已有PDF.js逐页渲染示例与Tesseract.js浏览器OCR示例作为输入，组合扫描PDF工具。文中示例包含pdfjsLib.getDocument、逐页getPage、canvas render/dataURL和OCR worker；旧示例库版本及接口不得直接当作现行API。实际复用边界为浏览器内的PDF页面图像转换与文字识别；作者报告原型成功并后续迭代，未在本项目复现。作者后来把可运行示例、博客/TIL及公开仓库作为agent可取的参考材料；文中区分WebFetch摘要与需要原始HTML时的读取方式，具体宿主行为需按版本确认。不复制全文/代码，不把历史作者使用方式直接提升为通用工程规范。知识迁移归 [professional-applications](knowledge/professional-applications.md)。
+
+## 20261203-02｜A09 固定版本测试、设计与诊断参考文件
+mattpocock/skills@fe3b143d813e0d9f0b22531e4e4c5f239745d643；以下为完整GitHub文本读取（未执行）。
+| 文件 | blob / 字符范围 | 关键专业内容 |
+|---|---|---|
+| skills/engineering/tdd/tests.md | 7ab86479f925a1f9e8ba680af33cb3b12e015381 / 2214 | 公共行为、独立预期、反例为内部调用/数据库旁路与同义测试 |
+| skills/engineering/tdd/mocking.md | 71cbfee674d93244ce81d1830b930ca9a69200bd / 1481 | 系统边界模拟、依赖注入、明确外部操作；优先真实测试DB |
+| skills/engineering/codebase-design/SKILL.md | 3f63c8146dd2604b419c929e9876b90c30d410e9 / 6066 | 模块/接口/深度/seam/adapter；删除检验、Leverage/Locality；引用DEEPENING.md和DESIGN-IT-TWICE.md未读 |
+| skills/engineering/diagnosing-bugs/SKILL.md | d039541ddd1c46e6ddbd662fe99d49b686fc5e12 / 8661 | 指定症状反馈、最小复现、可证伪假设、区分性观测、回归与清理 |
+迁移认识在knowledge/skills-and-workflows.md。源文件未触发、安装或运行。
+## A15 Orchestra Research AI Research Skills
+https://github.com/Orchestra-Research/AI-Research-SKILLs 固定773a52944ba4747a18bd4ae9ade53fff041adcbc；C07真实评论关联。README作者宣称98技能、23类别，安装器按类别分发且以共享目录+symlink适配宿主（尚未读安装器或验证）。科研编排、构想、专业计算工具、论文与成果记录各有专属知识；不能以数量证明科研效果。实际取得范围如下：
+| 文件 | blob / 读取范围 | 关键知识 |
+|---|---|---|
+| README.md | 2d58d4faaf1b503943c40ff6f0fb1179a195f8b9 / 前16000字符及后续指定路径相关行 | 专业技能类型与安装方式的作者说明 |
+| 21-research-ideation/brainstorming-research-ideas/SKILL.md | f5427a507c009fe0a91e51e213b340987334adb4 / 前12000字符（全19076） | 问题先行/能力先行、抽象尺度、矛盾、跨域类比、条件变化、失效边界 |
+| 21-research-ideation/creative-thinking-for-research/SKILL.md | a76b01c979bcaf6fd77e97826ac14444547c809d / 前12000字符（全21870） | 组合与双联想、重表征、结构映射、约束操作及逆转 |
+| 22-agent-native-research-artifact/research-manager/SKILL.md | 64c7ceab1dc14cd8294463f973b47b0134256330 / 前12000字符（全12551） | 事后记录研究决定/实验/死路/主张/启发式/转向；区分user/ai-suggested/ai-executed/user-revised；引用ara目录与数据格式 |
+这三份仅为部分正文，未读全部参考文献、脚本或实际案例；理论主张与效果不因技能文件而获得独立验证。可迁移认知操作及出处归thinking-and-learning、skills-and-workflows；不运行自主科研、不建立新ara目录。
+## A16 The Findings Workflow：公开真实科研产物
+https://github.com/uw-maccosslab/manuscript-findings-workflow 固定e975426b0050eb98b88b7afb3f3705d2cba5abca；Michael Riffle、Alex Zelter、Michael J. MacCoss 的伴随仓库。作者声明为实际协同分析记录、非疾病科学结论。实际读取：
+| 文件 | blob / 范围 | 专业对象 |
+|---|---|---|
+| README.md | 59069e00225e0ec81e010eca0feb61f72f603c9d / 全8101字符 | 实验场景、插件A18、项目目录及证据链 |
+| demo-analysis/state/PROJECT.md | e12b2b1b59a70cd0d7904abafab93ea5a4e3b8b6 / 全4792字符 | 研究目标、4组设计、主要/次要比较、探索边界 |
+| demo-analysis/state/METADATA.md | abdb5fd6302ca5d7d4ddd6ba60ceab3ad747ee15 / 1–120行返回7143字符 | 48条metadata记录与40实验样本、连接键、组别/来源混杂、来源版本 |
+| demo-analysis/state/DATA_DESCRIPTION.md | e377ae0d8247f9a002dc6e8fa0f19a743b3ac334 / 返回前6500字符（全7338） | 数据方向、log2、既有批次校正、0.373缺失哨兵、2340×40分析矩阵 |
+| demo-analysis/state/workflow.json | e80833dd9cefcdcee2d6a71b2ddaab934a4f2a36 / 全566字符 | stage4；作者签署完整性检查、版本与报告路径；环境project-uv/.venv/bin/python |
+| demo-analysis/findings/manifest.md | b8a79f3fe867ff45b2de6c7c04c72a22ee105bc0 / 全5738字符 | 13个candidate/exploratory发现，数据版本及关联限制 |
+| demo-analysis/findings/0001-group-aliased-with-cohort.md | 6af1cd242357222565ad8296a09c1080b141a359 / 1–120行返回8331字符 | 实际混杂限制、样本统计、图/脚本/数据指针；validation未尝试 |
+| demo-analysis/CLAUDE.md | a8b50423e44f0d251e5b899726a65053d3b0f72f / 前6500字符（全19765） | 科学家决策、编排者/专业代理分工、共享输入与图族、开放探索停止权 |
+| findings-workflow-transcript-part1.txt | fba1abf84b7bf84c78162b3d6f10a79d0e098556 / 1–110行返回4787字符 | v2.1.273/Opus4.8历史会话、init及实际非阻断Hook ENOENT |
+具体案例：manifest 1–5为限制，7为高分类表现但受混杂限制；发现0001保存三个偏差校正Cramér's V（0.515/0.620/0.828），对应总体、主要及次要比较；统计/列联表指向results/confounding_stats.json与results/crosstab_group_x_cohort.csv，图指向scripts/figures/plot_group_x_cohort_confound.py，脚本commit标uncommitted、environment/result_id为空，计算复现、分析复现、数据复现均not_attempted；integrity_signoff仅表示已有数据完整性签署，不是独立效度。以上数字仅为项目文件记载，未重算。
+专业工作流机制：真实研究对象及数据语义先于分析；候选主张关联限制、版本及证据，后续发现保留上游限定；CLAUDE.md将科学决策交给科学家，保留开放探索结束权，按图族委托隔离代理并共享预处理结果。真实运行轨迹说明配置失效仍可能继续执行，不凭项目规则推定自动控制生效。研究成果的证据结构和运行机制分别归专业应用与工程正文。未读完整会话、原始数据、脚本、插件A18实现或论文，未复现结论、未运行Claude。
