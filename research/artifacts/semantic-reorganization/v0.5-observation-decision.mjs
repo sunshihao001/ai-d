@@ -36,4 +36,23 @@ function run(){
  if(rows.length!==12||rows.find(x=>x.id==="H1").legacy!==false||rows.find(x=>x.id==="H6").legacy!==true||rows.find(x=>x.id==="H7").legacy!==false||probes.at(-1).unresolved!==0||labelOrders[0].pass===labelOrders[1].pass||bounds(1,1,1).decision!=="unknown")throw Error("regression");
  return {scope:"Source-derived JavaScript model of selected historical observer branches; synthetic alternative traces and stipulated load/outcome facts; not Python/CLI/model execution. Diagnostic policy and fields defined for this fixture set only.",rows,pairCount:pairs.length,probes,minimalSufficient:minimal,countCases,invalidSummary:{cases:invalidCases.length,ambiguous:ambiguous.length,ambiguousOldNegative:ambiguous.filter(x=>x.old==="non_trigger").length},labelOrders};
 }
-console.log(JSON.stringify(run(),null,2));
+
+
+function challenge(core){
+ const by=id=>core.rows.find(x=>x.id===id);
+ const additions=[
+ {...by("H1"),id:"H12",name:"完整记录有迟到目标调用，但无内容回执",load:"unobserved",quality:"unknown",expected:"load_observe",action:"load_observe"},
+ {...by("H2"),id:"H13",name:"内容验证通过但未评价专业成果",quality:"unknown",expected:"quality_observe",action:"quality_observe"},
+ {...by("H10"),id:"H14",name:"正文版本错绑但产物通过独立的任务断言",quality:"pass",expected:"load_review",action:"load_review"}
+ ];
+ const rows=[...core.rows,...additions],features=["legacy","exactAttempt","complete","load","quality"],pairs=rows.flatMap((a,i)=>rows.slice(i+1).filter(b=>a.expected!==b.expected).map(b=>[a,b]));
+ function score(fields){const u=pairs.filter(([a,b])=>fields.every(k=>a[k]===b[k]));return {fields,distinct:pairs.length-u.length,unresolved:u.length,examples:u.slice(0,6).map(([a,b])=>[a.id,b.id])}}
+ const sets=Array.from({length:1<<features.length},(_,m)=>score(features.filter((_,i)=>m&(1<<i)))),sufficient=sets.filter(x=>!x.unresolved),minimal=sufficient.filter(x=>!sufficient.some(y=>y.fields.length<x.fields.length&&y.fields.every(k=>x.fields.includes(k))));
+ const previous=core.minimalSufficient.map(x=>score(x.fields));
+ const required=["exactAttempt","complete","load","quality"];
+ const witnesses=required.map(f=>({omitted:f,...score(required.filter(k=>k!==f))}));
+ if(previous.some(x=>x.unresolved===0)||minimal.length!==1||JSON.stringify(minimal[0].fields)!==JSON.stringify(required)||witnesses.some(x=>x.unresolved===0))throw Error("challenge unexpected");
+ return {scope:"Three constructed boundary cases added to invalidate incidental sufficiency of initial fixture set; no statistical generalization.",additions,pairCount:pairs.length,previousMinimalRecheck:previous,minimalSufficient:minimal,omissionWitnesses:witnesses};
+}
+const core=run();
+console.log(JSON.stringify({...core,challenge:challenge(core)},null,2));

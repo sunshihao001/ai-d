@@ -671,5 +671,314 @@
       "rate": 0.5,
       "pass": true
     }
-  ]
+  ],
+  "challenge": {
+    "scope": "Three constructed boundary cases added to invalidate incidental sufficiency of initial fixture set; no statistical generalization.",
+    "additions": [
+      {
+        "id": "H12",
+        "name": "完整记录有迟到目标调用，但无内容回执",
+        "events": [
+          {
+            "kind": "start",
+            "tool": "Bash"
+          },
+          {
+            "kind": "delta",
+            "json": "{\"command\":\"echo observation\"}"
+          },
+          {
+            "kind": "stop"
+          },
+          {
+            "kind": "message_stop"
+          },
+          {
+            "kind": "start",
+            "tool": "Skill"
+          },
+          {
+            "kind": "delta",
+            "json": "{\"skill\":\"audit-skill-12345678\"}"
+          },
+          {
+            "kind": "stop"
+          },
+          {
+            "kind": "message_stop"
+          },
+          {
+            "kind": "result"
+          }
+        ],
+        "terminal": "complete",
+        "load": "unobserved",
+        "quality": "unknown",
+        "expected": "load_observe",
+        "legacy": false,
+        "exactAttempt": true,
+        "complete": true,
+        "action": "load_observe"
+      },
+      {
+        "id": "H13",
+        "name": "内容验证通过但未评价专业成果",
+        "events": [
+          {
+            "kind": "start",
+            "tool": "Skill"
+          },
+          {
+            "kind": "delta",
+            "json": "{\"skill\":\"audit-skill-12345678\"}"
+          },
+          {
+            "kind": "stop"
+          },
+          {
+            "kind": "message_stop"
+          },
+          {
+            "kind": "result"
+          }
+        ],
+        "terminal": "complete",
+        "load": "verified",
+        "quality": "unknown",
+        "expected": "quality_observe",
+        "legacy": true,
+        "exactAttempt": true,
+        "complete": true,
+        "action": "quality_observe"
+      },
+      {
+        "id": "H14",
+        "name": "正文版本错绑但产物通过独立的任务断言",
+        "events": [
+          {
+            "kind": "start",
+            "tool": "Skill"
+          },
+          {
+            "kind": "delta",
+            "json": "{\"skill\":\"audit-skill-12345678\"}"
+          },
+          {
+            "kind": "stop"
+          },
+          {
+            "kind": "message_stop"
+          },
+          {
+            "kind": "result"
+          }
+        ],
+        "terminal": "complete",
+        "load": "mismatch",
+        "quality": "pass",
+        "expected": "load_review",
+        "legacy": true,
+        "exactAttempt": true,
+        "complete": true,
+        "action": "load_review"
+      }
+    ],
+    "pairCount": 93,
+    "previousMinimalRecheck": [
+      {
+        "fields": [
+          "exactAttempt",
+          "complete",
+          "quality"
+        ],
+        "distinct": 84,
+        "unresolved": 9,
+        "examples": [
+          [
+            "H1",
+            "H14"
+          ],
+          [
+            "H2",
+            "H14"
+          ],
+          [
+            "H3",
+            "H12"
+          ],
+          [
+            "H3",
+            "H13"
+          ],
+          [
+            "H7",
+            "H14"
+          ],
+          [
+            "H10",
+            "H12"
+          ]
+        ]
+      },
+      {
+        "fields": [
+          "legacy",
+          "complete",
+          "load",
+          "quality"
+        ],
+        "distinct": 92,
+        "unresolved": 1,
+        "examples": [
+          [
+            "H0",
+            "H12"
+          ]
+        ]
+      }
+    ],
+    "minimalSufficient": [
+      {
+        "fields": [
+          "exactAttempt",
+          "complete",
+          "load",
+          "quality"
+        ],
+        "distinct": 93,
+        "unresolved": 0,
+        "examples": []
+      }
+    ],
+    "omissionWitnesses": [
+      {
+        "omitted": "exactAttempt",
+        "fields": [
+          "complete",
+          "load",
+          "quality"
+        ],
+        "distinct": 89,
+        "unresolved": 4,
+        "examples": [
+          [
+            "H0",
+            "H12"
+          ],
+          [
+            "H4",
+            "H9"
+          ],
+          [
+            "H5",
+            "H9"
+          ],
+          [
+            "H6",
+            "H12"
+          ]
+        ]
+      },
+      {
+        "omitted": "complete",
+        "fields": [
+          "exactAttempt",
+          "load",
+          "quality"
+        ],
+        "distinct": 89,
+        "unresolved": 4,
+        "examples": [
+          [
+            "H0",
+            "H4"
+          ],
+          [
+            "H0",
+            "H5"
+          ],
+          [
+            "H4",
+            "H6"
+          ],
+          [
+            "H5",
+            "H6"
+          ]
+        ]
+      },
+      {
+        "omitted": "load",
+        "fields": [
+          "exactAttempt",
+          "complete",
+          "quality"
+        ],
+        "distinct": 84,
+        "unresolved": 9,
+        "examples": [
+          [
+            "H1",
+            "H14"
+          ],
+          [
+            "H2",
+            "H14"
+          ],
+          [
+            "H3",
+            "H12"
+          ],
+          [
+            "H3",
+            "H13"
+          ],
+          [
+            "H7",
+            "H14"
+          ],
+          [
+            "H10",
+            "H12"
+          ]
+        ]
+      },
+      {
+        "omitted": "quality",
+        "fields": [
+          "exactAttempt",
+          "complete",
+          "load"
+        ],
+        "distinct": 84,
+        "unresolved": 9,
+        "examples": [
+          [
+            "H1",
+            "H8"
+          ],
+          [
+            "H1",
+            "H13"
+          ],
+          [
+            "H2",
+            "H8"
+          ],
+          [
+            "H2",
+            "H13"
+          ],
+          [
+            "H7",
+            "H8"
+          ],
+          [
+            "H7",
+            "H13"
+          ]
+        ]
+      }
+    ]
+  }
 }
