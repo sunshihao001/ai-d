@@ -150,3 +150,5 @@
 **卓越认知事件与专业发现 V8（候选）**：按 K-EXPERT/K-UNKNOWN/K-SEARCH/K-PROV/K-CAP/K-EVAL/K-EVOLVE 读取[专业正本](2026-11-27-professional-knowledge-and-leverage.md#2026-12-04-卓越认知事件与专业发现-v8-候选)，含跨域发现与新颖性失效、新闻调查的低成本筛查及真实失败机制、SQL计量夹具、竞争性假设复验及实际运行限制。非部署、非独立模型增益。
 
 **跨域专业发现与经济价值 V9（候选）**：按 K-UNKNOWN/K-SEARCH/K-EXPERT/K-CAP/K-PROV/K-EVAL/K-EVOLVE 查[专业正本](2026-11-27-professional-knowledge-and-leverage.md#2026-12-04-激进智能利用与经济价值发现-v9-候选)，含经济失败对照、公开数据业务、机器支付固定源码与42快照复算、离线认知生产摊销、可验证成果传播；非已验证商业路线。
+
+**专业劳动再开发与认知风格 V10（候选）**：按 K-UNKNOWN/K-EXPERT/K-CAP/K-PROMPT/K-EVOLVE/K-PROV/K-EVAL 查[专业正本](2026-11-27-professional-knowledge-and-leverage.md#2026-12-04-非对称智能杠杆与专业劳动再开发-v10-候选)。含San Kala最终榜反证、探索倾向实际对照、专业基准30对记录及3例复算、旧资产恢复和专业能力提取；非已验证收益或通用增益。
