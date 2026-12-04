@@ -3967,5 +3967,2445 @@
       ],
       "robust": []
     }
+  },
+  "budgetDesign": {
+    "scope": "Restricted hypothetical design: six observations in one cell or three each in two cells, equal variance independent additive model; not arbitrary integer allocation or empirical biomedical result.",
+    "count": 136,
+    "robustCount": 8,
+    "robustTop": [
+      {
+        "allocation": [
+          [
+            "ADD",
+            "ADRC/PUC"
+          ],
+          [
+            "PDCN",
+            "Kerchner"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.24291073015387102,
+        "worst": 0.3004024286024057,
+        "minPairs": 6,
+        "interactionDf": 2
+      },
+      {
+        "allocation": [
+          [
+            "ADD",
+            "PUC only"
+          ],
+          [
+            "PDCN",
+            "Kerchner"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.2593929226027787,
+        "worst": 0.34735876624124856,
+        "minPairs": 6,
+        "interactionDf": 2
+      },
+      {
+        "allocation": [
+          [
+            "ADD",
+            "Poston"
+          ],
+          [
+            "PDCN",
+            "ADRC/PUC"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.27332404104053093,
+        "worst": 0.33506308977744836,
+        "minPairs": 6,
+        "interactionDf": 2
+      },
+      {
+        "allocation": [
+          [
+            "ADD",
+            "Poston"
+          ],
+          [
+            "PDCN",
+            "PUC only"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.27920926415097663,
+        "worst": 0.3410786500266262,
+        "minPairs": 6,
+        "interactionDf": 2
+      },
+      {
+        "allocation": [
+          [
+            "ADD",
+            "ADRC/PUC"
+          ],
+          [
+            "PDCN",
+            "ADRC/PUC"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.27930765701049376,
+        "worst": 0.3563656802101556,
+        "minPairs": 6,
+        "interactionDf": 2
+      }
+    ],
+    "bestMean": {
+      "allocation": [
+        [
+          "ADD",
+          "Poston"
+        ],
+        [
+          "PDD",
+          "Kerchner"
+        ]
+      ],
+      "sameCell": false,
+      "mean": 0.22832939322301024,
+      "worst": 0.2752955082742317,
+      "minPairs": 3,
+      "interactionDf": 2
+    },
+    "bestConcentrated": {
+      "allocation": [
+        [
+          "ADD",
+          "Poston"
+        ],
+        [
+          "ADD",
+          "Poston"
+        ]
+      ],
+      "sameCell": true,
+      "mean": 0.2530168905168905,
+      "worst": 0.3266178266178266,
+      "minPairs": 3,
+      "interactionDf": 1
+    },
+    "cases": [
+      {
+        "allocation": [
+          [
+            "ADD",
+            "ADRC/PUC"
+          ],
+          [
+            "ADD",
+            "ADRC/PUC"
+          ]
+        ],
+        "sameCell": true,
+        "mean": 0.3127775050455463,
+        "worst": 0.43660612011127475,
+        "minPairs": 3,
+        "interactionDf": 1
+      },
+      {
+        "allocation": [
+          [
+            "ADD",
+            "ADRC/PUC"
+          ],
+          [
+            "ADD",
+            "Kerchner"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.3231014162151886,
+        "worst": 0.45306529797547757,
+        "minPairs": 3,
+        "interactionDf": 1
+      },
+      {
+        "allocation": [
+          [
+            "ADD",
+            "ADRC/PUC"
+          ],
+          [
+            "ADD",
+            "PUC only"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.2937567553535439,
+        "worst": 0.40668479107372946,
+        "minPairs": 3,
+        "interactionDf": 2
+      },
+      {
+        "allocation": [
+          [
+            "ADD",
+            "ADRC/PUC"
+          ],
+          [
+            "ADD",
+            "Poston"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.2520939049285506,
+        "worst": 0.29860017497812774,
+        "minPairs": 3,
+        "interactionDf": 2
+      },
+      {
+        "allocation": [
+          [
+            "ADD",
+            "ADRC/PUC"
+          ],
+          [
+            "HCN",
+            "ADRC/PUC"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.3113764946048411,
+        "worst": 0.46111986001749805,
+        "minPairs": 3,
+        "interactionDf": 2
+      },
+      {
+        "allocation": [
+          [
+            "ADD",
+            "ADRC/PUC"
+          ],
+          [
+            "HCN",
+            "Kerchner"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.3177882930248862,
+        "worst": 0.44490010515247125,
+        "minPairs": 3,
+        "interactionDf": 1
+      },
+      {
+        "allocation": [
+          [
+            "ADD",
+            "ADRC/PUC"
+          ],
+          [
+            "HCN",
+            "PUC only"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.30231725402958287,
+        "worst": 0.4475881044374197,
+        "minPairs": 3,
+        "interactionDf": 2
+      },
+      {
+        "allocation": [
+          [
+            "ADD",
+            "ADRC/PUC"
+          ],
+          [
+            "HCN",
+            "Poston"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.27268586701576397,
+        "worst": 0.3884961544755361,
+        "minPairs": 3,
+        "interactionDf": 1
+      },
+      {
+        "allocation": [
+          [
+            "ADD",
+            "ADRC/PUC"
+          ],
+          [
+            "PDCN",
+            "ADRC/PUC"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.27930765701049376,
+        "worst": 0.3563656802101556,
+        "minPairs": 6,
+        "interactionDf": 2
+      },
+      {
+        "allocation": [
+          [
+            "ADD",
+            "ADRC/PUC"
+          ],
+          [
+            "PDCN",
+            "Kerchner"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.24291073015387102,
+        "worst": 0.3004024286024057,
+        "minPairs": 6,
+        "interactionDf": 2
+      },
+      {
+        "allocation": [
+          [
+            "ADD",
+            "ADRC/PUC"
+          ],
+          [
+            "PDCN",
+            "PUC only"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.3174585744932268,
+        "worst": 0.4473471892541853,
+        "minPairs": 6,
+        "interactionDf": 2
+      },
+      {
+        "allocation": [
+          [
+            "ADD",
+            "ADRC/PUC"
+          ],
+          [
+            "PDCN",
+            "Poston"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.3175904701978322,
+        "worst": 0.439251443852671,
+        "minPairs": 3,
+        "interactionDf": 1
+      },
+      {
+        "allocation": [
+          [
+            "ADD",
+            "ADRC/PUC"
+          ],
+          [
+            "PDD",
+            "ADRC/PUC"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.2965628583499306,
+        "worst": 0.41109904037660694,
+        "minPairs": 3,
+        "interactionDf": 1
+      },
+      {
+        "allocation": [
+          [
+            "ADD",
+            "ADRC/PUC"
+          ],
+          [
+            "PDD",
+            "Kerchner"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.2576029445594663,
+        "worst": 0.3762594893029676,
+        "minPairs": 3,
+        "interactionDf": 2
+      },
+      {
+        "allocation": [
+          [
+            "ADD",
+            "ADRC/PUC"
+          ],
+          [
+            "PDD",
+            "PUC only"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.3291289317362937,
+        "worst": 0.4623283669295941,
+        "minPairs": 3,
+        "interactionDf": 1
+      },
+      {
+        "allocation": [
+          [
+            "ADD",
+            "ADRC/PUC"
+          ],
+          [
+            "PDD",
+            "Poston"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.31589554854539087,
+        "worst": 0.4562565720294428,
+        "minPairs": 3,
+        "interactionDf": 1
+      },
+      {
+        "allocation": [
+          [
+            "ADD",
+            "Kerchner"
+          ],
+          [
+            "ADD",
+            "Kerchner"
+          ]
+        ],
+        "sameCell": true,
+        "mean": 0.446329365079365,
+        "worst": 0.6815476190476188,
+        "minPairs": 2,
+        "interactionDf": 0
+      },
+      {
+        "allocation": [
+          [
+            "ADD",
+            "Kerchner"
+          ],
+          [
+            "ADD",
+            "PUC only"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.3552403873703513,
+        "worst": 0.5023551658930719,
+        "minPairs": 3,
+        "interactionDf": 1
+      },
+      {
+        "allocation": [
+          [
+            "ADD",
+            "Kerchner"
+          ],
+          [
+            "ADD",
+            "Poston"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.2876361012724649,
+        "worst": 0.3508461235733963,
+        "minPairs": 3,
+        "interactionDf": 1
+      },
+      {
+        "allocation": [
+          [
+            "ADD",
+            "Kerchner"
+          ],
+          [
+            "HCN",
+            "ADRC/PUC"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.36494061494061497,
+        "worst": 0.5682650682650683,
+        "minPairs": 3,
+        "interactionDf": 1
+      },
+      {
+        "allocation": [
+          [
+            "ADD",
+            "Kerchner"
+          ],
+          [
+            "HCN",
+            "Kerchner"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.4321123321123321,
+        "worst": 0.653113553113553,
+        "minPairs": 2,
+        "interactionDf": 0
+      },
+      {
+        "allocation": [
+          [
+            "ADD",
+            "Kerchner"
+          ],
+          [
+            "HCN",
+            "PUC only"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.3894222736327999,
+        "worst": 0.5917100443416233,
+        "minPairs": 3,
+        "interactionDf": 1
+      },
+      {
+        "allocation": [
+          [
+            "ADD",
+            "Kerchner"
+          ],
+          [
+            "HCN",
+            "Poston"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.3424297924297924,
+        "worst": 0.5293040293040293,
+        "minPairs": 2,
+        "interactionDf": 0
+      },
+      {
+        "allocation": [
+          [
+            "ADD",
+            "Kerchner"
+          ],
+          [
+            "PDCN",
+            "ADRC/PUC"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.43498843830702233,
+        "worst": 0.6770073584232874,
+        "minPairs": 2,
+        "interactionDf": 1
+      },
+      {
+        "allocation": [
+          [
+            "ADD",
+            "Kerchner"
+          ],
+          [
+            "PDCN",
+            "Kerchner"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.29080924892443216,
+        "worst": 0.4466563105306561,
+        "minPairs": 3,
+        "interactionDf": 1
+      },
+      {
+        "allocation": [
+          [
+            "ADD",
+            "Kerchner"
+          ],
+          [
+            "PDCN",
+            "PUC only"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.440873661417468,
+        "worst": 0.6830229186724653,
+        "minPairs": 2,
+        "interactionDf": 1
+      },
+      {
+        "allocation": [
+          [
+            "ADD",
+            "Kerchner"
+          ],
+          [
+            "PDCN",
+            "Poston"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.44200244200244193,
+        "worst": 0.6959706959706957,
+        "minPairs": 2,
+        "interactionDf": 0
+      },
+      {
+        "allocation": [
+          [
+            "ADD",
+            "Kerchner"
+          ],
+          [
+            "PDD",
+            "ADRC/PUC"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.4535409035409035,
+        "worst": 0.6959706959706958,
+        "minPairs": 2,
+        "interactionDf": 0
+      },
+      {
+        "allocation": [
+          [
+            "ADD",
+            "Kerchner"
+          ],
+          [
+            "PDD",
+            "Kerchner"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.2805250305250306,
+        "worst": 0.415018315018315,
+        "minPairs": 3,
+        "interactionDf": 1
+      },
+      {
+        "allocation": [
+          [
+            "ADD",
+            "Kerchner"
+          ],
+          [
+            "PDD",
+            "PUC only"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.4535409035409035,
+        "worst": 0.6959706959706958,
+        "minPairs": 2,
+        "interactionDf": 0
+      },
+      {
+        "allocation": [
+          [
+            "ADD",
+            "Kerchner"
+          ],
+          [
+            "PDD",
+            "Poston"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.43211233211233196,
+        "worst": 0.6531135531135529,
+        "minPairs": 2,
+        "interactionDf": 0
+      },
+      {
+        "allocation": [
+          [
+            "ADD",
+            "PUC only"
+          ],
+          [
+            "ADD",
+            "PUC only"
+          ]
+        ],
+        "sameCell": true,
+        "mean": 0.35316057399390727,
+        "worst": 0.500132275132275,
+        "minPairs": 3,
+        "interactionDf": 1
+      },
+      {
+        "allocation": [
+          [
+            "ADD",
+            "PUC only"
+          ],
+          [
+            "ADD",
+            "Poston"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.2638823220383504,
+        "worst": 0.3124014972419228,
+        "minPairs": 3,
+        "interactionDf": 2
+      },
+      {
+        "allocation": [
+          [
+            "ADD",
+            "PUC only"
+          ],
+          [
+            "HCN",
+            "ADRC/PUC"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.31359261818833356,
+        "worst": 0.4811871304614914,
+        "minPairs": 3,
+        "interactionDf": 2
+      },
+      {
+        "allocation": [
+          [
+            "ADD",
+            "PUC only"
+          ],
+          [
+            "HCN",
+            "Kerchner"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.3491047919957873,
+        "worst": 0.49178515007898915,
+        "minPairs": 3,
+        "interactionDf": 1
+      },
+      {
+        "allocation": [
+          [
+            "ADD",
+            "PUC only"
+          ],
+          [
+            "HCN",
+            "PUC only"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.34731415812976113,
+        "worst": 0.5056343577620176,
+        "minPairs": 3,
+        "interactionDf": 2
+      },
+      {
+        "allocation": [
+          [
+            "ADD",
+            "PUC only"
+          ],
+          [
+            "HCN",
+            "Poston"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.29423801507134845,
+        "worst": 0.42058682058682073,
+        "minPairs": 3,
+        "interactionDf": 1
+      },
+      {
+        "allocation": [
+          [
+            "ADD",
+            "PUC only"
+          ],
+          [
+            "PDCN",
+            "ADRC/PUC"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.34505597809692906,
+        "worst": 0.4960192457809188,
+        "minPairs": 6,
+        "interactionDf": 2
+      },
+      {
+        "allocation": [
+          [
+            "ADD",
+            "PUC only"
+          ],
+          [
+            "PDCN",
+            "Kerchner"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.2593929226027787,
+        "worst": 0.34735876624124856,
+        "minPairs": 6,
+        "interactionDf": 2
+      },
+      {
+        "allocation": [
+          [
+            "ADD",
+            "PUC only"
+          ],
+          [
+            "PDCN",
+            "PUC only"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.2939837946362676,
+        "worst": 0.39655462942280645,
+        "minPairs": 6,
+        "interactionDf": 2
+      },
+      {
+        "allocation": [
+          [
+            "ADD",
+            "PUC only"
+          ],
+          [
+            "PDCN",
+            "Poston"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.3507106453742186,
+        "worst": 0.4913524217468535,
+        "minPairs": 3,
+        "interactionDf": 1
+      },
+      {
+        "allocation": [
+          [
+            "ADD",
+            "PUC only"
+          ],
+          [
+            "PDD",
+            "ADRC/PUC"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.3622491069126801,
+        "worst": 0.5144293448237766,
+        "minPairs": 3,
+        "interactionDf": 1
+      },
+      {
+        "allocation": [
+          [
+            "ADD",
+            "PUC only"
+          ],
+          [
+            "PDD",
+            "Kerchner"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.26804553471220144,
+        "worst": 0.3949975949975951,
+        "minPairs": 3,
+        "interactionDf": 2
+      },
+      {
+        "allocation": [
+          [
+            "ADD",
+            "PUC only"
+          ],
+          [
+            "PDD",
+            "PUC only"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.3030324134528888,
+        "worst": 0.4212762252981632,
+        "minPairs": 3,
+        "interactionDf": 1
+      },
+      {
+        "allocation": [
+          [
+            "ADD",
+            "PUC only"
+          ],
+          [
+            "PDD",
+            "Poston"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.34768299104792005,
+        "worst": 0.5109794628751977,
+        "minPairs": 3,
+        "interactionDf": 1
+      },
+      {
+        "allocation": [
+          [
+            "ADD",
+            "Poston"
+          ],
+          [
+            "ADD",
+            "Poston"
+          ]
+        ],
+        "sameCell": true,
+        "mean": 0.2530168905168905,
+        "worst": 0.3266178266178266,
+        "minPairs": 3,
+        "interactionDf": 1
+      },
+      {
+        "allocation": [
+          [
+            "ADD",
+            "Poston"
+          ],
+          [
+            "HCN",
+            "ADRC/PUC"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.2520939049285506,
+        "worst": 0.2986001749781278,
+        "minPairs": 3,
+        "interactionDf": 2
+      },
+      {
+        "allocation": [
+          [
+            "ADD",
+            "Poston"
+          ],
+          [
+            "HCN",
+            "Kerchner"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.28382173382173387,
+        "worst": 0.347985347985348,
+        "minPairs": 3,
+        "interactionDf": 1
+      },
+      {
+        "allocation": [
+          [
+            "ADD",
+            "Poston"
+          ],
+          [
+            "HCN",
+            "PUC only"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.26388232203835044,
+        "worst": 0.3124014972419228,
+        "minPairs": 3,
+        "interactionDf": 2
+      },
+      {
+        "allocation": [
+          [
+            "ADD",
+            "Poston"
+          ],
+          [
+            "HCN",
+            "Poston"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.2530168905168906,
+        "worst": 0.3266178266178267,
+        "minPairs": 3,
+        "interactionDf": 1
+      },
+      {
+        "allocation": [
+          [
+            "ADD",
+            "Poston"
+          ],
+          [
+            "PDCN",
+            "ADRC/PUC"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.27332404104053093,
+        "worst": 0.33506308977744836,
+        "minPairs": 6,
+        "interactionDf": 2
+      },
+      {
+        "allocation": [
+          [
+            "ADD",
+            "Poston"
+          ],
+          [
+            "PDCN",
+            "Kerchner"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.2392994557943012,
+        "worst": 0.31582392407134674,
+        "minPairs": 3,
+        "interactionDf": 2
+      },
+      {
+        "allocation": [
+          [
+            "ADD",
+            "Poston"
+          ],
+          [
+            "PDCN",
+            "PUC only"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.27920926415097663,
+        "worst": 0.3410786500266262,
+        "minPairs": 6,
+        "interactionDf": 2
+      },
+      {
+        "allocation": [
+          [
+            "ADD",
+            "Poston"
+          ],
+          [
+            "PDCN",
+            "Poston"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.28033804473595053,
+        "worst": 0.3540264273248567,
+        "minPairs": 3,
+        "interactionDf": 1
+      },
+      {
+        "allocation": [
+          [
+            "ADD",
+            "Poston"
+          ],
+          [
+            "PDD",
+            "ADRC/PUC"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.2918765062744121,
+        "worst": 0.35402642732485673,
+        "minPairs": 3,
+        "interactionDf": 1
+      },
+      {
+        "allocation": [
+          [
+            "ADD",
+            "Poston"
+          ],
+          [
+            "PDD",
+            "Kerchner"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.22832939322301024,
+        "worst": 0.2752955082742317,
+        "minPairs": 3,
+        "interactionDf": 2
+      },
+      {
+        "allocation": [
+          [
+            "ADD",
+            "Poston"
+          ],
+          [
+            "PDD",
+            "PUC only"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.29187650627441203,
+        "worst": 0.3540264273248567,
+        "minPairs": 3,
+        "interactionDf": 1
+      },
+      {
+        "allocation": [
+          [
+            "ADD",
+            "Poston"
+          ],
+          [
+            "PDD",
+            "Poston"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.2704479348458407,
+        "worst": 0.31116928446771386,
+        "minPairs": 3,
+        "interactionDf": 1
+      },
+      {
+        "allocation": [
+          [
+            "HCN",
+            "ADRC/PUC"
+          ],
+          [
+            "HCN",
+            "ADRC/PUC"
+          ]
+        ],
+        "sameCell": true,
+        "mean": 0.3635582010582011,
+        "worst": 0.5789682539682539,
+        "minPairs": 3,
+        "interactionDf": 1
+      },
+      {
+        "allocation": [
+          [
+            "HCN",
+            "ADRC/PUC"
+          ],
+          [
+            "HCN",
+            "Kerchner"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.35505050505050506,
+        "worst": 0.5484848484848485,
+        "minPairs": 3,
+        "interactionDf": 1
+      },
+      {
+        "allocation": [
+          [
+            "HCN",
+            "ADRC/PUC"
+          ],
+          [
+            "HCN",
+            "PUC only"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.3477660199882422,
+        "worst": 0.5638447971781305,
+        "minPairs": 3,
+        "interactionDf": 2
+      },
+      {
+        "allocation": [
+          [
+            "HCN",
+            "ADRC/PUC"
+          ],
+          [
+            "HCN",
+            "Poston"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.3149470899470899,
+        "worst": 0.4852182539682539,
+        "minPairs": 3,
+        "interactionDf": 1
+      },
+      {
+        "allocation": [
+          [
+            "HCN",
+            "ADRC/PUC"
+          ],
+          [
+            "PDCN",
+            "ADRC/PUC"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.33585973566053245,
+        "worst": 0.535021817491937,
+        "minPairs": 3,
+        "interactionDf": 2
+      },
+      {
+        "allocation": [
+          [
+            "HCN",
+            "ADRC/PUC"
+          ],
+          [
+            "PDCN",
+            "Kerchner"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.26070282881306506,
+        "worst": 0.39308836395450575,
+        "minPairs": 3,
+        "interactionDf": 2
+      },
+      {
+        "allocation": [
+          [
+            "HCN",
+            "ADRC/PUC"
+          ],
+          [
+            "PDCN",
+            "PUC only"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.36522576668207735,
+        "worst": 0.5794267221451688,
+        "minPairs": 3,
+        "interactionDf": 2
+      },
+      {
+        "allocation": [
+          [
+            "HCN",
+            "ADRC/PUC"
+          ],
+          [
+            "PDCN",
+            "Poston"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.3649406149406149,
+        "worst": 0.5682650682650683,
+        "minPairs": 3,
+        "interactionDf": 1
+      },
+      {
+        "allocation": [
+          [
+            "HCN",
+            "ADRC/PUC"
+          ],
+          [
+            "PDD",
+            "ADRC/PUC"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.3501497454327643,
+        "worst": 0.5661275831087152,
+        "minPairs": 3,
+        "interactionDf": 1
+      },
+      {
+        "allocation": [
+          [
+            "HCN",
+            "ADRC/PUC"
+          ],
+          [
+            "PDD",
+            "Kerchner"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.271604938271605,
+        "worst": 0.4296296296296297,
+        "minPairs": 3,
+        "interactionDf": 2
+      },
+      {
+        "allocation": [
+          [
+            "HCN",
+            "ADRC/PUC"
+          ],
+          [
+            "PDD",
+            "PUC only"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.37647907647907647,
+        "worst": 0.5913419913419914,
+        "minPairs": 3,
+        "interactionDf": 1
+      },
+      {
+        "allocation": [
+          [
+            "HCN",
+            "ADRC/PUC"
+          ],
+          [
+            "PDD",
+            "Poston"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.36368003341687555,
+        "worst": 0.5884711779448623,
+        "minPairs": 3,
+        "interactionDf": 1
+      },
+      {
+        "allocation": [
+          [
+            "HCN",
+            "Kerchner"
+          ],
+          [
+            "HCN",
+            "Kerchner"
+          ]
+        ],
+        "sameCell": true,
+        "mean": 0.4321123321123321,
+        "worst": 0.653113553113553,
+        "minPairs": 2,
+        "interactionDf": 0
+      },
+      {
+        "allocation": [
+          [
+            "HCN",
+            "Kerchner"
+          ],
+          [
+            "HCN",
+            "PUC only"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.37953216374269,
+        "worst": 0.5719298245614035,
+        "minPairs": 3,
+        "interactionDf": 1
+      },
+      {
+        "allocation": [
+          [
+            "HCN",
+            "Kerchner"
+          ],
+          [
+            "HCN",
+            "Poston"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.3325396825396825,
+        "worst": 0.5095238095238095,
+        "minPairs": 2,
+        "interactionDf": 0
+      },
+      {
+        "allocation": [
+          [
+            "HCN",
+            "Kerchner"
+          ],
+          [
+            "PDCN",
+            "ADRC/PUC"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.4250983284169125,
+        "worst": 0.6572271386430678,
+        "minPairs": 2,
+        "interactionDf": 1
+      },
+      {
+        "allocation": [
+          [
+            "HCN",
+            "Kerchner"
+          ],
+          [
+            "PDCN",
+            "Kerchner"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.29151404151404153,
+        "worst": 0.4595238095238095,
+        "minPairs": 3,
+        "interactionDf": 1
+      },
+      {
+        "allocation": [
+          [
+            "HCN",
+            "Kerchner"
+          ],
+          [
+            "PDCN",
+            "PUC only"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.4309835515273583,
+        "worst": 0.6632426988922457,
+        "minPairs": 2,
+        "interactionDf": 1
+      },
+      {
+        "allocation": [
+          [
+            "HCN",
+            "Kerchner"
+          ],
+          [
+            "PDCN",
+            "Poston"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.43211233211233213,
+        "worst": 0.6761904761904762,
+        "minPairs": 2,
+        "interactionDf": 0
+      },
+      {
+        "allocation": [
+          [
+            "HCN",
+            "Kerchner"
+          ],
+          [
+            "PDD",
+            "ADRC/PUC"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.4436507936507937,
+        "worst": 0.6761904761904762,
+        "minPairs": 2,
+        "interactionDf": 0
+      },
+      {
+        "allocation": [
+          [
+            "HCN",
+            "Kerchner"
+          ],
+          [
+            "PDD",
+            "Kerchner"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.2809191390343223,
+        "worst": 0.4268760907504363,
+        "minPairs": 3,
+        "interactionDf": 1
+      },
+      {
+        "allocation": [
+          [
+            "HCN",
+            "Kerchner"
+          ],
+          [
+            "PDD",
+            "PUC only"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.4436507936507937,
+        "worst": 0.6761904761904762,
+        "minPairs": 2,
+        "interactionDf": 0
+      },
+      {
+        "allocation": [
+          [
+            "HCN",
+            "Kerchner"
+          ],
+          [
+            "PDD",
+            "Poston"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.4222222222222222,
+        "worst": 0.6333333333333333,
+        "minPairs": 2,
+        "interactionDf": 0
+      },
+      {
+        "allocation": [
+          [
+            "HCN",
+            "PUC only"
+          ],
+          [
+            "HCN",
+            "PUC only"
+          ]
+        ],
+        "sameCell": true,
+        "mean": 0.3944559466298596,
+        "worst": 0.6085576259489301,
+        "minPairs": 3,
+        "interactionDf": 1
+      },
+      {
+        "allocation": [
+          [
+            "HCN",
+            "PUC only"
+          ],
+          [
+            "HCN",
+            "Poston"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.3268230963883138,
+        "worst": 0.49406487232574187,
+        "minPairs": 3,
+        "interactionDf": 1
+      },
+      {
+        "allocation": [
+          [
+            "HCN",
+            "PUC only"
+          ],
+          [
+            "PDCN",
+            "ADRC/PUC"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.3841047566747731,
+        "worst": 0.5998038754216679,
+        "minPairs": 3,
+        "interactionDf": 2
+      },
+      {
+        "allocation": [
+          [
+            "HCN",
+            "PUC only"
+          ],
+          [
+            "PDCN",
+            "Kerchner"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.27304307853953247,
+        "worst": 0.4157998423955871,
+        "minPairs": 3,
+        "interactionDf": 2
+      },
+      {
+        "allocation": [
+          [
+            "HCN",
+            "PUC only"
+          ],
+          [
+            "PDCN",
+            "PUC only"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.3490694566669926,
+        "worst": 0.5645546103451647,
+        "minPairs": 3,
+        "interactionDf": 2
+      },
+      {
+        "allocation": [
+          [
+            "HCN",
+            "PUC only"
+          ],
+          [
+            "PDCN",
+            "Poston"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.38942227363279996,
+        "worst": 0.593734335839599,
+        "minPairs": 3,
+        "interactionDf": 1
+      },
+      {
+        "allocation": [
+          [
+            "HCN",
+            "PUC only"
+          ],
+          [
+            "PDD",
+            "ADRC/PUC"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.40096073517126146,
+        "worst": 0.6147869674185463,
+        "minPairs": 3,
+        "interactionDf": 1
+      },
+      {
+        "allocation": [
+          [
+            "HCN",
+            "PUC only"
+          ],
+          [
+            "PDD",
+            "Kerchner"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.27811447811447815,
+        "worst": 0.43232323232323244,
+        "minPairs": 3,
+        "interactionDf": 2
+      },
+      {
+        "allocation": [
+          [
+            "HCN",
+            "PUC only"
+          ],
+          [
+            "PDD",
+            "PUC only"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.3555733904048511,
+        "worst": 0.5713215623327983,
+        "minPairs": 3,
+        "interactionDf": 1
+      },
+      {
+        "allocation": [
+          [
+            "HCN",
+            "PUC only"
+          ],
+          [
+            "PDD",
+            "Poston"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.3863132674453429,
+        "worst": 0.6132973944294698,
+        "minPairs": 3,
+        "interactionDf": 1
+      },
+      {
+        "allocation": [
+          [
+            "HCN",
+            "Poston"
+          ],
+          [
+            "HCN",
+            "Poston"
+          ]
+        ],
+        "sameCell": true,
+        "mean": 0.3169312169312169,
+        "worst": 0.4968253968253968,
+        "minPairs": 2,
+        "interactionDf": 0
+      },
+      {
+        "allocation": [
+          [
+            "HCN",
+            "Poston"
+          ],
+          [
+            "PDCN",
+            "ADRC/PUC"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.3354157887343728,
+        "worst": 0.533417614833544,
+        "minPairs": 2,
+        "interactionDf": 1
+      },
+      {
+        "allocation": [
+          [
+            "HCN",
+            "Poston"
+          ],
+          [
+            "PDCN",
+            "Kerchner"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.26583740333740336,
+        "worst": 0.4234126984126984,
+        "minPairs": 3,
+        "interactionDf": 1
+      },
+      {
+        "allocation": [
+          [
+            "HCN",
+            "Poston"
+          ],
+          [
+            "PDCN",
+            "PUC only"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.3413010118448185,
+        "worst": 0.5394331750827219,
+        "minPairs": 2,
+        "interactionDf": 1
+      },
+      {
+        "allocation": [
+          [
+            "HCN",
+            "Poston"
+          ],
+          [
+            "PDCN",
+            "Poston"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.3424297924297924,
+        "worst": 0.5523809523809524,
+        "minPairs": 2,
+        "interactionDf": 0
+      },
+      {
+        "allocation": [
+          [
+            "HCN",
+            "Poston"
+          ],
+          [
+            "PDD",
+            "ADRC/PUC"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.35396825396825404,
+        "worst": 0.5523809523809524,
+        "minPairs": 2,
+        "interactionDf": 0
+      },
+      {
+        "allocation": [
+          [
+            "HCN",
+            "Poston"
+          ],
+          [
+            "PDD",
+            "Kerchner"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.25536315536315535,
+        "worst": 0.3875901875901876,
+        "minPairs": 3,
+        "interactionDf": 1
+      },
+      {
+        "allocation": [
+          [
+            "HCN",
+            "Poston"
+          ],
+          [
+            "PDD",
+            "PUC only"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.35396825396825404,
+        "worst": 0.5523809523809524,
+        "minPairs": 2,
+        "interactionDf": 0
+      },
+      {
+        "allocation": [
+          [
+            "HCN",
+            "Poston"
+          ],
+          [
+            "PDD",
+            "Poston"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.3325396825396825,
+        "worst": 0.5095238095238095,
+        "minPairs": 2,
+        "interactionDf": 0
+      },
+      {
+        "allocation": [
+          [
+            "PDCN",
+            "ADRC/PUC"
+          ],
+          [
+            "PDCN",
+            "ADRC/PUC"
+          ]
+        ],
+        "sameCell": true,
+        "mean": 0.44312723344136956,
+        "worst": 0.6966093243580154,
+        "minPairs": 2,
+        "interactionDf": 1
+      },
+      {
+        "allocation": [
+          [
+            "PDCN",
+            "ADRC/PUC"
+          ],
+          [
+            "PDCN",
+            "Kerchner"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.28225407970873156,
+        "worst": 0.4339574800078019,
+        "minPairs": 3,
+        "interactionDf": 2
+      },
+      {
+        "allocation": [
+          [
+            "PDCN",
+            "ADRC/PUC"
+          ],
+          [
+            "PDCN",
+            "PUC only"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.4386580646154082,
+        "worst": 0.6920411790503888,
+        "minPairs": 2,
+        "interactionDf": 2
+      },
+      {
+        "allocation": [
+          [
+            "PDCN",
+            "ADRC/PUC"
+          ],
+          [
+            "PDCN",
+            "Poston"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.43756383712905444,
+        "worst": 0.6996687370600413,
+        "minPairs": 2,
+        "interactionDf": 1
+      },
+      {
+        "allocation": [
+          [
+            "PDCN",
+            "ADRC/PUC"
+          ],
+          [
+            "PDD",
+            "ADRC/PUC"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.43935631512318624,
+        "worst": 0.6927548933683901,
+        "minPairs": 2,
+        "interactionDf": 1
+      },
+      {
+        "allocation": [
+          [
+            "PDCN",
+            "ADRC/PUC"
+          ],
+          [
+            "PDD",
+            "Kerchner"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.2748432405317281,
+        "worst": 0.4102332580887886,
+        "minPairs": 3,
+        "interactionDf": 2
+      },
+      {
+        "allocation": [
+          [
+            "PDCN",
+            "ADRC/PUC"
+          ],
+          [
+            "PDD",
+            "PUC only"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.4465268998454838,
+        "worst": 0.7000842815002105,
+        "minPairs": 2,
+        "interactionDf": 1
+      },
+      {
+        "allocation": [
+          [
+            "PDCN",
+            "ADRC/PUC"
+          ],
+          [
+            "PDD",
+            "Poston"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.430747567844342,
+        "worst": 0.6665130568356373,
+        "minPairs": 2,
+        "interactionDf": 1
+      },
+      {
+        "allocation": [
+          [
+            "PDCN",
+            "Kerchner"
+          ],
+          [
+            "PDCN",
+            "Kerchner"
+          ]
+        ],
+        "sameCell": true,
+        "mean": 0.2658374033374033,
+        "worst": 0.4137973137973137,
+        "minPairs": 3,
+        "interactionDf": 1
+      },
+      {
+        "allocation": [
+          [
+            "PDCN",
+            "Kerchner"
+          ],
+          [
+            "PDCN",
+            "PUC only"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.2886729673285901,
+        "worst": 0.44538600403525536,
+        "minPairs": 3,
+        "interactionDf": 2
+      },
+      {
+        "allocation": [
+          [
+            "PDCN",
+            "Kerchner"
+          ],
+          [
+            "PDCN",
+            "Poston"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.29590056408238224,
+        "worst": 0.4632428177882723,
+        "minPairs": 3,
+        "interactionDf": 1
+      },
+      {
+        "allocation": [
+          [
+            "PDCN",
+            "Kerchner"
+          ],
+          [
+            "PDD",
+            "ADRC/PUC"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.3023477104628937,
+        "worst": 0.4697332336075792,
+        "minPairs": 3,
+        "interactionDf": 1
+      },
+      {
+        "allocation": [
+          [
+            "PDCN",
+            "Kerchner"
+          ],
+          [
+            "PDD",
+            "Kerchner"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.22832939322301024,
+        "worst": 0.27529550827423166,
+        "minPairs": 3,
+        "interactionDf": 2
+      },
+      {
+        "allocation": [
+          [
+            "PDCN",
+            "Kerchner"
+          ],
+          [
+            "PDD",
+            "PUC only"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.3023477104628937,
+        "worst": 0.4697332336075791,
+        "minPairs": 3,
+        "interactionDf": 1
+      },
+      {
+        "allocation": [
+          [
+            "PDCN",
+            "Kerchner"
+          ],
+          [
+            "PDD",
+            "Poston"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.28091913903432225,
+        "worst": 0.4268760907504363,
+        "minPairs": 3,
+        "interactionDf": 1
+      },
+      {
+        "allocation": [
+          [
+            "PDCN",
+            "PUC only"
+          ],
+          [
+            "PDCN",
+            "PUC only"
+          ]
+        ],
+        "sameCell": true,
+        "mean": 0.4509143071643071,
+        "worst": 0.7045688545688544,
+        "minPairs": 2,
+        "interactionDf": 1
+      },
+      {
+        "allocation": [
+          [
+            "PDCN",
+            "PUC only"
+          ],
+          [
+            "PDCN",
+            "Poston"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.4427073974243785,
+        "worst": 0.7059074573225514,
+        "minPairs": 2,
+        "interactionDf": 1
+      },
+      {
+        "allocation": [
+          [
+            "PDCN",
+            "PUC only"
+          ],
+          [
+            "PDD",
+            "ADRC/PUC"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.4524121229559295,
+        "worst": 0.7060998417493884,
+        "minPairs": 2,
+        "interactionDf": 1
+      },
+      {
+        "allocation": [
+          [
+            "PDCN",
+            "PUC only"
+          ],
+          [
+            "PDD",
+            "Kerchner"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.2803811468436277,
+        "worst": 0.41919346605410923,
+        "minPairs": 3,
+        "interactionDf": 2
+      },
+      {
+        "allocation": [
+          [
+            "PDCN",
+            "PUC only"
+          ],
+          [
+            "PDD",
+            "PUC only"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.44091304148941024,
+        "worst": 0.6943460957870178,
+        "minPairs": 2,
+        "interactionDf": 1
+      },
+      {
+        "allocation": [
+          [
+            "PDCN",
+            "PUC only"
+          ],
+          [
+            "PDD",
+            "Poston"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.4349551414768806,
+        "worst": 0.6696687370600413,
+        "minPairs": 2,
+        "interactionDf": 1
+      },
+      {
+        "allocation": [
+          [
+            "PDCN",
+            "Poston"
+          ],
+          [
+            "PDCN",
+            "Poston"
+          ]
+        ],
+        "sameCell": true,
+        "mean": 0.446329365079365,
+        "worst": 0.7190476190476189,
+        "minPairs": 2,
+        "interactionDf": 0
+      },
+      {
+        "allocation": [
+          [
+            "PDCN",
+            "Poston"
+          ],
+          [
+            "PDD",
+            "ADRC/PUC"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.45354090354090354,
+        "worst": 0.7190476190476189,
+        "minPairs": 2,
+        "interactionDf": 0
+      },
+      {
+        "allocation": [
+          [
+            "PDCN",
+            "Poston"
+          ],
+          [
+            "PDD",
+            "Kerchner"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.2805250305250305,
+        "worst": 0.415018315018315,
+        "minPairs": 3,
+        "interactionDf": 1
+      },
+      {
+        "allocation": [
+          [
+            "PDCN",
+            "Poston"
+          ],
+          [
+            "PDD",
+            "PUC only"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.45354090354090354,
+        "worst": 0.7190476190476189,
+        "minPairs": 2,
+        "interactionDf": 0
+      },
+      {
+        "allocation": [
+          [
+            "PDCN",
+            "Poston"
+          ],
+          [
+            "PDD",
+            "Poston"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.43211233211233196,
+        "worst": 0.676190476190476,
+        "minPairs": 2,
+        "interactionDf": 0
+      },
+      {
+        "allocation": [
+          [
+            "PDD",
+            "ADRC/PUC"
+          ],
+          [
+            "PDD",
+            "ADRC/PUC"
+          ]
+        ],
+        "sameCell": true,
+        "mean": 0.46507936507936504,
+        "worst": 0.7190476190476189,
+        "minPairs": 2,
+        "interactionDf": 0
+      },
+      {
+        "allocation": [
+          [
+            "PDD",
+            "ADRC/PUC"
+          ],
+          [
+            "PDD",
+            "Kerchner"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.2920634920634921,
+        "worst": 0.4380952380952381,
+        "minPairs": 3,
+        "interactionDf": 1
+      },
+      {
+        "allocation": [
+          [
+            "PDD",
+            "ADRC/PUC"
+          ],
+          [
+            "PDD",
+            "PUC only"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.46507936507936504,
+        "worst": 0.7190476190476189,
+        "minPairs": 2,
+        "interactionDf": 0
+      },
+      {
+        "allocation": [
+          [
+            "PDD",
+            "ADRC/PUC"
+          ],
+          [
+            "PDD",
+            "Poston"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.4436507936507936,
+        "worst": 0.676190476190476,
+        "minPairs": 2,
+        "interactionDf": 0
+      },
+      {
+        "allocation": [
+          [
+            "PDD",
+            "Kerchner"
+          ],
+          [
+            "PDD",
+            "Kerchner"
+          ]
+        ],
+        "sameCell": true,
+        "mean": 0.25536315536315535,
+        "worst": 0.3875901875901875,
+        "minPairs": 3,
+        "interactionDf": 1
+      },
+      {
+        "allocation": [
+          [
+            "PDD",
+            "Kerchner"
+          ],
+          [
+            "PDD",
+            "PUC only"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.2920634920634921,
+        "worst": 0.4380952380952381,
+        "minPairs": 3,
+        "interactionDf": 1
+      },
+      {
+        "allocation": [
+          [
+            "PDD",
+            "Kerchner"
+          ],
+          [
+            "PDD",
+            "Poston"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.28091913903432225,
+        "worst": 0.4268760907504363,
+        "minPairs": 3,
+        "interactionDf": 1
+      },
+      {
+        "allocation": [
+          [
+            "PDD",
+            "PUC only"
+          ],
+          [
+            "PDD",
+            "PUC only"
+          ]
+        ],
+        "sameCell": true,
+        "mean": 0.46507936507936504,
+        "worst": 0.7190476190476189,
+        "minPairs": 2,
+        "interactionDf": 0
+      },
+      {
+        "allocation": [
+          [
+            "PDD",
+            "PUC only"
+          ],
+          [
+            "PDD",
+            "Poston"
+          ]
+        ],
+        "sameCell": false,
+        "mean": 0.4436507936507936,
+        "worst": 0.676190476190476,
+        "minPairs": 2,
+        "interactionDf": 0
+      },
+      {
+        "allocation": [
+          [
+            "PDD",
+            "Poston"
+          ],
+          [
+            "PDD",
+            "Poston"
+          ]
+        ],
+        "sameCell": true,
+        "mean": 0.43211233211233196,
+        "worst": 0.676190476190476,
+        "minPairs": 2,
+        "interactionDf": 0
+      }
+    ]
   }
 }

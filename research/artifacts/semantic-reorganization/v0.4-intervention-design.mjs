@@ -47,4 +47,16 @@ function compute(input){
  if(designs[0].count!==36||designs[0].feasible1100!==33||designs[1].count!==91||options.length!==16||Math.abs(baseline.values.find(x=>x.pair.join()==="ADD,PDCN").varianceFactor-(1/10+1/7+1/3+1/10))>1e-9)throw Error("baseline checks");
  return {network:{scope:"fixed capacities and all pair failures among open sites; exact threshold over distance breakpoints within numerical tolerance; no cost or probability model",designs},statistics:{scope:"hypothetical 3 extra independent equal-variance observations allocated to one cell; additive group/cohort model, common variance unknown; variance factors in units of sigma^2, not observed effect or power; deletion removes entire cell",groups,cohorts,counts,baseline,options,rankings}};
 }
-console.log(JSON.stringify(compute(inputs),null,2));
+
+
+function budgetDesign(stats){
+ const G=stats.groups,C=stats.cohorts,M=stats.counts,ng=G.length,n=ng+C.length,pairs=G.flatMap((_,i)=>G.slice(i+1).map((_,j)=>[i,i+j+1]));
+ function conn(A){let g=Array.from({length:n},()=>[]);A.forEach((r,i)=>r.forEach((w,j)=>{if(w){g[i].push(ng+j);g[ng+j].push(i)}}));return pairs.filter(([i,j])=>{let seen=new Set([i]),q=[i];for(let k=0;k<q.length;k++)for(let z of g[q[k]])if(!seen.has(z)){seen.add(z);q.push(z)}return seen.has(j)}).length}
+ function solve(A,b){A=A.map((r,i)=>[...r,b[i]]);let N=b.length;for(let j=0;j<N;j++){let k=j;for(let i=j+1;i<N;i++)if(Math.abs(A[i][j])>Math.abs(A[k][j]))k=i;if(Math.abs(A[k][j])<1e-10)throw Error("singular");[A[j],A[k]]=[A[k],A[j]];let d=A[j][j];for(let c=j;c<=N;c++)A[j][c]/=d;for(let i=0;i<N;i++)if(i!==j){let q=A[i][j];for(let c=j;c<=N;c++)A[i][c]-=q*A[j][c]}}return A.map(r=>r[N])}
+ function measure(A){let L=Array.from({length:n-1},()=>Array(n-1).fill(0));A.forEach((r,i)=>r.forEach((w,j)=>{let k=ng+j;L[i][i]+=w;if(k<n-1){L[k][k]+=w;L[i][k]-=w;L[k][i]-=w}}));let vals=pairs.map(([i,j])=>{let b=Array(n-1).fill(0);b[i]=1;b[j]=-1;let x=solve(L,b);return x[i]-x[j]});let support=A.flatMap((r,i)=>r.flatMap((w,j)=>w>0?[[i,j]]:[]));let minPairs=Math.min(...support.map(([i,j])=>{let B=A.map(r=>r.slice());B[i][j]=0;return conn(B)}));return {mean:vals.reduce((a,b)=>a+b,0)/vals.length,worst:Math.max(...vals),minPairs,interactionDf:support.length-(n-1)}}
+ const cells=M.flatMap((r,i)=>r.map((_,j)=>[i,j]));let cases=[];for(let a=0;a<cells.length;a++)for(let b=a;b<cells.length;b++){let A=M.map(r=>r.slice());for(let [i,j] of [cells[a],cells[b]])A[i][j]+=3;cases.push({allocation:[cells[a],cells[b]].map(([i,j])=>[G[i],C[j]]),sameCell:a===b,...measure(A)})}
+ let robust=cases.filter(x=>x.minPairs===6).sort((a,b)=>a.mean-b.mean),bestMean=[...cases].sort((a,b)=>a.mean-b.mean)[0],bestConcentrated=cases.filter(x=>x.sameCell).sort((a,b)=>a.mean-b.mean)[0];if(cases.length!==136||cases.filter(x=>x.sameCell).length!==16||!robust.length)throw Error("budget check");
+ return {scope:"Restricted hypothetical design: six observations in one cell or three each in two cells, equal variance independent additive model; not arbitrary integer allocation or empirical biomedical result.",count:cases.length,robustCount:robust.length,robustTop:robust.slice(0,5),bestMean,bestConcentrated,cases};
+}
+const core=compute(inputs);
+console.log(JSON.stringify({...core,budgetDesign:budgetDesign(core.statistics)},null,2));
