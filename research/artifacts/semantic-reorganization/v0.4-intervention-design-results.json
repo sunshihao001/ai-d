@@ -1,0 +1,3971 @@
+{
+  "baseline": "2a481df9414135cfd839d6d0659857e6ca8f1a66",
+  "inputSource": {
+    "path": "research/artifacts/semantic-reorganization/v0.3-professional-knowledge-replay.mjs",
+    "blob": "71e5439f7bb6cf05433a5e63d711e97500017ee7",
+    "originalSources": {
+      "population": "3b034330a76f6ab8f3171c4f34618d0a9ed14c5c",
+      "scenarios": "0897f4e81b7e10298e66f3e021b9dce43be6902e",
+      "table": "96f8f6176a1c45b34db9dfae0d24d206b6338f3d"
+    }
+  },
+  "network": {
+    "scope": "fixed capacities and all pair failures among open sites; exact threshold over distance breakpoints within numerical tolerance; no cost or probability model",
+    "designs": [
+      {
+        "name": "nine",
+        "open": [
+          "California",
+          "Colorado",
+          "Florida",
+          "Georgia",
+          "Illinois",
+          "New Jersey",
+          "Ohio",
+          "Texas",
+          "Washington"
+        ],
+        "count": 36,
+        "feasible1100": 33,
+        "worst": {
+          "failed": [
+            "California",
+            "Washington"
+          ],
+          "coverageLB": 1178.7989192334503,
+          "radius": 1178.7989192334503,
+          "previousRadius": 1169.8880220640488,
+          "previousUnmet": 23401.76916207513,
+          "unmetAt1100": 36270.77248494129,
+          "unmetAtThreshold": 0
+        },
+        "cases": [
+          {
+            "failed": [
+              "California",
+              "Colorado"
+            ],
+            "coverageLB": 1041.0102052530517,
+            "radius": 1041.0102052530517,
+            "previousRadius": 1040.983157344334,
+            "previousUnmet": 21719.882631940185,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "California",
+              "Florida"
+            ],
+            "coverageLB": 988.5962896621021,
+            "radius": 988.5962896621021,
+            "previousRadius": 985.623175841822,
+            "previousUnmet": 120081.84616818675,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "California",
+              "Georgia"
+            ],
+            "coverageLB": 988.5962896621021,
+            "radius": 988.5962896621021,
+            "previousRadius": 973.5319983410235,
+            "previousUnmet": 120081.84616818675,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "California",
+              "Illinois"
+            ],
+            "coverageLB": 988.5962896621021,
+            "radius": 988.5962896621021,
+            "previousRadius": 985.623175841822,
+            "previousUnmet": 120081.84616818675,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "California",
+              "New Jersey"
+            ],
+            "coverageLB": 988.5962896621021,
+            "radius": 988.5962896621021,
+            "previousRadius": 985.623175841822,
+            "previousUnmet": 120081.84616818675,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "California",
+              "Ohio"
+            ],
+            "coverageLB": 988.5962896621021,
+            "radius": 988.5962896621021,
+            "previousRadius": 985.623175841822,
+            "previousUnmet": 120081.84616818675,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "California",
+              "Texas"
+            ],
+            "coverageLB": 988.5962896621021,
+            "radius": 988.5962896621021,
+            "previousRadius": 985.623175841822,
+            "previousUnmet": 120081.84616818675,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "California",
+              "Washington"
+            ],
+            "coverageLB": 1178.7989192334503,
+            "radius": 1178.7989192334503,
+            "previousRadius": 1169.8880220640488,
+            "previousUnmet": 23401.76916207513,
+            "unmetAt1100": 36270.77248494129,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "Colorado",
+              "Florida"
+            ],
+            "coverageLB": 938.7299842638968,
+            "radius": 938.7299842638968,
+            "previousRadius": 938.3980546973014,
+            "previousUnmet": 1751.9586817030795,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "Colorado",
+              "Georgia"
+            ],
+            "coverageLB": 938.7299842638968,
+            "radius": 938.7299842638968,
+            "previousRadius": 937.7843848607818,
+            "previousUnmet": 1751.9586817030795,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "Colorado",
+              "Illinois"
+            ],
+            "coverageLB": 1144.15380369536,
+            "radius": 1144.15380369536,
+            "previousRadius": 1144.111661663321,
+            "previousUnmet": 2366.1924780624686,
+            "unmetAt1100": 2366.192478062352,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "Colorado",
+              "New Jersey"
+            ],
+            "coverageLB": 938.7299842638968,
+            "radius": 938.7299842638968,
+            "previousRadius": 938.3980546973014,
+            "previousUnmet": 1751.9586817030795,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "Colorado",
+              "Ohio"
+            ],
+            "coverageLB": 938.7299842638968,
+            "radius": 938.7299842638968,
+            "previousRadius": 938.3980546973014,
+            "previousUnmet": 1751.9586817030795,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "Colorado",
+              "Texas"
+            ],
+            "coverageLB": 988.5962896621021,
+            "radius": 988.5962896621021,
+            "previousRadius": 985.623175841822,
+            "previousUnmet": 17535.391926114098,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "Colorado",
+              "Washington"
+            ],
+            "coverageLB": 1059.0923999279908,
+            "radius": 1059.0923999279908,
+            "previousRadius": 1053.5183498538029,
+            "previousUnmet": 3292.9082235611277,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "Florida",
+              "Georgia"
+            ],
+            "coverageLB": 1047.633753509164,
+            "radius": 1047.633753509164,
+            "previousRadius": 1041.0102052530517,
+            "previousUnmet": 65413.796115107136,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "Florida",
+              "Illinois"
+            ],
+            "coverageLB": 762.9989984484919,
+            "radius": 762.9989984484919,
+            "previousRadius": 747.8161745274302,
+            "previousUnmet": 17331.237538613612,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "Florida",
+              "New Jersey"
+            ],
+            "coverageLB": 858.1030666238379,
+            "radius": 858.1030666238379,
+            "previousRadius": 856.4575194167714,
+            "previousUnmet": 4137.631169307744,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "Florida",
+              "Ohio"
+            ],
+            "coverageLB": 733.1184108063412,
+            "radius": 733.1184108063412,
+            "previousRadius": 730.6652114068874,
+            "previousUnmet": 2366.192478062352,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "Florida",
+              "Texas"
+            ],
+            "coverageLB": 890.5703066839307,
+            "radius": 890.5703066839307,
+            "previousRadius": 885.8407670576033,
+            "previousUnmet": 88518.04108404461,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "Florida",
+              "Washington"
+            ],
+            "coverageLB": 991.6584537169913,
+            "radius": 991.6584537169913,
+            "previousRadius": 988.5962896621021,
+            "previousUnmet": 23401.76916207513,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "Georgia",
+              "Illinois"
+            ],
+            "coverageLB": 762.9989984484919,
+            "radius": 762.9989984484919,
+            "previousRadius": 749.6341528722788,
+            "previousUnmet": 17331.237538613612,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "Georgia",
+              "New Jersey"
+            ],
+            "coverageLB": 858.1030666238379,
+            "radius": 858.1030666238379,
+            "previousRadius": 856.4575194167714,
+            "previousUnmet": 4137.631169307744,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "Georgia",
+              "Ohio"
+            ],
+            "coverageLB": 733.1184108063412,
+            "radius": 733.1184108063412,
+            "previousRadius": 730.6652114068874,
+            "previousUnmet": 2366.192478062352,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "Georgia",
+              "Texas"
+            ],
+            "coverageLB": 890.5703066839307,
+            "radius": 890.5703066839307,
+            "previousRadius": 885.8407670576033,
+            "previousUnmet": 88518.04108404461,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "Georgia",
+              "Washington"
+            ],
+            "coverageLB": 991.6584537169913,
+            "radius": 991.6584537169913,
+            "previousRadius": 991.4838601895386,
+            "previousUnmet": 23401.76916207513,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "Illinois",
+              "New Jersey"
+            ],
+            "coverageLB": 858.1030666238379,
+            "radius": 858.1030666238379,
+            "previousRadius": 855.3240323006023,
+            "previousUnmet": 4137.631169307744,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "Illinois",
+              "Ohio"
+            ],
+            "coverageLB": 917.213601177306,
+            "radius": 917.213601177306,
+            "previousRadius": 913.1351811626928,
+            "previousUnmet": 17899.857012660126,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "Illinois",
+              "Texas"
+            ],
+            "coverageLB": 890.5703066839307,
+            "radius": 890.5703066839307,
+            "previousRadius": 885.8407670576033,
+            "previousUnmet": 88518.04108404461,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "Illinois",
+              "Washington"
+            ],
+            "coverageLB": 991.6584537169913,
+            "radius": 991.6584537169913,
+            "previousRadius": 991.4838601895386,
+            "previousUnmet": 23401.76916207513,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "New Jersey",
+              "Ohio"
+            ],
+            "coverageLB": 1155.7449608872935,
+            "radius": 1155.7449608872935,
+            "previousRadius": 1155.0397778816546,
+            "previousUnmet": 4137.631169307744,
+            "unmetAt1100": 4137.631169307744,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "New Jersey",
+              "Texas"
+            ],
+            "coverageLB": 890.5703066839307,
+            "radius": 890.5703066839307,
+            "previousRadius": 885.8407670576033,
+            "previousUnmet": 88518.04108404461,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "New Jersey",
+              "Washington"
+            ],
+            "coverageLB": 991.6584537169913,
+            "radius": 991.6584537169913,
+            "previousRadius": 991.4838601895386,
+            "previousUnmet": 23401.76916207513,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "Ohio",
+              "Texas"
+            ],
+            "coverageLB": 890.5703066839307,
+            "radius": 890.5703066839307,
+            "previousRadius": 885.8407670576033,
+            "previousUnmet": 88518.04108404461,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "Ohio",
+              "Washington"
+            ],
+            "coverageLB": 991.6584537169913,
+            "radius": 991.6584537169913,
+            "previousRadius": 991.4838601895386,
+            "previousUnmet": 23401.76916207513,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "Texas",
+              "Washington"
+            ],
+            "coverageLB": 991.6584537169913,
+            "radius": 991.6584537169913,
+            "previousRadius": 991.4838601895386,
+            "previousUnmet": 23401.76916207513,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          }
+        ]
+      },
+      {
+        "name": "all14",
+        "open": [
+          "Arizona",
+          "California",
+          "Colorado",
+          "Florida",
+          "Georgia",
+          "Illinois",
+          "Missouri",
+          "New Jersey",
+          "North Carolina",
+          "Ohio",
+          "Pennsylvania",
+          "Tennessee",
+          "Texas",
+          "Washington"
+        ],
+        "count": 91,
+        "feasible1100": 90,
+        "worst": {
+          "failed": [
+            "California",
+            "Washington"
+          ],
+          "coverageLB": 1178.7989192334503,
+          "radius": 1178.7989192334503,
+          "previousRadius": 1169.8880220640488,
+          "previousUnmet": 23401.769162075245,
+          "unmetAt1100": 36270.77248494141,
+          "unmetAtThreshold": 0
+        },
+        "cases": [
+          {
+            "failed": [
+              "Arizona",
+              "California"
+            ],
+            "coverageLB": 988.5962896621021,
+            "radius": 988.5962896621021,
+            "previousRadius": 988.2981249151677,
+            "previousUnmet": 120081.84616818675,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "Arizona",
+              "Colorado"
+            ],
+            "coverageLB": 938.7299842638968,
+            "radius": 938.7299842638968,
+            "previousRadius": 938.3980546973014,
+            "previousUnmet": 1751.9586817030795,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "Arizona",
+              "Florida"
+            ],
+            "coverageLB": 733.1184108063412,
+            "radius": 733.1184108063412,
+            "previousRadius": 730.6652114068874,
+            "previousUnmet": 2366.192478062352,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "Arizona",
+              "Georgia"
+            ],
+            "coverageLB": 733.1184108063412,
+            "radius": 733.1184108063412,
+            "previousRadius": 730.6652114068874,
+            "previousUnmet": 2366.192478062352,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "Arizona",
+              "Illinois"
+            ],
+            "coverageLB": 733.1184108063412,
+            "radius": 733.1184108063412,
+            "previousRadius": 730.6652114068874,
+            "previousUnmet": 2366.192478062352,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "Arizona",
+              "Missouri"
+            ],
+            "coverageLB": 733.1184108063412,
+            "radius": 733.1184108063412,
+            "previousRadius": 730.6652114068874,
+            "previousUnmet": 2366.192478062352,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "Arizona",
+              "New Jersey"
+            ],
+            "coverageLB": 733.1184108063412,
+            "radius": 733.1184108063412,
+            "previousRadius": 730.6652114068874,
+            "previousUnmet": 2366.192478062352,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "Arizona",
+              "North Carolina"
+            ],
+            "coverageLB": 733.1184108063412,
+            "radius": 733.1184108063412,
+            "previousRadius": 730.6652114068874,
+            "previousUnmet": 2366.192478062352,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "Arizona",
+              "Ohio"
+            ],
+            "coverageLB": 733.1184108063412,
+            "radius": 733.1184108063412,
+            "previousRadius": 730.6652114068874,
+            "previousUnmet": 2366.192478062352,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "Arizona",
+              "Pennsylvania"
+            ],
+            "coverageLB": 733.1184108063412,
+            "radius": 733.1184108063412,
+            "previousRadius": 730.6652114068874,
+            "previousUnmet": 2366.192478062352,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "Arizona",
+              "Tennessee"
+            ],
+            "coverageLB": 733.1184108063412,
+            "radius": 733.1184108063412,
+            "previousRadius": 730.6652114068874,
+            "previousUnmet": 2366.192478062352,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "Arizona",
+              "Texas"
+            ],
+            "coverageLB": 733.1184108063412,
+            "radius": 733.1184108063412,
+            "previousRadius": 730.6652114068874,
+            "previousUnmet": 2366.192478062352,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "Arizona",
+              "Washington"
+            ],
+            "coverageLB": 991.6584537169913,
+            "radius": 991.6584537169913,
+            "previousRadius": 991.4838601895386,
+            "previousUnmet": 23401.76916207513,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "California",
+              "Colorado"
+            ],
+            "coverageLB": 836.183340822669,
+            "radius": 836.183340822669,
+            "previousRadius": 835.0766853910766,
+            "previousUnmet": 1751.9586817030795,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "California",
+              "Florida"
+            ],
+            "coverageLB": 733.1184108063412,
+            "radius": 733.1184108063412,
+            "previousRadius": 730.6652114068874,
+            "previousUnmet": 2366.192478062352,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "California",
+              "Georgia"
+            ],
+            "coverageLB": 733.1184108063412,
+            "radius": 733.1184108063412,
+            "previousRadius": 730.6652114068874,
+            "previousUnmet": 2366.192478062352,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "California",
+              "Illinois"
+            ],
+            "coverageLB": 733.1184108063412,
+            "radius": 733.1184108063412,
+            "previousRadius": 730.6652114068874,
+            "previousUnmet": 2366.192478062352,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "California",
+              "Missouri"
+            ],
+            "coverageLB": 733.1184108063412,
+            "radius": 733.1184108063412,
+            "previousRadius": 730.6652114068874,
+            "previousUnmet": 2366.192478062352,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "California",
+              "New Jersey"
+            ],
+            "coverageLB": 733.1184108063412,
+            "radius": 733.1184108063412,
+            "previousRadius": 730.6652114068874,
+            "previousUnmet": 2366.192478062352,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "California",
+              "North Carolina"
+            ],
+            "coverageLB": 733.1184108063412,
+            "radius": 733.1184108063412,
+            "previousRadius": 730.6652114068874,
+            "previousUnmet": 2366.192478062352,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "California",
+              "Ohio"
+            ],
+            "coverageLB": 733.1184108063412,
+            "radius": 733.1184108063412,
+            "previousRadius": 730.6652114068874,
+            "previousUnmet": 2366.192478062352,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "California",
+              "Pennsylvania"
+            ],
+            "coverageLB": 733.1184108063412,
+            "radius": 733.1184108063412,
+            "previousRadius": 730.6652114068874,
+            "previousUnmet": 2366.192478062352,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "California",
+              "Tennessee"
+            ],
+            "coverageLB": 733.1184108063412,
+            "radius": 733.1184108063412,
+            "previousRadius": 730.6652114068874,
+            "previousUnmet": 2366.192478062352,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "California",
+              "Texas"
+            ],
+            "coverageLB": 733.1184108063412,
+            "radius": 733.1184108063412,
+            "previousRadius": 730.6652114068874,
+            "previousUnmet": 2366.192478062352,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "California",
+              "Washington"
+            ],
+            "coverageLB": 1178.7989192334503,
+            "radius": 1178.7989192334503,
+            "previousRadius": 1169.8880220640488,
+            "previousUnmet": 23401.769162075245,
+            "unmetAt1100": 36270.77248494141,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "Colorado",
+              "Florida"
+            ],
+            "coverageLB": 836.183340822669,
+            "radius": 836.183340822669,
+            "previousRadius": 835.0766853910766,
+            "previousUnmet": 1751.9586817030795,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "Colorado",
+              "Georgia"
+            ],
+            "coverageLB": 836.183340822669,
+            "radius": 836.183340822669,
+            "previousRadius": 835.0766853910766,
+            "previousUnmet": 1751.9586817030795,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "Colorado",
+              "Illinois"
+            ],
+            "coverageLB": 857.7170330200829,
+            "radius": 857.7170330200829,
+            "previousRadius": 855.3240323006023,
+            "previousUnmet": 2366.192478062352,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "Colorado",
+              "Missouri"
+            ],
+            "coverageLB": 836.183340822669,
+            "radius": 836.183340822669,
+            "previousRadius": 833.2165272215469,
+            "previousUnmet": 1751.9586817030795,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "Colorado",
+              "New Jersey"
+            ],
+            "coverageLB": 836.183340822669,
+            "radius": 836.183340822669,
+            "previousRadius": 835.0766853910766,
+            "previousUnmet": 1751.9586817030795,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "Colorado",
+              "North Carolina"
+            ],
+            "coverageLB": 836.183340822669,
+            "radius": 836.183340822669,
+            "previousRadius": 835.0766853910766,
+            "previousUnmet": 1751.9586817030795,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "Colorado",
+              "Ohio"
+            ],
+            "coverageLB": 836.183340822669,
+            "radius": 836.183340822669,
+            "previousRadius": 835.0766853910766,
+            "previousUnmet": 1751.9586817030795,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "Colorado",
+              "Pennsylvania"
+            ],
+            "coverageLB": 836.183340822669,
+            "radius": 836.183340822669,
+            "previousRadius": 835.0766853910766,
+            "previousUnmet": 1751.9586817030795,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "Colorado",
+              "Tennessee"
+            ],
+            "coverageLB": 836.183340822669,
+            "radius": 836.183340822669,
+            "previousRadius": 835.0766853910766,
+            "previousUnmet": 1751.9586817030795,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "Colorado",
+              "Texas"
+            ],
+            "coverageLB": 836.183340822669,
+            "radius": 836.183340822669,
+            "previousRadius": 835.0766853910766,
+            "previousUnmet": 1751.9586817030795,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "Colorado",
+              "Washington"
+            ],
+            "coverageLB": 1059.0923999279908,
+            "radius": 1059.0923999279908,
+            "previousRadius": 1053.5183498538029,
+            "previousUnmet": 3292.908223561244,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "Florida",
+              "Georgia"
+            ],
+            "coverageLB": 733.1184108063412,
+            "radius": 733.1184108063412,
+            "previousRadius": 730.6652114068874,
+            "previousUnmet": 2366.192478062352,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "Florida",
+              "Illinois"
+            ],
+            "coverageLB": 733.1184108063412,
+            "radius": 733.1184108063412,
+            "previousRadius": 730.6652114068874,
+            "previousUnmet": 2366.192478062352,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "Florida",
+              "Missouri"
+            ],
+            "coverageLB": 733.1184108063412,
+            "radius": 733.1184108063412,
+            "previousRadius": 730.6652114068874,
+            "previousUnmet": 2366.192478062352,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "Florida",
+              "New Jersey"
+            ],
+            "coverageLB": 733.1184108063412,
+            "radius": 733.1184108063412,
+            "previousRadius": 730.6652114068874,
+            "previousUnmet": 2366.192478062352,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "Florida",
+              "North Carolina"
+            ],
+            "coverageLB": 733.1184108063412,
+            "radius": 733.1184108063412,
+            "previousRadius": 730.6652114068874,
+            "previousUnmet": 2366.192478062352,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "Florida",
+              "Ohio"
+            ],
+            "coverageLB": 733.1184108063412,
+            "radius": 733.1184108063412,
+            "previousRadius": 730.6652114068874,
+            "previousUnmet": 2366.192478062352,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "Florida",
+              "Pennsylvania"
+            ],
+            "coverageLB": 733.1184108063412,
+            "radius": 733.1184108063412,
+            "previousRadius": 730.6652114068874,
+            "previousUnmet": 2366.192478062352,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "Florida",
+              "Tennessee"
+            ],
+            "coverageLB": 733.1184108063412,
+            "radius": 733.1184108063412,
+            "previousRadius": 730.6652114068874,
+            "previousUnmet": 2366.192478062352,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "Florida",
+              "Texas"
+            ],
+            "coverageLB": 733.1184108063412,
+            "radius": 733.1184108063412,
+            "previousRadius": 730.6652114068874,
+            "previousUnmet": 2366.192478062352,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "Florida",
+              "Washington"
+            ],
+            "coverageLB": 991.6584537169913,
+            "radius": 991.6584537169913,
+            "previousRadius": 990.579232293013,
+            "previousUnmet": 23401.76916207513,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "Georgia",
+              "Illinois"
+            ],
+            "coverageLB": 733.1184108063412,
+            "radius": 733.1184108063412,
+            "previousRadius": 730.6652114068874,
+            "previousUnmet": 2366.192478062352,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "Georgia",
+              "Missouri"
+            ],
+            "coverageLB": 733.1184108063412,
+            "radius": 733.1184108063412,
+            "previousRadius": 730.6652114068874,
+            "previousUnmet": 2366.192478062352,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "Georgia",
+              "New Jersey"
+            ],
+            "coverageLB": 733.1184108063412,
+            "radius": 733.1184108063412,
+            "previousRadius": 730.6652114068874,
+            "previousUnmet": 2366.192478062352,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "Georgia",
+              "North Carolina"
+            ],
+            "coverageLB": 733.1184108063412,
+            "radius": 733.1184108063412,
+            "previousRadius": 730.6652114068874,
+            "previousUnmet": 2366.192478062352,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "Georgia",
+              "Ohio"
+            ],
+            "coverageLB": 733.1184108063412,
+            "radius": 733.1184108063412,
+            "previousRadius": 730.6652114068874,
+            "previousUnmet": 2366.192478062352,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "Georgia",
+              "Pennsylvania"
+            ],
+            "coverageLB": 733.1184108063412,
+            "radius": 733.1184108063412,
+            "previousRadius": 730.6652114068874,
+            "previousUnmet": 2366.192478062352,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "Georgia",
+              "Tennessee"
+            ],
+            "coverageLB": 733.1184108063412,
+            "radius": 733.1184108063412,
+            "previousRadius": 730.6652114068874,
+            "previousUnmet": 2366.192478062352,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "Georgia",
+              "Texas"
+            ],
+            "coverageLB": 733.1184108063412,
+            "radius": 733.1184108063412,
+            "previousRadius": 730.6652114068874,
+            "previousUnmet": 2366.192478062352,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "Georgia",
+              "Washington"
+            ],
+            "coverageLB": 991.6584537169913,
+            "radius": 991.6584537169913,
+            "previousRadius": 991.4838601895386,
+            "previousUnmet": 23401.76916207513,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "Illinois",
+              "Missouri"
+            ],
+            "coverageLB": 762.9989984484919,
+            "radius": 762.9989984484919,
+            "previousRadius": 749.6341528722788,
+            "previousUnmet": 17331.237538613612,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "Illinois",
+              "New Jersey"
+            ],
+            "coverageLB": 733.1184108063412,
+            "radius": 733.1184108063412,
+            "previousRadius": 730.6652114068874,
+            "previousUnmet": 2366.192478062352,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "Illinois",
+              "North Carolina"
+            ],
+            "coverageLB": 733.1184108063412,
+            "radius": 733.1184108063412,
+            "previousRadius": 730.6652114068874,
+            "previousUnmet": 2366.192478062352,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "Illinois",
+              "Ohio"
+            ],
+            "coverageLB": 733.1184108063412,
+            "radius": 733.1184108063412,
+            "previousRadius": 730.6652114068874,
+            "previousUnmet": 2366.192478062352,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "Illinois",
+              "Pennsylvania"
+            ],
+            "coverageLB": 733.1184108063412,
+            "radius": 733.1184108063412,
+            "previousRadius": 730.6652114068874,
+            "previousUnmet": 2366.192478062352,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "Illinois",
+              "Tennessee"
+            ],
+            "coverageLB": 733.1184108063412,
+            "radius": 733.1184108063412,
+            "previousRadius": 730.6652114068874,
+            "previousUnmet": 2366.192478062352,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "Illinois",
+              "Texas"
+            ],
+            "coverageLB": 733.1184108063412,
+            "radius": 733.1184108063412,
+            "previousRadius": 730.6652114068874,
+            "previousUnmet": 2366.192478062352,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "Illinois",
+              "Washington"
+            ],
+            "coverageLB": 991.6584537169913,
+            "radius": 991.6584537169913,
+            "previousRadius": 991.4838601895386,
+            "previousUnmet": 23401.76916207513,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "Missouri",
+              "New Jersey"
+            ],
+            "coverageLB": 733.1184108063412,
+            "radius": 733.1184108063412,
+            "previousRadius": 730.6652114068874,
+            "previousUnmet": 2366.192478062352,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "Missouri",
+              "North Carolina"
+            ],
+            "coverageLB": 733.1184108063412,
+            "radius": 733.1184108063412,
+            "previousRadius": 730.6652114068874,
+            "previousUnmet": 2366.192478062352,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "Missouri",
+              "Ohio"
+            ],
+            "coverageLB": 733.1184108063412,
+            "radius": 733.1184108063412,
+            "previousRadius": 730.6652114068874,
+            "previousUnmet": 2366.192478062352,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "Missouri",
+              "Pennsylvania"
+            ],
+            "coverageLB": 733.1184108063412,
+            "radius": 733.1184108063412,
+            "previousRadius": 730.6652114068874,
+            "previousUnmet": 2366.192478062352,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "Missouri",
+              "Tennessee"
+            ],
+            "coverageLB": 733.1184108063412,
+            "radius": 733.1184108063412,
+            "previousRadius": 730.6652114068874,
+            "previousUnmet": 2366.192478062352,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "Missouri",
+              "Texas"
+            ],
+            "coverageLB": 862.7165377739308,
+            "radius": 862.7165377739308,
+            "previousRadius": 858.1030666238379,
+            "previousUnmet": 88518.04108404461,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "Missouri",
+              "Washington"
+            ],
+            "coverageLB": 991.6584537169913,
+            "radius": 991.6584537169913,
+            "previousRadius": 991.4838601895386,
+            "previousUnmet": 23401.76916207513,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "New Jersey",
+              "North Carolina"
+            ],
+            "coverageLB": 733.1184108063412,
+            "radius": 733.1184108063412,
+            "previousRadius": 730.6652114068874,
+            "previousUnmet": 2366.192478062352,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "New Jersey",
+              "Ohio"
+            ],
+            "coverageLB": 733.1184108063412,
+            "radius": 733.1184108063412,
+            "previousRadius": 730.6652114068874,
+            "previousUnmet": 2366.192478062352,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "New Jersey",
+              "Pennsylvania"
+            ],
+            "coverageLB": 858.1030666238379,
+            "radius": 858.1030666238379,
+            "previousRadius": 857.7170330200829,
+            "previousUnmet": 4137.631169307744,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "New Jersey",
+              "Tennessee"
+            ],
+            "coverageLB": 733.1184108063412,
+            "radius": 733.1184108063412,
+            "previousRadius": 730.6652114068874,
+            "previousUnmet": 2366.192478062352,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "New Jersey",
+              "Texas"
+            ],
+            "coverageLB": 733.1184108063412,
+            "radius": 733.1184108063412,
+            "previousRadius": 730.6652114068874,
+            "previousUnmet": 2366.192478062352,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "New Jersey",
+              "Washington"
+            ],
+            "coverageLB": 991.6584537169913,
+            "radius": 991.6584537169913,
+            "previousRadius": 991.4838601895386,
+            "previousUnmet": 23401.76916207513,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "North Carolina",
+              "Ohio"
+            ],
+            "coverageLB": 733.1184108063412,
+            "radius": 733.1184108063412,
+            "previousRadius": 730.6652114068874,
+            "previousUnmet": 2366.192478062352,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "North Carolina",
+              "Pennsylvania"
+            ],
+            "coverageLB": 733.1184108063412,
+            "radius": 733.1184108063412,
+            "previousRadius": 730.6652114068874,
+            "previousUnmet": 2366.192478062352,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "North Carolina",
+              "Tennessee"
+            ],
+            "coverageLB": 733.1184108063412,
+            "radius": 733.1184108063412,
+            "previousRadius": 730.6652114068874,
+            "previousUnmet": 2366.192478062352,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "North Carolina",
+              "Texas"
+            ],
+            "coverageLB": 733.1184108063412,
+            "radius": 733.1184108063412,
+            "previousRadius": 730.6652114068874,
+            "previousUnmet": 2366.192478062352,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "North Carolina",
+              "Washington"
+            ],
+            "coverageLB": 991.6584537169913,
+            "radius": 991.6584537169913,
+            "previousRadius": 991.4838601895386,
+            "previousUnmet": 23401.76916207513,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "Ohio",
+              "Pennsylvania"
+            ],
+            "coverageLB": 733.1184108063412,
+            "radius": 733.1184108063412,
+            "previousRadius": 730.6652114068874,
+            "previousUnmet": 2366.192478062352,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "Ohio",
+              "Tennessee"
+            ],
+            "coverageLB": 733.1184108063412,
+            "radius": 733.1184108063412,
+            "previousRadius": 730.6652114068874,
+            "previousUnmet": 2366.192478062352,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "Ohio",
+              "Texas"
+            ],
+            "coverageLB": 733.1184108063412,
+            "radius": 733.1184108063412,
+            "previousRadius": 730.6652114068874,
+            "previousUnmet": 2366.192478062352,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "Ohio",
+              "Washington"
+            ],
+            "coverageLB": 991.6584537169913,
+            "radius": 991.6584537169913,
+            "previousRadius": 991.4838601895386,
+            "previousUnmet": 23401.76916207513,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "Pennsylvania",
+              "Tennessee"
+            ],
+            "coverageLB": 733.1184108063412,
+            "radius": 733.1184108063412,
+            "previousRadius": 730.6652114068874,
+            "previousUnmet": 2366.192478062352,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "Pennsylvania",
+              "Texas"
+            ],
+            "coverageLB": 733.1184108063412,
+            "radius": 733.1184108063412,
+            "previousRadius": 730.6652114068874,
+            "previousUnmet": 2366.192478062352,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "Pennsylvania",
+              "Washington"
+            ],
+            "coverageLB": 991.6584537169913,
+            "radius": 991.6584537169913,
+            "previousRadius": 991.4838601895386,
+            "previousUnmet": 23401.76916207513,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "Tennessee",
+              "Texas"
+            ],
+            "coverageLB": 733.1184108063412,
+            "radius": 733.1184108063412,
+            "previousRadius": 730.6652114068874,
+            "previousUnmet": 2366.192478062352,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "Tennessee",
+              "Washington"
+            ],
+            "coverageLB": 991.6584537169913,
+            "radius": 991.6584537169913,
+            "previousRadius": 991.4838601895386,
+            "previousUnmet": 23401.76916207513,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          },
+          {
+            "failed": [
+              "Texas",
+              "Washington"
+            ],
+            "coverageLB": 991.6584537169913,
+            "radius": 991.6584537169913,
+            "previousRadius": 991.4838601895386,
+            "previousUnmet": 23401.76916207513,
+            "unmetAt1100": 0,
+            "unmetAtThreshold": 0
+          }
+        ]
+      }
+    ]
+  },
+  "statistics": {
+    "scope": "hypothetical 3 extra independent equal-variance observations allocated to one cell; additive group/cohort model, common variance unknown; variance factors in units of sigma^2, not observed effect or power; deletion removes entire cell",
+    "groups": [
+      "ADD",
+      "HCN",
+      "PDCN",
+      "PDD"
+    ],
+    "cohorts": [
+      "ADRC/PUC",
+      "Kerchner",
+      "PUC only",
+      "Poston"
+    ],
+    "counts": [
+      [
+        0,
+        10,
+        0,
+        0
+      ],
+      [
+        0,
+        7,
+        0,
+        3
+      ],
+      [
+        0,
+        0,
+        0,
+        10
+      ],
+      [
+        2,
+        0,
+        1,
+        7
+      ]
+    ],
+    "baseline": {
+      "mean": 0.46507936507936504,
+      "worst": {
+        "pair": [
+          "ADD",
+          "PDD"
+        ],
+        "varianceFactor": 0.7190476190476189
+      },
+      "values": [
+        {
+          "pair": [
+            "ADD",
+            "HCN"
+          ],
+          "varianceFactor": 0.24285714285714285
+        },
+        {
+          "pair": [
+            "ADD",
+            "PDCN"
+          ],
+          "varianceFactor": 0.676190476190476
+        },
+        {
+          "pair": [
+            "ADD",
+            "PDD"
+          ],
+          "varianceFactor": 0.7190476190476189
+        },
+        {
+          "pair": [
+            "HCN",
+            "PDCN"
+          ],
+          "varianceFactor": 0.43333333333333324
+        },
+        {
+          "pair": [
+            "HCN",
+            "PDD"
+          ],
+          "varianceFactor": 0.4761904761904761
+        },
+        {
+          "pair": [
+            "PDCN",
+            "PDD"
+          ],
+          "varianceFactor": 0.24285714285714285
+        }
+      ],
+      "interactionDf": 0,
+      "deletions": [
+        {
+          "cell": [
+            "ADD",
+            "Kerchner"
+          ],
+          "estimablePairs": 3
+        },
+        {
+          "cell": [
+            "HCN",
+            "Kerchner"
+          ],
+          "estimablePairs": 3
+        },
+        {
+          "cell": [
+            "HCN",
+            "Poston"
+          ],
+          "estimablePairs": 2
+        },
+        {
+          "cell": [
+            "PDCN",
+            "Poston"
+          ],
+          "estimablePairs": 3
+        },
+        {
+          "cell": [
+            "PDD",
+            "ADRC/PUC"
+          ],
+          "estimablePairs": 6
+        },
+        {
+          "cell": [
+            "PDD",
+            "PUC only"
+          ],
+          "estimablePairs": 6
+        },
+        {
+          "cell": [
+            "PDD",
+            "Poston"
+          ],
+          "estimablePairs": 3
+        }
+      ],
+      "minPairs": 2,
+      "allPairsSurvive": 2
+    },
+    "options": [
+      {
+        "cell": [
+          "ADD",
+          "ADRC/PUC"
+        ],
+        "existing": false,
+        "oldCount": 0,
+        "mean": 0.3291289317362937,
+        "worst": {
+          "pair": [
+            "ADD",
+            "PDCN"
+          ],
+          "varianceFactor": 0.4623283669295941
+        },
+        "values": [
+          {
+            "pair": [
+              "ADD",
+              "HCN"
+            ],
+            "varianceFactor": 0.20486415425065732
+          },
+          {
+            "pair": [
+              "ADD",
+              "PDCN"
+            ],
+            "varianceFactor": 0.4623283669295941
+          },
+          {
+            "pair": [
+              "ADD",
+              "PDD"
+            ],
+            "varianceFactor": 0.3859918200408999
+          },
+          {
+            "pair": [
+              "HCN",
+              "PDCN"
+            ],
+            "varianceFactor": 0.361758691206544
+          },
+          {
+            "pair": [
+              "HCN",
+              "PDD"
+            ],
+            "varianceFactor": 0.3301197779725388
+          },
+          {
+            "pair": [
+              "PDCN",
+              "PDD"
+            ],
+            "varianceFactor": 0.2297107800175285
+          }
+        ],
+        "interactionDf": 1,
+        "deletions": [
+          {
+            "cell": [
+              "ADD",
+              "ADRC/PUC"
+            ],
+            "estimablePairs": 6
+          },
+          {
+            "cell": [
+              "ADD",
+              "Kerchner"
+            ],
+            "estimablePairs": 6
+          },
+          {
+            "cell": [
+              "HCN",
+              "Kerchner"
+            ],
+            "estimablePairs": 6
+          },
+          {
+            "cell": [
+              "HCN",
+              "Poston"
+            ],
+            "estimablePairs": 6
+          },
+          {
+            "cell": [
+              "PDCN",
+              "Poston"
+            ],
+            "estimablePairs": 3
+          },
+          {
+            "cell": [
+              "PDD",
+              "ADRC/PUC"
+            ],
+            "estimablePairs": 6
+          },
+          {
+            "cell": [
+              "PDD",
+              "PUC only"
+            ],
+            "estimablePairs": 6
+          },
+          {
+            "cell": [
+              "PDD",
+              "Poston"
+            ],
+            "estimablePairs": 6
+          }
+        ],
+        "minPairs": 3,
+        "allPairsSurvive": 7
+      },
+      {
+        "cell": [
+          "ADD",
+          "Kerchner"
+        ],
+        "existing": true,
+        "oldCount": 10,
+        "mean": 0.4535409035409035,
+        "worst": {
+          "pair": [
+            "ADD",
+            "PDD"
+          ],
+          "varianceFactor": 0.6959706959706957
+        },
+        "values": [
+          {
+            "pair": [
+              "ADD",
+              "HCN"
+            ],
+            "varianceFactor": 0.21978021978021978
+          },
+          {
+            "pair": [
+              "ADD",
+              "PDCN"
+            ],
+            "varianceFactor": 0.6531135531135529
+          },
+          {
+            "pair": [
+              "ADD",
+              "PDD"
+            ],
+            "varianceFactor": 0.6959706959706957
+          },
+          {
+            "pair": [
+              "HCN",
+              "PDCN"
+            ],
+            "varianceFactor": 0.43333333333333324
+          },
+          {
+            "pair": [
+              "HCN",
+              "PDD"
+            ],
+            "varianceFactor": 0.4761904761904761
+          },
+          {
+            "pair": [
+              "PDCN",
+              "PDD"
+            ],
+            "varianceFactor": 0.24285714285714285
+          }
+        ],
+        "interactionDf": 0,
+        "deletions": [
+          {
+            "cell": [
+              "ADD",
+              "Kerchner"
+            ],
+            "estimablePairs": 3
+          },
+          {
+            "cell": [
+              "HCN",
+              "Kerchner"
+            ],
+            "estimablePairs": 3
+          },
+          {
+            "cell": [
+              "HCN",
+              "Poston"
+            ],
+            "estimablePairs": 2
+          },
+          {
+            "cell": [
+              "PDCN",
+              "Poston"
+            ],
+            "estimablePairs": 3
+          },
+          {
+            "cell": [
+              "PDD",
+              "ADRC/PUC"
+            ],
+            "estimablePairs": 6
+          },
+          {
+            "cell": [
+              "PDD",
+              "PUC only"
+            ],
+            "estimablePairs": 6
+          },
+          {
+            "cell": [
+              "PDD",
+              "Poston"
+            ],
+            "estimablePairs": 3
+          }
+        ],
+        "minPairs": 2,
+        "allPairsSurvive": 2
+      },
+      {
+        "cell": [
+          "ADD",
+          "PUC only"
+        ],
+        "existing": false,
+        "oldCount": 0,
+        "mean": 0.3622491069126801,
+        "worst": {
+          "pair": [
+            "ADD",
+            "PDCN"
+          ],
+          "varianceFactor": 0.5144293448237766
+        },
+        "values": [
+          {
+            "pair": [
+              "ADD",
+              "HCN"
+            ],
+            "varianceFactor": 0.21411998674179653
+          },
+          {
+            "pair": [
+              "ADD",
+              "PDCN"
+            ],
+            "varianceFactor": 0.5144293448237766
+          },
+          {
+            "pair": [
+              "ADD",
+              "PDD"
+            ],
+            "varianceFactor": 0.46713070378963667
+          },
+          {
+            "pair": [
+              "HCN",
+              "PDCN"
+            ],
+            "varianceFactor": 0.3791956689868524
+          },
+          {
+            "pair": [
+              "HCN",
+              "PDD"
+            ],
+            "varianceFactor": 0.3657054469119435
+          },
+          {
+            "pair": [
+              "PDCN",
+              "PDD"
+            ],
+            "varianceFactor": 0.23291349022207491
+          }
+        ],
+        "interactionDf": 1,
+        "deletions": [
+          {
+            "cell": [
+              "ADD",
+              "Kerchner"
+            ],
+            "estimablePairs": 6
+          },
+          {
+            "cell": [
+              "ADD",
+              "PUC only"
+            ],
+            "estimablePairs": 6
+          },
+          {
+            "cell": [
+              "HCN",
+              "Kerchner"
+            ],
+            "estimablePairs": 6
+          },
+          {
+            "cell": [
+              "HCN",
+              "Poston"
+            ],
+            "estimablePairs": 6
+          },
+          {
+            "cell": [
+              "PDCN",
+              "Poston"
+            ],
+            "estimablePairs": 3
+          },
+          {
+            "cell": [
+              "PDD",
+              "ADRC/PUC"
+            ],
+            "estimablePairs": 6
+          },
+          {
+            "cell": [
+              "PDD",
+              "PUC only"
+            ],
+            "estimablePairs": 6
+          },
+          {
+            "cell": [
+              "PDD",
+              "Poston"
+            ],
+            "estimablePairs": 6
+          }
+        ],
+        "minPairs": 3,
+        "allPairsSurvive": 7
+      },
+      {
+        "cell": [
+          "ADD",
+          "Poston"
+        ],
+        "existing": false,
+        "oldCount": 0,
+        "mean": 0.29187650627441203,
+        "worst": {
+          "pair": [
+            "ADD",
+            "PDD"
+          ],
+          "varianceFactor": 0.3540264273248567
+        },
+        "values": [
+          {
+            "pair": [
+              "ADD",
+              "HCN"
+            ],
+            "varianceFactor": 0.1780104712041885
+          },
+          {
+            "pair": [
+              "ADD",
+              "PDCN"
+            ],
+            "varianceFactor": 0.31116928446771386
+          },
+          {
+            "pair": [
+              "ADD",
+              "PDD"
+            ],
+            "varianceFactor": 0.3540264273248567
+          },
+          {
+            "pair": [
+              "HCN",
+              "PDCN"
+            ],
+            "varianceFactor": 0.31116928446771386
+          },
+          {
+            "pair": [
+              "HCN",
+              "PDD"
+            ],
+            "varianceFactor": 0.3540264273248567
+          },
+          {
+            "pair": [
+              "PDCN",
+              "PDD"
+            ],
+            "varianceFactor": 0.24285714285714285
+          }
+        ],
+        "interactionDf": 1,
+        "deletions": [
+          {
+            "cell": [
+              "ADD",
+              "Kerchner"
+            ],
+            "estimablePairs": 6
+          },
+          {
+            "cell": [
+              "ADD",
+              "Poston"
+            ],
+            "estimablePairs": 6
+          },
+          {
+            "cell": [
+              "HCN",
+              "Kerchner"
+            ],
+            "estimablePairs": 6
+          },
+          {
+            "cell": [
+              "HCN",
+              "Poston"
+            ],
+            "estimablePairs": 6
+          },
+          {
+            "cell": [
+              "PDCN",
+              "Poston"
+            ],
+            "estimablePairs": 3
+          },
+          {
+            "cell": [
+              "PDD",
+              "ADRC/PUC"
+            ],
+            "estimablePairs": 6
+          },
+          {
+            "cell": [
+              "PDD",
+              "PUC only"
+            ],
+            "estimablePairs": 6
+          },
+          {
+            "cell": [
+              "PDD",
+              "Poston"
+            ],
+            "estimablePairs": 3
+          }
+        ],
+        "minPairs": 3,
+        "allPairsSurvive": 6
+      },
+      {
+        "cell": [
+          "HCN",
+          "ADRC/PUC"
+        ],
+        "existing": false,
+        "oldCount": 0,
+        "mean": 0.37647907647907647,
+        "worst": {
+          "pair": [
+            "ADD",
+            "PDCN"
+          ],
+          "varianceFactor": 0.5913419913419914
+        },
+        "values": [
+          {
+            "pair": [
+              "ADD",
+              "HCN"
+            ],
+            "varianceFactor": 0.24285714285714285
+          },
+          {
+            "pair": [
+              "ADD",
+              "PDCN"
+            ],
+            "varianceFactor": 0.5913419913419914
+          },
+          {
+            "pair": [
+              "ADD",
+              "PDD"
+            ],
+            "varianceFactor": 0.545887445887446
+          },
+          {
+            "pair": [
+              "HCN",
+              "PDCN"
+            ],
+            "varianceFactor": 0.3484848484848485
+          },
+          {
+            "pair": [
+              "HCN",
+              "PDD"
+            ],
+            "varianceFactor": 0.3030303030303031
+          },
+          {
+            "pair": [
+              "PDCN",
+              "PDD"
+            ],
+            "varianceFactor": 0.2272727272727273
+          }
+        ],
+        "interactionDf": 1,
+        "deletions": [
+          {
+            "cell": [
+              "ADD",
+              "Kerchner"
+            ],
+            "estimablePairs": 3
+          },
+          {
+            "cell": [
+              "HCN",
+              "ADRC/PUC"
+            ],
+            "estimablePairs": 6
+          },
+          {
+            "cell": [
+              "HCN",
+              "Kerchner"
+            ],
+            "estimablePairs": 3
+          },
+          {
+            "cell": [
+              "HCN",
+              "Poston"
+            ],
+            "estimablePairs": 6
+          },
+          {
+            "cell": [
+              "PDCN",
+              "Poston"
+            ],
+            "estimablePairs": 3
+          },
+          {
+            "cell": [
+              "PDD",
+              "ADRC/PUC"
+            ],
+            "estimablePairs": 6
+          },
+          {
+            "cell": [
+              "PDD",
+              "PUC only"
+            ],
+            "estimablePairs": 6
+          },
+          {
+            "cell": [
+              "PDD",
+              "Poston"
+            ],
+            "estimablePairs": 6
+          }
+        ],
+        "minPairs": 3,
+        "allPairsSurvive": 5
+      },
+      {
+        "cell": [
+          "HCN",
+          "Kerchner"
+        ],
+        "existing": true,
+        "oldCount": 7,
+        "mean": 0.44365079365079363,
+        "worst": {
+          "pair": [
+            "ADD",
+            "PDD"
+          ],
+          "varianceFactor": 0.6761904761904762
+        },
+        "values": [
+          {
+            "pair": [
+              "ADD",
+              "HCN"
+            ],
+            "varianceFactor": 0.2
+          },
+          {
+            "pair": [
+              "ADD",
+              "PDCN"
+            ],
+            "varianceFactor": 0.6333333333333333
+          },
+          {
+            "pair": [
+              "ADD",
+              "PDD"
+            ],
+            "varianceFactor": 0.6761904761904762
+          },
+          {
+            "pair": [
+              "HCN",
+              "PDCN"
+            ],
+            "varianceFactor": 0.43333333333333335
+          },
+          {
+            "pair": [
+              "HCN",
+              "PDD"
+            ],
+            "varianceFactor": 0.4761904761904762
+          },
+          {
+            "pair": [
+              "PDCN",
+              "PDD"
+            ],
+            "varianceFactor": 0.24285714285714285
+          }
+        ],
+        "interactionDf": 0,
+        "deletions": [
+          {
+            "cell": [
+              "ADD",
+              "Kerchner"
+            ],
+            "estimablePairs": 3
+          },
+          {
+            "cell": [
+              "HCN",
+              "Kerchner"
+            ],
+            "estimablePairs": 3
+          },
+          {
+            "cell": [
+              "HCN",
+              "Poston"
+            ],
+            "estimablePairs": 2
+          },
+          {
+            "cell": [
+              "PDCN",
+              "Poston"
+            ],
+            "estimablePairs": 3
+          },
+          {
+            "cell": [
+              "PDD",
+              "ADRC/PUC"
+            ],
+            "estimablePairs": 6
+          },
+          {
+            "cell": [
+              "PDD",
+              "PUC only"
+            ],
+            "estimablePairs": 6
+          },
+          {
+            "cell": [
+              "PDD",
+              "Poston"
+            ],
+            "estimablePairs": 3
+          }
+        ],
+        "minPairs": 2,
+        "allPairsSurvive": 2
+      },
+      {
+        "cell": [
+          "HCN",
+          "PUC only"
+        ],
+        "existing": false,
+        "oldCount": 0,
+        "mean": 0.40096073517126146,
+        "worst": {
+          "pair": [
+            "ADD",
+            "PDCN"
+          ],
+          "varianceFactor": 0.6147869674185463
+        },
+        "values": [
+          {
+            "pair": [
+              "ADD",
+              "HCN"
+            ],
+            "varianceFactor": 0.24285714285714285
+          },
+          {
+            "pair": [
+              "ADD",
+              "PDCN"
+            ],
+            "varianceFactor": 0.6147869674185463
+          },
+          {
+            "pair": [
+              "ADD",
+              "PDD"
+            ],
+            "varianceFactor": 0.593734335839599
+          },
+          {
+            "pair": [
+              "HCN",
+              "PDCN"
+            ],
+            "varianceFactor": 0.37192982456140355
+          },
+          {
+            "pair": [
+              "HCN",
+              "PDD"
+            ],
+            "varianceFactor": 0.3508771929824562
+          },
+          {
+            "pair": [
+              "PDCN",
+              "PDD"
+            ],
+            "varianceFactor": 0.23157894736842105
+          }
+        ],
+        "interactionDf": 1,
+        "deletions": [
+          {
+            "cell": [
+              "ADD",
+              "Kerchner"
+            ],
+            "estimablePairs": 3
+          },
+          {
+            "cell": [
+              "HCN",
+              "Kerchner"
+            ],
+            "estimablePairs": 3
+          },
+          {
+            "cell": [
+              "HCN",
+              "PUC only"
+            ],
+            "estimablePairs": 6
+          },
+          {
+            "cell": [
+              "HCN",
+              "Poston"
+            ],
+            "estimablePairs": 6
+          },
+          {
+            "cell": [
+              "PDCN",
+              "Poston"
+            ],
+            "estimablePairs": 3
+          },
+          {
+            "cell": [
+              "PDD",
+              "ADRC/PUC"
+            ],
+            "estimablePairs": 6
+          },
+          {
+            "cell": [
+              "PDD",
+              "PUC only"
+            ],
+            "estimablePairs": 6
+          },
+          {
+            "cell": [
+              "PDD",
+              "Poston"
+            ],
+            "estimablePairs": 6
+          }
+        ],
+        "minPairs": 3,
+        "allPairsSurvive": 5
+      },
+      {
+        "cell": [
+          "HCN",
+          "Poston"
+        ],
+        "existing": true,
+        "oldCount": 3,
+        "mean": 0.353968253968254,
+        "worst": {
+          "pair": [
+            "ADD",
+            "PDD"
+          ],
+          "varianceFactor": 0.5523809523809524
+        },
+        "values": [
+          {
+            "pair": [
+              "ADD",
+              "HCN"
+            ],
+            "varianceFactor": 0.24285714285714285
+          },
+          {
+            "pair": [
+              "ADD",
+              "PDCN"
+            ],
+            "varianceFactor": 0.5095238095238095
+          },
+          {
+            "pair": [
+              "ADD",
+              "PDD"
+            ],
+            "varianceFactor": 0.5523809523809524
+          },
+          {
+            "pair": [
+              "HCN",
+              "PDCN"
+            ],
+            "varianceFactor": 0.2666666666666667
+          },
+          {
+            "pair": [
+              "HCN",
+              "PDD"
+            ],
+            "varianceFactor": 0.30952380952380953
+          },
+          {
+            "pair": [
+              "PDCN",
+              "PDD"
+            ],
+            "varianceFactor": 0.24285714285714285
+          }
+        ],
+        "interactionDf": 0,
+        "deletions": [
+          {
+            "cell": [
+              "ADD",
+              "Kerchner"
+            ],
+            "estimablePairs": 3
+          },
+          {
+            "cell": [
+              "HCN",
+              "Kerchner"
+            ],
+            "estimablePairs": 3
+          },
+          {
+            "cell": [
+              "HCN",
+              "Poston"
+            ],
+            "estimablePairs": 2
+          },
+          {
+            "cell": [
+              "PDCN",
+              "Poston"
+            ],
+            "estimablePairs": 3
+          },
+          {
+            "cell": [
+              "PDD",
+              "ADRC/PUC"
+            ],
+            "estimablePairs": 6
+          },
+          {
+            "cell": [
+              "PDD",
+              "PUC only"
+            ],
+            "estimablePairs": 6
+          },
+          {
+            "cell": [
+              "PDD",
+              "Poston"
+            ],
+            "estimablePairs": 3
+          }
+        ],
+        "minPairs": 2,
+        "allPairsSurvive": 2
+      },
+      {
+        "cell": [
+          "PDCN",
+          "ADRC/PUC"
+        ],
+        "existing": false,
+        "oldCount": 0,
+        "mean": 0.4465268998454838,
+        "worst": {
+          "pair": [
+            "ADD",
+            "PDD"
+          ],
+          "varianceFactor": 0.7000842815002105
+        },
+        "values": [
+          {
+            "pair": [
+              "ADD",
+              "HCN"
+            ],
+            "varianceFactor": 0.24285714285714285
+          },
+          {
+            "pair": [
+              "ADD",
+              "PDCN"
+            ],
+            "varianceFactor": 0.6668984407922459
+          },
+          {
+            "pair": [
+              "ADD",
+              "PDD"
+            ],
+            "varianceFactor": 0.7000842815002105
+          },
+          {
+            "pair": [
+              "HCN",
+              "PDCN"
+            ],
+            "varianceFactor": 0.42404129793510315
+          },
+          {
+            "pair": [
+              "HCN",
+              "PDD"
+            ],
+            "varianceFactor": 0.4572271386430678
+          },
+          {
+            "pair": [
+              "PDCN",
+              "PDD"
+            ],
+            "varianceFactor": 0.18805309734513276
+          }
+        ],
+        "interactionDf": 1,
+        "deletions": [
+          {
+            "cell": [
+              "ADD",
+              "Kerchner"
+            ],
+            "estimablePairs": 3
+          },
+          {
+            "cell": [
+              "HCN",
+              "Kerchner"
+            ],
+            "estimablePairs": 3
+          },
+          {
+            "cell": [
+              "HCN",
+              "Poston"
+            ],
+            "estimablePairs": 2
+          },
+          {
+            "cell": [
+              "PDCN",
+              "ADRC/PUC"
+            ],
+            "estimablePairs": 6
+          },
+          {
+            "cell": [
+              "PDCN",
+              "Poston"
+            ],
+            "estimablePairs": 6
+          },
+          {
+            "cell": [
+              "PDD",
+              "ADRC/PUC"
+            ],
+            "estimablePairs": 6
+          },
+          {
+            "cell": [
+              "PDD",
+              "PUC only"
+            ],
+            "estimablePairs": 6
+          },
+          {
+            "cell": [
+              "PDD",
+              "Poston"
+            ],
+            "estimablePairs": 6
+          }
+        ],
+        "minPairs": 2,
+        "allPairsSurvive": 5
+      },
+      {
+        "cell": [
+          "PDCN",
+          "Kerchner"
+        ],
+        "existing": false,
+        "oldCount": 0,
+        "mean": 0.3023477104628937,
+        "worst": {
+          "pair": [
+            "ADD",
+            "PDD"
+          ],
+          "varianceFactor": 0.4697332336075791
+        },
+        "values": [
+          {
+            "pair": [
+              "ADD",
+              "HCN"
+            ],
+            "varianceFactor": 0.2204188481675393
+          },
+          {
+            "pair": [
+              "ADD",
+              "PDCN"
+            ],
+            "varianceFactor": 0.31116928446771375
+          },
+          {
+            "pair": [
+              "ADD",
+              "PDD"
+            ],
+            "varianceFactor": 0.4697332336075791
+          },
+          {
+            "pair": [
+              "HCN",
+              "PDCN"
+            ],
+            "varianceFactor": 0.2268760907504363
+          },
+          {
+            "pair": [
+              "HCN",
+              "PDD"
+            ],
+            "varianceFactor": 0.3540264273248567
+          },
+          {
+            "pair": [
+              "PDCN",
+              "PDD"
+            ],
+            "varianceFactor": 0.2318623784592371
+          }
+        ],
+        "interactionDf": 1,
+        "deletions": [
+          {
+            "cell": [
+              "ADD",
+              "Kerchner"
+            ],
+            "estimablePairs": 3
+          },
+          {
+            "cell": [
+              "HCN",
+              "Kerchner"
+            ],
+            "estimablePairs": 6
+          },
+          {
+            "cell": [
+              "HCN",
+              "Poston"
+            ],
+            "estimablePairs": 6
+          },
+          {
+            "cell": [
+              "PDCN",
+              "Kerchner"
+            ],
+            "estimablePairs": 6
+          },
+          {
+            "cell": [
+              "PDCN",
+              "Poston"
+            ],
+            "estimablePairs": 6
+          },
+          {
+            "cell": [
+              "PDD",
+              "ADRC/PUC"
+            ],
+            "estimablePairs": 6
+          },
+          {
+            "cell": [
+              "PDD",
+              "PUC only"
+            ],
+            "estimablePairs": 6
+          },
+          {
+            "cell": [
+              "PDD",
+              "Poston"
+            ],
+            "estimablePairs": 3
+          }
+        ],
+        "minPairs": 3,
+        "allPairsSurvive": 6
+      },
+      {
+        "cell": [
+          "PDCN",
+          "PUC only"
+        ],
+        "existing": false,
+        "oldCount": 0,
+        "mean": 0.4524121229559295,
+        "worst": {
+          "pair": [
+            "ADD",
+            "PDD"
+          ],
+          "varianceFactor": 0.7060998417493884
+        },
+        "values": [
+          {
+            "pair": [
+              "ADD",
+              "HCN"
+            ],
+            "varianceFactor": 0.24285714285714285
+          },
+          {
+            "pair": [
+              "ADD",
+              "PDCN"
+            ],
+            "varianceFactor": 0.6698460653143431
+          },
+          {
+            "pair": [
+              "ADD",
+              "PDD"
+            ],
+            "varianceFactor": 0.7060998417493884
+          },
+          {
+            "pair": [
+              "HCN",
+              "PDCN"
+            ],
+            "varianceFactor": 0.4269889224572003
+          },
+          {
+            "pair": [
+              "HCN",
+              "PDD"
+            ],
+            "varianceFactor": 0.4632426988922457
+          },
+          {
+            "pair": [
+              "PDCN",
+              "PDD"
+            ],
+            "varianceFactor": 0.2054380664652568
+          }
+        ],
+        "interactionDf": 1,
+        "deletions": [
+          {
+            "cell": [
+              "ADD",
+              "Kerchner"
+            ],
+            "estimablePairs": 3
+          },
+          {
+            "cell": [
+              "HCN",
+              "Kerchner"
+            ],
+            "estimablePairs": 3
+          },
+          {
+            "cell": [
+              "HCN",
+              "Poston"
+            ],
+            "estimablePairs": 2
+          },
+          {
+            "cell": [
+              "PDCN",
+              "PUC only"
+            ],
+            "estimablePairs": 6
+          },
+          {
+            "cell": [
+              "PDCN",
+              "Poston"
+            ],
+            "estimablePairs": 6
+          },
+          {
+            "cell": [
+              "PDD",
+              "ADRC/PUC"
+            ],
+            "estimablePairs": 6
+          },
+          {
+            "cell": [
+              "PDD",
+              "PUC only"
+            ],
+            "estimablePairs": 6
+          },
+          {
+            "cell": [
+              "PDD",
+              "Poston"
+            ],
+            "estimablePairs": 6
+          }
+        ],
+        "minPairs": 2,
+        "allPairsSurvive": 5
+      },
+      {
+        "cell": [
+          "PDCN",
+          "Poston"
+        ],
+        "existing": true,
+        "oldCount": 10,
+        "mean": 0.45354090354090354,
+        "worst": {
+          "pair": [
+            "ADD",
+            "PDD"
+          ],
+          "varianceFactor": 0.7190476190476189
+        },
+        "values": [
+          {
+            "pair": [
+              "ADD",
+              "HCN"
+            ],
+            "varianceFactor": 0.24285714285714285
+          },
+          {
+            "pair": [
+              "ADD",
+              "PDCN"
+            ],
+            "varianceFactor": 0.653113553113553
+          },
+          {
+            "pair": [
+              "ADD",
+              "PDD"
+            ],
+            "varianceFactor": 0.7190476190476189
+          },
+          {
+            "pair": [
+              "HCN",
+              "PDCN"
+            ],
+            "varianceFactor": 0.4102564102564102
+          },
+          {
+            "pair": [
+              "HCN",
+              "PDD"
+            ],
+            "varianceFactor": 0.4761904761904761
+          },
+          {
+            "pair": [
+              "PDCN",
+              "PDD"
+            ],
+            "varianceFactor": 0.21978021978021978
+          }
+        ],
+        "interactionDf": 0,
+        "deletions": [
+          {
+            "cell": [
+              "ADD",
+              "Kerchner"
+            ],
+            "estimablePairs": 3
+          },
+          {
+            "cell": [
+              "HCN",
+              "Kerchner"
+            ],
+            "estimablePairs": 3
+          },
+          {
+            "cell": [
+              "HCN",
+              "Poston"
+            ],
+            "estimablePairs": 2
+          },
+          {
+            "cell": [
+              "PDCN",
+              "Poston"
+            ],
+            "estimablePairs": 3
+          },
+          {
+            "cell": [
+              "PDD",
+              "ADRC/PUC"
+            ],
+            "estimablePairs": 6
+          },
+          {
+            "cell": [
+              "PDD",
+              "PUC only"
+            ],
+            "estimablePairs": 6
+          },
+          {
+            "cell": [
+              "PDD",
+              "Poston"
+            ],
+            "estimablePairs": 3
+          }
+        ],
+        "minPairs": 2,
+        "allPairsSurvive": 2
+      },
+      {
+        "cell": [
+          "PDD",
+          "ADRC/PUC"
+        ],
+        "existing": true,
+        "oldCount": 2,
+        "mean": 0.46507936507936504,
+        "worst": {
+          "pair": [
+            "ADD",
+            "PDD"
+          ],
+          "varianceFactor": 0.7190476190476189
+        },
+        "values": [
+          {
+            "pair": [
+              "ADD",
+              "HCN"
+            ],
+            "varianceFactor": 0.24285714285714285
+          },
+          {
+            "pair": [
+              "ADD",
+              "PDCN"
+            ],
+            "varianceFactor": 0.676190476190476
+          },
+          {
+            "pair": [
+              "ADD",
+              "PDD"
+            ],
+            "varianceFactor": 0.7190476190476189
+          },
+          {
+            "pair": [
+              "HCN",
+              "PDCN"
+            ],
+            "varianceFactor": 0.43333333333333324
+          },
+          {
+            "pair": [
+              "HCN",
+              "PDD"
+            ],
+            "varianceFactor": 0.47619047619047616
+          },
+          {
+            "pair": [
+              "PDCN",
+              "PDD"
+            ],
+            "varianceFactor": 0.2428571428571429
+          }
+        ],
+        "interactionDf": 0,
+        "deletions": [
+          {
+            "cell": [
+              "ADD",
+              "Kerchner"
+            ],
+            "estimablePairs": 3
+          },
+          {
+            "cell": [
+              "HCN",
+              "Kerchner"
+            ],
+            "estimablePairs": 3
+          },
+          {
+            "cell": [
+              "HCN",
+              "Poston"
+            ],
+            "estimablePairs": 2
+          },
+          {
+            "cell": [
+              "PDCN",
+              "Poston"
+            ],
+            "estimablePairs": 3
+          },
+          {
+            "cell": [
+              "PDD",
+              "ADRC/PUC"
+            ],
+            "estimablePairs": 6
+          },
+          {
+            "cell": [
+              "PDD",
+              "PUC only"
+            ],
+            "estimablePairs": 6
+          },
+          {
+            "cell": [
+              "PDD",
+              "Poston"
+            ],
+            "estimablePairs": 3
+          }
+        ],
+        "minPairs": 2,
+        "allPairsSurvive": 2
+      },
+      {
+        "cell": [
+          "PDD",
+          "Kerchner"
+        ],
+        "existing": false,
+        "oldCount": 0,
+        "mean": 0.2920634920634921,
+        "worst": {
+          "pair": [
+            "ADD",
+            "PDCN"
+          ],
+          "varianceFactor": 0.4380952380952381
+        },
+        "values": [
+          {
+            "pair": [
+              "ADD",
+              "HCN"
+            ],
+            "varianceFactor": 0.22142857142857145
+          },
+          {
+            "pair": [
+              "ADD",
+              "PDCN"
+            ],
+            "varianceFactor": 0.4380952380952381
+          },
+          {
+            "pair": [
+              "ADD",
+              "PDD"
+            ],
+            "varianceFactor": 0.3166666666666666
+          },
+          {
+            "pair": [
+              "HCN",
+              "PDCN"
+            ],
+            "varianceFactor": 0.31666666666666665
+          },
+          {
+            "pair": [
+              "HCN",
+              "PDD"
+            ],
+            "varianceFactor": 0.23809523809523808
+          },
+          {
+            "pair": [
+              "PDCN",
+              "PDD"
+            ],
+            "varianceFactor": 0.22142857142857142
+          }
+        ],
+        "interactionDf": 1,
+        "deletions": [
+          {
+            "cell": [
+              "ADD",
+              "Kerchner"
+            ],
+            "estimablePairs": 3
+          },
+          {
+            "cell": [
+              "HCN",
+              "Kerchner"
+            ],
+            "estimablePairs": 6
+          },
+          {
+            "cell": [
+              "HCN",
+              "Poston"
+            ],
+            "estimablePairs": 6
+          },
+          {
+            "cell": [
+              "PDCN",
+              "Poston"
+            ],
+            "estimablePairs": 3
+          },
+          {
+            "cell": [
+              "PDD",
+              "ADRC/PUC"
+            ],
+            "estimablePairs": 6
+          },
+          {
+            "cell": [
+              "PDD",
+              "Kerchner"
+            ],
+            "estimablePairs": 6
+          },
+          {
+            "cell": [
+              "PDD",
+              "PUC only"
+            ],
+            "estimablePairs": 6
+          },
+          {
+            "cell": [
+              "PDD",
+              "Poston"
+            ],
+            "estimablePairs": 6
+          }
+        ],
+        "minPairs": 3,
+        "allPairsSurvive": 6
+      },
+      {
+        "cell": [
+          "PDD",
+          "PUC only"
+        ],
+        "existing": true,
+        "oldCount": 1,
+        "mean": 0.46507936507936504,
+        "worst": {
+          "pair": [
+            "ADD",
+            "PDD"
+          ],
+          "varianceFactor": 0.7190476190476189
+        },
+        "values": [
+          {
+            "pair": [
+              "ADD",
+              "HCN"
+            ],
+            "varianceFactor": 0.24285714285714285
+          },
+          {
+            "pair": [
+              "ADD",
+              "PDCN"
+            ],
+            "varianceFactor": 0.676190476190476
+          },
+          {
+            "pair": [
+              "ADD",
+              "PDD"
+            ],
+            "varianceFactor": 0.7190476190476189
+          },
+          {
+            "pair": [
+              "HCN",
+              "PDCN"
+            ],
+            "varianceFactor": 0.43333333333333324
+          },
+          {
+            "pair": [
+              "HCN",
+              "PDD"
+            ],
+            "varianceFactor": 0.47619047619047616
+          },
+          {
+            "pair": [
+              "PDCN",
+              "PDD"
+            ],
+            "varianceFactor": 0.24285714285714288
+          }
+        ],
+        "interactionDf": 0,
+        "deletions": [
+          {
+            "cell": [
+              "ADD",
+              "Kerchner"
+            ],
+            "estimablePairs": 3
+          },
+          {
+            "cell": [
+              "HCN",
+              "Kerchner"
+            ],
+            "estimablePairs": 3
+          },
+          {
+            "cell": [
+              "HCN",
+              "Poston"
+            ],
+            "estimablePairs": 2
+          },
+          {
+            "cell": [
+              "PDCN",
+              "Poston"
+            ],
+            "estimablePairs": 3
+          },
+          {
+            "cell": [
+              "PDD",
+              "ADRC/PUC"
+            ],
+            "estimablePairs": 6
+          },
+          {
+            "cell": [
+              "PDD",
+              "PUC only"
+            ],
+            "estimablePairs": 6
+          },
+          {
+            "cell": [
+              "PDD",
+              "Poston"
+            ],
+            "estimablePairs": 3
+          }
+        ],
+        "minPairs": 2,
+        "allPairsSurvive": 2
+      },
+      {
+        "cell": [
+          "PDD",
+          "Poston"
+        ],
+        "existing": true,
+        "oldCount": 7,
+        "mean": 0.4436507936507936,
+        "worst": {
+          "pair": [
+            "ADD",
+            "PDCN"
+          ],
+          "varianceFactor": 0.676190476190476
+        },
+        "values": [
+          {
+            "pair": [
+              "ADD",
+              "HCN"
+            ],
+            "varianceFactor": 0.24285714285714285
+          },
+          {
+            "pair": [
+              "ADD",
+              "PDCN"
+            ],
+            "varianceFactor": 0.676190476190476
+          },
+          {
+            "pair": [
+              "ADD",
+              "PDD"
+            ],
+            "varianceFactor": 0.676190476190476
+          },
+          {
+            "pair": [
+              "HCN",
+              "PDCN"
+            ],
+            "varianceFactor": 0.43333333333333324
+          },
+          {
+            "pair": [
+              "HCN",
+              "PDD"
+            ],
+            "varianceFactor": 0.43333333333333324
+          },
+          {
+            "pair": [
+              "PDCN",
+              "PDD"
+            ],
+            "varianceFactor": 0.2
+          }
+        ],
+        "interactionDf": 0,
+        "deletions": [
+          {
+            "cell": [
+              "ADD",
+              "Kerchner"
+            ],
+            "estimablePairs": 3
+          },
+          {
+            "cell": [
+              "HCN",
+              "Kerchner"
+            ],
+            "estimablePairs": 3
+          },
+          {
+            "cell": [
+              "HCN",
+              "Poston"
+            ],
+            "estimablePairs": 2
+          },
+          {
+            "cell": [
+              "PDCN",
+              "Poston"
+            ],
+            "estimablePairs": 3
+          },
+          {
+            "cell": [
+              "PDD",
+              "ADRC/PUC"
+            ],
+            "estimablePairs": 6
+          },
+          {
+            "cell": [
+              "PDD",
+              "PUC only"
+            ],
+            "estimablePairs": 6
+          },
+          {
+            "cell": [
+              "PDD",
+              "Poston"
+            ],
+            "estimablePairs": 3
+          }
+        ],
+        "minPairs": 2,
+        "allPairsSurvive": 2
+      }
+    ],
+    "rankings": {
+      "mean": [
+        {
+          "cell": [
+            "ADD",
+            "Poston"
+          ],
+          "mean": 0.29187650627441203,
+          "worst": 0.3540264273248567,
+          "minPairs": 3,
+          "interactionDf": 1,
+          "existing": false
+        },
+        {
+          "cell": [
+            "PDD",
+            "Kerchner"
+          ],
+          "mean": 0.2920634920634921,
+          "worst": 0.4380952380952381,
+          "minPairs": 3,
+          "interactionDf": 1,
+          "existing": false
+        },
+        {
+          "cell": [
+            "PDCN",
+            "Kerchner"
+          ],
+          "mean": 0.3023477104628937,
+          "worst": 0.4697332336075791,
+          "minPairs": 3,
+          "interactionDf": 1,
+          "existing": false
+        },
+        {
+          "cell": [
+            "ADD",
+            "ADRC/PUC"
+          ],
+          "mean": 0.3291289317362937,
+          "worst": 0.4623283669295941,
+          "minPairs": 3,
+          "interactionDf": 1,
+          "existing": false
+        },
+        {
+          "cell": [
+            "HCN",
+            "Poston"
+          ],
+          "mean": 0.353968253968254,
+          "worst": 0.5523809523809524,
+          "minPairs": 2,
+          "interactionDf": 0,
+          "existing": true
+        },
+        {
+          "cell": [
+            "ADD",
+            "PUC only"
+          ],
+          "mean": 0.3622491069126801,
+          "worst": 0.5144293448237766,
+          "minPairs": 3,
+          "interactionDf": 1,
+          "existing": false
+        },
+        {
+          "cell": [
+            "HCN",
+            "ADRC/PUC"
+          ],
+          "mean": 0.37647907647907647,
+          "worst": 0.5913419913419914,
+          "minPairs": 3,
+          "interactionDf": 1,
+          "existing": false
+        },
+        {
+          "cell": [
+            "HCN",
+            "PUC only"
+          ],
+          "mean": 0.40096073517126146,
+          "worst": 0.6147869674185463,
+          "minPairs": 3,
+          "interactionDf": 1,
+          "existing": false
+        },
+        {
+          "cell": [
+            "PDD",
+            "Poston"
+          ],
+          "mean": 0.4436507936507936,
+          "worst": 0.676190476190476,
+          "minPairs": 2,
+          "interactionDf": 0,
+          "existing": true
+        },
+        {
+          "cell": [
+            "HCN",
+            "Kerchner"
+          ],
+          "mean": 0.44365079365079363,
+          "worst": 0.6761904761904762,
+          "minPairs": 2,
+          "interactionDf": 0,
+          "existing": true
+        },
+        {
+          "cell": [
+            "PDCN",
+            "ADRC/PUC"
+          ],
+          "mean": 0.4465268998454838,
+          "worst": 0.7000842815002105,
+          "minPairs": 2,
+          "interactionDf": 1,
+          "existing": false
+        },
+        {
+          "cell": [
+            "PDCN",
+            "PUC only"
+          ],
+          "mean": 0.4524121229559295,
+          "worst": 0.7060998417493884,
+          "minPairs": 2,
+          "interactionDf": 1,
+          "existing": false
+        },
+        {
+          "cell": [
+            "ADD",
+            "Kerchner"
+          ],
+          "mean": 0.4535409035409035,
+          "worst": 0.6959706959706957,
+          "minPairs": 2,
+          "interactionDf": 0,
+          "existing": true
+        },
+        {
+          "cell": [
+            "PDCN",
+            "Poston"
+          ],
+          "mean": 0.45354090354090354,
+          "worst": 0.7190476190476189,
+          "minPairs": 2,
+          "interactionDf": 0,
+          "existing": true
+        },
+        {
+          "cell": [
+            "PDD",
+            "ADRC/PUC"
+          ],
+          "mean": 0.46507936507936504,
+          "worst": 0.7190476190476189,
+          "minPairs": 2,
+          "interactionDf": 0,
+          "existing": true
+        },
+        {
+          "cell": [
+            "PDD",
+            "PUC only"
+          ],
+          "mean": 0.46507936507936504,
+          "worst": 0.7190476190476189,
+          "minPairs": 2,
+          "interactionDf": 0,
+          "existing": true
+        }
+      ],
+      "worst": [
+        {
+          "cell": [
+            "ADD",
+            "Poston"
+          ],
+          "worst": 0.3540264273248567,
+          "mean": 0.29187650627441203,
+          "minPairs": 3
+        },
+        {
+          "cell": [
+            "PDD",
+            "Kerchner"
+          ],
+          "worst": 0.4380952380952381,
+          "mean": 0.2920634920634921,
+          "minPairs": 3
+        },
+        {
+          "cell": [
+            "ADD",
+            "ADRC/PUC"
+          ],
+          "worst": 0.4623283669295941,
+          "mean": 0.3291289317362937,
+          "minPairs": 3
+        },
+        {
+          "cell": [
+            "PDCN",
+            "Kerchner"
+          ],
+          "worst": 0.4697332336075791,
+          "mean": 0.3023477104628937,
+          "minPairs": 3
+        },
+        {
+          "cell": [
+            "ADD",
+            "PUC only"
+          ],
+          "worst": 0.5144293448237766,
+          "mean": 0.3622491069126801,
+          "minPairs": 3
+        },
+        {
+          "cell": [
+            "HCN",
+            "Poston"
+          ],
+          "worst": 0.5523809523809524,
+          "mean": 0.353968253968254,
+          "minPairs": 2
+        },
+        {
+          "cell": [
+            "HCN",
+            "ADRC/PUC"
+          ],
+          "worst": 0.5913419913419914,
+          "mean": 0.37647907647907647,
+          "minPairs": 3
+        },
+        {
+          "cell": [
+            "HCN",
+            "PUC only"
+          ],
+          "worst": 0.6147869674185463,
+          "mean": 0.40096073517126146,
+          "minPairs": 3
+        },
+        {
+          "cell": [
+            "PDD",
+            "Poston"
+          ],
+          "worst": 0.676190476190476,
+          "mean": 0.4436507936507936,
+          "minPairs": 2
+        },
+        {
+          "cell": [
+            "HCN",
+            "Kerchner"
+          ],
+          "worst": 0.6761904761904762,
+          "mean": 0.44365079365079363,
+          "minPairs": 2
+        },
+        {
+          "cell": [
+            "ADD",
+            "Kerchner"
+          ],
+          "worst": 0.6959706959706957,
+          "mean": 0.4535409035409035,
+          "minPairs": 2
+        },
+        {
+          "cell": [
+            "PDCN",
+            "ADRC/PUC"
+          ],
+          "worst": 0.7000842815002105,
+          "mean": 0.4465268998454838,
+          "minPairs": 2
+        },
+        {
+          "cell": [
+            "PDCN",
+            "PUC only"
+          ],
+          "worst": 0.7060998417493884,
+          "mean": 0.4524121229559295,
+          "minPairs": 2
+        },
+        {
+          "cell": [
+            "PDCN",
+            "Poston"
+          ],
+          "worst": 0.7190476190476189,
+          "mean": 0.45354090354090354,
+          "minPairs": 2
+        },
+        {
+          "cell": [
+            "PDD",
+            "ADRC/PUC"
+          ],
+          "worst": 0.7190476190476189,
+          "mean": 0.46507936507936504,
+          "minPairs": 2
+        },
+        {
+          "cell": [
+            "PDD",
+            "PUC only"
+          ],
+          "worst": 0.7190476190476189,
+          "mean": 0.46507936507936504,
+          "minPairs": 2
+        }
+      ],
+      "robust": []
+    }
+  }
+}
