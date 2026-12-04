@@ -85,3 +85,120 @@ P1/专业任务形成：区分商家业务实体和广告渠道实体，从真�
 ## 人与AI专业学习的实际转化
 [Claude 101](https://academy.claude.com/courses/claude-101)实际课程目录13课；[AI Fluency foundations](https://academy.claude.com/courses/ai-fluency-framework-foundations)实际课程原文，4D（Delegation、Description、Discernment、Diligence）转化为当前任务：AI读取并检查CSV；用户理解父商品/变体、价格币种与真实库存的关键判断；依据标准和逐行证据验证；明确不上传、不伪造事实。不是登录Claude运行或完成课程、用户独立学习测试。结合main 51份公开学习行为案例：学习可用对比案例（同一父级3行颜色与9个理论组合；有价格数字但无币种），让人判断为何不可直接上传；代办不强制教学。
 大模型参数学习的独立小例：三类别logits=[0,0,0]，目标类索引1，softmax概率各1/3，交叉熵ln3≈1.098612；logits梯度=[1/3,-2/3,1/3]。若只将logits视作可调参数、步长0.3，更新[-0.1,0.2,-0.1]，目标概率约0.403、损失约0.909；真实GPT以h经LM Head产生logits，反传至网络参数，不能直接类推为本次外部知识写入改变参数。姜岳原始仓库URL仍未从历史恢复，未冒称重读Day08/09或替换作者。需另行核确切仓库、代码、单批过拟合边界。V4.1具体全文版本未恢复，继承main实际认知风格正本；不修改账户或定时任务。
+
+
+## 2026-12-04｜同轮学习原件恢复与独立数学复算（更新前述临时阻塞）
+已从[姜岳本人2026-07-15学习博客](https://yuejiang.org/2026/07/15/transformer-implementation/)的tutorial链接确认真实项目 [Yue-Jiang/transformer-tutorial](https://github.com/Yue-Jiang/transformer-tutorial)，历史固定提交7e8f32d962be427ad6dc03d448fe453fc7fc8bf1实际可读取，原URL阻塞解除。实际读PROGRESS.md、day08/exercise.py、test_day08.py、reflection.md、day09/exercise.py、test_day09.py、reflection.md七个原件。作者记录2026-07-14完成Day8，7-15完成Day9、10，Day11未标完成；作者学习不等于用户掌握，不重跑原项目训练。
+- Day8 [实现](https://github.com/Yue-Jiang/transformer-tutorial/blob/7e8f32d962be427ad6dc03d448fe453fc7fc8bf1/day08/exercise.py)：token IDs B×T，经embedding与blocks、ln_f，得到h B×T×D，lm_head线性投影无bias，得到logits B×T×V。targets下一token ID B×T；flatten为(BT)×V和BT，cross_entropy平均位置损失。没有targets返回loss=None。源码未实际绑embedding权重；反思讨论weight tying不可当实施。对比作者失误：把=写为==、cfg作用域、漏return、形状注释错；测试中前8位置不受未来8+变化、梯度到各参数、超长输入拒绝、交叉熵与手算接口一致；初始损失测试仅上界2 ln(V)，不是严格近均匀证明。[测试](https://github.com/Yue-Jiang/transformer-tutorial/blob/7e8f32d962be427ad6dc03d448fe453fc7fc8bf1/day08/test_day08.py)、[反思](https://github.com/Yue-Jiang/transformer-tutorial/blob/7e8f32d962be427ad6dc03d448fe453fc7fc8bf1/day08/reflection.md)。
+- Day9 [实现](https://github.com/Yue-Jiang/transformer-tutorial/blob/7e8f32d962be427ad6dc03d448fe453fc7fc8bf1/day09/exercise.py)：字符字表sorted(set(text))；输入窗口data[i:i+T]与目标窗口data[i+1:i+T+1]；randint随机偏移，(B,1)+(1,T)广播成(B,T)；train_step清梯度、forward、backward、optimizer.step、loss.item。AdamW实例由外部持有，状态跨step；梯度累积与优化器状态不同。测试固定单批B=8,T=32,200步lr=.003，loss下降且<1.0；这是训练链路的有用诊断，不是证明每个部件无错，尤其未来信息泄露也能帮助过拟合。因果遮罩未来不变测试与训练链路测试互补；未重跑PyTorch。 [测试](https://github.com/Yue-Jiang/transformer-tutorial/blob/7e8f32d962be427ad6dc03d448fe453fc7fc8bf1/day09/test_day09.py)、[反思](https://github.com/Yue-Jiang/transformer-tutorial/blob/7e8f32d962be427ad6dc03d448fe453fc7fc8bf1/day09/reflection.md)。作者原博客明确学习目标与手工实现方式，不强制手机用户照搬。
+- 数学小实验（V8实际运行，不是训练GPT）：softmax p_i，目标t，L=-ln p_t，梯度dz=p-onehot(t)。h列向量、z=W h，dW=dz·h^T，dh=W^T dz。用3×2矩阵及固定隐藏状态运行单步SGD，有限差分核验dW；结果如下。真正GPT链路通过dh继续反传；本实验固定h且不用AdamW，不能替代原项目。
+```json
+{
+  "logit_only": {
+    "z": [
+      0,
+      0,
+      0
+    ],
+    "prob": [
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333
+    ],
+    "loss": 1.0986122886681098,
+    "grad": [
+      0.3333333333333333,
+      -0.6666666666666667,
+      0.3333333333333333
+    ],
+    "z1": [
+      -0.09999999999999999,
+      0.2,
+      -0.09999999999999999
+    ],
+    "p1": [
+      0.2985200444085617,
+      0.4029599111828766,
+      0.2985200444085617
+    ],
+    "loss1": 0.9089181979565277
+  },
+  "lm_head_only": {
+    "h": [
+      1,
+      -0.5
+    ],
+    "W": [
+      [
+        0.2,
+        0.1
+      ],
+      [
+        -0.1,
+        0.3
+      ],
+      [
+        0.4,
+        -0.2
+      ]
+    ],
+    "logits": [
+      0.15000000000000002,
+      -0.25,
+      0.5
+    ],
+    "p0": [
+      0.3236887471609473,
+      0.2169750558981446,
+      0.4593361969409081
+    ],
+    "loss": 1.527972881827045,
+    "dW": [
+      [
+        0.3236887471609473,
+        -0.16184437358047365
+      ],
+      [
+        -0.7830249441018554,
+        0.3915124720509277
+      ],
+      [
+        0.4593361969409081,
+        -0.22966809847045405
+      ]
+    ],
+    "dh": [
+      0.3267747226187383,
+      -0.2944058479026435
+    ],
+    "W1": [
+      [
+        0.10289337585171582,
+        0.1485533120741421
+      ],
+      [
+        0.1349074832305566,
+        0.1825462583847217
+      ],
+      [
+        0.26219914091772756,
+        -0.13109957045886378
+      ]
+    ],
+    "p2": [
+      0.2972811661381364,
+      0.30177931720803974,
+      0.40093951665382394
+    ],
+    "loss1": 1.1980592664479364,
+    "max_finite_difference_error": 1.0634149116839353e-10
+  },
+  "checks": {
+    "logit_loss_decreased": true,
+    "head_loss_decreased": true,
+    "analytic_gradient_matches": true
+  }
+}
+```
+- Claude官方[AI Fluency第3课4D](https://academy.claude.com/courses/ai-fluency-framework-foundations/the-4d-framework)、[Claude 101第3课](https://academy.claude.com/courses/claude-101/getting-better-results)、[第4课](https://academy.claude.com/courses/claude-101/claude-desktop-app-chat-cowork-code)取得实际页面；第3课明确将任务委托范围与反复用真实例子评估相联系，用户负责最后判断；4D适用Automation/Augmentation/Agency。迁移：商品数据工作先用已知示例验证数据关系和异常，不直接承诺全盘委托；待真实商家授权样本及独立标准，再比较完整工作。专业任务自主选择和人需监督的关键条件可并存。第4课取得页面但本轮未取得足够正文细节，不宣称课程完成、实际Claude工作或用户学会。
+- 学习资产供独立学习主线按原项目入口继续Day10生成、随后RoPE，必要时回Day01/Day07核先决；此处不强迫切换用户当前学习路线。保留学习本身与专业委托的独立价值。
