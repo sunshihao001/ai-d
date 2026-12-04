@@ -30,3 +30,8 @@
 
 ## V10 递归编排试用（沿用V9入口）
 新对话：/aid 采用V10候选能力。读取main权威入口及 research/professional-expression-v4 分支的 prompts/commands.md，固定实际HEAD，使用V9技能定位和V10编排规则；连续任务读取同提交的 research/artifacts/semantic-reorganization/v10-mobile-continuation.json。每轮实质成果后按真实状态优选下一轮专业能力组合并生成完整执行表达；根据新意图修订，允许停止，不自动写main。此为候选语义方式，不是已安装程序或独立新会话验证。
+
+
+## V0.2 整体构建研究候选（当前显式试用）
+> /aid 采用V0.2候选。读取main权威入口，以及 research/professional-expression-v4 的 prompts/commands.md V0.2段和 professional-task-modules.md 1B.9。固定本轮实际候选HEAD，按任务选择原命令、专业知识及四Skill；继续整体构建时读取[V0.2研究正本](../research/2026-12-04-command-driven-professional-capability-construction-v0.2.md)第7节，不默认沿V10科研案例。每轮实质成果后给当前条件下的优选组合及完整专业表达，保留实质不同的路径、修改与停止。明确委托直接完成，表达默认不执行，不扩大授权。
+V0.1保留冻结，当前V0.2接力优先；V9真实能力定位与V10重规划作为支撑。非正式main、原生注册或已验证的新会话。

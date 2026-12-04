@@ -201,3 +201,26 @@ O08→O01/O02/O03→O06→O07→实际活动→O08为反馈关系，不是每轮
 professional-task-framing绑定O01/O02/O07、价值与专业对象分解/竞争候选；research-knowledge-workflow绑定O06、多产物依赖/局部重规划；professional-source-to-knowledge绑定O03/O05、原件的机制条件及可迁移方法；evidence-handoff-review绑定O08、接受范围、证据、版本、副作用及影响。现有P1–P8、21阶段和领域方法仍可直接用。当前四技能在V9清单中真实取得、内容身份核对，三参考实际回读；不改SKILL.md、不注册宿主。编排专题的真实下一步是使用现有能力解决专业任务，而非无限增加架构。
 #### 实际机制检查与反例
 本轮读取V9固定接力记录（blob 9c121249bf174708e622a1892d77620bd3638b6f），确认4个能力、同会话路由已验、新会话与main权限未满足；重新取得A16固定表和EN结果JSON（具体来源及原值见重放收据）。基于真实结果定义**人为构造**的局部失效情景：PDD来源映射失效，计数及EN记录仍有效；需求仅核PDD对比。用JS实际执行独立的小型规则重放：T1真实表反例、T2影响传播、T3就绪前沿、T4保留独立报告、T5已形成未接受、T6对象版本/范围错绑、T7无main授权、T8停止/空目标、T9真实V9状态、T10三个明确定义策略比较。全部通过；固定策略7拟议动作（5无必要，其中2无权限/条件），简单并集5（3无必要，其中1无条件），动态仅2必要节点，只有映射修复就绪。比较是构造规则的机制示范，不是模型测试、时间节省、真实重新执行任务或数学最优证明。代码和实际结果见[重放脚本](../research/artifacts/semantic-reorganization/v10-orchestration-replay.mjs)与[收据](../research/artifacts/semantic-reorganization/v10-orchestration-replay.json)。实际PDD原始重编码与完整分析仍未知；不虚构科学结论。
+
+
+### 1B.9 V0.2｜专业语言的知识/能力绑定及组合实例化（候选）
+继承V0.1及1B.1–1B.8；[整体研究正本](../research/2026-12-04-command-driven-professional-capability-construction-v0.2.md)记录外部机制、本轮实例及接力。命令契约在commands V0.2。P1目标与问题形成、P2研究与调查、P3搜索与信息获取、P4知识组织和检索、P5证据与可靠性、P6选择与人机协调、P7验收修订与经验、P8噪音污染与失效，以main原方法为准。
+R2按实际问题和预期产物选专业语义，12族为开放候选词汇及首批绑定（非穷尽、非独立Skills、非全量深读）。K编号由main INDEX定位，实际方法按 knowledge/2026-11-27-problem-method-activation-map.md、research/2026-11-27-named-expert-methods-and-defect-audit.md、knowledge/foundations/expert-concept-navigation-v0.1.md、knowledge/foundations/organization-protocol.md及V9固定技能坐标取得原件。空Skill表示直接用已有P/原生/领域方法，不宣称缺能力。
+| 语义族 | 方法/知识来源 | 实际输入 | 操作及判断 | 产物 | P/阶段 | K入口 | 可选Skill |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 意图与问题 | Keeney价值导向、Chi深层表征 | 原话+情境+目的手段混淆 | 逆向目标、分离硬约束与偏好；恢复实体、关系和观察 | 确认目的+可修订问题 | P1/02/11 | K-GOAL,K-INTENT | professional-task-framing |
+| 尺度与关联 | 组织规范3B、Furnas词汇差异 | 同一对象但解释过粗或名词不一 | 上溯目的、下钻机制/参数/操作、横核依赖；以判断差异选粒度 | 对象/概念/名称映射及层次关系 | P2/P4/21/32 | K-FACET,K-INTENT | professional-task-framing |
+| 专业学习 | 程序性知识、条件化知识、学习迁移 | 已取得教材/代码/真实任务 | 恢复先决、步骤、关键线索与异常；构造区分适用的例子 | 可解释认识+操作知识+掌握待核 | P2/P4/P6/21/22/53 | K-LEARN,K-CAP | professional-source-to-knowledge |
+| 开放研究 | Pirolli/Card信息觅食、竞争机制 | 具体未知或已有知识不足 | 先查存量，按机制词、从业活动、原件、引用关系扩展；反例裁决 | 原件包+竞争认识+新问题 | P2/P3/12/13/23 | K-UNKNOWN,K-SEARCH |  |
+| 专家与成品 | Klein/CDM、设计恢复/依据 | 真实专业事件/成熟成品 | 从可见事件、选择分岔、输入输出、代码/历史约束恢复劳动；区分自述与推断 | 具体条件化判断、可继承程序 | P2/P6/22/41 | K-EXPERT,K-CAP | professional-source-to-knowledge |
+| 知识工程 | 组织规范3/3C/4A、Commonplace方法衍生 | 已存量与新知识、冲突/变化 | 定位权威、读原件、区分支持/反证/适配、修订影响及技能复核 | 原位知识增量与引用关系 | P4/P8/32/61/63 | K-CONT,K-PROV,K-EVOLVE | professional-source-to-knowledge |
+| 系统设计 | 功能分解、接口契约、变更影响 | 实际功能、约束、责任与失效 | 拆分可观察行为、独立变化原因、组成与依赖；比较直接复用/适配 | 能力/接口模型、验收与不变项 | P6/P7/41/43 | K-CAP,K-RUNTIME |  |
+| 技能与工作流 | Agent Skills、Template Bridge、V6/V10依赖 | 可复用专业劳动及上下游 | 选择能力；确定产物和接受门槛、条件、异常；区分原生与语义装配 | 实际技能设计或任务图 | P6/P7/43/52 | K-CAP,K-RUNTIME,K-EVAL | research-knowledge-workflow |
+| 生成性创造 | 结构映射、Geneplore、C-K候选 | 目标不确定、领域结构或未定用途 | 找可投射关系、冲突条件；生成不同机制并探索功能，按知识缺口检验 | 原创认识、候选概念、可行性未知 | P1/P2/13/22/31 | K-UNKNOWN,K-FACET | professional-task-framing |
+| 价值与职业 | 价值导向、成熟劳动继承、职业活动逆向 | 价值链、实际职业或机会 | 确定受益者、活动、资源、判断、成本、验收；区分可行/价值证据 | 专业劳动模型或机会候选 | P1/P6/01/41/42 | K-GOAL,K-CAP |  |
+| 执行与诊断 | Klein事件线索、竞争假设、实际验收 | 真实任务、故障/专业产物 | 核环境/数据/接口；低成本区分假设；真实执行、回读、回归 | 可用成果、可复现异常或具体阻塞 | P5/P6/P7/42/43/51 | K-DEFECT,K-EVAL,K-RUNTIME | evidence-handoff-review |
+| 状态与协同 | V9实际接力、V10局部修复、双环修订 | 前序产物、版本、新目标/证据 | 恢复有效状态，分离意图/授权与副作用；只重审受影响项 | 接力记录及新组合、必要时目标修订 | P4/P7/P8/33/61/62 | K-CONT,K-RECEIPT,K-EVOLVE | evidence-handoff-review |
+
+**具体实例化**：O01/O02保留原话、目的、候选目标与领域对象；O03先从“当前要做哪项判断或操作”查K编号、正本、方法输入条件及反例；O04/O05按真实复用职责分化，方法派生须保留来源/条件，知识正本改变定向审查派生技能，实例抽象需实际验证；O06组织产物边，区别知识先决、包含、证据、控制；O07把任务网络转为可选择/组合的完整指令；O08依据真实证据修订受影响范围，不以接口存在当专业真值。
+PDL启发：局部产物内容、共享上下文范围、最终交付及下游消费分别判断；Fabric启发：稳定方法、复用背景与动态状态分离；Thinking Toolkit启发：按所需产物及不确定性选方法，显式与自主选择不同；Reasoning Memory启发：按可见具体子问题取程序性知识，不访问隐藏推理或声称模型内部检索。
+R3实例见研究正本第5节：I思想纠偏、L学习技能工程、D手机能力设计、E本轮实际建设。I/L/D为设计级，E真实委托；L的条件知识供D但不强制先遍历所有学习，D缺口反馈L；I不自动工程化。优选下一轮A+B（实际方法→语义实例化），保留C开放创造及D独立新对话。用户新意图优先，不把整体构建转为单一案例。

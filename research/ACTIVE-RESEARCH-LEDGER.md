@@ -183,3 +183,7 @@ PR4起点8fb8f5edadf86ceeb31300ac6f526190e5e51a4c（206文件）；PR5固定079a
 
 ## 2026-12-04｜命令驱动整体构建研究 V0.1 冻结候选
 用户纠偏：恢复原专业命令、组合语义及动态表达为主，V5–V10技能和编排作支撑，不再默认V11科研个案。实际核对候选 e707d2eeadef69b2cfd3b8f12f3fb4f9f9f4c324 中17项命令标识、12表达入口、组合语义、O01–O08、21阶段与4技能；结构存在性通过。保留原件、现行main与学习分支，建立[整体构建研究基线](2026-12-04-command-driven-professional-capability-construction-v0.1.md)，首轮R1+R2+R3（命令语义、知识能力映射、组合表达），后续依真实成果调整。不是安装/独立模型评价；普通/aid仍须明确候选坐标。本次研究基线替代V10接力中默认建议科研个案的后续选项，不删除历史证据或修改正式权威。
+
+
+## 2026-12-04｜整体构建 V0.2：R1+R2→R3（当前候选接力）
+继承c9df0154dc22dc63911e6c55408ff94d1fa8ab3d及V0.1 Word/Markdown，main 1a5142063656228158eff9a06c76a808f6732d4a、学习 6567f98cc1fe4bbd126d9482a276668833fd3c91 不变。实际读取命令、专业模块、方法导航、专家/概念/组织正本及四Skill；定向复核Fabric、Thinking Toolkit固定SKILL/目录、Commonplace方法派生、PDL变量/作用域及Reasoning Memory作者页（论文直访失败）。commands增加17命令族及12表达契约，模块1B.9增加12语义族条件/操作/产物/资源绑定，4类真实历史输入实例（I/L/D设计，E实际委托），[V0.2研究正本](2026-12-04-command-driven-professional-capability-construction-v0.2.md)保留来源、检查、A–D下一轮选择。结构检查：{"commands":true,"expressionCount":true,"vocab":true,"skills":true,"ops":true,"stages":true}；非模型运行及增益。V0.2正本第7节为本整体研究当前接力，旧V10科研建议保留历史。优选A+B真实语义实例化及专业方法深挖；C开放创造、D独立新会话另有价值。实际回读另核。
