@@ -49,8 +49,8 @@
 学习者当前可用认识：如果希望Claude持续帮助理解某领域，Projects提供背景；若需要反复开展可明确描述的方法，Skill提供方法；如果需要有意启动一轮复杂需求澄清，可以借用上述组合的设计思想（不必安装），但开放思想不应被强制访谈。当前疑问：同样一个Skill在Chat、Cowork和Code中由谁发现、在哪里加载、具备何种实际工具？回到C101-04产品入口区分；随后到D02/D05深化而非继续研究Matt Pocock仓库全量。人的独立掌握未知。
 
 ### 0.5 当前接力（唯一活动指针）
-**当前：V8 GPT外部技能真实语义使用与评价**。继承V7学习分支e3dc6660bcb82f09d99c44ec7c2875432c647dec及表达候选8901bad。本轮两份已有Skill和三个参考文件完整实际回读，基于D14固定完整源码恢复评价循环，执行4个Python逻辑片段反例，形成[技能评价知识V8](knowledge/skills-and-workflows.md)、[真实使用收据](design-assets/research-knowledge-workflow/references/v8-use-receipt.json)。未原生加载或运行Claude，未进行独立模型、完整评价器或个人掌握验证。当前任务范围为GPT实际语义组合，不改正式main，不部署。
-下一步：使用表达候选中的技能定位入口读取固定版本收据与技能文件，在新的真实任务中仅按需要选择总控、专项、已有专业方法；核真实产物与接受条件，区分实际调用与模型增益。若明确恢复Claude学习，依据course-study及现有专业学习单元恢复，不将当前GPT验证专项固化为所有学习路线。无实际观测不盲目改description。
+**当前：V9 手机GPT命令驱动能力承接（与Claude学习主线区分）**。V8实际源码及片段检查、原有两Skill保持；V9学习资产提交 57dd9faa586efb18a080779965b522da04518f56 新增[专业任务形成](design-assets/professional-task-framing/SKILL.md)及[证据验收接力](design-assets/evidence-handoff-review/SKILL.md)，专业知识归[技能与工作流正本](knowledge/skills-and-workflows.md)。[V9候选命令及状态固定提交](https://github.com/sunshihao001/ai-d/commit/a396cf82adaaa529d04434b97e34b31eaf6420af) 实际核四技能、三reference、21子阶段及五结构反例；只证明同会话真实读取、结构与接力，不证明独立会话/原生宿主/能力增益。main权威未改变，显式选择候选才使用。候选命令资源固定于学习提交 57dd9faa586efb18a080779965b522da04518f56，此次学习地图更新不改变技能版本。
+后续根据实际意图恢复：若继续手机GPT能力建设，读取候选命令V9和[接力记录](https://github.com/sunshihao001/ai-d/blob/a396cf82adaaa529d04434b97e34b31eaf6420af/research/artifacts/semantic-reorganization/v9-mobile-continuation.json)；若继续Claude专业学习，回到本地图专业单元及course-study实际进度，不将GPT专项固化为全部学习路线。明确实际领域任务优先直接解决，按需要调用方法与技能，不自动部署或写main。
 
 ## 1. 学习目标与能力范围
 | 编号 | 领域与具体知识范围 | 学习后应能解释、判断或借助AI完成的事 | 权威正文 / 起始来源 |
@@ -178,3 +178,9 @@ LE-V4：L01深化RAG原始机制及实验，L02/L03 Atlas测试补齐/导入首�
 ### 前一学习指针（已退役）
 **当前：L04/L06/L08/L09｜真实专业劳动迁移与评价诊断（20261204 V7 A+B+E）**。继承V6实际3edd02c及V4候选303b456。本轮以A16固定公开科研成品实际只读开展主张级专业审查：[专业应用V7](knowledge/professional-applications.md)保留ADD与来源非等价、PDD比较口径冲突、实际EN JSON、SVM/site probe路径404及推断边界；[技能与工作流V7](knowledge/skills-and-workflows.md)和[工程V7](engineering-learning.md)深化评价及F01–F08主帖诊断（补核A09与D14描述优化）。将实际错误反馈入既有两个reference契约，不改Skill正文/运行配置。未复跑科研、Claude或独立模型实验；个人掌握未判断。通用语义候选已更新并回读固定[8901bad](https://github.com/sunshihao001/ai-d/commit/8901badbbfcff43fc6e9b1f525f93e0dd54eddf2)，main不变。
 下一单元按用户实际目标选择：以当前A16具体对象深入统计/因果与科研工作（需读实际分类脚本、重编码与预处理来源才可进一步裁决）；或迁移到已有非编码职业案例，形成可核的领域交付；或利用已有知识开展原创专业活动。针对已暴露缺口查原件，不为架构扩张而延迟实际使用。保持Claude主学习及已有课程台账，未授权不部署、运行或改调度。普通“继续”从此处恢复。
+
+
+## 20261204-V9｜退役的V8活动指针（历史）
+### 前一活动指针（已退役）
+**当前：V8 GPT外部技能真实语义使用与评价**。继承V7学习分支e3dc6660bcb82f09d99c44ec7c2875432c647dec及表达候选8901bad。本轮两份已有Skill和三个参考文件完整实际回读，基于D14固定完整源码恢复评价循环，执行4个Python逻辑片段反例，形成[技能评价知识V8](knowledge/skills-and-workflows.md)、[真实使用收据](design-assets/research-knowledge-workflow/references/v8-use-receipt.json)。未原生加载或运行Claude，未进行独立模型、完整评价器或个人掌握验证。当前任务范围为GPT实际语义组合，不改正式main，不部署。
+下一步：使用表达候选中的技能定位入口读取固定版本收据与技能文件，在新的真实任务中仅按需要选择总控、专项、已有专业方法；核真实产物与接受条件，区分实际调用与模型增益。若明确恢复Claude学习，依据course-study及现有专业学习单元恢复，不将当前GPT验证专项固化为所有学习路线。无实际观测不盲目改description。
