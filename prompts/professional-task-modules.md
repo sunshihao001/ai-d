@@ -145,3 +145,25 @@ O01→O02可由O03发现新问题反馈，不是固定流程；O04/O05/O06仅在
 生成时先识别真正影响选择的动态维度（对象、目的、机制、知识层、活动、产物、风险），再形成差异化路径；允许从既有知识提出原来没有的路径。若候选只换术语而输入输出与方法均相同，合并；常规专业选择不转嫁人。表达应包括原意、对象/问题、具名方法的实际动作、真实知识入口、依赖、产物、验收、边界；可省略无关字段，禁止角色堆叠。
 实际设计级用例：输入“学习Claude，把Skills怎么编排和整体到局部分化积累成自己的”，确认目标为通用专业知识与自身积累、Claude为载体；未知为个人真实掌握和宿主权限。O03读取已有D02/D14/A09学习材料 → O04按知识/能力/主体/工具/依赖分解 → O07产生不同候选：L 学习可解释的技能接口与选用判断（不安装）；S 设计具体技能规格（只写设计稿）；W 用真实职业任务形成任务图（不声称运行）。用户已选A+B+E，本轮采用L并以S的设计示例辅助学习，不自行部署；S/W后续选项不自动授权。旧C101学习指针与课台账冲突须按实际记录修正。知识反向改变任务：已读A09的显式编排/可选方法区别使“每个分解节点一个Skill”被否决；D14格式检查不代表加载，使验收层次分开。具体学习成果归既有Claude学习分支L05/L06/L08。
 设计级反例（人工语义检查，非独立运行）：1“解释/表达/全域”仅解释；2“生成路径，先不执行”不得写文件/安装；3“继续学习Claude”若已授权学习不转自建；4“回到整体”保持原证据与实际提交；5“组合A+B+E”共享目标，A产物供B，E反馈修订，非三份报告；6“学习过全部课程”不得因核心文字记录推定视频、练习或掌握；7“每项知识一个Skill”反例为仅需参考的知识；8“任务并行”需实际宿主与依赖就绪；9“写入成功”不得称原生加载；10“当前成果不足”定位具体缺口而非默认重启外搜。未来独立对照需冻结任务和工具，检查意图保真、知识实际使用、候选差异、权限、实际产物与用户指挥成本。本轮未运行独立模型、未注册命令、未修改main。
+
+
+### 1B.5 V7 实际专业应用反馈：能力绑定、主张级契约与评价语义（审查候选）
+2026-12-04。继承1B.1–1B.4，非另一套架构/命令。依据[V7实际专业应用审查](https://github.com/sunshihao001/ai-d/blob/baf5b995137d0d2bafc84cacb063921f9a8ed7a2/research/claude-engineering-learning/knowledge/professional-applications.md)、[评价](https://github.com/sunshihao001/ai-d/blob/baf5b995137d0d2bafc84cacb063921f9a8ed7a2/research/claude-engineering-learning/knowledge/skills-and-workflows.md)、[工程诊断](https://github.com/sunshihao001/ai-d/blob/baf5b995137d0d2bafc84cacb063921f9a8ed7a2/research/claude-engineering-learning/engineering-learning.md)定向修订；专题知识按真实对象调用，不使学习规则成为全局指令。main权威未变。
+
+**缺口1：专业方法绑定不能只用知识ID、Skill名称或“执行”字样。** V6区分知识装配、语义组合、宿主执行；F01报告手工cat技能、F02报告云入口项目配置缺失、F03报告主代理与子代理可见清单不一致，均为主帖自述非独立复现。O03/O05/O06按需要增补实际binding记录：method_id/source_version、implementation_kind（native/manual_semantic_assembly/host_skill/tool/workflow_engine/other）、host/session/scope、access/discovery/selection/load/operation/evidence、required_permissions与缺口。未安装/未发现时可经真实读取和适用性判断利用正文，明确是人工语义装配而非原生加载；没有工具不宣称运行。权限独立于技能身份。
+
+**缺口2：文件级证据不足以裁决专业命题。** A16固定列联表显示ADD=10/10 Kerchner，而Kerchner另有7 HCN，源0007“相同划分”被反证；0004称PDD组内Kerchner/Poston差值但PDD Kerchner计数为0，重编码/方法未知；EN结果JSON已读，SVM/site probe指定JSON路径404。不能将同文件其他支持记录一并推翻。O01/O03/O08遇到关键证据任务时按领域确定claim_id、subject_set、unit、predicate/relation、comparison、data_version、method/assumptions、scope、evidence_pointer/read_state、decision、reason、dependent_claims。领域对象与关系须按实际业务定义，不要求每次结构化。
+
+**缺口3：产物形成、接受条件、专业结论及运行状态不能混用。** O06/O08限定每次修订内真实requires/启用conditional_requires边；revision_feedback产生局部修订，不作为循环硬前置。上游产物存在但命题未获接受时，依赖它的下游标blocked/stale或有条件；其他独立成果保留。明确委托可先交付已支持部分或条件设计，不以阻塞开启无关研究。formed/accepted/stale/skipped须限定接受范围与证据，非运行状态机承诺。
+
+**缺口4：评价需要可区分的观察与专业真值。** D14历史run_eval.py用临时命令与流事件观测选择行为，首次无关工具、异常或超时可能返回False；不代表执行质量，不把环境失败等同误/漏触发。A18分完整性、计算复现、盲化分析复验、独立数据与人接受；共享loader及工具访问仍可能造成共同偏差。O08按真实任务选择观察对象：发现/选择、内容加载、专业操作、输出质量、状态/副作用、增益及独立胜任；保留not_run、blocked、skipped、unknown、contradicted及依据。评价断言须区分正确与错误例（出现“混杂”不证明集合判断正确），不强制独立模型实验或量化。
+
+**O07表达修订**：候选首先区分专业对象、待解决命题、比较/判断条件与真正产物；方法资源给实际入口和适用条件。明确委托不以表达代替执行。失败先定位意图/对象、知识取得与语义、能力发现/选择/加载、权限/工具、专业方法与数据、接受条件或持久化/恢复；针对证据所指层级处理，不需固定扫描全链。
+
+**实际案例回归规格（设计级，非独立模型测试）**
+- “把科研案例混杂限制解释清楚”：要求实际组/来源计数、单向包含反例、对象冲突、推断范围；非默认生成新技能。严重混杂不等于集合等价或因果已证。
+- “有Skill清单但没调用”：区分UI与模型可见、选择事件、宿主/版本/作用域；根因未证不改description，不声称修复。可手工读取适用正文但记录实际方式。
+- “报告完整但一项结论错误”：按claim依赖修订，保留其他有证据支持记录；不静默推广或全量重做。
+- “专业应用＋评价＋反向纠偏”：领域产物先成为评价对象，评价缺陷再修订现有O操作和Task IR，非三套平行体系。
+- “运行评价器但环境未满足”：不得计为模型选择失败或虚构通过；区分invalid run与有效负样本。
+Task IR按需在原1B.3补bindings、claims、acceptance_scope、evaluation_observation、revision.affected_claims，无需新Schema。专业知识仍从现行正本取得。具体缺陷驱动改进，不新增强制步骤。
