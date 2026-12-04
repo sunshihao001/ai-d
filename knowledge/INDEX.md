@@ -145,4 +145,4 @@
 - [专业全景](../docs/knowledge-workbench/professional-knowledge-atlas.html)为固定目录数据的浏览视图；当前访问链接统一至main；不将旧目录统计当实时资产总数。
 - [局部源码验证与专业交付历史评测](../evaluation/first-cross-domain-tests.md#2026-11-30整体建设续轮核心源码控制保真与可重复生成的实际验收)：区分格式合法、结构正确、专业语义及实际验收；浏览器离线夹具不是实际手机HTTPS部署。
 
-**经济发展设想与思想演进（2026-12-04，按需）**：[时间线、用户确认的成熟专业能力借用路线及比较分析](../research/2026-12-04-idea-evolution-and-economic-participation.md)。涉及个人经济机会、细分行业、成熟付费工具/专家资源、AI行业专属知识与实践成长时读；区分K-GOAL/K-REAL/K-CAP/K-LEARN，验证真实收入机制、进入条件和净成本，不把此应用路线升级为全局目标或盈利保证。
+**普通人怎样借行业专家、成熟工具和AI进入细分领域（2026-12-04，按需）**：[思想史正本](../research/AI-D-THOUGHT-EVOLUTION.md#2026-11-30至12-04从借用专业能力进一步想到如何进入行业赚钱并逐渐深耕)及[详细设想与分析](../research/2026-12-04-idea-evolution-and-economic-participation.md)。用于研究实际收入渠道、工具使用者、AI行业知识、人的学习与实际操作；K-GOAL/K-REAL/K-CAP/K-LEARN按需调用。具体行业及盈利尚待证实，不扩大授权。
