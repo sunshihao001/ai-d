@@ -187,3 +187,7 @@ PR4起点8fb8f5edadf86ceeb31300ac6f526190e5e51a4c（206文件）；PR5固定079a
 
 ## 2026-12-04｜整体构建 V0.2：R1+R2→R3（当前候选接力）
 继承c9df0154dc22dc63911e6c55408ff94d1fa8ab3d及V0.1 Word/Markdown，main 1a5142063656228158eff9a06c76a808f6732d4a、学习 6567f98cc1fe4bbd126d9482a276668833fd3c91 不变。实际读取命令、专业模块、方法导航、专家/概念/组织正本及四Skill；定向复核Fabric、Thinking Toolkit固定SKILL/目录、Commonplace方法派生、PDL变量/作用域及Reasoning Memory作者页（论文直访失败）。commands增加17命令族及12表达契约，模块1B.9增加12语义族条件/操作/产物/资源绑定，4类真实历史输入实例（I/L/D设计，E实际委托），[V0.2研究正本](2026-12-04-command-driven-professional-capability-construction-v0.2.md)保留来源、检查、A–D下一轮选择。结构检查：{"commands":true,"expressionCount":true,"vocab":true,"skills":true,"ops":true,"stages":true}；非模型运行及增益。V0.2正本第7节为本整体研究当前接力，旧V10科研建议保留历史。优选A+B真实语义实例化及专业方法深挖；C开放创造、D独立新会话另有价值。实际回读另核。
+
+
+### V0.2 回读及定向补核
+收到重复V0.2执行请求，实际核HEAD 575c8e7f1513b039505451d8d75e46e2a1360402，五份V0.2文件可读、四旧文前缀保持、V0.1 blob44f71033adb1217c5aa35f86c7254df8587c05af不变；上轮工具确已提交，首次脚本变量错误发生在写入前，随后修正并5/5精确回读。此次补核不重做R1–R3。实际全文取得Thinking Toolkit固定抽象阶梯及形态分析方法卡，绑定当前专业命令多尺度/多路径需求并形成实际维度、不兼容和三类候选；原位更新commands、模块1B.9及V0.2第8节。真实解析固定第7节A–D原始表达，绑定集合 V0.2-R123@575c8e7，六项JS结构检查通过（准确恢复、旧集合/未知ID拒绝、去重、无集合拒绝、原候选文本不同）。不是独立模型、原生调用或全部组合空间检验。V0.2优选A+B仍有效，main及学习分支不改，未更改账户或调度。实际新提交回读另核。
