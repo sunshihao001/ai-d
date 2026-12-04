@@ -1,0 +1,108 @@
+{
+  "input": {
+    "source": "OCP guidance table + DNCP API visible excerpts, not full API parse",
+    "ocid": "ocds-03ad3f-340885-1",
+    "apiPublished": "2026-12-04T10:15:27Z",
+    "currency": "USD",
+    "notice": {
+      "amount": 1028160,
+      "suppliers": [
+        "ELECTROPAR SA",
+        "Limburg Equities S.A.",
+        "SAS PARAGUAY S.A."
+      ]
+    },
+    "awards": [
+      {
+        "id": "340885-electropar-sa-6",
+        "supplier": "ELECTROPAR SA",
+        "amount": 0
+      },
+      {
+        "id": "340885-limburg-equities-s-a-5",
+        "supplier": "Limburg Equities S.A.",
+        "amount": 698160
+      },
+      {
+        "id": "340885-sas-paraguay-s-a-2",
+        "supplier": "SAS PARAGUAY S.A.",
+        "amount": 330000
+      }
+    ],
+    "tenderEstimated": 1356800,
+    "observedContracts": [
+      {
+        "id": "LI-25002-19-177771",
+        "awardID": "340885-limburg-equities-s-a-5",
+        "value": 698160,
+        "currency": "USD"
+      },
+      {
+        "id": "LI-25002-18-157332",
+        "awardID": "340885-sas-paraguay-s-a-2",
+        "value": 330000,
+        "currency": "USD"
+      }
+    ],
+    "transaction": {
+      "id": "SICP+LI-25002-19-177771+223/20+1415883",
+      "contract": "LI-25002-19-177771",
+      "value": 4554878725,
+      "currency": "USD"
+    },
+    "tenderStatus": "complete",
+    "procurementMethod": "open",
+    "sourceUrls": [
+      "https://standard.open-contracting.org/latest/en/guidance/map/awards_contracts/",
+      "https://contrataciones.gov.py/datos/api/v3/doc/ocds/record/ocds-03ad3f-340885-1"
+    ]
+  },
+  "result": {
+    "documentedAwardTotal": 1028160,
+    "naiveRepeatedNoticeTotal": 3084480,
+    "overstatement": 2056320,
+    "overstatementFactor": 3,
+    "overstatementPercent": 200,
+    "awardToTenderEstimatePercent": 75.77830188679245,
+    "supplierShares": [
+      {
+        "id": "340885-electropar-sa-6",
+        "amount": 0,
+        "sharePercent": 0
+      },
+      {
+        "id": "340885-limburg-equities-s-a-5",
+        "amount": 698160,
+        "sharePercent": 67.90382819794584
+      },
+      {
+        "id": "340885-sas-paraguay-s-a-2",
+        "amount": 330000,
+        "sharePercent": 32.09617180205416
+      }
+    ],
+    "observedContractJoin": [
+      {
+        "contract": "LI-25002-19-177771",
+        "awardID": "340885-limburg-equities-s-a-5",
+        "amount": 698160,
+        "match": true
+      },
+      {
+        "contract": "LI-25002-18-157332",
+        "awardID": "340885-sas-paraguay-s-a-2",
+        "amount": 330000,
+        "match": true
+      }
+    ],
+    "transactionToContractNumericRatio": 6524.118719204766,
+    "transactionDecision": "REVIEW_SOURCE_CURRENCY_UNIT_SCOPE; do not aggregate as validated payment",
+    "checks": {
+      "noticeReconciles": true,
+      "uniqueAwardIds": true,
+      "visibleContractAmountsMatch": true,
+      "repeatedTotalExactlyTriple": true
+    }
+  },
+  "scope": "actual V8 calculation on manually transcribed public standard example and visible government API fields; not full API parsing, system deployment, market-wide data, corruption finding, or independent model test"
+}

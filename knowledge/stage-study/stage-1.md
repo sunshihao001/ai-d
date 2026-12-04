@@ -168,6 +168,38 @@
 - K-EVAL 验证层级与证据门槛 → [阶段5/51](stage-5.md#sub-51)
 - K-PROV 主张与证据独立 → [阶段2/23](stage-2.md#sub-23)
 
+### 2026-12-04 专业检索程序与成熟能力的实际继承
+
+2026-12-04 主干选择性继承 [PR11 V2 固定原件](https://github.com/sunshihao001/ai-d/blob/e7b70d845fcfd5859fc88494698ec3fa0eb3524e/knowledge/stage-study/stage-1.md) 中阶段12独有专业程序。原件确实取得并比较，以下保留方法、参数、原始来源、查询轨迹及未验边界，不自动采纳候选分支其他规则。原文中的“本轮”为12月1日历史研究，不是本轮重新运行。
+
+**范围**：11/12/13，关联22/23/41/51。用户确认以专业知识驱动工作流，搜索本身是职业化劳动。此前已有信息觅食、语义扩展和停止研究，此次新增可操作知识，不替换原有正本或强制固定轮数。
+
+#### 专业知识增量：检索策略的构建、优化、核验
+- [Bramer等，Erasmus MC实际方法，2018，第10—15步](https://pmc.ncbi.nlm.nih.gov/articles/PMC6148622/)：将必要概念分组，同概念表达作OR，必要概念间AND；词表与题名摘要自由词分开。对概念i设受控集合C_i、自由文本集合T_i，保持其他必要概念约束Q不变，分别检查(C_i NOT T_i) AND Q、(T_i NOT C_i) AND Q；从相关独有文献提取遗漏的自由词/受控词。修订前后检查新增命中，保留词义及引入噪声的理由。已知应检出的文献D若遗漏，逐概念与D身份条件交叉，定位具体漏检因素。若数据库根本不收录D，修词无法解决。跨库时分别校勘MeSH/Emtree、字段、截词、邻近操作；数据库翻译本身可能发现新术语。该机构描述检索员与领域研究者共同选择新增词，且能比较添加前后结果。局限：固定主题的高召回综述不等于开放探索；通用Web搜索通常不提供完整集合及可靠NOT语义，不能冒称执行精确差集。
+- [Cochrane Handbook 4](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-04)的检索同行审查：按协议的概念覆盖、检索逻辑、主题词、自由词、语法、限制条件审查检索式，不仅核最终来源。需要独立信息专家时不得以同模型自审替代。[Salvador-Oliván等2019](https://jmla.pitt.edu/ojs/jmla/article/view/567)审查137篇系统综述，92.7%存在至少一种检索策略错误；样本为2018年1月发表、可取得相应策略的综述，不外推AI搜索错误率。
+- [TARCiS 2024](https://www.bmj.com/content/385/bmj-2023-078384)：引用追踪适用于术语不一致、概念边界不稳定等难检索主题；前向引用需索引，后向可由参考文献表恢复；迭代保存种子、方向、索引与日期；不同引用索引覆盖互补。系统/范围综述不能默认单独依赖引用追踪。开放研究还可从种子对象跨向作者方法、软件、数据、项目关系，但这不是TARCiS原有规则。
+- [litsearchr作者实际工具教程](https://elizagrames.github.io/litsearchr/litsearchr_vignette.html)：初始Scopus/Zoological Record结果导出RIS/TXT，导入去重；分别从标题摘要和已标注关键词提取候选，示例fakerake、min_freq=2、min_n=2；建立文档×词矩阵，再构造共现网络(min_studies=2,min_occ=2)，示例以节点strength和累计80%阈值筛选词，再人工按概念分组生成布尔式。以上参数仅示例，罕见关键术语可能被频率阈值过滤；初始样本偏置会传递到网络。词共现不等于同义/因果。原文为模拟综述教程，未实际运行R。[Penn Libraries馆员操作教程](https://www.library.upenn.edu/lippincott/datapoints/r-craft-automate-your)提供独立职业教学参照，[AHRQ专家工具指南](https://www.ncbi.nlm.nih.gov/books/NBK612666/)及[词汇工具对照表](https://www.ncbi.nlm.nih.gov/books/NBK612663/table/ch3.tab2/)提供PubReMiner等分工入口；本轮AHRQ全书正文访问遇验证码，未声称全文核查。
+- [Bellingcat调查工作流](https://yemen.bellingcat.com/methodology/workflow/)：借EDRM协调调查者、技术人员、法律人员；识别线索→采集/保存URL与元数据→通过地理定位、反向图像等核验→分析事件。非线性模型。迁移到技术调查时保留来源对象、获取时间、版本、事实与推断；不将医学召回规则用于所有调查。
+- [nf-core组件规范](https://nf-co.re/docs/specifications/components/overview)提供实际模块（工具包装）与子工作流（多个模块组成任务）的接口、参数、依赖、版本及测试规范；可借用产物契约与组合测试思想，不复制Nextflow技术栈来做开放认知。
+
+#### 智能体成品逆向：K-Dense scientific-agent-skills
+已读取现行[literature-review](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/literature-review/SKILL.md)、[research-lookup](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/research-lookup/SKILL.md)及两个脚本关键分支（网页原件，main移动坐标，未锁定上游SHA、未执行）。research-lookup面向论文证据包，按需求选择Parallel Search/Extract、Research、Chat及显式备选；其verified_references口径为取回非空摘录且未标撤稿，不等于主张支持。正式系统综述交由literature-review处理。后者包含检索、筛选、证据合成及记录处理，实际脚本职责如下：
+- [search_databases.py](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/literature-review/scripts/search_databases.py)：main读取已规范化JSON数组，按选项去重、年份过滤、排序和格式化；并不因此自己执行数据库搜索。deduplicate_results优先DOI，无DOI时以标题回退；有DOI记录未加入无DOI标题集合，因此同一来源的有/无DOI副本可能共存，需保留身份消歧及多来源出处；这一点是静态分支推断，不是上游运行测试。
+- [verify_citations.py](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/literature-review/scripts/verify_citations.py)：DOI Handle注册核验，再取Crossref元数据；missing与inconclusive区分，暂时请求错误不能判为虚假引用；脚本明确不检查主张支持或撤稿。对AI-D而言，来源可达、身份一致、正文取得、主张支持、来源独立、适用条件及撤稿/版本状态应分开。
+- 适配裁决：借用其区分研究类型与脚本职责的设计、专业数据处理技能；不照搬60篇目标、外部API依赖或将所有研究转化为论文。总控、阶段和专项资源以任务依赖组合。
+
+#### 本轮实际多轮检索轨迹（同模型开发样本，不是独立A/B）
+任务：找出专业多轮检索中能够改善下一轮查询的具体方法，以及现有AI文献技能的真实验证边界。
+1. 初始实际查询 `Bramer systematic search strategy development optimization thesaurus terms free text differences search strategy example`、`Cochrane handbook chapter 4 searching selecting studies search strategy PRESS information specialist` 取得Bramer原文、Cochrane、技术补充入口。
+2. 根据原文出现的PRESS、工具及数据语义转查 `librarian systematic review search strategy actual peer review PRESS forum example search errors Salvador Olivan search strategies 2019` 和 `systematic review search strategy development tools word frequency analysis Yale MeSH analyzer PubReMiner litsearchr librarian practical use`，得到实际错误审查、AHRQ工具对照、NHS图书馆指南。新专业术语来自已取得资料，不仅是换同义词。
+3. 沿引用追踪专门方法，实际检索 `TARCiS citation searching recommendations seed references backward forward citation searching iterative systematic reviews`，找到TARCiS，对引用追踪的适用条件和来源覆盖产生新判断。
+4. 由AHRQ工具表继续检索 `litsearchr package documentation keyword co occurrence network naive search keyword extraction systematic review Grames github vignette`，获得作者带函数、参数和实际导出格式的教程；随后检索馆员实际操作教程，取得Penn Libraries入口。将认识从“模型扩词”转为“语料提取+词共现+专业语义审查+已知文献检查”。
+5. 从K-Dense技能正文追到两个脚本，改变此前“引用验证”等同于证据验证的判断。已实际取得脚本关键分支。未运行外部CLI/API，未观察真实独立用户长期工作日志，未对跨语言/平台覆盖作完整验证。
+
+本轮继承的可读能力资源见 [professional-search/SKILL.md](../../prompts/skills/professional-search/SKILL.md)，为可读、可按实际宿主工具装配的技能草案，不声称已注册、部署或跨会话增益。后续优先真实领域的术语变体、低相关高价值线索、多渠道独立证据与人类检索专家实际查询日志，比较开放探索与严格召回任务；补全真实API检索结果与独立评价，按证据修订技能，不先铺满其他阶段。
+
+**12月4日实际利用补充**：本轮按已恢复的语义扩张、关系追踪、证据分层及来源失败处理，从采购分析指标进入OCDS标准、真实项目Vigía、DNCP政府API及成熟MCP源码；英国公告全文未取得，未伪装全文阅读，转向明确可核的巴拉圭原件。实际产物见[采购数据语义审查](../../cases/2026-12-04-procurement-data-semantics-audit.md)。不称完成系统综述、精确数据库差集或完整技能运行。
+
 <a name="sub-13"></a>
 
 ## 13 探索范围与机会选择

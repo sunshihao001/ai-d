@@ -150,3 +150,5 @@
 **普通人怎样借行业专家、成熟工具和AI进入细分领域（2026-12-04，按需）**：[思想史正本](../research/AI-D-THOUGHT-EVOLUTION.md#2026-11-30至12-04从借用专业能力进一步想到如何进入行业赚钱并逐渐深耕)及[详细设想与分析](../research/2026-12-04-idea-evolution-and-economic-participation.md)。用于研究实际收入渠道、工具使用者、AI行业知识、人的学习与实际操作；K-GOAL/K-REAL/K-CAP/K-LEARN按需调用。具体行业及盈利尚待证实，不扩大授权。
 
 **核心思想持续生成与普通人专业控制（2026-12-04，用户确认）**：[专业正本](2026-11-27-professional-knowledge-and-leverage.md#2026-12-04-核心思想的持续生成与普通人的专业控制)；[详细演进与V3.3登记](../research/2026-12-04-idea-evolution-and-economic-participation.md#6-同日后续思想发展从专业能力借用到持续生成与人机控制)。关联K-GOAL/K-INTENT/K-PROMPT/K-CAP/K-EXPERT/K-LEARN/K-EVAL/K-CONT。按实际意图与未知推导新需要、成熟能力、专业任务表达、范围选择、阶段校正及评价；无需全量加载，不新增固定流程。
+
+**开放发展续轮（2026-12-04，按需）**：[专业正本](2026-11-27-professional-knowledge-and-leverage.md#2026-12-04-开放发展续轮能力释放后的真实限制与专业工作)、[阶段12专业检索](stage-study/stage-1.md#2026-12-04-专业检索程序与成熟能力的实际继承)、[professional-search](../prompts/skills/professional-search/SKILL.md)（可读专业方法，非原生安装）、[采购数据语义审查与实际复算](../cases/2026-12-04-procurement-data-semantics-audit.md)。K-SEARCH/K-UNKNOWN/K-INTENT/K-PROV/K-DATA/K-CAP/K-REAL/K-EVAL。继承PR11独有专业程序、Claude学习任务/原件方法、V5对象保真及高阶使用者V9/V10的经济与评价认识；不因引用候选而采用全分支治理。
