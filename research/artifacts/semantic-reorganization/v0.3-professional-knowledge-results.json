@@ -1247,5 +1247,128 @@
         ]
       }
     }
+  },
+  "additionalSource": {
+    "v8ReceiptBlob": "f7fee6490e47cdcc13efa84a4a5a7e732e9b9d64",
+    "v8Ref": "6567f98cc1fe4bbd126d9482a276668833fd3c91",
+    "source": "research/claude-engineering-learning/design-assets/research-knowledge-workflow/references/v8-use-receipt.json"
+  },
+  "additional": {
+    "structural": [
+      {
+        "failed": [
+          "California",
+          "Washington"
+        ],
+        "unmet": 36270.77248494129,
+        "cutZones": [
+          "Oregon",
+          "Washington"
+        ],
+        "cutFacilities": [],
+        "nearestRemaining": [
+          {
+            "zone": "Oregon",
+            "nearest": {
+              "name": "Colorado",
+              "approxMiles": 1151.1346303898833
+            },
+            "reachableCandidates": []
+          },
+          {
+            "zone": "Washington",
+            "nearest": {
+              "name": "Colorado",
+              "approxMiles": 1178.7989192334503
+            },
+            "reachableCandidates": []
+          }
+        ]
+      },
+      {
+        "failed": [
+          "Colorado",
+          "Illinois"
+        ],
+        "unmet": 2366.192478062352,
+        "cutZones": [
+          "North Dakota"
+        ],
+        "cutFacilities": [],
+        "nearestRemaining": [
+          {
+            "zone": "North Dakota",
+            "nearest": {
+              "name": "Missouri",
+              "approxMiles": 857.7170330200829
+            },
+            "reachableCandidates": [
+              {
+                "name": "Missouri",
+                "approxMiles": 857.7170330200829
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "failed": [
+          "New Jersey",
+          "Ohio"
+        ],
+        "unmet": 4137.631169307744,
+        "cutZones": [
+          "Maine"
+        ],
+        "cutFacilities": [],
+        "nearestRemaining": [
+          {
+            "zone": "Maine",
+            "nearest": {
+              "name": "Pennsylvania",
+              "approxMiles": 542.9503689343271
+            },
+            "reachableCandidates": [
+              {
+                "name": "Pennsylvania",
+                "approxMiles": 542.9503689343271
+              },
+              {
+                "name": "North Carolina",
+                "approxMiles": 958.2820368251623
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "prospective": {
+      "newSupportCell": [
+        "ADD",
+        "Poston"
+      ],
+      "observedCells": 8,
+      "additiveRank": 7,
+      "extraCellMeanInteractionDf": 1,
+      "scope": "Hypothetical additional support edge only; no new observed sample or effect estimate. Creates an ADD/HCN by Kerchner/Poston four-cycle; empirical testing still requires actual observations and error model."
+    },
+    "evaluation": {
+      "fixture": {
+        "id": "T4",
+        "fixture": "one False observation, threshold .5",
+        "actual": "error_as_false: negative_pass True positive_pass False"
+      },
+      "derived": {
+        "n": 1,
+        "valid": 0,
+        "validPassRate": null,
+        "coverage": 0,
+        "completionBounds": [
+          0,
+          1
+        ]
+      },
+      "scope": "Constructed original fixture, not actual model-run rate. Bounds concern possible completion of missing outcomes, not statistical confidence intervals."
+    }
   }
 }

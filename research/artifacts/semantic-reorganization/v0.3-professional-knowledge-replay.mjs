@@ -45,4 +45,30 @@ function derive(input){
  if(full.rank!==7||full.interactionExtraDf!==0||removed.rank!==6)throw Error("rank expectation mismatch");
  return {scope:"Derived fixed-design flow feasibility and cell-level additive model estimability; not cost optimization, biomedical inference, or independent model experiment",population:total,baselineReplay:{count:single.length,maxAbsDiff:Math.max(...single.map(x=>Math.abs(x.difference))),cases:single},dual:{summaries,cases:dual},statistics:{groups,cohorts,counts,full,removedBridge:{group:bridge.group,cohort:bridge.cohort,n:bridge.n,result:removed}}};
 }
-console.log(JSON.stringify(derive(inputs),null,2));
+
+
+function deriveAdditional(populationCSV,core,t4){
+ const P=populationCSV.trim().split(/\r?\n/).slice(1).map(x=>{const [id,name,n,lat,lon]=x.split(",");return {id,name,n:+n,lat:+lat,lon:+lon}});
+ const ids="06 53 04 08 48 29 17 39 47 13 37 12 42 34".split(" "),cand=P.filter(x=>ids.includes(x.id));
+ const rad=x=>x*Math.PI/180,dist=(a,b)=>1.2*2*3958.7561*Math.asin(Math.sqrt(Math.sin(rad(b.lat-a.lat)/2)**2+Math.cos(rad(a.lat))*Math.cos(rad(b.lat))*Math.sin(rad(b.lon-a.lon)/2)**2));
+ const structural=core.dual.cases.filter(x=>x.design==="resilient"&&x.unmet>1e-4).map(c=>({failed:c.failed,unmet:c.unmet,cutZones:c.cutZones,cutFacilities:c.cutFacilities,nearestRemaining:c.cutZones.map(z=>{const a=P.find(x=>x.name===z),d=cand.filter(x=>!c.failed.includes(x.name)).map(x=>({name:x.name,approxMiles:dist(a,x)})).sort((x,y)=>x.approxMiles-y.approxMiles);return {zone:z,nearest:d[0],reachableCandidates:d.filter(x=>x.approxMiles<=1100)}})}));
+ function rank(M){const a=M.map(r=>r.slice());let r=0;for(let c=0;c<(a[0]?.length||0)&&r<a.length;c++){const k=a.findIndex((x,i)=>i>=r&&Math.abs(x[c])>1e-9);if(k<0)continue;[a[r],a[k]]=[a[k],a[r]];const d=a[r][c];for(let j=c;j<a[r].length;j++)a[r][j]/=d;for(let i=0;i<a.length;i++)if(i!==r){const q=a[i][c];for(let j=c;j<a[i].length;j++)a[i][j]-=q*a[r][j]}r++}return r}
+ const counts=core.statistics.counts,G=core.statistics.groups,C=core.statistics.cohorts;
+ const support=counts.flatMap((r,i)=>r.flatMap((n,j)=>n>0?[[i,j]]:[]));
+ const hypothetical=[G.indexOf("ADD"),C.indexOf("Poston")];if(counts[hypothetical[0]][hypothetical[1]]!==0)throw Error("hypothetical edge already observed");
+ const expanded=[...support,hypothetical],X=expanded.map(([i,j])=>Array.from({length:G.length+C.length},(_,k)=>+(k===i||k===G.length+j)));
+ const r=rank(X);
+ const prospective={newSupportCell:["ADD","Poston"],observedCells:expanded.length,additiveRank:r,extraCellMeanInteractionDf:expanded.length-r,scope:"Hypothetical additional support edge only; no new observed sample or effect estimate. Creates an ADD/HCN by Kerchner/Poston four-cycle; empirical testing still requires actual observations and error model."};
+ const evalBounds=(pass,fail,invalid)=>{const n=pass+fail+invalid;if(n===0)return {status:"empty"};return {n,valid:pass+fail,validPassRate:pass+fail?pass/(pass+fail):null,coverage:(pass+fail)/n,completionBounds:[pass/n,(pass+invalid)/n]}};
+ if(t4.actual!=="error_as_false: negative_pass True positive_pass False")throw Error("T4 identity");
+ const evaluation={fixture:t4,derived:evalBounds(0,0,1),scope:"Constructed original fixture, not actual model-run rate. Bounds concern possible completion of missing outcomes, not statistical confidence intervals."};
+ if(structural.length!==3||structural[0].nearestRemaining.some(z=>z.reachableCandidates.length)||r!==7||prospective.extraCellMeanInteractionDf!==1||evaluation.derived.coverage!==0)throw Error("additional checks failed");
+ return {structural,prospective,evaluation};
+}
+const core=derive(inputs);
+const t4={
+  "id": "T4",
+  "fixture": "one False observation, threshold .5",
+  "actual": "error_as_false: negative_pass True positive_pass False"
+};
+console.log(JSON.stringify({...core,additional:deriveAdditional(inputs.populationCSV,core,t4)},null,2));
