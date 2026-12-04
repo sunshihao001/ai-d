@@ -144,3 +144,6 @@
 - [知识组织与学习进阶对标](../research/2026-11-29-knowledge-organization-learning-progression-comparative-study.md)与[组织规范3C](foundations/organization-protocol.md#3c-收敛v2学习与专业工作知识的实际装配)：CS2023能力规格、学习状态内外边界、主题—来源矩阵、阶段装配及关系约束；关联21/32/61/63。完整调用不是全库注入或独立理解证明。
 - [专业全景](../docs/knowledge-workbench/professional-knowledge-atlas.html)为固定目录数据的浏览视图；当前访问链接统一至main；不将旧目录统计当实时资产总数。
 - [局部源码验证与专业交付历史评测](../evaluation/first-cross-domain-tests.md#2026-11-30整体建设续轮核心源码控制保真与可重复生成的实际验收)：区分格式合法、结构正确、专业语义及实际验收；浏览器离线夹具不是实际手机HTTPS部署。
+
+
+> **V0.4 候选专业能力定位（仅明确采用本研究候选时，非main权威）**：按K-CAP/K-EXPERT/K-EVAL/K-LEARN，在[专业知识正本V0.4段](2026-11-27-professional-knowledge-and-leverage.md)查固定网络的距离断点/可行性临界值、加性设计信息矩阵与对比方差、支持丢失与干预组合；相应实际代码/数据及证据见[当前研究V0.4](../research/2026-12-04-command-driven-professional-capability-construction-v0.4.md)。仅在具体判断需用时读取，不将案例默认应用到任何新领域。正式main索引原有坐标保持。
