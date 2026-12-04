@@ -1,0 +1,47 @@
+{
+  "source": "https://arxiv.org/html/2601.14525v1",
+  "scope": "Published aggregate counts; assuming same 50 ideas; no per-idea raw data. Actual V8 exhaustive enumeration, cross-check of local Python run, not model evaluation.",
+  "grpo": {
+    "both_success": [
+      13,
+      21
+    ],
+    "success_only_self": [
+      21,
+      29
+    ],
+    "success_only_gpt5": [
+      0,
+      8
+    ],
+    "delta_pp": -42,
+    "feasible_tables": 9
+  },
+  "nanogpt": {
+    "both_success": [
+      34,
+      39
+    ],
+    "success_only_self": [
+      6,
+      11
+    ],
+    "success_only_gpt5": [
+      0,
+      5
+    ],
+    "delta_pp": -12,
+    "feasible_tables": 6
+  },
+  "posttraining_gain_pp": 21.400000000000006,
+  "posttraining_vs_best_human_pp": 0.6000000000000085,
+  "pretraining_time_reduction_pct": 45.12534818941504,
+  "pretraining_time_ratio_search_to_best_human": 9.38095238095238,
+  "concentration_before_pct": 39.84375,
+  "concentration_after_pct": 92.96875,
+  "concentration_change_pp": 53.125,
+  "version": "V4.1",
+  "candidate_sha256": "863dd655dd640f20176e2719b85eb43b7936e191cb2ccb6cd2f0bb91d45f3e5d",
+  "candidate_characters": 4622,
+  "baseline": "f3ae77f7cccf2582721b81327f3a278b060ac63b"
+}
