@@ -35,3 +35,7 @@
 ## V0.2 整体构建研究候选（当前显式试用）
 > /aid 采用V0.2候选。读取main权威入口，以及 research/professional-expression-v4 的 prompts/commands.md V0.2段和 professional-task-modules.md 1B.9。固定本轮实际候选HEAD，按任务选择原命令、专业知识及四Skill；继续整体构建时读取[V0.2研究正本](../research/2026-12-04-command-driven-professional-capability-construction-v0.2.md)第7节，不默认沿V10科研案例。每轮实质成果后给当前条件下的优选组合及完整专业表达，保留实质不同的路径、修改与停止。明确委托直接完成，表达默认不执行，不扩大授权。
 V0.1保留冻结，当前V0.2接力优先；V9真实能力定位与V10重规划作为支撑。非正式main、原生注册或已验证的新会话。
+
+
+## V0.3 当前试用接力
+继续整体构建时以[当前V0.3研究接力](../research/2026-12-04-command-driven-professional-capability-construction-v0.3.md)与commands V0.3段为准；V0.1/V0.2历史保留。**当前GPT对话每轮先完成实际活动，输出后依据实际成果生成下一轮优选专业组合及完整指令；下一轮直接用、按反馈改。** 新意图优先，短问题轻量、完成可停止。知识原件与程序按当前对象选择，不全部加载。此为候选语义指令，不是账号设置或自动运行。
