@@ -1,0 +1,67 @@
+{
+  "source": "https://github.com/safety-research/how-ai-impacts-skill-formation/tree/55d2bbadfd3770ef4e1a69fe8d7fa37a29d39618/annotated_transcripts",
+  "sourceCommit": "55d2bbadfd3770ef4e1a69fe8d7fa37a29d39618",
+  "sourcePaper": "https://arxiv.org/html/2601.20245v3",
+  "scope": "51 public annotated records actually read and parsed; descriptive V8 computation on derived counts; no quiz scores analyzed; no causal replication",
+  "extraction": {
+    "main": "main_task_minutes",
+    "completion": "summary.task2_complete",
+    "errors": "main_task_observations event_type error",
+    "queries": "main_task_observations event_type ai_query"
+  },
+  "result": {
+    "ai": {
+      "n": 25,
+      "task2complete": 25,
+      "completionPercent": 100,
+      "meanMinutes": 23.16,
+      "medianMinutes": 21,
+      "errorEvents": 39,
+      "meanErrors": 1.56,
+      "medianErrors": 1,
+      "zeroErrors": 10,
+      "zeroErrorPercent": 40,
+      "queries": 137,
+      "meanQueries": 5.48,
+      "medianQueries": 5
+    },
+    "noAI": {
+      "n": 26,
+      "task2complete": 22,
+      "completionPercent": 84.61538461538461,
+      "meanMinutes": 24.692307692307693,
+      "medianMinutes": 23.5,
+      "errorEvents": 99,
+      "meanErrors": 3.8076923076923075,
+      "medianErrors": 3,
+      "zeroErrors": 2,
+      "zeroErrorPercent": 7.6923076923076925,
+      "queries": 0,
+      "meanQueries": 0,
+      "medianQueries": 0
+    },
+    "noAICompletedOnly": {
+      "n": 22,
+      "task2complete": 22,
+      "completionPercent": 100,
+      "meanMinutes": 22.863636363636363,
+      "medianMinutes": 21.5,
+      "errorEvents": 74,
+      "meanErrors": 3.3636363636363638,
+      "medianErrors": 2.5,
+      "zeroErrors": 2,
+      "zeroErrorPercent": 9.090909090909092,
+      "queries": 0,
+      "meanQueries": 0,
+      "medianQueries": 0
+    },
+    "checks": {
+      "expectedGroups": true,
+      "uniqueIDs": true,
+      "validRows": true,
+      "noAIQueries": true,
+      "task2CompletionMatchesPaper": true,
+      "selectionChangesTimeComparison": true
+    }
+  }
+}

@@ -496,3 +496,12 @@ Liu等，[2026-10-12预印本](https://arxiv.org/abs/2610.17439)，实际读取�
 后续独立测试任务按需选择：开放问题如“我想了解一个以前完全没想到的职业能力”；专业判断如“这批构想没有运行成功是否证明构想差”；明确小委托如“只修正给定文字中的错别字”；以相同模型、思考强度、工具/证据可得性、记忆条件，区分实际新问题、独立机制、真实资源利用、成果、无关扩张与事实错误；不以角色自评、统一分数或输出长短作为增益。可另取未参与开发的新任务，保留表现不同且互补的候选，不强求V4.1胜出。当前缺口是无法在此会话独立调用多个条件的模型，尚无新旧版因果证据。账户完整文本不写入公开仓库；V4.1实际本地4622字符（增加520），SHA256 863dd655dd640f20176e2719b85eb43b7936e191cb2ccb6cd2f0bb91d45f3e5d，保留V4.0。未改账户、默认记忆、定时任务或其他分支。
 
 [本轮实际复算结果](../evaluation/2026-12-04-cognitive-elicitation-v4.1-results.json)。
+
+## 2026-12-04 全域建设第二批：专业能力借用与人的判断成长
+
+外部[Shen/Tamkin v3](https://arxiv.org/html/2601.20245v3)实际研究表明陌生Trio任务中的AI辅助并不自动形成理解与纠错能力。本轮实读全部51份公开标注，25/25对照22/26完成任务2；error事件39对99；完成者限定改变时间比较方向，非随机组因果效应。独立quiz数据未重算；见[实际案例、数据及可复用学习设计](../cases/2026-12-04-ai-assisted-professional-learning-evidence.md)。[Bastani等](https://pmc.ncbi.nlm.nih.gov/articles/PMC12232635/)的教师专业材料及辅导方式可减轻短期负效应；[Otis等正式版](https://doi.org/10.1287/mnsc.2024.06909)的开放经营任务中，高低基线组面对相近建议却产生不同结果，选择及实施的情境适用性是候选机制。不要因普通人尚不懂专业而阻断其进入行业，也不能把取得AI能力等同人的监督能力或经济结果；选择真正影响判断的知识与成熟验证、专家服务，可先借后学。纯委托、协作、独立学习分开，不强制教学。与刚并行写入的[认知风格V4.1](#2026-12-04-认知风格蒸馏能力引出与方向性突破)互补：探索价值、执行条件、判断能力、学习结果分别研究，不能由执行率取代开放思想，亦不由学习指标限制明确委托。
+
+### 历史知识与实际能力归位
+- [Claude LP-V3](https://github.com/sunshihao001/ai-d/blob/be1279c07fc4fd1f8fbaabffb6cc76cce4a5a65a/research/claude-engineering-learning/knowledge/learning-components-v3.md)真实正文：AnythingAtlas区别概念依赖与职业生态；LearnMap硬先修、有益先修、跨域联系不混；Learn Anything将材料取得、交付与独立掌握分开；Research Hub按原件种类恢复专业知识并比较共同问题；AI Study Hero的学习缺口状态供下游实际消费。保留上述可迁移操作，不导入固定课程、节点数、游戏化或每课测验，来源和原验证状态不变。AI实际使用与人的独立迁移分别评价。
+- [条件性知识利用V6](https://github.com/sunshihao001/ai-d/blob/fd457625494e7974b0d7447250b20b8d8f118df8/knowledge/2026-11-27-professional-knowledge-and-leverage.md)实际取得；[MemUse固定README](https://github.com/ryuichi-sumida/memuse/blob/a90c8b4984265e09e99c2929ea038ad153cfc3d6/README.md)本轮复核blob 7cb88250a85a24648a4aca3ea6200f1d56afc929：GPT-4.1-mini全历史直接事实QA78.8%、自然回复事实出现7.9%、Natural Integration22.2%；摘要44.9/7.9/23.6，三种指标不能混用。10月7日纠正judge输入，发布72而论文73；72无记忆需要负例检查无关调用。取得知识/直接回答不证明自然任务主动使用，不能外推本账户。V6的UtilMem/STITCH/CUB仍以原件历史证据为准，未重跑。实际采用：按任务需要使用、不强制全量注入，评价适当不调用；目前同会话实际使用不算独立增益。
+- 继承3项完整既有方法资源：[任务形成](../prompts/skills/professional-task-framing/SKILL.md)、[原件转化](../prompts/skills/professional-source-to-knowledge/SKILL.md)、[证据验收](../prompts/skills/evidence-handoff-review/SKILL.md)及transfer-contract；原文件固定版本及blob保留，与已有professional-search互补。具体活动按需要组织，不另建总控，不称原生加载。新的应用：在真实专业任务中明确对象、未来职责、证据和决策条件，形成可理解的选择及真实产物；只有需要人的独立能力时安排学习，允许借助成熟外部专业判断。

@@ -203,3 +203,9 @@
 - [Si等2025](https://arxiv.org/abs/2506.20803)：原摘要，构想实施和盲评；[Si等2026](https://arxiv.org/html/2601.14525v1)：表1、§3.1–3.2、算法1、§4.1、§5.3、Discussion实读；公开汇总数据实际复算，未重跑原实验。
 - [Willison](https://simonwillison.net/guides/agentic-engineering-patterns/hoard-things-you-know-how-to-do/) 与 [Torres](https://www.producttalk.org/interview-coach-evals/) 作者原文选段实读；能力实例与评价规则反向发展知识，实践自述有迁移条件。
 - [Elicitation Game](https://proceedings.mlr.press/v267/hofstatter25a.html)、[Analogical Prompting](https://arxiv.org/abs/2310.01714)、[Self-Discover](https://arxiv.org/abs/2402.03620)、[GEPA](https://arxiv.org/abs/2507.19457) 本轮会议/论文摘要核查；不是实际优化器运行。详见[专业正本](2026-11-27-professional-knowledge-and-leverage.md#2026-12-04-认知风格蒸馏能力引出与方向性突破)。
+
+## 2026-12-04 全域建设第二批来源
+- [Shen/Tamkin v3](https://arxiv.org/html/2601.20245v3) 2026-11-23正文§4–6、附录B；[51份公开标注固定版](https://github.com/safety-research/how-ai-impacts-skill-formation/tree/55d2bbadfd3770ef4e1a69fe8d7fa37a29d39618/annotated_transcripts)全部取得解析，实际派生数值，不转载原始询问，未重算quiz。
+- [Bastani等2025 PNAS](https://pmc.ncbi.nlm.nih.gov/articles/PMC12232635/)实际读方法/结果/讨论；[Otis等2026正式版](https://doi.org/10.1287/mnsc.2024.06909)实际读§5.2–5.6/讨论，未复算二者数据。
+- [MemUse固定README](https://github.com/ryuichi-sumida/memuse/blob/a90c8b4984265e09e99c2929ea038ad153cfc3d6/README.md) blob 7cb88250a85a24648a4aca3ea6200f1d56afc929实际重读指标及修订；未运行。
+- [Claude LP-V3](https://github.com/sunshihao001/ai-d/blob/be1279c07fc4fd1f8fbaabffb6cc76cce4a5a65a/research/claude-engineering-learning/knowledge/learning-components-v3.md)、[V6](https://github.com/sunshihao001/ai-d/blob/fd457625494e7974b0d7447250b20b8d8f118df8/knowledge/2026-11-27-professional-knowledge-and-leverage.md)实际正文及3项Skill/契约；固定来源及blob见继承的Skill。原证据范围不升级。

@@ -169,3 +169,6 @@ PR4起点8fb8f5edadf86ceeb31300ac6f526190e5e51a4c（206文件）；PR5固定079a
 
 ### 2026-12-04｜高强度认知风格蒸馏、模型智能引出与核心指令竞争进化 V4.1（人工专项）
 实际main基线 f3ae77f7cccf2582721b81327f3a278b060ac63b，完整读取账户V4.0文件，核外部研究与作者实践；实际Python及V8复算已发表执行结果的配对边际界、时间/得分差异及集中度。按具体行为形成V4.1用户侧完整候选，原位吸收专业主张、条件、反例、来源及历史登记。见[专业正本](../knowledge/2026-11-27-professional-knowledge-and-leverage.md#2026-12-04-认知风格蒸馏能力引出与方向性突破)、[实际复算](../evaluation/2026-12-04-cognitive-elicitation-v4.1-results.json)。未运行独立模型A/B、原始GPU实验、GEPA、FormatSpread；不宣称能力提升，不改账户、调度、其他分支。后续按未参与指令修订的实际任务验证，不默认继续叠加全局规则。
+
+### 2026-12-04 全域专业建设与开放发展第二批（人工专项）
+初始f3ae77f7cccf2582721b81327f3a278b060ac63b；并发保护拒绝旧基线，实查并继承7243f7970a15c49faa3eb112c9f6b804a8098fc4 V4.1增量。恢复Claude 3项专业方法及契约、V6/MemUse、LP-V3，原位归正本与索引。实际取得[51份行为记录](https://github.com/safety-research/how-ai-impacts-skill-formation/tree/55d2bbadfd3770ef4e1a69fe8d7fa37a29d39618/annotated_transcripts)，首次超调用限/一次断开后分批取得全部；[专业研究案例](../cases/2026-12-04-ai-assisted-professional-learning-evidence.md)、[实际复算](../research/artifacts/skill-formation-20261204/results.json)6项通过；远程回读及复验以实际工具结果为准。未重算逐人quiz、独立模型、原生Skill、用户学习或经济结果。保留E-1130-01及并行任务，不修改账户、调度、其他分支或工作台输入，不授予自动发布权限。

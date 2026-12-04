@@ -2,7 +2,7 @@
 以[根本目标](../README.md)和[现行权限与执行规则](../AGENTS.md)为准。这里是当前知识入口，不是研究日志，不自动加载历史。以全域知识为候选空间，允许关联扩展并深入具体原文；区分理解、解释、发现、判断、操作及验收贡献；提问长短不决定研究深度。优先成熟成品及真实价值，不把工具、UI、专家团队、提示词、任何领域项目变成目的。
 
 - **2026-12-04｜开放思想发展与外部资源研究**：[专业正本](2026-11-27-professional-knowledge-and-leverage.md#2026-12-04-开放思想发展与外部知识反向修正)（K-GOAL/K-UNKNOWN/K-SEARCH/K-PROV/K-CAP/K-LEARN/K-EVOLVE）。从思想根基、跨域领先实践、外部研究方法、竞争证据发展已有思想；含近期KR-02、专业判断V0.6、领域培养/能力连接和基础设施实际研究的可调用知识。固定历史证据不替代main；V4卡片是历史校勘投影，不是全部现行知识。
-- 当前固定整合基线：be25104d76a0f61135467746812ab93c0044dcca，88项资产/67份Markdown；[28个定向校勘主张和34关系](semantic-map-v4.json)。校勘不是全面外部真值。审查分支另有历史档案及执行产物，不混作已采用知识。
+- 历史固定校勘快照（非现行文件总量）：be25104d76a0f61135467746812ab93c0044dcca，88项资产/67份Markdown；[28个定向校勘主张和34关系](semantic-map-v4.json)。校勘不是全面外部真值。审查分支另有历史档案及执行产物，不混作已采用知识。
 - [当前台账与唯一接力](../research/ACTIVE-RESEARCH-LEDGER.md) · [提示词入口](../prompts/README.md) · [工作台](../docs/knowledge-workbench/index.html)。
 - 六域=组织，P1–P8=问题入口，[九阶段](foundations/knowledge-lifecycle-nine-stages.md)=生命周期诊断，[跨层锚点](foundations/cross-layer-project-anchors.md)=真实依赖与影响；不是四套并行工作流。按[组织规范](foundations/organization-protocol.md)治理。
 
@@ -154,3 +154,5 @@
 **开放发展续轮（2026-12-04，按需）**：[专业正本](2026-11-27-professional-knowledge-and-leverage.md#2026-12-04-开放发展续轮能力释放后的真实限制与专业工作)、[阶段12专业检索](stage-study/stage-1.md#2026-12-04-专业检索程序与成熟能力的实际继承)、[professional-search](../prompts/skills/professional-search/SKILL.md)（可读专业方法，非原生安装）、[采购数据语义审查与实际复算](../cases/2026-12-04-procurement-data-semantics-audit.md)。K-SEARCH/K-UNKNOWN/K-INTENT/K-PROV/K-DATA/K-CAP/K-REAL/K-EVAL。继承PR11独有专业程序、Claude学习任务/原件方法、V5对象保真及高阶使用者V9/V10的经济与评价认识；不因引用候选而采用全分支治理。
 
 **2026-12-04｜认知风格蒸馏、能力引出与方向性突破**：[专业正本](2026-11-27-professional-knowledge-and-leverage.md#2026-12-04-认知风格蒸馏能力引出与方向性突破)（K-UNKNOWN/K-PROMPT/K-EXPERT/K-CAP/K-EVAL/K-EVOLVE）。区分探索幅度和方向、创意及实施、执行器与评价、局部和整体标准；按需借鉴可运行能力积累、反馈诊断和多样性保持。含实际公开数据复算，不是指令A/B验证。
+
+**全域建设第二批：专业判断与人的学习**：[专业正本](2026-11-27-professional-knowledge-and-leverage.md#2026-12-04-全域建设第二批专业能力借用与人的判断成长)、[真实51份行为数据分析](../cases/2026-12-04-ai-assisted-professional-learning-evidence.md)、[专业任务形成](../prompts/skills/professional-task-framing/SKILL.md)、[原件转化](../prompts/skills/professional-source-to-knowledge/SKILL.md)、[证据验收](../prompts/skills/evidence-handoff-review/SKILL.md)。与professional-search按实际活动互补；K-INTENT/K-LEARN/K-CAP/K-EVAL/K-CONT/K-REAL，不表示原生安装或独立能力增益。
