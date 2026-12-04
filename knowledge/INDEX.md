@@ -146,3 +146,6 @@
 - [局部源码验证与专业交付历史评测](../evaluation/first-cross-domain-tests.md#2026-11-30整体建设续轮核心源码控制保真与可重复生成的实际验收)：区分格式合法、结构正确、专业语义及实际验收；浏览器离线夹具不是实际手机HTTPS部署。
 
 **普通人怎样借行业专家、成熟工具和AI进入细分领域（2026-12-04，按需）**：[思想史正本](../research/AI-D-THOUGHT-EVOLUTION.md#2026-11-30至12-04从借用专业能力进一步想到如何进入行业赚钱并逐渐深耕)及[详细设想与分析](../research/2026-12-04-idea-evolution-and-economic-participation.md)。用于研究实际收入渠道、工具使用者、AI行业知识、人的学习与实际操作；K-GOAL/K-REAL/K-CAP/K-LEARN按需调用。具体行业及盈利尚待证实，不扩大授权。
+
+
+**行业专属AI形成（2026-12-04专题候选）**：[工作入口](../prompts/tasks/domain-ai-formation-v1.md) · [来源及源码反例](../research/2026-12-04-domain-ai-formation-source-synthesis.md)。以具体业务任务连接行业知识、专家判断、软件操作、技能与实际反馈；仅明确继续该专题时使用候选，main仍为通用现行入口。行业及运行增益待验。

@@ -397,3 +397,7 @@ D. 新认识与具体裁决：后续研究提示词也是可修订的外部认�
 表征对比：线性主效应表适合整体筛选但掩盖交互；分层差值表支持条件判断但压缩了组内离散；两批候选表暴露目标冲突但依赖仅两批；公式化可重算表保留可追溯性。不是严格的人类/模型对照试验，无独立学习、节拍或经济效果。
 #### 归并与账户级候选裁决
 V1—V5分别增加设计恢复、专业经验及反馈、真实判断/语义反例、知识构成/转化、外部表征实际案例，存在共享机制及历史接力重复，不因重复而删掉来源、条件和反例。采用现有专业正本、索引和台账，不另建通用框架。保留DBS及许可限制、RW Research Skill、Kirsh/Ainsworth、Galbraith/Baaijen、Flower/Hayes/Sommers、Supermind、C-K、Knowledge Forum、Tools for Thought、Thinking Toolkit/Fabric、Co-STORM/Sensecape/GraftMind、Luminate/IdeaSynth/SciMON、ACTA/CDM/Polanyi/Tsoukas、Reasoning Memory/Skill-DisCo/AWM/Voyager/ExpeL、EvoScientist/EvoSkills/PAI/TELOS、MAST/MetaGPT/GEPA/DSPy等未结参照。优先真实任务暴露缺口，不默认继续全部研究。V0.9用户侧账户指令候选从V0.8 4993字符改为4990字符，保留七职责区；新增设计恢复及作者主张/推断、认识性行动及互补表征、知识构成/转化及语义保全、当次纠错与长期方法修订。压缩重复表达及部分英文对照，完整语义等价与独立模型效果未验；未修改账户配置。文件SHA256 0083a5a5a3a77dce16777f21f92e430a44e310182a794471c42288236609eb3a（用户侧候选）。账户级不存个案数据、项目数量、固定研究名单及阶段性限制。后续以强模型原生回答与候选在真实开放思想、专业学习、明确委托、外部证据判断的实际产物比较，按缺陷修订而非为版本更新而更新；不要求用户安装工具。E-1130-01开放，MODEL_AB=NOT_RUN；UPLIFT=UNKNOWN。合并以远程main与PR9实际状态为准。
+
+
+### 2026-12-04｜行业专属AI：从专家与工具学习到实际专业工作（专题候选）
+以真实经济活动的一项工作为单位，分别恢复行业知识（对象、事实、字段、关系、条件）及专家与工具方法（触发、输入输出、操作、异常、验收），组合成可复用工作包。Resource2Skill源码的资源学习、领域配置、检索及来源记录可借鉴；无匹配仍可返回零分候选，来源记录可能有unspecified目标，故非空检索不等于适用、来源记录不等于实际验收。结合medsci-skills职业活动分工、Anthropic Knowledge/Runbook区分、OffDeal动态组合、Teresa实际工作驱动、Warp工作/改进分离；不假定接口兼容，不增通用架构。已有K-CAP/K-EXPERT/K-DATA/K-LEARN/K-EVAL按需组合。见[工作入口](../prompts/tasks/domain-ai-formation-v1.md)、[来源及反例](../research/2026-12-04-domain-ai-formation-source-synthesis.md)，独立效果未验。

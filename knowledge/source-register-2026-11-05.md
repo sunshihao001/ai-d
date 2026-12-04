@@ -184,3 +184,7 @@
 | Scardamalia与Bereiter 2022 https://doi.org/10.1017/9781108888295.024 | 出版社章节摘要；思想改进、公共认识产物、Knowledge Forum | 群体学习不等同个人AI对话；未运行工具 |
 | Hatchuel与Weil 2009 https://doi.org/10.1007/s00163-008-0043-4 及 https://doi.org/10.1016/j.ejdp.2022.100016 | 搜索节选；扩张性/限制性分割 | 全文跳转失败；未核形式证明 |
 具体转译见[专业正本](2026-11-27-professional-knowledge-and-leverage.md#2026-11-30思想形成认知能动性与现实可能性扩张)。
+
+
+## 2026-12-04｜行业专属AI形成专题（候选）
+[来源及机制登记](../research/2026-12-04-domain-ai-formation-source-synthesis.md)：Resource2Skill固定1d562f932f65a7fe7ecfc40f946ad97b4b4dc866源码及检索/追踪反例；medsci-skills、Anthropic、OffDeal、Warp、Teresa Torres、STORM、Outtake及个人使用者讨论来自上一轮研究，明确原件/自述/未复核边界。不复制受限资料，不把读源码当实跑。工作入口[行业专属AI建设](../prompts/tasks/domain-ai-formation-v1.md)。
