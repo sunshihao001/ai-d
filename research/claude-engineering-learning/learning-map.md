@@ -49,8 +49,8 @@
 学习者当前可用认识：如果希望Claude持续帮助理解某领域，Projects提供背景；若需要反复开展可明确描述的方法，Skill提供方法；如果需要有意启动一轮复杂需求澄清，可以借用上述组合的设计思想（不必安装），但开放思想不应被强制访谈。当前疑问：同样一个Skill在Chat、Cowork和Code中由谁发现、在哪里加载、具备何种实际工具？回到C101-04产品入口区分；随后到D02/D05深化而非继续研究Matt Pocock仓库全量。人的独立掌握未知。
 
 ### 0.5 当前接力（唯一活动指针）
-**当前：V9 手机GPT命令驱动能力承接（与Claude学习主线区分）**。V8实际源码及片段检查、原有两Skill保持；V9学习资产提交 57dd9faa586efb18a080779965b522da04518f56 新增[专业任务形成](design-assets/professional-task-framing/SKILL.md)及[证据验收接力](design-assets/evidence-handoff-review/SKILL.md)，专业知识归[技能与工作流正本](knowledge/skills-and-workflows.md)。[V9候选命令及状态固定提交](https://github.com/sunshihao001/ai-d/commit/a396cf82adaaa529d04434b97e34b31eaf6420af) 实际核四技能、三reference、21子阶段及五结构反例；只证明同会话真实读取、结构与接力，不证明独立会话/原生宿主/能力增益。main权威未改变，显式选择候选才使用。候选命令资源固定于学习提交 57dd9faa586efb18a080779965b522da04518f56，此次学习地图更新不改变技能版本。
-后续根据实际意图恢复：若继续手机GPT能力建设，读取候选命令V9和[接力记录](https://github.com/sunshihao001/ai-d/blob/a396cf82adaaa529d04434b97e34b31eaf6420af/research/artifacts/semantic-reorganization/v9-mobile-continuation.json)；若继续Claude专业学习，回到本地图专业单元及course-study实际进度，不将GPT专项固化为全部学习路线。明确实际领域任务优先直接解决，按需要调用方法与技能，不自动部署或写main。
+**当前：Claude主线 CW-01｜AI先行系统研读与专业知识沉淀（2026-12-04用户纠偏）**。当前不以逐课对话式教学为默认，不要求人逐课回答；AI先成批取得、理解、校勘原件并形成持续可调用的专业知识文档，向人呈现改变认识、判断、使用和机会发现的关键点。实际知识正文：[Cowork专业工作委托、上下文配置与能力积累](knowledge/cowork-professional-work.md)；14课公开核心文字或选段及帮助文档的证据见course-study和source-register CW-01。具体机制、操作、条件、失效与证据留正文，人按需深入。下一批优先Claude Code 101完整主题研读，侧重工作目录、文件、工具、权限、会话、验收，结合既有D02/D05/D07/D14等资源，不重复外围框架建设；实际用户需求可改变选择。不自行实验、安装、部署、不改main或调度。
+V9手机GPT命令专项作为历史候选保留，非默认主线。具体原指针见下方历史附录；四技能、参考资源、候选命令及版本不变。实际个人掌握、Claude账号与原生运行均未验证。
 
 ## 1. 学习目标与能力范围
 | 编号 | 领域与具体知识范围 | 学习后应能解释、判断或借助AI完成的事 | 权威正文 / 起始来源 |
@@ -184,3 +184,9 @@ LE-V4：L01深化RAG原始机制及实验，L02/L03 Atlas测试补齐/导入首�
 ### 前一活动指针（已退役）
 **当前：V8 GPT外部技能真实语义使用与评价**。继承V7学习分支e3dc6660bcb82f09d99c44ec7c2875432c647dec及表达候选8901bad。本轮两份已有Skill和三个参考文件完整实际回读，基于D14固定完整源码恢复评价循环，执行4个Python逻辑片段反例，形成[技能评价知识V8](knowledge/skills-and-workflows.md)、[真实使用收据](design-assets/research-knowledge-workflow/references/v8-use-receipt.json)。未原生加载或运行Claude，未进行独立模型、完整评价器或个人掌握验证。当前任务范围为GPT实际语义组合，不改正式main，不部署。
 下一步：使用表达候选中的技能定位入口读取固定版本收据与技能文件，在新的真实任务中仅按需要选择总控、专项、已有专业方法；核真实产物与接受条件，区分实际调用与模型增益。若明确恢复Claude学习，依据course-study及现有专业学习单元恢复，不将当前GPT验证专项固化为所有学习路线。无实际观测不盲目改description。
+
+
+## 20261204-CW-01｜前一V9活动指针（历史保留）
+### V9历史指针
+**当前：V9 手机GPT命令驱动能力承接（与Claude学习主线区分）**。V8实际源码及片段检查、原有两Skill保持；V9学习资产提交 57dd9faa586efb18a080779965b522da04518f56 新增[专业任务形成](design-assets/professional-task-framing/SKILL.md)及[证据验收接力](design-assets/evidence-handoff-review/SKILL.md)，专业知识归[技能与工作流正本](knowledge/skills-and-workflows.md)。[V9候选命令及状态固定提交](https://github.com/sunshihao001/ai-d/commit/a396cf82adaaa529d04434b97e34b31eaf6420af) 实际核四技能、三reference、21子阶段及五结构反例；只证明同会话真实读取、结构与接力，不证明独立会话/原生宿主/能力增益。main权威未改变，显式选择候选才使用。候选命令资源固定于学习提交 57dd9faa586efb18a080779965b522da04518f56，此次学习地图更新不改变技能版本。
+后续根据实际意图恢复：若继续手机GPT能力建设，读取候选命令V9和[接力记录](https://github.com/sunshihao001/ai-d/blob/a396cf82adaaa529d04434b97e34b31eaf6420af/research/artifacts/semantic-reorganization/v9-mobile-continuation.json)；若继续Claude专业学习，回到本地图专业单元及course-study实际进度，不将GPT专项固化为全部学习路线。明确实际领域任务优先直接解决，按需要调用方法与技能，不自动部署或写main。

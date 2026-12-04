@@ -446,3 +446,30 @@ F04 https://github.com/anthropics/claude-code/issues/95105 open，更新2026-11-
 
 ## 20261204-V8｜D14定向补齐
 现有D14三份评价/优化脚本全文回读，固定版本及具体范围见artifact-cases V8；不开展新生态搜索。实际使用两份自有技能及三个参考资源，保留固定源、逻辑片段检查和边界，知识归skills-and-workflows V8，接力归真实使用收据。
+
+
+## 20261204-CW-01｜Cowork系统研读
+批次：2026-12-04；查询：`site:academy.claude.com/courses/introduction-to-claude-cowork Cowork lessons`、`site:support.claude.com Cowork cloud mobile projects skills permissions scheduled tasks`、`site:anthropic.com engineering effective harnesses long-running agents context progress files`；从实际课程目录逐课打开14个入口，定向复核3篇帮助文档和2篇研究文章。无本批社区搜索或评论取得。以下为批内定位别名，已登记URL不另计独有来源；实际返回行号而非永久页面行号，作者Anthropic，状态P（公开核心文字/选段）；视频及互动隐藏内容未取得。帮助中心内容随版本变化，未核账户。
+| 批内ID | 原始来源 | 本次正文范围 |
+|---|---|---|
+| CW00 | [课程目录](https://academy.claude.com/courses/introduction-to-claude-cowork) | 37–98 |
+| CW01 | [What is Claude Cowork](https://academy.claude.com/courses/introduction-to-claude-cowork/what-is-cowork) | 8–68 |
+| CW02 | [Setting up Claude Cowork](https://academy.claude.com/courses/introduction-to-claude-cowork/getting-set-up) | 8–72 |
+| CW03 | [What Claude Cowork can do for you](https://academy.claude.com/courses/introduction-to-claude-cowork/scheduled-tasks) | 8–84 |
+| CW04 | [Hand Claude Cowork your first task](https://academy.claude.com/courses/introduction-to-claude-cowork/the-task-loop) | 34–78 |
+| CW05 | [Get better results faster](https://academy.claude.com/courses/introduction-to-claude-cowork/research-analysis-at-scale) | 19–30 |
+| CW06 | [Standing context: Global instructions and projects](https://academy.claude.com/courses/introduction-to-claude-cowork/giving-cowork-context) | 35–73 |
+| CW07 | [Skills: Teach Claude Cowork your way](https://academy.claude.com/courses/introduction-to-claude-cowork/file-document-tasks) | 30–59 |
+| CW08 | [Plugins: Encode your team's expertise](https://academy.claude.com/courses/introduction-to-claude-cowork/plugins-cowork-as-a-specialist) | 38–79 |
+| CW09 | [Claude in Chrome](https://academy.claude.com/courses/introduction-to-claude-cowork/claude-in-chrome) | 8–64 |
+| CW10 | [Claude for Microsoft 365](https://academy.claude.com/courses/introduction-to-claude-cowork/claude-for-microsoft-365) | 8–59 |
+| CW11 | [Best practices for working safely](https://academy.claude.com/courses/introduction-to-claude-cowork/permissions-usage-choosing-your-model) | 8–62 |
+| CW12 | [Validating skills for plugins](https://academy.claude.com/courses/introduction-to-claude-cowork/validating-skills-for-plugins) | 8–55 |
+| CW13 | [Share what you build with your team](https://academy.claude.com/courses/introduction-to-claude-cowork/share-what-you-build-with-your-team) | 8–56 |
+| CW14 | [Wrap up and next steps](https://academy.claude.com/courses/introduction-to-claude-cowork/troubleshooting-next-steps) | 8–39 |
+| CW-H1 | [跨端云端Cowork](https://support.claude.com/en/articles/15520349-use-claude-cowork-on-web-desktop-and-mobile) | 61–157；2026-10-06变更、设备条件 |
+| CW-H2 | [Cowork开始使用](https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork) | 88–242；权限、工具、运行与插件 |
+| CW-H3 | [计划任务](https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork) | 38–144 |
+| CW-H4 | [Effective harnesses for long-running agents](https://www.anthropic.com/research/effective-harnesses-for-long-running-agents) | 44–132；作者报告的工程实践，非Cowork实现 |
+| CW-H5 | [Long-running Claude for scientific computing](https://www.anthropic.com/research/long-running-claude) | 62–121；作者报告，未复跑或核源码 |
+专业综合：[Cowork知识正文](knowledge/cowork-professional-work.md)。其他搜索返回的课程集合、产品入口、重复链接以及不同跟踪参数版本未作为额外实质材料计数。
