@@ -481,3 +481,7 @@ F04 https://github.com/anthropics/claude-code/issues/95105 open，更新2026-11-
 
 ## 20261204 CC-01 | 工作对象、上下文与接力
 本批实际查询、原始URL、阅读范围、既有来源别名及新案例 CC-D0–5、CC-R1–3、A09-CC1 见[工程正本CC-01](engineering-learning.md#20261204-cc-01--工作对象上下文加载与任务接力)末节；D05/D07/D08及V6既有来源定向补读，不重复计独有来源。三个Reddit讨论原帖及部分回复取得；四个Issue仅候选。A09新固定版本两文件完整回读，未运行。
+
+
+## 20261204 LP-V3 | 专门学习与知识研究成品
+固定原件路径、commit、blob、实际读取范围及采用/不采用原因见[认知部件重组 V3](knowledge/learning-components-v3.md#1-固定原件与真正可移植的机制) K1–K5。研究对象为公开学习/研究成品设计与原件，不将自述当独立运行成效；LearnMap、AutoSci等保留待按缺口选读。未运行或完整核验脚本。
