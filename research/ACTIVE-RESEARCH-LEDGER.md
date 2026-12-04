@@ -175,3 +175,7 @@ PR4起点8fb8f5edadf86ceeb31300ac6f526190e5e51a4c（206文件）；PR5固定079a
 
 ## 2026-12-04｜V10 递归式动态编排候选
 基线main 1a5142063656228158eff9a06c76a808f6732d4a、表达a396cf82adaaa529d04434b97e34b31eaf6420af、学习6567f98cc1fe4bbd126d9482a276668833fd3c91。真实读取V9四Skill及3reference、接力记录和A16固定表/EN结果；定向读取IPyHOPPER、GTPyhop固定源码具体函数，Flowable与LangGraph官方示例，MPC/VOI/Horvitz公开介绍或摘要（全文缺口详见1B.8）。以O06/O07/O08原位增加成果状态差量、目标接受、能力组合、局部修复与滚动优选，不增Skill/命令，不改main或学习分支。实际运行10项构造规则断言，结果和可复核脚本见[v10-orchestration-replay.json](artifacts/semantic-reorganization/v10-orchestration-replay.json)与[v10-orchestration-replay.mjs](artifacts/semantic-reorganization/v10-orchestration-replay.mjs)。以实际V7/V9记录为输入，非模型独立对照、真实A16复算或部署。下一轮优选在[接力记录](artifacts/semantic-reorganization/v10-mobile-continuation.json)：真实专业任务与局部反馈，按当前用户意图启动；新会话/原生宿主/增益仍未验证。远程回读另核。
+
+
+### V10 真实回读与边界确认
+候选提交 ba2237dca98dce86d65e5017ca25d5a6cde0d5d6（parent a396cf82adaaa529d04434b97e34b31eaf6420af）实际创建并更新远程分支。初次工具脚本超过调用上限，独立查询确认提交已成功，不重复写；实际回读7/7文件，原4份正文前缀均保留，收据10项实际通过、4技能与3参考资源身份一致，脚本与收据blob分别876aa2f47b94baaec72ac8303da09b9526ed94e8/d3e8694fd3b7fb5f536c663f885369e607048f86。因首次脚本截断未进行全部生成文本的逐字比较，后续以真实文件/结构/原文保留及证据核验为准。重放仅构造规则机制检查，前沿算法依赖预先正确传播失效，v1为样例版本，不是通用规划器；固定与简单并集是人工定义对照，不证明LLM收益。保存的.mjs未另行Node运行。A16对比原始重编码仍未知；V11优先用户确认的真实任务，选择性使用4能力与专业知识，目标满足则停止。独立新会话、原生运行、独立模型增益和正式发布未验。状态已更新至同版本V10接力记录；无main/学习分支变更授权或账户修改。
