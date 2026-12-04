@@ -155,3 +155,7 @@ PR4起点8fb8f5edadf86ceeb31300ac6f526190e5e51a4c（206文件）；PR5固定079a
 
 ## 2026-12-04｜V7 A+B+E 实际应用反馈（表达候选）
 继承303b456554ea59ffdef778228702c613cde3c6ff及Claude学习V6 3edd02c2acd5beeee83fadf689867c6b3b85f744。学习分支实际V7提交 baf5b995137d0d2bafc84cacb063921f9a8ed7a2，8文件回读一致，原知识保留、旧学习指针归历史。A16固定原件主张级审查：ADD与来源非等价、PDD组内来源比较口径冲突、EN结果文件支持记录、其他两个结果指定路径404；不重算科研。D14评价、A18验证及F01–F03主帖恢复具体失效层次。真实反馈写入候选专业模块1B.5及命令接口，保持既有语义ID/入口，不扩大权限。不修改main、账户、调度或Claude宿主，不声称独立模型增益。下一步优先真实专业活动；需要更强证据才定向补读实际脚本、数据、比较条件或故障记录。
+
+
+## 2026-12-04｜V8 GPT外部Skills真实使用与跨分支接力（候选）
+基线正式main 1a5142063656228158eff9a06c76a808f6732d4a、表达8901bad、学习e3dc666。学习实际提交 73861c75631e6fb3aa1fab4f9b9a0117f435f3e8，6文件远程回读一致、原知识保留；两Skill及三个reference完整读取并用于D14三源码全读、主张C1–C4及4项实际Python片段反例。固定[调用收据](https://github.com/sunshihao001/ai-d/blob/73861c75631e6fb3aa1fab4f9b9a0117f435f3e8/research/claude-engineering-learning/design-assets/research-knowledge-workflow/references/v8-use-receipt.json)由本表达任务实际远程读取并校验后作为输入，形成commands精确技能定位/适用否决与模块1B.6评价规则。候选不自动进入正式main或账户，不部署或调用Claude；未运行独立模型/完整评价器。保留正式main的发现断点：显式采用候选文件才能接通，普通新会话只读main未验证。后续直接使用真实任务，观察选择、读取、方法、产物和验收，不机械新增技能。

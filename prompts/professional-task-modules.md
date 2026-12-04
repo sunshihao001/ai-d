@@ -167,3 +167,9 @@ O01→O02可由O03发现新问题反馈，不是固定流程；O04/O05/O06仅在
 - “专业应用＋评价＋反向纠偏”：领域产物先成为评价对象，评价缺陷再修订现有O操作和Task IR，非三套平行体系。
 - “运行评价器但环境未满足”：不得计为模型选择失败或虚构通过；区分invalid run与有效负样本。
 Task IR按需在原1B.3补bindings、claims、acceptance_scope、evaluation_observation、revision.affected_claims，无需新Schema。专业知识仍从现行正本取得。具体缺陷驱动改进，不新增强制步骤。
+
+
+### 1B.6 V8 GPT外部能力定位、实际使用与评价修订（候选）
+依据学习分支固定 73861c75631e6fb3aa1fab4f9b9a0117f435f3e8 [V8真实使用收据](https://github.com/sunshihao001/ai-d/blob/73861c75631e6fb3aa1fab4f9b9a0117f435f3e8/research/claude-engineering-learning/design-assets/research-knowledge-workflow/references/v8-use-receipt.json)，本轮候选更新者实际读取其JSON（blob f7fee6490e47cdcc13efa84a4a5a7e732e9b9d64），消费C1–C4及T1–T4；不是从上轮文字重述。保留原生/人工语义装配/真实运行区别，原1B.5不变。具体技能入口见commands V8，沿用/aid；不新增命令或平行知识库。
+O03：资源选择需要精确可读path、ref、blob及作用域；先读取适用条件/否决，后读取正文及必要参考。不可访问不编造正文；候选资源不升为main权威。O05：技能仅为知识与程序载体，现有P1–P8可直接参与工作，不把21子阶段或W节点各做一个Skill。O06：依据实际输入与产物连接总控/专项/原生方法；无总控也能直接使用专项。O08：源数据的主张、静态代码、片段运行、完整执行、独立模型效果分别记录。本轮学习输出被本模块真实消费（跨分支工具读取）；无独立新会话证据。
+评价具体判据：D14 run_loop外层已核，test字段从改进历史剥离但用于最佳版本选择，故非严格终测；1正1负切分产生空训练及早停；重复query文本跨集合造成测试结果丢失；异常False可让负例通过。后续真实技能评价必须验证集合非空、重复/语义簇隔离、有效观测分母；开发反馈、选择验证、独立终测分离；只有有效失败反馈指向选择层才调整description。保留现有两个技能正文，先解决发现与真实使用。此为实际源码及片段结果驱动的定向修订，不声称完整Anthropic运行或独立增益。

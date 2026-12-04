@@ -97,3 +97,52 @@
 - /表达/深化 与 /表达/转译：优先补真实领域对象、关系、数据单位/比较范围及具体判断，而非增加抽象术语。证据任务按命题区分记录一致、反证、待核、推断范围与证据缺口。
 - /表达/纠偏：先定位故障层及可区分证据，不默认改提示词、重新外搜或清空已有结果。/表达/接力 恢复实际产物/版本、条件化知识、接受范围及未完事项，不以文件名或success代替。
 - /表达/资产化：保留知识如何改变判断、设计或操作，区分源文件事实、本轮真实审查、设计稿、宿主执行与独立评价。仅生成表达时不执行，明确授权任务直接完成。候选非原生程序，不改变正式main或全局指令。
+
+
+### 2026-12-04｜V8 GPT外部Skills定位与使用（审查候选，非main生效）
+保留唯一 /aid。用户明确选择V8试用时，从本候选文件读取以下两项真实能力坐标；正式main尚无自动到达本候选的入口，普通会话需显式给本文件路径或链接，不能称跨会话自动发现。候选固定到已回读学习提交，不随未审查的分支变化漂移；需要升级时核实际HEAD与变更，保持旧固定证据。此定位清单仅承载能力身份、用途、文件及参考，不复制专业知识、不注册原生Skill、不赋权。
+```json
+{
+  "kind": "external-skill-location-candidate-not-runtime-registration",
+  "repository": "sunshihao001/ai-d",
+  "ref": "73861c75631e6fb3aa1fab4f9b9a0117f435f3e8",
+  "authority": "main remains official; explicit V8 candidate opt-in only",
+  "skills": [
+    {
+      "name": "research-knowledge-workflow",
+      "role": "task orchestration",
+      "path": "research/claude-engineering-learning/design-assets/research-knowledge-workflow/SKILL.md",
+      "blob": "c1f2ec567006c1434eb1a2507f33d023373cbf63",
+      "when": "明确多项专业活动、产物依赖、接力或局部重规划；不接管普通问题",
+      "not_when": "单一问答、纯思想探索、翻译、无目标全库扫描",
+      "requires": [],
+      "references": [
+        "research/claude-engineering-learning/design-assets/research-knowledge-workflow/references/handoff-and-recovery.md",
+        "research/claude-engineering-learning/design-assets/research-knowledge-workflow/references/workflow-contract.json"
+      ],
+      "delegates_if_needed": [
+        "professional-source-to-knowledge"
+      ]
+    },
+    {
+      "name": "professional-source-to-knowledge",
+      "role": "source knowledge transfer",
+      "path": "research/claude-engineering-learning/design-assets/professional-source-to-knowledge/SKILL.md",
+      "blob": "3818d7fdba71c054bbe4b1b0101aacdb0ee31e07",
+      "when": "已取得专业原件或有明确取得路径，需恢复机制、专业方法、条件与自身知识增量",
+      "not_when": "单纯翻译、摘要、简单问答、无实际原件却声称已核",
+      "requires": [],
+      "references": [
+        "research/claude-engineering-learning/design-assets/professional-source-to-knowledge/references/transfer-contract.md"
+      ],
+      "delegates_if_needed": []
+    }
+  ],
+  "receipt": {
+    "path": "research/claude-engineering-learning/design-assets/research-knowledge-workflow/references/v8-use-receipt.json",
+    "blob": "f7fee6490e47cdcc13efa84a4a5a7e732e9b9d64"
+  }
+}
+```
+使用：先按真实意图选择总控、专项、两者组合或均不选。总控不要求必调用专项；专项可独立使用。读选中SKILL.md完整正文、核blob与名称；按实际产物/判断需求读取references；文件不可访问时标阻塞，不凭名字恢复。工具和宿主权限另查，手工读取并使用为manual-semantic-assembly。实际专业结果、来源、执行动作、接受条件与后续接力按需记录；没有真实结果不能仅以已读证明能力。源文件读取不足、仅翻译等近邻负例不强行进入工作流。
+按[真实V8收据](https://github.com/sunshihao001/ai-d/blob/73861c75631e6fb3aa1fab4f9b9a0117f435f3e8/research/claude-engineering-learning/design-assets/research-knowledge-workflow/references/v8-use-receipt.json)所证，技能评价需分有效触发、无效观测、实际方法使用及领域质量；开发/选择/最终评价数据分离，校验非空和重复问题跨集合，不能以空训练集或错误归负类证明通过。
