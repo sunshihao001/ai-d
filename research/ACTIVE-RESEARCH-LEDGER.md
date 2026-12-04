@@ -167,3 +167,7 @@ PR4起点8fb8f5edadf86ceeb31300ac6f526190e5e51a4c（206文件）；PR5固定079a
 
 ## 2026-12-04｜V9 手机GPT命令承接候选
 基线main 1a5142063656228158eff9a06c76a808f6732d4a、表达6c671745f5f604648d3a02f6dbfb912bbf10cc2c、学习V9 57dd9faa586efb18a080779965b522da04518f56（新增两Skill及既有专业正文3/3回读）。A：读取21子阶段、P1/P5/P7/P8及专家/术语/证据/组织正本，形成21项映射，保留原生及P模块。B：新增professional-task-framing、evidence-handoff-review，原两Skill不改。C：commands V9四能力身份、真实坐标、适用否决和reference blob；V8定位退出V9默认，main未变。D：实际读取历史收据与后续台账，修正历史准备状态与当前实际存储的区分，保存[接力记录](artifacts/semantic-reorganization/v9-mobile-continuation.json)。E：既有/表达接口按任务产生差异化专业规格，保存可复制候选试用入口，不机械生成命令。实际路由校验另补记录；未原生注册、未独立新会话、未测模型增益，不自动发布main。
+
+
+### V9实际验收与后续接力
+从固定 84f5cf3538cecc2a41eca7ff57d9199943feef2c 的commands.md（blob a0ba21294f32274945291c41ae527b2bf91899f8）解析V9注册数据，实际读取学习提交 57dd9faa586efb18a080779965b522da04518f56 的4份Skill正文、3份参考资源，名称/各blob全部匹配；实际读取main 7份阶段文件，21项ID与主题逐项一致、无重复、可选Skill均能解析。接力JSON blob781c851ac18ee4612da42082c7cbb6a312f6fbd8实际读取，V8历史收据及后续回读台账blob匹配；prepared_for_write为历史状态，后续真实证据支持已保存回读，保留旧记录。使用当前工具JavaScript执行身份/索引断言，构造错误blob、错误name、未知skill、无效00/64五项反例均被拒绝；未对远程执行错误写入，非模型自然语言路由、原生宿主或独立新会话测试。正式main HEAD仍为1a5142063656228158eff9a06c76a808f6732d4a。验收范围为真实候选资源取得、结构/版本及产物恢复。后续专业表达A真实任务、B新会话承接、C局部能力建设已进入[现有接力记录](artifacts/semantic-reorganization/v9-mobile-continuation.json)，按用户目标选择，非自动执行。未修改账户、调度、main或安装宿主；独立新会话、模型增益、正式发布仍未完成。 

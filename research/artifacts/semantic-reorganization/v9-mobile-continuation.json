@@ -87,7 +87,58 @@
       "model uplift unknown",
       "formal main publication requires separate authorization"
     ],
-    "resume": "resolve candidate ref once, read commands registry and this record; recover requested current object and stop boundary; not a mandate to continue V9"
+    "resume": "resolve candidate ref once, read commands registry and this record; recover requested current object and stop boundary; not a mandate to continue V9",
+    "candidates": [
+      {
+        "id": "A",
+        "type": "actual professional work",
+        "prompt": "/aid 采用V9候选 /practice/solve。选择一个用户明确需要的真实专业问题，按其对象、领域标准与授权恢复专业知识，按需选择四项外部技能及P1–P8，形成实际可用成果并按主张与产物验收。不要以研究AI-D代替解决该问题。若尚未提供具体行业任务，仅给出基于已有真实职业产物的具体可选任务。"
+      },
+      {
+        "id": "B",
+        "type": "new conversation continuation",
+        "prompt": "/aid 采用V9候选 /表达/接力。仅以现行main、显式候选入口及实际接力记录为输入，恢复V9真实产物与下一项工作，核四项技能身份和版本；对当前新任务只读取适用能力，记录选择理由、工具、产物及接受条件。区分真正新会话与当前对话回放，不以本轮已知答案冒充盲测。"
+      },
+      {
+        "id": "C",
+        "type": "localized capability development",
+        "prompt": "/aid 采用V9候选 /表达/深化。以一个已经发生的真实工作失败或重复专业劳动为对象，定位知识、方法、工具、数据、调用或评价缺口；仅在现有能力不足且复用职责明确时新增或修订Skill。使用现有原件、专业方法和实际失败证据，保存可验证成果，不全阶段机械技能化。"
+      }
+    ]
   },
-  "state": "candidate assets formed; final route checks recorded separately after commit"
+  "state": "candidate route and state readback verified in same conversation; new-chat and native execution not tested",
+  "verification": {
+    "evidence_commit": "84f5cf3538cecc2a41eca7ff57d9199943feef2c",
+    "commands_blob": "a0ba21294f32274945291c41ae527b2bf91899f8",
+    "scope": "actual connector reads and in-call JavaScript structural assertions; not an installed runtime or model routing test",
+    "skill_identity": "4/4 names and blobs matched",
+    "references": "3/3 blobs matched",
+    "stages": "21/21 actual IDs and names matched seven main stage files; unique IDs and all optional skills resolve",
+    "continuation_blob": "781c851ac18ee4612da42082c7cbb6a312f6fbd8",
+    "previous_receipt_blob": "f7fee6490e47cdcc13efa84a4a5a7e732e9b9d64",
+    "previous_ledger_blob": "d99a09249bd872688af64f623d29cc3956a5d65e",
+    "negative_cases": [
+      {
+        "case_id": "wrong_blob",
+        "result": "rejected in local assertion"
+      },
+      {
+        "case_id": "wrong_name",
+        "result": "rejected in local assertion"
+      },
+      {
+        "case_id": "unregistered_name",
+        "result": "rejected in local assertion"
+      },
+      {
+        "case_id": "invalid_stage_00",
+        "result": "rejected in local assertion"
+      },
+      {
+        "case_id": "invalid_stage_64",
+        "result": "rejected in local assertion"
+      }
+    ],
+    "main_unchanged": "1a5142063656228158eff9a06c76a808f6732d4a"
+  }
 }

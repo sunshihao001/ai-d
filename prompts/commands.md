@@ -414,6 +414,6 @@
 }
 ```
 清单是导航/条件数据而非可执行注册。选择依据真实意图、对象、活动和产物；optional_skill不等于必须用，null表示现有专业模块/工具足够作为起点，不是能力缺失。阶段地图中的知识正文均在main对应stage文件，按具体缺口读正本；同一任务不要默认全21阶段。按实际读取验证名称、blob、参考文件版本。知识原件/权限仍独立。
-既有命令映射：/research/frame及/表达/重构、/转译、/竞争（完整形式/表达/*）按需用professional-task-framing；/research/deep、/knowledge/retrieve、/expert/method及/表达/资产化按对象使用professional-source-to-knowledge与P2/P3/P4/P6；/practice/solve、/表达/组合按真实多产物依赖选择research-knowledge-workflow及领域能力；/verify、/manage/review、/表达/纠偏、/表达/接力按需用evidence-handoff-review。/stage/{id}/learn|explore|apply|review保留既有活动语义；/help仅说明；普通翻译、明确简单任务不读技能。命令引用不是调用；组合不扩大权限。
+既有命令映射：/research/frame及/表达/重构、/表达/转译、/表达/竞争按需用professional-task-framing；/research/deep、/knowledge/retrieve、/expert/method及/表达/资产化按对象使用professional-source-to-knowledge与P2/P3/P4/P6；/practice/solve、/表达/组合按真实多产物依赖选择research-knowledge-workflow及领域能力；/verify、/manage/review、/表达/纠偏、/表达/接力按需用evidence-handoff-review。/stage/{id}/learn|explore|apply|review保留既有活动语义；/help仅说明；普通翻译、明确简单任务不读技能。命令引用不是调用；组合不扩大权限。
 典型专业工作：问题表征→取得具体领域材料→专业转化→证据裁决→按授权应用→交付及接力；总控可省略，单项可独立，知识反向修改问题；实际硬前置只在下游确实消费产物时建立。每轮需要延续的任务保存对象、确认目标、活动终点、真实产物与接受范围、版本、阻塞及下一动作；在[接力记录](../research/artifacts/semantic-reorganization/v9-mobile-continuation.json)保存本专项实际恢复依据，不自动接管其他项目。
 动态表达：选择/继续优先恢复当前任务；当有实质后续价值且用户希望发展时，依据真实未决问题生成整体、局部、分支或跨域候选，说明不同专业对象、方法、知识依赖、预期产物、验收和授权。可选择或组合，不固定每轮数量；已明确委托直接完成。候选提示词不代替实际交付，不把短命令变成低颗粒度任务。
