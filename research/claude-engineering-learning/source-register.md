@@ -485,3 +485,7 @@ F04 https://github.com/anthropics/claude-code/issues/95105 open，更新2026-11-
 
 ## 20261204 LP-V3 | 专门学习与知识研究成品
 固定原件路径、commit、blob、实际读取范围及采用/不采用原因见[认知部件重组 V3](knowledge/learning-components-v3.md#1-固定原件与真正可移植的机制) K1–K5。研究对象为公开学习/研究成品设计与原件，不将自述当独立运行成效；LearnMap、AutoSci等保留待按缺口选读。未运行或完整核验脚本。
+
+
+## 20261204 KR-01｜专业研究的知识发现、综合与解释
+本批实际来源与读段、固定版本和证据层级统一见[KR-01 §7](knowledge/knowledge-research-kr01.md#7-原件和读取范围) S1–S9；S1追踪参数版及S3重定向不作为独有证据。当前定向补充，不进行完整系统综述或社区生态重扫。文献摘要/简报及原件选段的覆盖边界在正文标记。

@@ -151,3 +151,7 @@ A09 mattpocock/skills@fe3b143d813e0d9f0b22531e4e4c5f239745d643 skills/engineerin
 
 ## 20261204-V8｜D14完整评价调用链及实际片段检查
 固定 anthropics/skills@6e83444ffacecd38b93d1be8381967de84a427f6：skills/skill-creator/scripts/run_loop.py（全文13605字符 blob30a263d674ef19de11c756d6f7537f91a421909e）、run_eval.py（全文11464 blobe58c70bea39d5b252a1e819f242bbdcdf20e8b87）、improve_description.py（全文11108 blob06bcec76122446986e3610c20a39c466de36f495）。完成固定源码静态调用链核对，并在当前Python环境对split_eval_set函数体、分组表达式、max选择表达式及触发阈值执行4个构造反例。具体输出、技能blob与接力见[真实使用收据](design-assets/research-knowledge-workflow/references/v8-use-receipt.json)。未运行完整原程序、Claude或独立模型。
+
+
+## 20261204 KR-01｜K-Dense Scientific Agent Skills 定向研读
+固定 [4c84072e38c381581b8217a314211d24cc20a4d3](https://github.com/K-Dense-AI/scientific-agent-skills/tree/4c84072e38c381581b8217a314211d24cc20a4d3)；skills/literature-review/SKILL.md blob 5178dce6419cee412155e7b9dd523d5b2ef703f5；skills/research-lookup/SKILL.md blob a337950e3425001a2edc93a531fc420d62b65db7，重点审查前12000及尾3500字符。研究包、检索记录、实际证据、主张绑定、研究单位和质量判断的不同职责见[KR-01](knowledge/knowledge-research-kr01.md)。未运行脚本/宿主或付费服务；论文摘要v2无任务层评估。
