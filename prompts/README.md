@@ -26,3 +26,7 @@
 正式main的权威规则不变。可在新对话复制：
 > /aid 采用V9候选能力。读取 https://github.com/sunshihao001/ai-d 的 main 权威入口，以及 research/professional-expression-v4 分支的 prompts/commands.md 最新V9段；固定本次实际HEAD，按真实任务选择和读取技能及专业知识。需要继续上次V9时读取同一固定候选提交中的 research/artifacts/semantic-reorganization/v9-mobile-continuation.json 及台账；不自动启动整项目研究、不自动写main、不声称原生技能或独立会话已验。
 此页为候选试用说明，不是第二正式入口；只输入 /aid 需当前对话已知候选坐标，否则不能保证发现。新会话实际测试另验。
+
+
+## V10 递归编排试用（沿用V9入口）
+新对话：/aid 采用V10候选能力。读取main权威入口及 research/professional-expression-v4 分支的 prompts/commands.md，固定实际HEAD，使用V9技能定位和V10编排规则；连续任务读取同提交的 research/artifacts/semantic-reorganization/v10-mobile-continuation.json。每轮实质成果后按真实状态优选下一轮专业能力组合并生成完整执行表达；根据新意图修订，允许停止，不自动写main。此为候选语义方式，不是已安装程序或独立新会话验证。

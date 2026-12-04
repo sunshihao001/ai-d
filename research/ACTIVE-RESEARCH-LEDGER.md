@@ -171,3 +171,7 @@ PR4起点8fb8f5edadf86ceeb31300ac6f526190e5e51a4c（206文件）；PR5固定079a
 
 ### V9实际验收与后续接力
 从固定 84f5cf3538cecc2a41eca7ff57d9199943feef2c 的commands.md（blob a0ba21294f32274945291c41ae527b2bf91899f8）解析V9注册数据，实际读取学习提交 57dd9faa586efb18a080779965b522da04518f56 的4份Skill正文、3份参考资源，名称/各blob全部匹配；实际读取main 7份阶段文件，21项ID与主题逐项一致、无重复、可选Skill均能解析。接力JSON blob781c851ac18ee4612da42082c7cbb6a312f6fbd8实际读取，V8历史收据及后续回读台账blob匹配；prepared_for_write为历史状态，后续真实证据支持已保存回读，保留旧记录。使用当前工具JavaScript执行身份/索引断言，构造错误blob、错误name、未知skill、无效00/64五项反例均被拒绝；未对远程执行错误写入，非模型自然语言路由、原生宿主或独立新会话测试。正式main HEAD仍为1a5142063656228158eff9a06c76a808f6732d4a。验收范围为真实候选资源取得、结构/版本及产物恢复。后续专业表达A真实任务、B新会话承接、C局部能力建设已进入[现有接力记录](artifacts/semantic-reorganization/v9-mobile-continuation.json)，按用户目标选择，非自动执行。未修改账户、调度、main或安装宿主；独立新会话、模型增益、正式发布仍未完成。 
+
+
+## 2026-12-04｜V10 递归式动态编排候选
+基线main 1a5142063656228158eff9a06c76a808f6732d4a、表达a396cf82adaaa529d04434b97e34b31eaf6420af、学习6567f98cc1fe4bbd126d9482a276668833fd3c91。真实读取V9四Skill及3reference、接力记录和A16固定表/EN结果；定向读取IPyHOPPER、GTPyhop固定源码具体函数，Flowable与LangGraph官方示例，MPC/VOI/Horvitz公开介绍或摘要（全文缺口详见1B.8）。以O06/O07/O08原位增加成果状态差量、目标接受、能力组合、局部修复与滚动优选，不增Skill/命令，不改main或学习分支。实际运行10项构造规则断言，结果和可复核脚本见[v10-orchestration-replay.json](artifacts/semantic-reorganization/v10-orchestration-replay.json)与[v10-orchestration-replay.mjs](artifacts/semantic-reorganization/v10-orchestration-replay.mjs)。以实际V7/V9记录为输入，非模型独立对照、真实A16复算或部署。下一轮优选在[接力记录](artifacts/semantic-reorganization/v10-mobile-continuation.json)：真实专业任务与局部反馈，按当前用户意图启动；新会话/原生宿主/增益仍未验证。远程回读另核。

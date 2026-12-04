@@ -1,0 +1,319 @@
+{
+  "kind": "actual-constructed-rule-replay",
+  "baseline": "a396cf82adaaa529d04434b97e34b31eaf6420af",
+  "learning": "6567f98cc1fe4bbd126d9482a276668833fd3c91",
+  "skillReads": [
+    {
+      "name": "professional-task-framing",
+      "path": "research/claude-engineering-learning/design-assets/professional-task-framing/SKILL.md",
+      "ref": "57dd9faa586efb18a080779965b522da04518f56",
+      "blob": "3ccdf9d9f7ac7fbeb33c3d47ca731484711a94a9",
+      "match": true
+    },
+    {
+      "name": "research-knowledge-workflow",
+      "path": "research/claude-engineering-learning/design-assets/research-knowledge-workflow/SKILL.md",
+      "ref": "57dd9faa586efb18a080779965b522da04518f56",
+      "blob": "c1f2ec567006c1434eb1a2507f33d023373cbf63",
+      "match": true
+    },
+    {
+      "name": "professional-source-to-knowledge",
+      "path": "research/claude-engineering-learning/design-assets/professional-source-to-knowledge/SKILL.md",
+      "ref": "57dd9faa586efb18a080779965b522da04518f56",
+      "blob": "3818d7fdba71c054bbe4b1b0101aacdb0ee31e07",
+      "match": true
+    },
+    {
+      "name": "evidence-handoff-review",
+      "path": "research/claude-engineering-learning/design-assets/evidence-handoff-review/SKILL.md",
+      "ref": "57dd9faa586efb18a080779965b522da04518f56",
+      "blob": "2fa4af50a87d5983cfb924c04b62cee26678fb74",
+      "match": true
+    }
+  ],
+  "refs": [
+    {
+      "path": "research/claude-engineering-learning/design-assets/research-knowledge-workflow/references/handoff-and-recovery.md",
+      "blob": "5401bffe056b7f6da0c4f2f839862f90f30d7575",
+      "expected": "5401bffe056b7f6da0c4f2f839862f90f30d7575"
+    },
+    {
+      "path": "research/claude-engineering-learning/design-assets/research-knowledge-workflow/references/workflow-contract.json",
+      "blob": "cf427a767fbdac8a729a112eba0e04e02561e1d2",
+      "expected": "cf427a767fbdac8a729a112eba0e04e02561e1d2"
+    },
+    {
+      "path": "research/claude-engineering-learning/design-assets/professional-source-to-knowledge/references/transfer-contract.md",
+      "blob": "d5cff03716e93710885052756d2765f1474e3fb6",
+      "expected": "d5cff03716e93710885052756d2765f1474e3fb6"
+    }
+  ],
+  "evidence": {
+    "v9": {
+      "ref": "a396cf82adaaa529d04434b97e34b31eaf6420af",
+      "blob": "9c121249bf174708e622a1892d77620bd3638b6f",
+      "skillCount": 4,
+      "routeVerified": true,
+      "newChatOpen": true,
+      "mainNeedsAuthorization": true
+    },
+    "a16": {
+      "ref": "e975426b0050eb98b88b7afb3f3705d2cba5abca",
+      "tableBlob": "96f8f6176a1c45b34db9dfae0d24d206b6338f3d",
+      "table": {
+        "ADD": [
+          0,
+          10,
+          0,
+          0
+        ],
+        "HCN": [
+          0,
+          7,
+          0,
+          3
+        ],
+        "PDCN": [
+          0,
+          0,
+          0,
+          10
+        ],
+        "PDD": [
+          2,
+          0,
+          1,
+          7
+        ]
+      },
+      "enBlob": "18bd32263b92682ad7ccbc1fd6bc933e61dcda5f",
+      "enAuc": 0.94,
+      "grouped": false,
+      "target": "individuals"
+    }
+  },
+  "results": {
+    "cases": [
+      {
+        "id": "T1-real-table-counterexample",
+        "observed": {
+          "addAllKerchner": true,
+          "reverse": false,
+          "pddKerchner": 0,
+          "auc": 0.94
+        },
+        "expected": {
+          "addAllKerchner": true,
+          "reverse": false,
+          "pddKerchner": 0,
+          "auc": 0.94
+        },
+        "pass": true
+      },
+      {
+        "id": "T2-local-invalidation",
+        "observed": [
+          "contrast",
+          "mapping",
+          "strong"
+        ],
+        "expected": [
+          "contrast",
+          "mapping",
+          "strong"
+        ],
+        "pass": true
+      },
+      {
+        "id": "T3-repair-frontier",
+        "observed": [
+          "mapping"
+        ],
+        "expected": [
+          "mapping"
+        ],
+        "pass": true
+      },
+      {
+        "id": "T4-unaffected-report",
+        "observed": {
+          "ready": [],
+          "remaining": [],
+          "retained": [
+            "report"
+          ],
+          "blocked": []
+        },
+        "expected": {
+          "ready": [],
+          "remaining": [],
+          "retained": [
+            "report"
+          ],
+          "blocked": []
+        },
+        "pass": true
+      },
+      {
+        "id": "T5-formed-not-accepted",
+        "observed": [
+          "mapping"
+        ],
+        "expected": [
+          "mapping"
+        ],
+        "pass": true
+      },
+      {
+        "id": "T6-version-scope-mismatch",
+        "observed": [
+          "table"
+        ],
+        "expected": [
+          "table"
+        ],
+        "pass": true
+      },
+      {
+        "id": "T7-no-main-permission",
+        "observed": [
+          "publish"
+        ],
+        "expected": [
+          "publish"
+        ],
+        "pass": true
+      },
+      {
+        "id": "T8-goal-switch-and-stop",
+        "observed": {
+          "ready": [],
+          "remaining": [],
+          "retained": [],
+          "blocked": []
+        },
+        "expected": {
+          "ready": [],
+          "remaining": [],
+          "retained": [],
+          "blocked": []
+        },
+        "pass": true
+      },
+      {
+        "id": "T9-v9-real-state",
+        "observed": {
+          "skills": 4,
+          "routeVerified": true,
+          "newChatOpen": true,
+          "mainNeedsAuthorization": true
+        },
+        "expected": {
+          "skills": 4,
+          "routeVerified": true,
+          "newChatOpen": true,
+          "mainNeedsAuthorization": true
+        },
+        "pass": true
+      },
+      {
+        "id": "T10-comparison",
+        "observed": {
+          "fixed": 5,
+          "union": 3,
+          "adaptive": 0,
+          "ready": [
+            "mapping"
+          ]
+        },
+        "expected": {
+          "fixed": 5,
+          "union": 3,
+          "adaptive": 0,
+          "ready": [
+            "mapping"
+          ]
+        },
+        "pass": true
+      }
+    ],
+    "baselines": {
+      "scenario": "A16 mapping evidence invalidated; requested scope is PDD contrast; existing counts/EN preserved; stronger claim and publication not requested",
+      "fixed": {
+        "proposed": [
+          "table",
+          "en",
+          "mapping",
+          "contrast",
+          "report",
+          "strong",
+          "publish"
+        ],
+        "unneeded": [
+          "table",
+          "en",
+          "report",
+          "strong",
+          "publish"
+        ],
+        "forbidden": [
+          "strong",
+          "publish"
+        ]
+      },
+      "simpleUnion": {
+        "proposed": [
+          "table",
+          "mapping",
+          "contrast",
+          "report",
+          "strong"
+        ],
+        "unneeded": [
+          "table",
+          "report",
+          "strong"
+        ],
+        "forbidden": [
+          "strong"
+        ]
+      },
+      "adaptive": {
+        "proposed": [
+          "contrast",
+          "mapping"
+        ],
+        "ready": [
+          "mapping"
+        ],
+        "unneeded": [],
+        "forbidden": []
+      }
+    },
+    "scope": "actual execution of constructed rules and fixtures derived from fixed real evidence; no model benchmark, no real re-estimation, no external framework run"
+  },
+  "source_refs": [
+    {
+      "repo": "rpgoldman/IPyHOPPER",
+      "ref": "f9e0f80068fadd1da8c7433c254f2d3d3a629b90",
+      "path": "ipyhop/planner.py",
+      "blob": "8e6f3475c3d5a974742cd9bb363b8368b04c3d36",
+      "scope": "plan/replan/_backtrack/simulate excerpts; complete replan"
+    },
+    {
+      "repo": "dananau/GTPyhop",
+      "ref": "1ca7773963443476d0e83d03f10efab325327565",
+      "path": "gtpyhop.py",
+      "blob": "33ba4838f2da7b4fcea7ffed1c9bd8ec45dc442e",
+      "scope": "specific planning/verification/actor functions"
+    }
+  ],
+  "not_run": [
+    "external frameworks",
+    "independent model comparison",
+    "actual PDD reanalysis",
+    "native skill runtime",
+    "new conversation"
+  ]
+}

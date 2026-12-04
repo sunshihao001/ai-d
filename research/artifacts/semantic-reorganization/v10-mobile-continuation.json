@@ -1,0 +1,106 @@
+{
+  "schema": "aid-continuation-v0.1",
+  "task_id": "aid-v10-recursive-orchestration-20261204",
+  "revision": 2,
+  "parent": {
+    "ref": "a396cf82adaaa529d04434b97e34b31eaf6420af",
+    "path": "research/artifacts/semantic-reorganization/v9-mobile-continuation.json",
+    "blob": "9c121249bf174708e622a1892d77620bd3638b6f"
+  },
+  "authority": {
+    "main": "1a5142063656228158eff9a06c76a808f6732d4a",
+    "expression_parent": "a396cf82adaaa529d04434b97e34b31eaf6420af",
+    "learning": "6567f98cc1fe4bbd126d9482a276668833fd3c91",
+    "skill_ref": "57dd9faa586efb18a080779965b522da04518f56"
+  },
+  "purpose": "每轮实质成果驱动下一轮专业编排，持续形成自身认知和能力",
+  "activity": "authorized candidate construction; no main publication",
+  "bindings": [
+    {
+      "name": "professional-task-framing",
+      "path": "research/claude-engineering-learning/design-assets/professional-task-framing/SKILL.md",
+      "ref": "57dd9faa586efb18a080779965b522da04518f56",
+      "blob": "3ccdf9d9f7ac7fbeb33c3d47ca731484711a94a9",
+      "match": true,
+      "kind": "manual-semantic-assembly"
+    },
+    {
+      "name": "research-knowledge-workflow",
+      "path": "research/claude-engineering-learning/design-assets/research-knowledge-workflow/SKILL.md",
+      "ref": "57dd9faa586efb18a080779965b522da04518f56",
+      "blob": "c1f2ec567006c1434eb1a2507f33d023373cbf63",
+      "match": true,
+      "kind": "manual-semantic-assembly"
+    },
+    {
+      "name": "professional-source-to-knowledge",
+      "path": "research/claude-engineering-learning/design-assets/professional-source-to-knowledge/SKILL.md",
+      "ref": "57dd9faa586efb18a080779965b522da04518f56",
+      "blob": "3818d7fdba71c054bbe4b1b0101aacdb0ee31e07",
+      "match": true,
+      "kind": "manual-semantic-assembly"
+    },
+    {
+      "name": "evidence-handoff-review",
+      "path": "research/claude-engineering-learning/design-assets/evidence-handoff-review/SKILL.md",
+      "ref": "57dd9faa586efb18a080779965b522da04518f56",
+      "blob": "2fa4af50a87d5983cfb924c04b62cee26678fb74",
+      "match": true,
+      "kind": "manual-semantic-assembly"
+    }
+  ],
+  "state_delta": {
+    "new": [
+      "O06/O07/O08递归编排契约",
+      "真实源机制及局部重规划重放10项",
+      "优选组合及可恢复指令"
+    ],
+    "retained": [
+      "V9四技能及21阶段映射",
+      "V8真实收据",
+      "V7真实领域记录"
+    ],
+    "unresolved": [
+      "独立新会话",
+      "真实领域任务自然语言路由与动态重规划",
+      "原生宿主与独立增益",
+      "正式main授权"
+    ]
+  },
+  "outputs": {
+    "module": "prompts/professional-task-modules.md",
+    "command": "prompts/commands.md",
+    "replay_script": "research/artifacts/semantic-reorganization/v10-orchestration-replay.mjs",
+    "replay_results": "research/artifacts/semantic-reorganization/v10-orchestration-replay.json"
+  },
+  "acceptance_scope": "实际原件选段、工具读取与构造规则重放；远程保存结果另由回读证据确认",
+  "next": {
+    "goal": "用真实专业任务而非再次扩大编排架构，验证每轮动态编排",
+    "preferred": {
+      "id": "V11-P1",
+      "reason": "当前候选规则和结构检查已形成；最大剩余缺口是实际任务与独立承接，且现有能力足以开始",
+      "operations": [
+        "O01/O03 按真实对象恢复目标与知识",
+        "O06 选择必要能力和产物关系",
+        "实际专业劳动",
+        "O08 验收及局部反馈",
+        "O07 输出下轮优选"
+      ],
+      "prompt": "/aid 采用V10候选能力，执行《AI-D｜真实专业任务的动态编排与跨轮局部修复 V11.0》。读取main权威入口、现行候选commands.md的V9能力定位和V10编排规则及同版本V10接力记录。以用户明确需要的一个真实专业任务为对象；若未给具体对象，使用已有A16证据审查的一个具体未决问题，先核实际重编码或计算原件，若不可得则交付证据边界并转向可完成的独立专业问题，不扩大为医学结论。按实际对象选择professional-task-framing、research-knowledge-workflow、professional-source-to-knowledge、evidence-handoff-review及P1–P8、领域方法，非全量加载。记录实际产物、主张、接受条件、硬前置、能力使用及失败；依据真实结果保留有效部分、修复受影响局部，并在本轮末形成优选下一轮组合与完整指令。尽可能在真正新对话以显式入口验证恢复；未独立运行不声称跨会话或模型增益。按授权保存、回读，不改main、不部署、不重开无目标架构研究。"
+    },
+    "alternatives": [
+      {
+        "id": "V11-P2",
+        "condition": "用户只要求验证独立会话",
+        "action": "使用V10显式入口在真正新对话恢复状态并完成一个独立任务，不改main"
+      },
+      {
+        "id": "V11-P3",
+        "condition": "用户改变目标或当前任务已满足",
+        "action": "停止当前专题，依据新目标重新组织，不自动进入A16"
+      }
+    ],
+    "resume": "read candidate HEAD once and this record; user current intent overrides old suggested task"
+  },
+  "state": "V10 artifacts prepared; actual storage/readback evidence recorded subsequently"
+}

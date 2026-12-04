@@ -417,3 +417,9 @@
 既有命令映射：/research/frame及/表达/重构、/表达/转译、/表达/竞争按需用professional-task-framing；/research/deep、/knowledge/retrieve、/expert/method及/表达/资产化按对象使用professional-source-to-knowledge与P2/P3/P4/P6；/practice/solve、/表达/组合按真实多产物依赖选择research-knowledge-workflow及领域能力；/verify、/manage/review、/表达/纠偏、/表达/接力按需用evidence-handoff-review。/stage/{id}/learn|explore|apply|review保留既有活动语义；/help仅说明；普通翻译、明确简单任务不读技能。命令引用不是调用；组合不扩大权限。
 典型专业工作：问题表征→取得具体领域材料→专业转化→证据裁决→按授权应用→交付及接力；总控可省略，单项可独立，知识反向修改问题；实际硬前置只在下游确实消费产物时建立。每轮需要延续的任务保存对象、确认目标、活动终点、真实产物与接受范围、版本、阻塞及下一动作；在[接力记录](../research/artifacts/semantic-reorganization/v9-mobile-continuation.json)保存本专项实际恢复依据，不自动接管其他项目。
 动态表达：选择/继续优先恢复当前任务；当有实质后续价值且用户希望发展时，依据真实未决问题生成整体、局部、分支或跨域候选，说明不同专业对象、方法、知识依赖、预期产物、验收和授权。可选择或组合，不固定每轮数量；已明确委托直接完成。候选提示词不代替实际交付，不把短命令变成低颗粒度任务。
+
+
+### 2026-12-04｜V10 成果驱动的下一轮编排（审查候选）
+沿用 /aid 与V9四项技能定位（同一commands文件V9 JSON，保持原ref/路径/blob）。/表达/组合 从实际本轮产物推导优选任务网络，不拼接提示词；/表达/接力 先恢复最新接力记录；/表达/纠偏 按证据修复局部并保留独立成果；/表达/全域、/表达/竞争 从整体价值和实际变化生成实质不同候选。/表达/深化 不默认加术语或技能。详见[专业模块1B.8](professional-task-modules.md#1b8-v10-成果驱动的递归编排与局部重规划审查候选)。
+每次持续专业活动有实质成果后，先结算真实状态，确定优选下一轮组合（目的、对象、输入输出、方法/Skills、知识、依赖、实际验收与边界），再给完整可执行指令；若目标已实现、用户停止或下一活动无价值，则建议停止，不强制制造下一轮。常规专业组合AI选，只有重大差异才给人选择。下一轮按真实变化重新核，不将生成的指令自动视为授权。
+V10试用接力：[v10-mobile-continuation.json](../research/artifacts/semantic-reorganization/v10-mobile-continuation.json)，同一次解析候选HEAD后以该固定版本读取；V9接力保留为历史证据。本次未发布main；普通新会话仍须显式读取候选，不能假称原生调度。
