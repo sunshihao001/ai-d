@@ -158,3 +158,5 @@
 **全域建设第二批：专业判断与人的学习**：[专业正本](2026-11-27-professional-knowledge-and-leverage.md#2026-12-04-全域建设第二批专业能力借用与人的判断成长)、[真实51份行为数据分析](../cases/2026-12-04-ai-assisted-professional-learning-evidence.md)、[专业任务形成](../prompts/skills/professional-task-framing/SKILL.md)、[原件转化](../prompts/skills/professional-source-to-knowledge/SKILL.md)、[证据验收](../prompts/skills/evidence-handoff-review/SKILL.md)。与professional-search按实际活动互补；K-INTENT/K-LEARN/K-CAP/K-EVAL/K-CONT/K-REAL，不表示原生安装或独立能力增益。
 
 **认知蒸馏 / 认知破甲（2026-12-04，重点条件性能力锚点）**：[专业正本](2026-11-27-professional-knowledge-and-leverage.md#2026-12-04-认知蒸馏与认知破甲的条件性锚点)、[跨层锚点](foundations/cross-layer-project-anchors.md#2026-12-04-认知蒸馏与认知破甲的条件性锚点)（K-EXPERT/K-CAP/K-LEARN/K-UNKNOWN/K-PROMPT/K-HOOK/K-EVAL）。蒸馏=专长获取与能力迁移；破甲=认知解固着与能力引出。按实际缺口选择专业方法和原件，关键词不等于自动调用、特殊权限或参数训练；无需固定阶段。
+
+**V4.3｜蒸馏破甲的机制迁移与专业关键词**：[专业正本](2026-11-27-professional-knowledge-and-leverage.md#2026-12-04-蒸馏破甲的机制迁移与专业关键词-v43)（K-EXPERT/K-UNKNOWN/K-PROMPT/K-SEARCH/K-CAP/K-EVAL）；[公开专业案例](../cases/2026-12-04-dual-cognitive-anchors-rate-decomposition.md)与[复算](../research/artifacts/dual-cognitive-anchors-v4.3/results.json)。按实际问题绑定对象、结构、变量及求解程序，区分跨域发现、映射与适用选择；描述分解不等于因果归因。

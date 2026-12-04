@@ -214,3 +214,8 @@
 - [Militello/Hutton 1998 ACTA](https://pubmed.ncbi.nlm.nih.gov/9819578/)摘要及公开摘录：专家难以表达的认知技能与互补访谈。未进行实际专家访谈。
 - [Jansson/Smith 1991](https://doi.org/10.1016/0142-694X(91)90003-F)摘要、[2023解固着综述](https://doi.org/10.3389/feduc.2023.1183025)相关索引选段：固着来源和问题类型的区别，例子也可能诱发固着。非本账户实证。
 - [Hinton等2015](https://arxiv.org/abs/1503.02531)书目/摘要定位；[Elicitation Game 2025](https://proceedings.mlr.press/v267/hofstatter25a.html)会议摘要；区分模型训练与专业经验迁移、受控能力引出实验与提示词效果。已有研究条件不变。
+
+## 2026-12-04｜V4.3认知部件实际方法及证据
+- [ACTA 1998](https://web.mit.edu/16.459/www/Militello98.pdf) §2–2.3及截图Fig.2/Table 1；[Bickel等1975](https://faculty.ucmerced.edu/jvevea/classes/Spark/readings/Bickel-Berkeley.pdf) Data and Assumptions、Aggregate Data、Underlying Dependencies及讨论；核第399页表。仅公开论证恢复，非专家访谈。
+- [R UCBAdmissions说明](https://search.r-project.org/R/refmans/datasets/html/UCBAdmissions.html)，[固定CSV](https://github.com/vincentarelbundock/Rdatasets/blob/1dcc2bf5f955cc1224a3e1307256e1fe86b68dae/csv/datasets/UCBAdmissions.csv) blob 991588707083705c2bf8371baea44889794a3a3c；[statsmodels](https://www.statsmodels.org/stable/generated/statsmodels.stats.contingency_tables.StratifiedTable.html)文档及0.14.6实际运行。 [Kitagawa 1955](https://doi.org/10.1080/01621459.1955.10501299)书目/方法选段，[Das Gupta 1993](https://www.census.gov/library/publications/1993/demo/p23-186.html)概览与[对称分解](https://pmc.ncbi.nlm.nih.gov/articles/PMC1751826/)索引。Kitagawa全文未取得，2025 Oaxaca-Blinder全文验证码；[Bhadane等2025](https://proceedings.mlr.press/v286/bhadane25a.html)会议摘要，PDF不可取。
+- [Nature Communications 2026](https://www.nature.com/articles/s41467-026-70873-7)实验设计、结果与方法选段，[Strategy Science 2026](https://doi.org/10.1287/stsc.2025.0426)讨论5/5.1；具体类比与选择匹配有不同作用，原始实验未复现。见[专业正本](2026-11-27-professional-knowledge-and-leverage.md#2026-12-04-蒸馏破甲的机制迁移与专业关键词-v43)。

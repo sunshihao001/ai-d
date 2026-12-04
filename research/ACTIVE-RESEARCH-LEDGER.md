@@ -175,3 +175,6 @@ PR4起点8fb8f5edadf86ceeb31300ac6f526190e5e51a4c（206文件）；PR5固定079a
 
 ### 2026-12-04｜蒸馏与破甲重点认知部件（人工归档）
 实际main基线 b886450487dbd6f9e00edbd23d3891cc31788fc6，完整V4.1文件实际核SHA256 863dd655dd640f20176e2719b85eb43b7936e191cb2ccb6cd2f0bb91d45f3e5d、4622字符；保留原版，V4.2账户候选定向修改6处（4868字符、8板块），SHA256 d378a8fdd8504487b68c20338354a0b710b87d8431b345207316a9062f479bf4。用户确认优先研究两部件；将术语边界、实际对象、适用信号、方法及反例归现有[专业正本](../knowledge/2026-11-27-professional-knowledge-and-leverage.md#2026-12-04-认知蒸馏与认知破甲的条件性锚点)与[锚点](../knowledge/foundations/cross-layer-project-anchors.md#2026-12-04-认知蒸馏与认知破甲的条件性锚点)、索引及来源登记。不新建命令、固定流程、独立分类或改账户设置/调度；尚无自动调用、独立增益验证。以已有实际产物和新任务检查能力，而非关键词命中。保留并行main专业成果和E-1130-01。
+
+### 2026-12-04｜认知蒸馏、认知破甲与高颗粒度专业语义激活 V4.3（人工专项）
+基线 b46fafe526dfa52483efb8d8cd09bcbc05ed3205。V4.2实际核4868字符及SHA256；V4.3定向2处4959字符，SHA256 f4bd040e3da44d2ef4c8e29e7b1e0f2e075382a0b71c0718b882f9f84c649e4f。实读ACTA与1975统计专业原件、两项2026类比研究，固定原始24行数据、实际Python statsmodels运行7项检查与V8复算5项检查；[案例](../cases/2026-12-04-dual-cognitive-anchors-rate-decomposition.md)、[真实结果](../research/artifacts/dual-cognitive-anchors-v4.3/results.json)、[专业正本](../knowledge/2026-11-27-professional-knowledge-and-leverage.md#2026-12-04-蒸馏破甲的机制迁移与专业关键词-v43)。认知部件以真实知识和工作验证而非术语命中；保留E-1130-01及历史文件，未运行独立模型、完整ACTA访谈、原论文因果识别或模型训练；不改账户/调度、不新增通用架构。
