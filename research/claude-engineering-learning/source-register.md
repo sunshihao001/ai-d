@@ -473,3 +473,7 @@ F04 https://github.com/anthropics/claude-code/issues/95105 open，更新2026-11-
 | CW-H4 | [Effective harnesses for long-running agents](https://www.anthropic.com/research/effective-harnesses-for-long-running-agents) | 44–132；作者报告的工程实践，非Cowork实现 |
 | CW-H5 | [Long-running Claude for scientific computing](https://www.anthropic.com/research/long-running-claude) | 62–121；作者报告，未复跑或核源码 |
 专业综合：[Cowork知识正文](knowledge/cowork-professional-work.md)。其他搜索返回的课程集合、产品入口、重复链接以及不同跟踪参数版本未作为额外实质材料计数。
+
+
+## 20261204-LP-V2｜真实一线学习实践
+实际多轮查询、原文、读段、作者自述/设计/未核证据分别见[实践逆向正本 P01–P09](knowledge/learning-practice-v2.md#1-真实实践与成品机制)。P07对应既有C03，未重复计独有来源。主要平台Zenn、Reddit、GitHub及Gist；日中英查询。失败链接和未采用二手候选亦在正文记录。无运行或独立成效验证。
