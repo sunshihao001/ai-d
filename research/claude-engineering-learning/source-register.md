@@ -434,3 +434,7 @@ C101-00/05/06/07 2026-12-03 Anthropic Claude Academy 官方课程（许可未核
 | V6-SPEX https://github.com/ScaleML/AgentSPEX | 固定源码db99b7b及实际范围见artifact-cases；未运行 | engineering-learning / skills-and-workflows V6 |
 | V6-SW https://arxiv.org/abs/2606.18051 | 直接打开失败；https://www.alphaxiv.org/abs/2606.18051 作者摘要取得，非完整论文/代码 | skills-and-workflows V6 |
 | V6-MS https://arxiv.org/abs/2610.24723 | 直接打开失败；https://www.alphaxiv.org/abs/2610.24723 作者摘要取得，非完整论文/代码 | skills-and-workflows V6 |
+
+
+## 20261204-V7｜已登记材料的定向使用
+无新增生态扫描。A16/A18/D14固定原件及范围见artifact-cases V7。F01 https://github.com/anthropics/claude-code/issues/103851 （主帖前3800字符范围，open，更新2026-11-26），F02 https://github.com/anthropics/claude-code/issues/103909 （主帖前3800，open，更新2026-11-24），F03 https://github.com/anthropics/claude-code/issues/100813 （主帖前3800，open，更新2026-12-02）：报告者自述、版本和示例日志，非独立复现；不复制私有会话标识；其他F04–F08本轮未复核，保留缺口。专业判断归engineering-learning、skills-and-workflows与professional-applications V7。

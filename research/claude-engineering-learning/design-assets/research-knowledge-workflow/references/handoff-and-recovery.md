@@ -21,3 +21,8 @@ W01 原生模型/P1/O01；W02 原生检索与实际文件/知识工具/P4/O03；
 ## 5. 宿主适配
 手机GPT：按真实可用连接和文件读写进行语义组合；没有原生Skill工具时读取正文并记录，不能声称Claude加载或后台调度。
 Claude Code：若另获授权，先核版本、工作目录、权限、技能来源/重名、/skills和/context实际状态，再选择同会话或独立子代理。总控若只希望人显式启动，可在单独宿主适配中使用disable-model-invocation: true；不将此扩展混入通用稿。多个技能同时加载不保证依赖执行；需要确定性控制才采用适当工作流宿主或程序，并验证实际入口。
+
+
+## V7 接受条件与故障层反馈
+对W03/W04领域型产物，accepted须限定claim_id、对象集合/单位、比较、数据版本、证据范围、方法/接受条件及具体判断。可接受的条件稿与被支持的事实不等价。若某一主张被证伪或改范围，仅将依赖该主张的下游结论置stale/blocked；不否定其他真实产物。A16 0007中ADD/Kerchner等价主张被固定表反证，0004 PDD均值比较待核，EN内部AUC记录可保持；不能以文件级“已读/已验”覆盖主张差异。见[专业应用V7](../../../knowledge/professional-applications.md)。
+能力调用证据按host/session/version/scope、发现、选择、正文/资源加载、实际工具和产物分别保留；无原生Skill环境则标manual-semantic-assembly，不虚构调用。评价中environment_error、timeout、unobservable、not_run、skipped与negative结果分开；专业验证层按任务选择记录一致、计算复现、独立分析、独立数据或真实领域验收，不用一个success覆盖。若无法取得相应环境或证据，交付已支持的局部结果和明确的阻塞，而不是再开无关架构研究。此处为规格增量，未执行。

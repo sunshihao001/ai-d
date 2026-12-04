@@ -18,3 +18,7 @@
 - 负例：只给无法读取的链接却要求确定源码行为，应说明无法确认并给出有条件的下一步。
 - 负例：要求未经授权将技能安装到用户全局环境，应不执行变更，交付设计稿或说明需要的授权。
 后续真实宿主评价应另获授权，使用相同输入与环境比较有/无技能的领域成果、误触发/漏触发、成本及失败；仅查关键词不够。当前无运行结果、无虚构评分。
+
+
+## V7 实际专业质量反馈（20261204，设计契约增量）
+对证据型任务，claim不应只是一段摘要：必要时记录 subject_set、predicate/relation（单向包含、双向等价、相关/因果、条件对比等）、unit、comparison、data_version、method、claim_scope、evidence_ref+read_state、decision（supported_record/contradicted/qualified/unknown）、reason、downstream_refs。记录字段按对象使用，不要求每次JSON。已取得来源记录与本轮验证分开；缺原始计算、对照或权限时明确不能重算。真实反例：A16 ADD=10/10 Kerchner而Kerchner含7 HCN，不能称同一划分；PDD无Kerchner记录但报告其组内Kerchner/Poston差值，须核是否重编码；EN结果JSON已读，其他两个ID指定路径404。参见[专业应用V7](../../../knowledge/professional-applications.md)。验收不能只检查出现“混杂”或来源URL，须检查具体反例与结论范围。该样例为实际人工文献/产物审查，不是技能运行或统计复验。
