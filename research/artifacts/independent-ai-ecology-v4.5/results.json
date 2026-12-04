@@ -1,0 +1,232 @@
+{
+  "baseline": "6aea443daf9e3c7696478c3edd357626ad1d4019",
+  "source_ref": "fadec21b87e90ea92de9ae2d8e058737e62ff30d",
+  "source_blobs": {
+    "qwen_control": "b9da93c571e67147f6bdbdc49d5528691b1e14b6",
+    "qwen_section": "0dcb90466d557b59bc88de2566a171f13cd7c889",
+    "gemma_control": "79d33d658b3a2751b2d89018120d7b4c0b6f4316",
+    "gemma_section": "974ab4276b9bb1976fa4a0e73bf331b59e1d88c9",
+    "lint": "d4c31f513adc6852df995434c8703a617087ca62"
+  },
+  "scope": "Fixed public summaries read and recomputed in V8. Greedy common suites, uncompressed SFT control, not independent model evaluation. Python tests observed in local isolated excerpt; remote script extracted from pinned source and not independently rerun in Python.",
+  "flint": [
+    {
+      "family": "Qwen",
+      "suite": "GSM8K",
+      "n": 100,
+      "control": 0.62,
+      "section": 0.77,
+      "delta_pp": 15,
+      "control_tokens": 4402,
+      "section_tokens": 2585.7,
+      "token_change_pct": -41.26079054975011,
+      "control_loop": 0.25,
+      "section_loop": 0.11,
+      "control_truncated": 0.36,
+      "section_truncated": 0.22
+    },
+    {
+      "family": "Qwen",
+      "suite": "MATH-500",
+      "n": 100,
+      "control": 0.51,
+      "section": 0.53,
+      "delta_pp": 2,
+      "control_tokens": 5652.4,
+      "section_tokens": 5120.1,
+      "token_change_pct": -9.417238695067564,
+      "control_loop": 0.13,
+      "section_loop": 0.16,
+      "control_truncated": 0.49,
+      "section_truncated": 0.47
+    },
+    {
+      "family": "Qwen",
+      "suite": "HumanEval",
+      "n": 100,
+      "control": 0.66,
+      "section": 0.53,
+      "delta_pp": -13,
+      "control_tokens": 3500.3,
+      "section_tokens": 5046.8,
+      "token_change_pct": 44.18192726337742,
+      "control_loop": 0.08,
+      "section_loop": 0.16,
+      "control_truncated": 0.26,
+      "section_truncated": 0.43
+    },
+    {
+      "family": "Qwen",
+      "suite": "MBPP",
+      "n": 100,
+      "control": 0.56,
+      "section": 0.41,
+      "delta_pp": -15,
+      "control_tokens": 4374.3,
+      "section_tokens": 6090.1,
+      "token_change_pct": 39.22456164414878,
+      "control_loop": 0.22,
+      "section_loop": 0.32,
+      "control_truncated": 0.42,
+      "section_truncated": 0.59
+    },
+    {
+      "family": "Qwen",
+      "suite": "MMLU-Pro",
+      "n": 100,
+      "control": 0.54,
+      "section": 0.52,
+      "delta_pp": -2,
+      "control_tokens": 5174.2,
+      "section_tokens": 4426.6,
+      "token_change_pct": -14.448610413203966,
+      "control_loop": 0.07,
+      "section_loop": 0.14,
+      "control_truncated": 0.35,
+      "section_truncated": 0.35
+    },
+    {
+      "family": "Gemma",
+      "suite": "GSM8K",
+      "n": 100,
+      "control": 0.68,
+      "section": 0.86,
+      "delta_pp": 18,
+      "control_tokens": 2942,
+      "section_tokens": 1679.3,
+      "token_change_pct": -42.91978246091095,
+      "control_loop": 0.04,
+      "section_loop": 0.04,
+      "control_truncated": 0.3,
+      "section_truncated": 0.1
+    },
+    {
+      "family": "Gemma",
+      "suite": "MATH-500",
+      "n": 100,
+      "control": 0.6,
+      "section": 0.49,
+      "delta_pp": -11,
+      "control_tokens": 4231.3,
+      "section_tokens": 4882.5,
+      "token_change_pct": 15.390069245858239,
+      "control_loop": 0.03,
+      "section_loop": 0.19,
+      "control_truncated": 0.4,
+      "section_truncated": 0.51
+    }
+  ],
+  "qwen_equal_suite_mean_delta_pp": -2.6,
+  "comet": {
+    "classic_beta_040": {
+      "success": 71,
+      "n": 80,
+      "all80_success_indicator": 0,
+      "random5_all_success": 0.5415931919512865,
+      "task_group_all5_bounds_assuming_16_groups_5_each": [
+        7,
+        14
+      ]
+    },
+    "classic_039": {
+      "success": 76,
+      "n": 80,
+      "all80_success_indicator": 0,
+      "random5_all_success": 0.7685036482504837,
+      "task_group_all5_bounds_assuming_16_groups_5_each": [
+        12,
+        15
+      ]
+    },
+    "native_20260716": {
+      "strict": 46,
+      "total": 48,
+      "task_all3": 14,
+      "tasks": 16
+    },
+    "classic_20260705": {
+      "strict": 43,
+      "total": 48,
+      "task_all3": 12,
+      "tasks": 16
+    },
+    "joint_success_pairs": 41,
+    "token_reduction_pct": 76.78633680250458,
+    "cost_reduction_pct": 75.05686125852918,
+    "strict_delta_pp": 6.25
+  },
+  "python_checks": [
+    {
+      "name": "number_preserved",
+      "raw": "Use 30 days.",
+      "converted": "Use 30 days.",
+      "number_check": null,
+      "negation_check": null,
+      "pass_expected": true
+    },
+    {
+      "name": "number_missing",
+      "raw": "Use 30 days.",
+      "converted": "Use weeks.",
+      "number_check": "lost_numbers",
+      "negation_check": null,
+      "pass_expected": true
+    },
+    {
+      "name": "substring",
+      "raw": "Use 30 days.",
+      "converted": "Use 130 days.",
+      "number_check": null,
+      "negation_check": null,
+      "pass_expected": true
+    },
+    {
+      "name": "sign_flip",
+      "raw": "Change -5 degrees.",
+      "converted": "Change +5 degrees.",
+      "number_check": null,
+      "negation_check": null,
+      "pass_expected": true
+    },
+    {
+      "name": "unit_change",
+      "raw": "Wait 30 minutes.",
+      "converted": "Wait 30 seconds.",
+      "number_check": null,
+      "negation_check": null,
+      "pass_expected": true
+    },
+    {
+      "name": "binding_swap",
+      "raw": "A weighs 5 kg; B weighs 10 kg.",
+      "converted": "A weighs 10 kg; B weighs 5 kg.",
+      "number_check": null,
+      "negation_check": null,
+      "pass_expected": true
+    },
+    {
+      "name": "single_negation",
+      "raw": "The result is not verified.",
+      "converted": "The result is verified.",
+      "number_check": null,
+      "negation_check": null,
+      "pass_expected": true
+    },
+    {
+      "name": "negation_control",
+      "raw": "It is not ready. It is not checked.",
+      "converted": "It is ready and checked.",
+      "number_check": null,
+      "negation_check": "dropped_negation",
+      "pass_expected": true
+    },
+    {
+      "name": "negation_scope",
+      "raw": "A is not ready; B is ready.",
+      "converted": "A is ready; B is not ready.",
+      "number_check": null,
+      "negation_check": null,
+      "pass_expected": true
+    }
+  ]
+}
