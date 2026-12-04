@@ -1,0 +1,1251 @@
+{
+  "baseline": "cf46b66c54eb9901edef487f1b5ced5a58bc981c",
+  "main": "1a5142063656228158eff9a06c76a808f6732d4a",
+  "inputsSource": {
+    "population": "3b034330a76f6ab8f3171c4f34618d0a9ed14c5c",
+    "scenarios": "0897f4e81b7e10298e66f3e021b9dce43be6902e",
+    "table": "96f8f6176a1c45b34db9dfae0d24d206b6338f3d"
+  },
+  "scope": "Derived fixed-design flow feasibility and cell-level additive model estimability; not cost optimization, biomedical inference, or independent model experiment",
+  "population": 329260619,
+  "baselineReplay": {
+    "count": 19,
+    "maxAbsDiff": 1.1641532182693481e-10,
+    "cases": [
+      {
+        "design": "base",
+        "failed": [],
+        "unmet": 0,
+        "cutZones": [],
+        "cutFacilities": [],
+        "cutDemand": 0,
+        "cutCapacity": 0,
+        "archivedUnmet": 0,
+        "difference": 0
+      },
+      {
+        "design": "base",
+        "failed": [
+          "California"
+        ],
+        "unmet": 0,
+        "cutZones": [],
+        "cutFacilities": [],
+        "cutDemand": 0,
+        "cutCapacity": 0,
+        "archivedUnmet": 0,
+        "difference": 0
+      },
+      {
+        "design": "base",
+        "failed": [
+          "Colorado"
+        ],
+        "unmet": 0,
+        "cutZones": [],
+        "cutFacilities": [],
+        "cutDemand": 0,
+        "cutCapacity": 0,
+        "archivedUnmet": 0,
+        "difference": 0
+      },
+      {
+        "design": "base",
+        "failed": [
+          "Florida"
+        ],
+        "unmet": 0,
+        "cutZones": [],
+        "cutFacilities": [],
+        "cutDemand": 0,
+        "cutCapacity": 0,
+        "archivedUnmet": 0,
+        "difference": 0
+      },
+      {
+        "design": "base",
+        "failed": [
+          "Georgia"
+        ],
+        "unmet": 0,
+        "cutZones": [],
+        "cutFacilities": [],
+        "cutDemand": 0,
+        "cutCapacity": 0,
+        "archivedUnmet": 0,
+        "difference": 0
+      },
+      {
+        "design": "base",
+        "failed": [
+          "Illinois"
+        ],
+        "unmet": 0,
+        "cutZones": [],
+        "cutFacilities": [],
+        "cutDemand": 0,
+        "cutCapacity": 0,
+        "archivedUnmet": 0,
+        "difference": 0
+      },
+      {
+        "design": "base",
+        "failed": [
+          "New Jersey"
+        ],
+        "unmet": 4137.631169307744,
+        "cutZones": [
+          "Maine"
+        ],
+        "cutFacilities": [],
+        "cutDemand": 4137.631169307861,
+        "cutCapacity": 0,
+        "archivedUnmet": 4137.631169307861,
+        "difference": -1.1641532182693481e-10
+      },
+      {
+        "design": "base",
+        "failed": [
+          "Texas"
+        ],
+        "unmet": 0,
+        "cutZones": [],
+        "cutFacilities": [],
+        "cutDemand": 0,
+        "cutCapacity": 0,
+        "archivedUnmet": 0,
+        "difference": 0
+      },
+      {
+        "design": "base",
+        "failed": [
+          "Washington"
+        ],
+        "unmet": 0,
+        "cutZones": [],
+        "cutFacilities": [],
+        "cutDemand": 0,
+        "cutCapacity": 0,
+        "archivedUnmet": 0,
+        "difference": 0
+      },
+      {
+        "design": "resilient",
+        "failed": [],
+        "unmet": 0,
+        "cutZones": [],
+        "cutFacilities": [],
+        "cutDemand": 0,
+        "cutCapacity": 0,
+        "archivedUnmet": 0,
+        "difference": 0
+      },
+      {
+        "design": "resilient",
+        "failed": [
+          "California"
+        ],
+        "unmet": 0,
+        "cutZones": [],
+        "cutFacilities": [],
+        "cutDemand": 0,
+        "cutCapacity": 0,
+        "archivedUnmet": 0,
+        "difference": 0
+      },
+      {
+        "design": "resilient",
+        "failed": [
+          "Colorado"
+        ],
+        "unmet": 0,
+        "cutZones": [],
+        "cutFacilities": [],
+        "cutDemand": 0,
+        "cutCapacity": 0,
+        "archivedUnmet": 0,
+        "difference": 0
+      },
+      {
+        "design": "resilient",
+        "failed": [
+          "Florida"
+        ],
+        "unmet": 0,
+        "cutZones": [],
+        "cutFacilities": [],
+        "cutDemand": 0,
+        "cutCapacity": 0,
+        "archivedUnmet": 0,
+        "difference": 0
+      },
+      {
+        "design": "resilient",
+        "failed": [
+          "Georgia"
+        ],
+        "unmet": 0,
+        "cutZones": [],
+        "cutFacilities": [],
+        "cutDemand": 0,
+        "cutCapacity": 0,
+        "archivedUnmet": 0,
+        "difference": 0
+      },
+      {
+        "design": "resilient",
+        "failed": [
+          "Illinois"
+        ],
+        "unmet": 0,
+        "cutZones": [],
+        "cutFacilities": [],
+        "cutDemand": 0,
+        "cutCapacity": 0,
+        "archivedUnmet": 0,
+        "difference": 0
+      },
+      {
+        "design": "resilient",
+        "failed": [
+          "New Jersey"
+        ],
+        "unmet": 0,
+        "cutZones": [],
+        "cutFacilities": [],
+        "cutDemand": 0,
+        "cutCapacity": 0,
+        "archivedUnmet": 0,
+        "difference": 0
+      },
+      {
+        "design": "resilient",
+        "failed": [
+          "Ohio"
+        ],
+        "unmet": 0,
+        "cutZones": [],
+        "cutFacilities": [],
+        "cutDemand": 0,
+        "cutCapacity": 0,
+        "archivedUnmet": 0,
+        "difference": 0
+      },
+      {
+        "design": "resilient",
+        "failed": [
+          "Texas"
+        ],
+        "unmet": 0,
+        "cutZones": [],
+        "cutFacilities": [],
+        "cutDemand": 0,
+        "cutCapacity": 0,
+        "archivedUnmet": 0,
+        "difference": 0
+      },
+      {
+        "design": "resilient",
+        "failed": [
+          "Washington"
+        ],
+        "unmet": 0,
+        "cutZones": [],
+        "cutFacilities": [],
+        "cutDemand": 0,
+        "cutCapacity": 0,
+        "archivedUnmet": 0,
+        "difference": 0
+      }
+    ]
+  },
+  "dual": {
+    "summaries": [
+      {
+        "design": "base",
+        "count": 28,
+        "feasible": 18,
+        "worst": {
+          "design": "base",
+          "failed": [
+            "Florida",
+            "Georgia"
+          ],
+          "unmet": 65413.796115107136,
+          "cutZones": [
+            "Florida"
+          ],
+          "cutFacilities": [],
+          "cutDemand": 65413.79611510722,
+          "cutCapacity": 0
+        }
+      },
+      {
+        "design": "resilient",
+        "count": 36,
+        "feasible": 33,
+        "worst": {
+          "design": "resilient",
+          "failed": [
+            "California",
+            "Washington"
+          ],
+          "unmet": 36270.77248494129,
+          "cutZones": [
+            "Oregon",
+            "Washington"
+          ],
+          "cutFacilities": [],
+          "cutDemand": 36270.77248494148,
+          "cutCapacity": 0
+        }
+      }
+    ],
+    "cases": [
+      {
+        "design": "base",
+        "failed": [
+          "California",
+          "Colorado"
+        ],
+        "unmet": 0,
+        "cutZones": [],
+        "cutFacilities": [],
+        "cutDemand": 0,
+        "cutCapacity": 0
+      },
+      {
+        "design": "base",
+        "failed": [
+          "California",
+          "Florida"
+        ],
+        "unmet": 0,
+        "cutZones": [],
+        "cutFacilities": [],
+        "cutDemand": 0,
+        "cutCapacity": 0
+      },
+      {
+        "design": "base",
+        "failed": [
+          "California",
+          "Georgia"
+        ],
+        "unmet": 0,
+        "cutZones": [],
+        "cutFacilities": [],
+        "cutDemand": 0,
+        "cutCapacity": 0
+      },
+      {
+        "design": "base",
+        "failed": [
+          "California",
+          "Illinois"
+        ],
+        "unmet": 0,
+        "cutZones": [],
+        "cutFacilities": [],
+        "cutDemand": 0,
+        "cutCapacity": 0
+      },
+      {
+        "design": "base",
+        "failed": [
+          "California",
+          "New Jersey"
+        ],
+        "unmet": 4137.631169307628,
+        "cutZones": [
+          "Maine"
+        ],
+        "cutFacilities": [],
+        "cutDemand": 4137.631169307861,
+        "cutCapacity": 0
+      },
+      {
+        "design": "base",
+        "failed": [
+          "California",
+          "Texas"
+        ],
+        "unmet": 0,
+        "cutZones": [],
+        "cutFacilities": [],
+        "cutDemand": 0,
+        "cutCapacity": 0
+      },
+      {
+        "design": "base",
+        "failed": [
+          "California",
+          "Washington"
+        ],
+        "unmet": 36270.77248494129,
+        "cutZones": [
+          "Oregon",
+          "Washington"
+        ],
+        "cutFacilities": [],
+        "cutDemand": 36270.77248494148,
+        "cutCapacity": 0
+      },
+      {
+        "design": "base",
+        "failed": [
+          "Colorado",
+          "Florida"
+        ],
+        "unmet": 0,
+        "cutZones": [],
+        "cutFacilities": [],
+        "cutDemand": 0,
+        "cutCapacity": 0
+      },
+      {
+        "design": "base",
+        "failed": [
+          "Colorado",
+          "Georgia"
+        ],
+        "unmet": 0,
+        "cutZones": [],
+        "cutFacilities": [],
+        "cutDemand": 0,
+        "cutCapacity": 0
+      },
+      {
+        "design": "base",
+        "failed": [
+          "Colorado",
+          "Illinois"
+        ],
+        "unmet": 19697.43001667608,
+        "cutZones": [
+          "Minnesota",
+          "North Dakota"
+        ],
+        "cutFacilities": [],
+        "cutDemand": 19697.43001667624,
+        "cutCapacity": 0
+      },
+      {
+        "design": "base",
+        "failed": [
+          "Colorado",
+          "New Jersey"
+        ],
+        "unmet": 4137.631169307744,
+        "cutZones": [
+          "Maine"
+        ],
+        "cutFacilities": [],
+        "cutDemand": 4137.631169307861,
+        "cutCapacity": 0
+      },
+      {
+        "design": "base",
+        "failed": [
+          "Colorado",
+          "Texas"
+        ],
+        "unmet": 0,
+        "cutZones": [],
+        "cutFacilities": [],
+        "cutDemand": 0,
+        "cutCapacity": 0
+      },
+      {
+        "design": "base",
+        "failed": [
+          "Colorado",
+          "Washington"
+        ],
+        "unmet": 0,
+        "cutZones": [],
+        "cutFacilities": [],
+        "cutDemand": 0,
+        "cutCapacity": 0
+      },
+      {
+        "design": "base",
+        "failed": [
+          "Florida",
+          "Georgia"
+        ],
+        "unmet": 65413.796115107136,
+        "cutZones": [
+          "Florida"
+        ],
+        "cutFacilities": [],
+        "cutDemand": 65413.79611510722,
+        "cutCapacity": 0
+      },
+      {
+        "design": "base",
+        "failed": [
+          "Florida",
+          "Illinois"
+        ],
+        "unmet": 0,
+        "cutZones": [],
+        "cutFacilities": [],
+        "cutDemand": 0,
+        "cutCapacity": 0
+      },
+      {
+        "design": "base",
+        "failed": [
+          "Florida",
+          "New Jersey"
+        ],
+        "unmet": 4137.631169307744,
+        "cutZones": [
+          "Maine"
+        ],
+        "cutFacilities": [],
+        "cutDemand": 4137.631169307861,
+        "cutCapacity": 0
+      },
+      {
+        "design": "base",
+        "failed": [
+          "Florida",
+          "Texas"
+        ],
+        "unmet": 0,
+        "cutZones": [],
+        "cutFacilities": [],
+        "cutDemand": 0,
+        "cutCapacity": 0
+      },
+      {
+        "design": "base",
+        "failed": [
+          "Florida",
+          "Washington"
+        ],
+        "unmet": 0,
+        "cutZones": [],
+        "cutFacilities": [],
+        "cutDemand": 0,
+        "cutCapacity": 0
+      },
+      {
+        "design": "base",
+        "failed": [
+          "Georgia",
+          "Illinois"
+        ],
+        "unmet": 0,
+        "cutZones": [],
+        "cutFacilities": [],
+        "cutDemand": 0,
+        "cutCapacity": 0
+      },
+      {
+        "design": "base",
+        "failed": [
+          "Georgia",
+          "New Jersey"
+        ],
+        "unmet": 4137.631169307744,
+        "cutZones": [
+          "Maine"
+        ],
+        "cutFacilities": [],
+        "cutDemand": 4137.631169307861,
+        "cutCapacity": 0
+      },
+      {
+        "design": "base",
+        "failed": [
+          "Georgia",
+          "Texas"
+        ],
+        "unmet": 0,
+        "cutZones": [],
+        "cutFacilities": [],
+        "cutDemand": 0,
+        "cutCapacity": 0
+      },
+      {
+        "design": "base",
+        "failed": [
+          "Georgia",
+          "Washington"
+        ],
+        "unmet": 0,
+        "cutZones": [],
+        "cutFacilities": [],
+        "cutDemand": 0,
+        "cutCapacity": 0
+      },
+      {
+        "design": "base",
+        "failed": [
+          "Illinois",
+          "New Jersey"
+        ],
+        "unmet": 10274.42944824195,
+        "cutZones": [
+          "Maine",
+          "New Hampshire",
+          "Vermont"
+        ],
+        "cutFacilities": [],
+        "cutDemand": 10274.429448242032,
+        "cutCapacity": 0
+      },
+      {
+        "design": "base",
+        "failed": [
+          "Illinois",
+          "Texas"
+        ],
+        "unmet": 0,
+        "cutZones": [],
+        "cutFacilities": [],
+        "cutDemand": 0,
+        "cutCapacity": 0
+      },
+      {
+        "design": "base",
+        "failed": [
+          "Illinois",
+          "Washington"
+        ],
+        "unmet": 0,
+        "cutZones": [],
+        "cutFacilities": [],
+        "cutDemand": 0,
+        "cutCapacity": 0
+      },
+      {
+        "design": "base",
+        "failed": [
+          "New Jersey",
+          "Texas"
+        ],
+        "unmet": 4137.631169307744,
+        "cutZones": [
+          "Maine"
+        ],
+        "cutFacilities": [],
+        "cutDemand": 4137.631169307861,
+        "cutCapacity": 0
+      },
+      {
+        "design": "base",
+        "failed": [
+          "New Jersey",
+          "Washington"
+        ],
+        "unmet": 4137.631169307744,
+        "cutZones": [
+          "Maine"
+        ],
+        "cutFacilities": [],
+        "cutDemand": 4137.631169307861,
+        "cutCapacity": 0
+      },
+      {
+        "design": "base",
+        "failed": [
+          "Texas",
+          "Washington"
+        ],
+        "unmet": 0,
+        "cutZones": [],
+        "cutFacilities": [],
+        "cutDemand": 0,
+        "cutCapacity": 0
+      },
+      {
+        "design": "resilient",
+        "failed": [
+          "California",
+          "Colorado"
+        ],
+        "unmet": 0,
+        "cutZones": [],
+        "cutFacilities": [],
+        "cutDemand": 0,
+        "cutCapacity": 0
+      },
+      {
+        "design": "resilient",
+        "failed": [
+          "California",
+          "Florida"
+        ],
+        "unmet": 0,
+        "cutZones": [],
+        "cutFacilities": [],
+        "cutDemand": 0,
+        "cutCapacity": 0
+      },
+      {
+        "design": "resilient",
+        "failed": [
+          "California",
+          "Georgia"
+        ],
+        "unmet": 0,
+        "cutZones": [],
+        "cutFacilities": [],
+        "cutDemand": 0,
+        "cutCapacity": 0
+      },
+      {
+        "design": "resilient",
+        "failed": [
+          "California",
+          "Illinois"
+        ],
+        "unmet": 0,
+        "cutZones": [],
+        "cutFacilities": [],
+        "cutDemand": 0,
+        "cutCapacity": 0
+      },
+      {
+        "design": "resilient",
+        "failed": [
+          "California",
+          "New Jersey"
+        ],
+        "unmet": 0,
+        "cutZones": [],
+        "cutFacilities": [],
+        "cutDemand": 0,
+        "cutCapacity": 0
+      },
+      {
+        "design": "resilient",
+        "failed": [
+          "California",
+          "Texas"
+        ],
+        "unmet": 0,
+        "cutZones": [],
+        "cutFacilities": [],
+        "cutDemand": 0,
+        "cutCapacity": 0
+      },
+      {
+        "design": "resilient",
+        "failed": [
+          "California",
+          "Washington"
+        ],
+        "unmet": 36270.77248494129,
+        "cutZones": [
+          "Oregon",
+          "Washington"
+        ],
+        "cutFacilities": [],
+        "cutDemand": 36270.77248494148,
+        "cutCapacity": 0
+      },
+      {
+        "design": "resilient",
+        "failed": [
+          "California",
+          "Ohio"
+        ],
+        "unmet": 0,
+        "cutZones": [],
+        "cutFacilities": [],
+        "cutDemand": 0,
+        "cutCapacity": 0
+      },
+      {
+        "design": "resilient",
+        "failed": [
+          "Colorado",
+          "Florida"
+        ],
+        "unmet": 0,
+        "cutZones": [],
+        "cutFacilities": [],
+        "cutDemand": 0,
+        "cutCapacity": 0
+      },
+      {
+        "design": "resilient",
+        "failed": [
+          "Colorado",
+          "Georgia"
+        ],
+        "unmet": 0,
+        "cutZones": [],
+        "cutFacilities": [],
+        "cutDemand": 0,
+        "cutCapacity": 0
+      },
+      {
+        "design": "resilient",
+        "failed": [
+          "Colorado",
+          "Illinois"
+        ],
+        "unmet": 2366.192478062352,
+        "cutZones": [
+          "North Dakota"
+        ],
+        "cutFacilities": [],
+        "cutDemand": 2366.192478062492,
+        "cutCapacity": 0
+      },
+      {
+        "design": "resilient",
+        "failed": [
+          "Colorado",
+          "New Jersey"
+        ],
+        "unmet": 0,
+        "cutZones": [],
+        "cutFacilities": [],
+        "cutDemand": 0,
+        "cutCapacity": 0
+      },
+      {
+        "design": "resilient",
+        "failed": [
+          "Colorado",
+          "Texas"
+        ],
+        "unmet": 0,
+        "cutZones": [],
+        "cutFacilities": [],
+        "cutDemand": 0,
+        "cutCapacity": 0
+      },
+      {
+        "design": "resilient",
+        "failed": [
+          "Colorado",
+          "Washington"
+        ],
+        "unmet": 0,
+        "cutZones": [],
+        "cutFacilities": [],
+        "cutDemand": 0,
+        "cutCapacity": 0
+      },
+      {
+        "design": "resilient",
+        "failed": [
+          "Colorado",
+          "Ohio"
+        ],
+        "unmet": 0,
+        "cutZones": [],
+        "cutFacilities": [],
+        "cutDemand": 0,
+        "cutCapacity": 0
+      },
+      {
+        "design": "resilient",
+        "failed": [
+          "Florida",
+          "Georgia"
+        ],
+        "unmet": 0,
+        "cutZones": [],
+        "cutFacilities": [],
+        "cutDemand": 0,
+        "cutCapacity": 0
+      },
+      {
+        "design": "resilient",
+        "failed": [
+          "Florida",
+          "Illinois"
+        ],
+        "unmet": 0,
+        "cutZones": [],
+        "cutFacilities": [],
+        "cutDemand": 0,
+        "cutCapacity": 0
+      },
+      {
+        "design": "resilient",
+        "failed": [
+          "Florida",
+          "New Jersey"
+        ],
+        "unmet": 0,
+        "cutZones": [],
+        "cutFacilities": [],
+        "cutDemand": 0,
+        "cutCapacity": 0
+      },
+      {
+        "design": "resilient",
+        "failed": [
+          "Florida",
+          "Texas"
+        ],
+        "unmet": 0,
+        "cutZones": [],
+        "cutFacilities": [],
+        "cutDemand": 0,
+        "cutCapacity": 0
+      },
+      {
+        "design": "resilient",
+        "failed": [
+          "Florida",
+          "Washington"
+        ],
+        "unmet": 0,
+        "cutZones": [],
+        "cutFacilities": [],
+        "cutDemand": 0,
+        "cutCapacity": 0
+      },
+      {
+        "design": "resilient",
+        "failed": [
+          "Florida",
+          "Ohio"
+        ],
+        "unmet": 0,
+        "cutZones": [],
+        "cutFacilities": [],
+        "cutDemand": 0,
+        "cutCapacity": 0
+      },
+      {
+        "design": "resilient",
+        "failed": [
+          "Georgia",
+          "Illinois"
+        ],
+        "unmet": 0,
+        "cutZones": [],
+        "cutFacilities": [],
+        "cutDemand": 0,
+        "cutCapacity": 0
+      },
+      {
+        "design": "resilient",
+        "failed": [
+          "Georgia",
+          "New Jersey"
+        ],
+        "unmet": 0,
+        "cutZones": [],
+        "cutFacilities": [],
+        "cutDemand": 0,
+        "cutCapacity": 0
+      },
+      {
+        "design": "resilient",
+        "failed": [
+          "Georgia",
+          "Texas"
+        ],
+        "unmet": 0,
+        "cutZones": [],
+        "cutFacilities": [],
+        "cutDemand": 0,
+        "cutCapacity": 0
+      },
+      {
+        "design": "resilient",
+        "failed": [
+          "Georgia",
+          "Washington"
+        ],
+        "unmet": 0,
+        "cutZones": [],
+        "cutFacilities": [],
+        "cutDemand": 0,
+        "cutCapacity": 0
+      },
+      {
+        "design": "resilient",
+        "failed": [
+          "Georgia",
+          "Ohio"
+        ],
+        "unmet": 0,
+        "cutZones": [],
+        "cutFacilities": [],
+        "cutDemand": 0,
+        "cutCapacity": 0
+      },
+      {
+        "design": "resilient",
+        "failed": [
+          "Illinois",
+          "New Jersey"
+        ],
+        "unmet": 0,
+        "cutZones": [],
+        "cutFacilities": [],
+        "cutDemand": 0,
+        "cutCapacity": 0
+      },
+      {
+        "design": "resilient",
+        "failed": [
+          "Illinois",
+          "Texas"
+        ],
+        "unmet": 0,
+        "cutZones": [],
+        "cutFacilities": [],
+        "cutDemand": 0,
+        "cutCapacity": 0
+      },
+      {
+        "design": "resilient",
+        "failed": [
+          "Illinois",
+          "Washington"
+        ],
+        "unmet": 0,
+        "cutZones": [],
+        "cutFacilities": [],
+        "cutDemand": 0,
+        "cutCapacity": 0
+      },
+      {
+        "design": "resilient",
+        "failed": [
+          "Illinois",
+          "Ohio"
+        ],
+        "unmet": 0,
+        "cutZones": [],
+        "cutFacilities": [],
+        "cutDemand": 0,
+        "cutCapacity": 0
+      },
+      {
+        "design": "resilient",
+        "failed": [
+          "New Jersey",
+          "Texas"
+        ],
+        "unmet": 0,
+        "cutZones": [],
+        "cutFacilities": [],
+        "cutDemand": 0,
+        "cutCapacity": 0
+      },
+      {
+        "design": "resilient",
+        "failed": [
+          "New Jersey",
+          "Washington"
+        ],
+        "unmet": 0,
+        "cutZones": [],
+        "cutFacilities": [],
+        "cutDemand": 0,
+        "cutCapacity": 0
+      },
+      {
+        "design": "resilient",
+        "failed": [
+          "New Jersey",
+          "Ohio"
+        ],
+        "unmet": 4137.631169307744,
+        "cutZones": [
+          "Maine"
+        ],
+        "cutFacilities": [],
+        "cutDemand": 4137.631169307861,
+        "cutCapacity": 0
+      },
+      {
+        "design": "resilient",
+        "failed": [
+          "Texas",
+          "Washington"
+        ],
+        "unmet": 0,
+        "cutZones": [],
+        "cutFacilities": [],
+        "cutDemand": 0,
+        "cutCapacity": 0
+      },
+      {
+        "design": "resilient",
+        "failed": [
+          "Texas",
+          "Ohio"
+        ],
+        "unmet": 0,
+        "cutZones": [],
+        "cutFacilities": [],
+        "cutDemand": 0,
+        "cutCapacity": 0
+      },
+      {
+        "design": "resilient",
+        "failed": [
+          "Washington",
+          "Ohio"
+        ],
+        "unmet": 0,
+        "cutZones": [],
+        "cutFacilities": [],
+        "cutDemand": 0,
+        "cutCapacity": 0
+      }
+    ]
+  },
+  "statistics": {
+    "groups": [
+      "ADD",
+      "HCN",
+      "PDCN",
+      "PDD"
+    ],
+    "cohorts": [
+      "ADRC/PUC",
+      "Kerchner",
+      "PUC only",
+      "Poston"
+    ],
+    "counts": [
+      [
+        0,
+        10,
+        0,
+        0
+      ],
+      [
+        0,
+        7,
+        0,
+        3
+      ],
+      [
+        0,
+        0,
+        0,
+        10
+      ],
+      [
+        2,
+        0,
+        1,
+        7
+      ]
+    ],
+    "full": {
+      "rank": 7,
+      "n": 40,
+      "cells": 7,
+      "interactionExtraDf": 0,
+      "contrasts": [
+        {
+          "contrast": [
+            "ADD",
+            "HCN"
+          ],
+          "estimable": true
+        },
+        {
+          "contrast": [
+            "ADD",
+            "PDCN"
+          ],
+          "estimable": true
+        },
+        {
+          "contrast": [
+            "ADD",
+            "PDD"
+          ],
+          "estimable": true
+        },
+        {
+          "contrast": [
+            "HCN",
+            "PDCN"
+          ],
+          "estimable": true
+        },
+        {
+          "contrast": [
+            "HCN",
+            "PDD"
+          ],
+          "estimable": true
+        },
+        {
+          "contrast": [
+            "PDCN",
+            "PDD"
+          ],
+          "estimable": true
+        }
+      ]
+    },
+    "removedBridge": {
+      "group": "HCN",
+      "cohort": "Poston",
+      "n": 3,
+      "result": {
+        "rank": 6,
+        "n": 37,
+        "cells": 6,
+        "interactionExtraDf": 0,
+        "contrasts": [
+          {
+            "contrast": [
+              "ADD",
+              "HCN"
+            ],
+            "estimable": true
+          },
+          {
+            "contrast": [
+              "ADD",
+              "PDCN"
+            ],
+            "estimable": false
+          },
+          {
+            "contrast": [
+              "ADD",
+              "PDD"
+            ],
+            "estimable": false
+          },
+          {
+            "contrast": [
+              "HCN",
+              "PDCN"
+            ],
+            "estimable": false
+          },
+          {
+            "contrast": [
+              "HCN",
+              "PDD"
+            ],
+            "estimable": false
+          },
+          {
+            "contrast": [
+              "PDCN",
+              "PDD"
+            ],
+            "estimable": true
+          }
+        ]
+      }
+    }
+  }
+}
