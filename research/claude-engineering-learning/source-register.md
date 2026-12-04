@@ -489,3 +489,7 @@ F04 https://github.com/anthropics/claude-code/issues/95105 open，更新2026-11-
 
 ## 20261204 KR-01｜专业研究的知识发现、综合与解释
 本批实际来源与读段、固定版本和证据层级统一见[KR-01 §7](knowledge/knowledge-research-kr01.md#7-原件和读取范围) S1–S9；S1追踪参数版及S3重定向不作为独有证据。当前定向补充，不进行完整系统综述或社区生态重扫。文献摘要/简报及原件选段的覆盖边界在正文标记。
+
+
+## 20261204 KR-02｜史料批判与专业推理原件
+具体S1–S10实际URL、取得范围、版本/出版日、依赖关系和访问边界见[KR-02 §8](knowledge/professional-reasoning-kr02.md#8-来源登记与实际阅读边界)。CASTEMO论文及数据说明同一研究，DISSINET指南/归属/历史属同一项目，Pepinsky原文是指南的明确上游，不重复计独立实证。XLSX下载不可读，PDF截图失败，未复现或运行Claude。Anthropic 2026-10-27仅取得机构研究网页，论文PDF未核。
