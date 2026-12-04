@@ -1,0 +1,57 @@
+{
+  "scope": "Actual V8 execution of Pi collectEntriesForBranchSummary after removing TypeScript annotations only; read actual GitHub commit lists and used first-parent single-parent segments as a session-shaped adapter. Not Pi installation, arbitrary Git DAG merge-base implementation, automatic cross-session consumption, or independent model evaluation.",
+  "source": {
+    "url": "https://github.com/earendil-works/pi/blob/41ceb4da736e18d7df8b5c0eef7479a23b2cd629/packages/coding-agent/src/core/compaction/branch-summarization.ts",
+    "blob": "698a0962354ffdbee6bf4831d1b45ddfde7c01d3",
+    "function": "collectEntriesForBranchSummary"
+  },
+  "main": "526653af68cd5aaf966b38250ec5eede97baea1f",
+  "candidate": "788648df6a231c86fa28bfff0e32b9e5ac3d74a1",
+  "commonAncestor": "f3ae77f7cccf2582721b81327f3a278b060ac63b",
+  "candidateChronological": [
+    "80e87f3b35103c23395eff4287da7b8908a8ba50",
+    "38473603c978e11d9b19efccd6cb9c52563377b1",
+    "eeb7c342388b579d78f1aed27847fcbb27a18d43",
+    "788648df6a231c86fa28bfff0e32b9e5ac3d74a1"
+  ],
+  "mainChronological": [
+    "7243f7970a15c49faa3eb112c9f6b804a8098fc4",
+    "b886450487dbd6f9e00edbd23d3891cc31788fc6",
+    "b46fafe526dfa52483efb8d8cd09bcbc05ed3205",
+    "6aea443daf9e3c7696478c3edd357626ad1d4019",
+    "526653af68cd5aaf966b38250ec5eede97baea1f"
+  ],
+  "checks": {
+    "common": true,
+    "oldCount": true,
+    "newCount": true,
+    "linear": true,
+    "noOverlap": true,
+    "self": true
+  },
+  "candidateFile": {
+    "url": "https://github.com/sunshihao001/ai-d/blob/788648df6a231c86fa28bfff0e32b9e5ac3d74a1/research/open-development/C/2026-12-04-feed-data-audit-and-professional-transfer.md",
+    "blob": "07b5907431e19efc2c21c66a7e3f297f5700debd",
+    "objects": [
+      {
+        "name": "商品数据源审查",
+        "headings": [
+          "外部专业原件与真实市场证据",
+          "实际交付：25行完整CSV字段审查",
+          "专业知识如何参与真实劳动",
+          "生成性认识与经济候选"
+        ],
+        "status": "actual archived candidate text; not re-executed this round"
+      },
+      {
+        "name": "GPT数学与训练学习",
+        "headings": [
+          "人とAI professional learning (Chinese heading: 人与AI专业学习的实际转化)",
+          "2026-12-04｜同轮学习原件恢复与独立数学复算（更新前述临时阻塞）"
+        ],
+        "status": "actual archived candidate text; not re-executed this round"
+      }
+    ]
+  },
+  "changes": "Read-only on candidate branch; links and conditions absorbed into main knowledge/index, no merge, no repeated candidate experiments."
+}

@@ -181,3 +181,6 @@ PR4起点8fb8f5edadf86ceeb31300ac6f526190e5e51a4c（206文件）；PR5固定079a
 
 ### 2026-12-04｜全球独立AI实验生态、深层认知蒸馏与模型行为突破 V4.5（人工专项）
 实际main基线 6aea443daf9e3c7696478c3edd357626ad1d4019。V4.3账户文件SHA256实核一致。英文/中文/日文/俄文多轮研究，Flint固定fadec21b87e90ea92de9ae2d8e058737e62ff30d原件与论坛回复、Persona竞争讨论、Comet真实报告与评分语义、日俄实践。实际Python两函数9例通过预期（6例语义变化未拒绝），V8复算4个固定汇总的共同基准和Comet指标界限；[专业正本](../knowledge/2026-11-27-professional-knowledge-and-leverage.md#2026-12-04-独立实验生态与条件性能力释放-v45)、[结果](../research/artifacts/independent-ai-ecology-v4.5/results.json)、[复现脚本](../research/artifacts/independent-ai-ecology-v4.5/repro.py)。保留旧主张与原流程，未跑模型、GPU训练或独立A/B，未改账户、调度或其他分支；部分全文/私有逐项数据不可取。优先改专业知识与实际工作条件，非继续加全局指令。
+
+### 2026-12-05｜独立智能实验生态、认知能力蒸馏与强模型自主工作 V4.6（人工专项）
+实际main基线 526653af68cd5aaf966b38250ec5eede97baea1f，实读Comet/Pi/sugitani固定源码与Skills、原作者及论坛实践、非传统行为研究。实际Pi分支提取函数去类型后V8运行于两条真实单父GitHub链，6/6检查；恢复共享候选 788648df6a231c86fa28bfff0e32b9e5ac3d74a1 的商品数据预审与独立GPT数学学习两对象并在现有INDEX登记固定访问坐标。[正本](../knowledge/2026-11-27-professional-knowledge-and-leverage.md#2026-12-05-强模型自主工作与条件性专业能力继承-v46)、[实际结果](../research/artifacts/independent-ai-ecology-v4.6/branch-handoff-results.json)。未重复运行候选原始业务实验、未安装宿主、未独立模型测试；保留V4.3账户候选及调度，未改变其他分支，不批量合并。不宣称已验证定时任务相互消费。

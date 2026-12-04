@@ -162,3 +162,7 @@
 **V4.3｜蒸馏破甲的机制迁移与专业关键词**：[专业正本](2026-11-27-professional-knowledge-and-leverage.md#2026-12-04-蒸馏破甲的机制迁移与专业关键词-v43)（K-EXPERT/K-UNKNOWN/K-PROMPT/K-SEARCH/K-CAP/K-EVAL）；[公开专业案例](../cases/2026-12-04-dual-cognitive-anchors-rate-decomposition.md)与[复算](../research/artifacts/dual-cognitive-anchors-v4.3/results.json)。按实际问题绑定对象、结构、变量及求解程序，区分跨域发现、映射与适用选择；描述分解不等于因果归因。
 
 **V4.5｜独立实验生态与条件性能力释放**：[专业正本](2026-11-27-professional-knowledge-and-leverage.md#2026-12-04-独立实验生态与条件性能力释放-v45)（K-EXPERT/K-CAP/K-UNKNOWN/K-PROMPT/K-EVAL/K-RUNTIME）。按真实任务区分语义保留、训练/上下文条件、能力与可靠性、强模型自主方法及真实工作契约；Flint固定源码与结果实查、Comet口径复算和Python反例见[实际证据](../research/artifacts/independent-ai-ecology-v4.5/results.json)。不固定流程或角色，不改账户。
+
+**V4.6｜强模型自主工作与条件性能力继承**：[专业正本](2026-11-27-professional-knowledge-and-leverage.md#2026-12-05-强模型自主工作与条件性专业能力继承-v46)、[实际分支接力](../research/artifacts/independent-ai-ecology-v4.6/branch-handoff-results.json)。Comet最新11月减重、Pi源级Skill/分支机制、sugitani事件监督及独立使用者竞争认识；K-CAP/K-RUNTIME/K-CONT/K-EVAL/K-EXPERT/K-UNKNOWN。实际恢复共享候选的两个独立对象（均为候选原件，非批量归并）：
+- **电商商品数据源预审**：[固定正文](https://github.com/sunshihao001/ai-d/blob/788648df6a231c86fa28bfff0e32b9e5ac3d74a1/research/open-development/C/2026-12-04-feed-data-audit-and-professional-transfer.md)中“实际交付：25行完整CSV字段审查”及经济候选段，K-DATA/K-REAL/K-EXPERT；父子/变体/来源字段、真实店铺待证条件；未实际上传或验证收入。
+- **GPT模型与LM Head学习**：[同一固定正文](https://github.com/sunshihao001/ai-d/blob/788648df6a231c86fa28bfff0e32b9e5ac3d74a1/research/open-development/C/2026-12-04-feed-data-audit-and-professional-transfer.md)末尾“同轮学习原件恢复与独立数学复算”，K-LEARN；姜岳Day08/09、交叉熵梯度、固定h局部实验，非完整训练。按对象选择原件，不因文件标题遗漏。
