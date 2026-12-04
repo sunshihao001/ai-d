@@ -421,3 +421,16 @@ C101-00/05/06/07 2026-12-03 Anthropic Claude Academy 官方课程（许可未核
 | D05 [Claude Code Skills](https://code.claude.com/docs/en/skills) | 官方文档，2026-12-04实际返回开头功能说明选段；非全页核验 | engineering-learning V5 |
 | D14 / A09 | 固定源码定向回读，具体blob/范围见artifact-cases V5 | skills-and-workflows V5 |
 | V5-SPEC [Agent Skills Specification](https://agentskills.io/specification) | 公开通用规范，2026-12-04读取目录、字段、资源、渐进披露与验证；未运行参考校验器 | engineering-learning V5、技能设计稿 |
+
+
+## 20261204-V6｜定向机制复核（不扩张生态搜索）
+| 来源 | 实际材料与状态 | 知识归属 |
+|---|---|---|
+| D05 https://code.claude.com/docs/en/skills | 官方公开文档选段；发现、同名、调用、生命周期、预批准、多技能展开与诊断 | engineering-learning V6 |
+| D07 https://code.claude.com/docs/en/memory | 官方公开选段；指令拼接/AGENTS、auto memory | engineering-learning V6 |
+| D42 https://code.claude.com/docs/en/sub-agents | 官方公开选段；预加载、委托与初始上下文 | engineering-learning V6 |
+| https://code.claude.com/docs/en/how-claude-code-works | 官方公开选段；模型/工具/宿主循环 | engineering-learning V6 |
+| Template Bridge | 既有固定源码三个完整文件回读 | artifact-cases V6 |
+| V6-SPEX https://github.com/ScaleML/AgentSPEX | 固定源码db99b7b及实际范围见artifact-cases；未运行 | engineering-learning / skills-and-workflows V6 |
+| V6-SW https://arxiv.org/abs/2606.18051 | 直接打开失败；https://www.alphaxiv.org/abs/2606.18051 作者摘要取得，非完整论文/代码 | skills-and-workflows V6 |
+| V6-MS https://arxiv.org/abs/2610.24723 | 直接打开失败；https://www.alphaxiv.org/abs/2610.24723 作者摘要取得，非完整论文/代码 | skills-and-workflows V6 |

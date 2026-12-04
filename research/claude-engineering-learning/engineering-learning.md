@@ -90,3 +90,14 @@ C101-04与D03现行文档89–150行：agentic harness围绕模型提供工具�
 ## 20261204-V5｜通用Skill规范与Claude Code宿主差异
 本轮实际读取 [Agent Skills Specification](https://agentskills.io/specification) 公开正文（目录、frontmatter、资源、渐进披露、校验）及 [Claude Code Skills](https://code.claude.com/docs/en/skills) 开头与功能说明（本轮非全页深读）。通用标准要求目录名与name一致、name/description非空；正文可按任务组织，引用使用技能根目录相对路径。compatibility仅在特定环境要求时提供；allowed-tools为实验性字段，宿主支持不同，不能据此推定权限。Claude Code文档说明支持显式斜杠调用、自动选择、扩展调用控制、子代理及动态上下文；具体路径、版本、同步行为与权限须目标环境确认。本轮设计稿位于design-assets而非.claude/skills，不声称能被发现。
 D14固定quick_validate.py全文实际复核：检查YAML及部分格式；name/description存在但为空时其if分支不执行，且未检查name与父目录一致，故不能等同完整规范检查。正文加载与调用、工具权限、实际任务效果是独立条件。官方规范推荐的skills-ref验证、历史quick_validate、真实宿主运行分别评价不同事项；本轮均未执行，只有设计字段/目录/引用及Git内容静态核对。设计稿详见技能正本V5。
+
+
+## 20261204-V6｜Claude Code上下文加载、技能作用域与执行恢复的工程知识
+实际读官方 Skills（208–219、238–258、504–544、603–626、807–830等可见选段）、Memory（138–202、223–232、364–410、461–491等）、Subagents（297–305、533–548、859–868等）及How Claude Code works（94–120）。为2026-12-04公开文档行为，非已安装版本核验。
+- 发现/名称解析：个人目录、项目/嵌套目录、插件、额外目录及账号同步有不同作用域；同名enterprise/personal/project按该顺序优先（非一般“项目覆盖全局”），插件有命名空间；额外目录与同步名称另有规则。个人本机技能不自动等于云端可用。目录存在、被发现、进入名称清单与描述实际进入上下文均不同；描述清单有预算，可能删除低使用频率描述。/skills、/context、/doctor及debug日志可帮助查证（未来真实宿主；未运行）。
+- 调用/生命周期：默认自动选择及显式调用均可；disable-model-invocation: true禁止自行调用且描述不预注入；user-invocable:false仅模型选择。已加载正文延续于会话，不会每轮重读磁盘；变更后需按真实调用核对。压缩后可能只重新附加最近调用的部分内容，旧技能可能丢失；重要持续约束不能依赖“曾经读过”。allowed-tools在Claude Code当前文档是调用所在轮的预批准，不是限制可用工具的白名单；独立权限仍有效。设计稿不设置该字段。
+- 组合/参数：交互式终端可展开首项加最多五项行内技能并共享尾部参数；SDK/claude -p只展开首项，后续作为参数；fork等有停止展开条件。组合加载不是运行顺序/数据绑定。动态上下文!命令由宿主先执行后注入结果，不是单纯文本；需实际权限/信任，本文不启用。
+- 指令/记忆：CLAUDE.md父级到当前目录拼接，并非配置覆盖；子目录随访问加载；@导入同批载入，不减少上下文成本。当前文档AGENTS.md直接读取要求v2.1.277+且有宿主例外，默认存在项目/祖先CLAUDE.md或CLAUDE.local.md时不自动读AGENTS.md；可用项目指令设置或经审查导入。AI-D不应假定换宿主就自动读AGENTS.md，保留现有项目权威、不为此次学习创建CLAUDE.md。auto memory是按仓库的经验笔记（worktree共享），MEMORY.md索引及主题文件；不是权威知识正本、权限或任务检查点。指令相冲突不因位置更近就保证正确执行。
+- 子代理：普通fresh agent不继承父对话、已读文件或已调用技能；接收自己的系统提示、委托、适用项目指令与git状态（内置Explore/Plan/web-fetch等有例外）。skills预加载完整正文至前32个不同名称，不等于限制访问；disable-model-invocation技能不可预加载。skill的context:fork是用技能正文作指定agent任务，与会话fork/普通委托不同；不要把术语fork全部等同。可独立工具权限不等于独立证据。将上游事实与实际可读产物指针传给消费方；无必要不分代理。
+- 诊断次序：实际宿主版本/会话类型→工作目录与作用域→发现/重名/权限→描述/调用→正文与引用→上下文压缩/分支→实际工具返回→专业产物。未找到技能先查路径/加载而非改提示词；已有正文不执行查适用性/权限/工具；有工具结果但成果错误查专业知识、数据与评价。现有 design-assets 不是自动发现目录，不擅自迁移。
+AgentSPEX检查点与轨迹原件给出程序化恢复的具体参考：CheckpointManager使用线程锁保护内存记录、临时文件replace写JSON、损坏JSON尝试备份后空状态；写盘异常仅打印，不能用内存completed_steps证明已持久化或跨进程原子事务。TraceReplayer顺序消费JSONL，检查事件类型与step/iteration/call/name；它返回记录的历史结果，非重新运行真实工具。PlanExecutor入口重用Interpreter/LLMExecutor，但明确不含完整checkpoint/workspace backup；同一框架不同入口保证不同。对未来AI-D恢复：保存/回读产物及状态、核版本与实际副作用、未知副作用先查询而非盲重试，必要时使用真实幂等/条件更新。只学习固定代码，未执行框架或设计新运行实验。

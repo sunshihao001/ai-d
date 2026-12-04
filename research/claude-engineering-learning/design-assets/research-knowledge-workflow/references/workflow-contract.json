@@ -1,0 +1,191 @@
+{
+  "schema_version": "0.1",
+  "kind": "design-contract-not-executable",
+  "workflow_id": "aid-research-knowledge-transfer",
+  "scope": "V5 W01–W06 selective orchestration",
+  "authority": "../../knowledge/skills-and-workflows.md (from design-assets/research-knowledge-workflow; relative to skill root)",
+  "nodes": [
+    {
+      "id": "W01",
+      "responsibility": "problem-frame",
+      "binding": "native/P1/O01",
+      "inputs": [
+        "user_intent",
+        "confirmed_scope"
+      ],
+      "outputs": [
+        "problem"
+      ],
+      "accept": "object, question, intended result and boundary are identifiable"
+    },
+    {
+      "id": "W02",
+      "responsibility": "source-assembly",
+      "binding": "native/P4/O03 + available read tools",
+      "inputs": [
+        "problem",
+        "asset_index"
+      ],
+      "outputs": [
+        "source_bundle"
+      ],
+      "accept": "source identity, version, actual content and gaps"
+    },
+    {
+      "id": "W03",
+      "responsibility": "knowledge-transfer",
+      "binding": "professional-source-to-knowledge",
+      "inputs": [
+        "problem",
+        "source_bundle"
+      ],
+      "outputs": [
+        "claim_set"
+      ],
+      "accept": "claims linked to mechanism, conditions, evidence and contribution"
+    },
+    {
+      "id": "W04",
+      "responsibility": "evidence-adjudication",
+      "binding": "P5/P7 or appropriate domain method",
+      "inputs": [
+        "claim_set",
+        "source_bundle"
+      ],
+      "outputs": [
+        "adjudicated_claims"
+      ],
+      "accept": "accept/revise/reject with reasons and unresolved gaps"
+    },
+    {
+      "id": "W05",
+      "responsibility": "optional-application",
+      "binding": "P6/O04–O06 + domain skills/tools",
+      "inputs": [
+        "adjudicated_claims",
+        "confirmed_application_scope"
+      ],
+      "outputs": [
+        "application_artifact"
+      ],
+      "guard": "explicit_application_goal && required_permissions_and_environment",
+      "accept": "domain-specific design or actual deliverable with correct evidence level"
+    },
+    {
+      "id": "W06",
+      "responsibility": "delivery-and-retention",
+      "binding": "P4/P7/O08 + authorized write tool if any",
+      "inputs": [
+        "adjudicated_claims"
+      ],
+      "conditional_inputs": [
+        {
+          "artifact": "application_artifact",
+          "when": "W05 selected and required for requested deliverable"
+        }
+      ],
+      "outputs": [
+        "deliverable",
+        "continuation_record"
+      ],
+      "accept": "actual artifact or usable draft; storage claim only after successful readback"
+    }
+  ],
+  "edges": [
+    [
+      "W01",
+      "W02",
+      "requires",
+      "problem"
+    ],
+    [
+      "W01",
+      "W03",
+      "requires",
+      "problem"
+    ],
+    [
+      "W02",
+      "W03",
+      "requires",
+      "source_bundle"
+    ],
+    [
+      "W02",
+      "W04",
+      "requires",
+      "source_bundle"
+    ],
+    [
+      "W03",
+      "W04",
+      "requires",
+      "claim_set"
+    ],
+    [
+      "W04",
+      "W05",
+      "conditional_requires",
+      "adjudicated_claims"
+    ],
+    [
+      "W04",
+      "W06",
+      "requires",
+      "adjudicated_claims"
+    ],
+    [
+      "W05",
+      "W06",
+      "conditional_requires",
+      "application_artifact"
+    ],
+    [
+      "W03",
+      "W01",
+      "revision_feedback",
+      "new_problem_evidence"
+    ],
+    [
+      "W04",
+      "W02",
+      "revision_feedback",
+      "missing_or_conflicting_evidence"
+    ],
+    [
+      "W04",
+      "W03",
+      "revision_feedback",
+      "revised_claim_requirements"
+    ]
+  ],
+  "states": [
+    "not_started",
+    "ready",
+    "in_progress",
+    "blocked",
+    "formed",
+    "accepted",
+    "stale",
+    "skipped"
+  ],
+  "state_record_fields": [
+    "task_id",
+    "revision",
+    "node_id",
+    "object",
+    "input_artifact_refs",
+    "output_artifact_refs",
+    "acceptance_evidence",
+    "status",
+    "unmet_conditions",
+    "side_effect_receipt",
+    "next_ready"
+  ],
+  "notes": [
+    "requires edges form an acyclic graph per revision; feedback creates a new revision, not a cyclic hard dependency",
+    "conditional application edge is inactive when application is not requested",
+    "formed is not accepted; partial or unknown outputs cannot satisfy a hard prerequisite",
+    "not an executable DSL, no implicit write authority or native skill registration"
+  ]
+}

@@ -49,8 +49,8 @@
 学习者当前可用认识：如果希望Claude持续帮助理解某领域，Projects提供背景；若需要反复开展可明确描述的方法，Skill提供方法；如果需要有意启动一轮复杂需求澄清，可以借用上述组合的设计思想（不必安装），但开放思想不应被强制访谈。当前疑问：同样一个Skill在Chat、Cowork和Code中由谁发现、在哪里加载、具备何种实际工具？回到C101-04产品入口区分；随后到D02/D05深化而非继续研究Matt Pocock仓库全量。人的独立掌握未知。
 
 ### 0.5 当前接力（唯一活动指针）
-**当前：L05/L06/L08｜自有Skills设计与完整工作流学习（20261204 V5 B+C）**。继承V4通用候选303b456及学习提交760b62b。本轮实际回读D14/A09固定原件、Agent Skills通用规范及Claude Code官方文档选段；[专业正本V5](knowledge/skills-and-workflows.md)新增技能颗粒度、接口、条件路由、真实产物依赖及状态恢复知识；完成[自有SKILL.md设计稿](design-assets/professional-source-to-knowledge/SKILL.md)、[参考契约](design-assets/professional-source-to-knowledge/references/transfer-contract.md)与完整专业研究工作流W01–W06设计。位于非自动加载的学习资产目录，未安装、未运行、未做独立模型对照，个人掌握未判断。课程进度仍以course-study为准，本轮不新增课程完成记录。
-下一项按用户实际疑问选择：深化Claude技能发现、自动/显式调用、渐进加载和上下文/工具权限（L05/L07）；或以真实非编码职业任务迁移完整工作流（L04/L06/L09）；或学习既有成熟评价及故障处理（L08）。以现有原件和真实问题为先，不重复外部生态搜索，不自动实施部署或修改main/调度。当前设计稿可被后续学习直接读取及修订；普通“继续”先恢复本节并讲解具体专业判断。
+**当前：L05/L06/L07/L08｜专业能力组合、上下文装配与任务状态（20261204 V6 A+B+C）**。继承V5实际提交6ec229d及V4通用候选303b456。已读Claude Code官方Skills/Memory/Subagents选段及Template Bridge、AgentSPEX固定原件；SkillWeaver/MetaSkill仅作者摘要。形成[专业知识V6](knowledge/skills-and-workflows.md)、[工程知识V6](engineering-learning.md)、[总控Skill设计稿](design-assets/research-knowledge-workflow/SKILL.md)、[任务关系规格](design-assets/research-knowledge-workflow/references/workflow-contract.json)、[交接与恢复契约](design-assets/research-knowledge-workflow/references/handoff-and-recovery.md)，保留V5专项Skill及其知识。非自动加载目录，未运行Claude/AgentSPEX/Beads，无独立模型或个人掌握验证。课程阅读状态仍以course-study为准。
+下一单元按真实需求优先在已归档职业/科研/研究案例中使用自身专业知识和设计方法，辨识领域能力、真实工具、证据与交付物，形成具体专业认识/设计；或针对实际触发/恢复/质量缺口学习既有评价和故障案例。不因候选架构持续扩张而延迟使用；不自行开展安装、部署、实验或改main/调度。普通“继续”先恢复本节的有效学习活动及实际产物，不强制使用总控。
 
 ## 1. 学习目标与能力范围
 | 编号 | 领域与具体知识范围 | 学习后应能解释、判断或借助AI完成的事 | 权威正文 / 起始来源 |
@@ -160,3 +160,9 @@ LE-V4：L01深化RAG原始机制及实验，L02/L03 Atlas测试补齐/导入首�
 ### 前一学习指针（已退役）
 **当前：L05/L06/L08｜技能工程、整体局部分化与自身知识能力积累（20261204 V4 A+B+E）**。C101-01–13已有公开核心文字或选段记录（实际覆盖见course-study），此前08–10指针不再准确；第10课后段及其他选段、视频/练习/测验仍有缺口。用户最新明确选择以Claude学习形成跨宿主可积累的程序性与条件化知识、自身技能/工作流设计资产。当前已用D02/D14/A09/Haytham/A18的既有知识完成[专业技能正本V4实例](knowledge/skills-and-workflows.md#20261204v4-abe技能工程的自身知识转化与设计实例)，形成多视图分解、颗粒度判断、输入输出与证据契约、source-to-knowledge设计；不代表已安装或已运行。通用语义候选见[AI-D V4固定提交](https://github.com/sunshihao001/ai-d/commit/303b456554ea59ffdef778228702c613cde3c6ff)，不改变main权威。本次未新增Claude实验或修改调度，人的掌握未判断。
 下一项学习以当前真实疑问为准：理解怎样把已有专业方法从知识正本映射到实际SKILL.md、资源引用、description及宿主选择条件（L05/L07）；或进入实际职业工作流、任务依赖与设计颗粒度（L06/L08）。优先利用D14/A09实际原件及已有专业案例，不重复外部生态扫描。保留Claude Cowork及职业应用后续候选，不擅自改变学习项目为部署或模型评价工程。用户直接“继续”可从本单元进入解释、实例、条件判断及迁移；不强制新建工具或技能文件。
+
+
+## 20261204-V6｜已退役的V5学习指针（历史）
+### 前一学习指针（已退役）
+**当前：L05/L06/L08｜自有Skills设计与完整工作流学习（20261204 V5 B+C）**。继承V4通用候选303b456及学习提交760b62b。本轮实际回读D14/A09固定原件、Agent Skills通用规范及Claude Code官方文档选段；[专业正本V5](knowledge/skills-and-workflows.md)新增技能颗粒度、接口、条件路由、真实产物依赖及状态恢复知识；完成[自有SKILL.md设计稿](design-assets/professional-source-to-knowledge/SKILL.md)、[参考契约](design-assets/professional-source-to-knowledge/references/transfer-contract.md)与完整专业研究工作流W01–W06设计。位于非自动加载的学习资产目录，未安装、未运行、未做独立模型对照，个人掌握未判断。课程进度仍以course-study为准，本轮不新增课程完成记录。
+下一项按用户实际疑问选择：深化Claude技能发现、自动/显式调用、渐进加载和上下文/工具权限（L05/L07）；或以真实非编码职业任务迁移完整工作流（L04/L06/L09）；或学习既有成熟评价及故障处理（L08）。以现有原件和真实问题为先，不重复外部生态搜索，不自动实施部署或修改main/调度。当前设计稿可被后续学习直接读取及修订；普通“继续”先恢复本节并讲解具体专业判断。
