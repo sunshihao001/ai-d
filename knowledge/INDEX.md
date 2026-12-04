@@ -1,5 +1,7 @@
-# AI-D｜当前知识调用入口（V4审查候选）
+# AI-D｜当前知识调用入口（main）
 以[根本目标](../README.md)和[现行权限与执行规则](../AGENTS.md)为准。这里是当前知识入口，不是研究日志，不自动加载历史。以全域知识为候选空间，允许关联扩展并深入具体原文；区分理解、解释、发现、判断、操作及验收贡献；提问长短不决定研究深度。优先成熟成品及真实价值，不把工具、UI、专家团队、提示词、任何领域项目变成目的。
+
+- **2026-12-04｜开放思想发展与外部资源研究**：[专业正本](2026-11-27-professional-knowledge-and-leverage.md#2026-12-04-开放思想发展与外部知识反向修正)（K-GOAL/K-UNKNOWN/K-SEARCH/K-PROV/K-CAP/K-LEARN/K-EVOLVE）。从思想根基、跨域领先实践、外部研究方法、竞争证据发展已有思想；含近期KR-02、专业判断V0.6、领域培养/能力连接和基础设施实际研究的可调用知识。固定历史证据不替代main；V4卡片是历史校勘投影，不是全部现行知识。
 - 当前固定整合基线：be25104d76a0f61135467746812ab93c0044dcca，88项资产/67份Markdown；[28个定向校勘主张和34关系](semantic-map-v4.json)。校勘不是全面外部真值。审查分支另有历史档案及执行产物，不混作已采用知识。
 - [当前台账与唯一接力](../research/ACTIVE-RESEARCH-LEDGER.md) · [提示词入口](../prompts/README.md) · [工作台](../docs/knowledge-workbench/index.html)。
 - 六域=组织，P1–P8=问题入口，[九阶段](foundations/knowledge-lifecycle-nine-stages.md)=生命周期诊断，[跨层锚点](foundations/cross-layer-project-anchors.md)=真实依赖与影响；不是四套并行工作流。按[组织规范](foundations/organization-protocol.md)治理。

@@ -184,3 +184,9 @@
 | Scardamalia与Bereiter 2022 https://doi.org/10.1017/9781108888295.024 | 出版社章节摘要；思想改进、公共认识产物、Knowledge Forum | 群体学习不等同个人AI对话；未运行工具 |
 | Hatchuel与Weil 2009 https://doi.org/10.1007/s00163-008-0043-4 及 https://doi.org/10.1016/j.ejdp.2022.100016 | 搜索节选；扩张性/限制性分割 | 全文跳转失败；未核形式证明 |
 具体转译见[专业正本](2026-11-27-professional-knowledge-and-leverage.md#2026-11-30思想形成认知能动性与现实可能性扩张)。
+
+## 2026-12-04｜开放思想根基与外部研究方法
+- [Engelbart 1962 原报告](https://www.dougengelbart.org/pubs/augment-3906.html)：第2a/2b/4a相关网页索引选段；人的语言、工具、训练、方法和过程能力的相互作用。原站部分直接打开失败，未声称全文深读。
+- [Lilien et al. 2002](https://doi.org/10.1287/mnsc.48.8.1042.171)：出版社摘要及作者、时间已核；目标领域前沿使用者与其他更极端相似问题领域并行发现需要及办法；预计销售额不是实收。
+- [Wohlin 2014](https://doi.org/10.1145/2601248.2601268)，[作者稿入口](https://www.wohlin.eu/ease14.pdf)：书目信息及公开检索选段，前后向引文及迭代筛选；未完成全文阅读或系统综述。
+- 近期固定项目专业成果（实际取得原件记录）：[KR-02](https://github.com/sunshihao001/ai-d/blob/be1279c07fc4fd1f8fbaabffb6cc76cce4a5a65a/research/claude-engineering-learning/knowledge/professional-reasoning-kr02.md)、[V0.6](https://github.com/sunshihao001/ai-d/blob/6392dc3e3598082cc811f1a36a42151eeae4ebab/research/2026-12-04-command-driven-professional-capability-construction-v0.6.md)、[能力连接](https://github.com/sunshihao001/ai-d/blob/3bcb61552667f2e6743a78d256974234e4c61f71/research/domain-capability-workflow/core-guidance-bridge-v1/README.md)、[领域培养](https://github.com/sunshihao001/ai-d/blob/fe24acfa58bc15cfa93ca380cb51837e1c160fa2/prompts/tasks/domain-ai-formation-v1.md)、[基础设施](https://github.com/sunshihao001/ai-d/blob/9c3438dbc28619db517dec2d00dfd9fab396cce3/research/2026-12-04-personal-ai-infrastructure-v2.md)。其外部研究证据和运行边界沿用原记录，不在本次归并中冒称重新运行。具体知识和采用裁决见[专业正本](2026-11-27-professional-knowledge-and-leverage.md#2026-12-04-开放思想发展与外部知识反向修正)。
