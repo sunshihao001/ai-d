@@ -148,3 +148,5 @@
 **一线认知差异化 V7（候选，2026-12-04）**：按 K-EXPERT/K-UNKNOWN/K-CAP/K-PROMPT/K-EVOLVE/K-EVAL 查[专业正本](2026-11-27-professional-knowledge-and-leverage.md#2026-12-04-一线认知差异化与经验提取-v7-候选)，含判断/事实/应用职责分离、真实优秀事件证据提取、评审器偏差、认知野心和持续研究运行记录。非已部署技能、非新全局规则，独立增益未验。
 
 **卓越认知事件与专业发现 V8（候选）**：按 K-EXPERT/K-UNKNOWN/K-SEARCH/K-PROV/K-CAP/K-EVAL/K-EVOLVE 读取[专业正本](2026-11-27-professional-knowledge-and-leverage.md#2026-12-04-卓越认知事件与专业发现-v8-候选)，含跨域发现与新颖性失效、新闻调查的低成本筛查及真实失败机制、SQL计量夹具、竞争性假设复验及实际运行限制。非部署、非独立模型增益。
+
+**跨域专业发现与经济价值 V9（候选）**：按 K-UNKNOWN/K-SEARCH/K-EXPERT/K-CAP/K-PROV/K-EVAL/K-EVOLVE 查[专业正本](2026-11-27-professional-knowledge-and-leverage.md#2026-12-04-激进智能利用与经济价值发现-v9-候选)，含经济失败对照、公开数据业务、机器支付固定源码与42快照复算、离线认知生产摊销、可验证成果传播；非已验证商业路线。
