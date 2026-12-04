@@ -124,3 +124,8 @@ LE-V3：Atlas固定26a17c5cc313e1cd6c8e10db20a7c7ebf8396cde raw ZIP再试仍拒�
 
 ## 20261203-LE-V4｜知识增强与专业证据
 Atlas@26a17c5cc313e1cd6c8e10db20a7c7ebf8396cde tests/test_dependency_engine.py剩余8500字符后补齐：release隔离、不autoflush、真实包缺失skip。backend/app/importer.py前12500及末10500字符：六文件契约、压缩及解压25MiB限制、CRC、UTF8、ID引用、双registry一致、显式先决决定、事务导入、重复digest策略、退役ID禁止复用、已有学习状态冲突回滚。中段未读。容器curl raw ZIP DNS失败，仍未解包。A16@e975426b0050eb98b88b7afb3f3705d2cba5abca demo-analysis/findings/0001-group-aliased-with-cohort.md全文返回（尾有接口杂文），scripts/figures/plot_group_x_cohort_confound.py前8500/10562，results/confounding_stats.json全208及results/crosstab_group_x_cohort.csv全95。图脚本从metadata筛40样本、检查列/来源标签/总数、重排列联表，V从JSON读取而非重算；原始统计生成程序及metadata未读。A18@ac9f37d0a90c47ac9e46825f5fae1bbfd983da00 hooks/guard_findings.py 12000至末尾补读：状态读取失败时签署gate拒绝，布局缺标记跳过，Write/Edit片段模式匹配，检查图例/图/链接/路径；非科学有效性验证。未运行。
+
+
+## 20261204-V5｜D14、A09固定原件回读
+- D14 anthropics/skills@6e83444ffacecd38b93d1be8381967de84a427f6：skills/skill-creator/SKILL.md blob65b3a402dbd09b8e83f9d637c6b553875189085c（前10500/32987字符）；scripts/quick_validate.py blobed8e1dddce77b16af13c6f36b3fe86c4ac7c590c（全3972字符）；references/schemas.md blobb6eeaa2d4a34c1653069585c6c5603da39a5bdbe（前4200/12058字符）。恢复触发、渐进加载、评价输入和历史校验缺口；未执行。
+- A09 mattpocock/skills@fe3b143d813e0d9f0b22531e4e4c5f239745d643：skills/engineering/grill-with-docs/SKILL.md（全247字符，blob62b9efb6f991d1b229adee7506962f13ced0c499）、to-tickets/SKILL.md（全5767字符，bloba31c1a46a74faf3c423578f8d5edd529f6be36d6）、implement-spec/SKILL.md（全2835字符，blob73d36c23958bd04423ba3ded1c90ff0d0b858b72）均实际回读。总控调用、垂直切片、阻塞边、frontier、上下文指针与集成分支机制转化见skills-and-workflows V5。没有运行或复制其工程执行流程。

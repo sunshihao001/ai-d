@@ -85,3 +85,8 @@ A16 uw-maccosslab/manuscript-findings-workflow@e975426b0050eb98b88b7afb3f3705d2c
 
 ## 20261204-C101-01–04｜初识Claude与工作形态
 C101-04与D03现行文档89–150行：agentic harness围绕模型提供工具、管理上下文；收集信息→操作→核结果为可交织循环，按任务可能仅收集，故非固定三步。文件、搜索、命令/测试/Git、Web、代码智能（需插件）是实际工具类别；本地/云端/Remote Control的区别是执行地与访问条件，手机界面不等于手机计算或本地目录访问。Code权限模式如规划、手动批准、自动接受编辑；不能把自动编辑推为所有副作用授权。结合C14会计/演出服务自述和C16原型/维护反例：分析已上传材料可Chat，跨授权工具完成文件可Cowork，长期维护仓库并执行测试更适合Code；三者非排他且实际产物需核验。K-RUNTIME用于判断执行责任与工具反馈，K-AUTH用于区分读/写/共享。没有运行Claude。
+
+
+## 20261204-V5｜通用Skill规范与Claude Code宿主差异
+本轮实际读取 [Agent Skills Specification](https://agentskills.io/specification) 公开正文（目录、frontmatter、资源、渐进披露、校验）及 [Claude Code Skills](https://code.claude.com/docs/en/skills) 开头与功能说明（本轮非全页深读）。通用标准要求目录名与name一致、name/description非空；正文可按任务组织，引用使用技能根目录相对路径。compatibility仅在特定环境要求时提供；allowed-tools为实验性字段，宿主支持不同，不能据此推定权限。Claude Code文档说明支持显式斜杠调用、自动选择、扩展调用控制、子代理及动态上下文；具体路径、版本、同步行为与权限须目标环境确认。本轮设计稿位于design-assets而非.claude/skills，不声称能被发现。
+D14固定quick_validate.py全文实际复核：检查YAML及部分格式；name/description存在但为空时其if分支不执行，且未检查name与父目录一致，故不能等同完整规范检查。正文加载与调用、工具权限、实际任务效果是独立条件。官方规范推荐的skills-ref验证、历史quick_validate、真实宿主运行分别评价不同事项；本轮均未执行，只有设计字段/目录/引用及Git内容静态核对。设计稿详见技能正本V5。

@@ -412,3 +412,12 @@ C101-00/05/06/07 2026-12-03 Anthropic Claude Academy 官方课程（许可未核
 - B b3224fd9-e974-832c-af4f-c0927628f2ac，18:16:19Z，同基线，完整接收；课程总览旧待学状态校正。
 - D d118eeeb-ed18-8332-9c90-69ac1f235971，17:54:07Z，同基线，完整接收；Rio类别遗漏与A16混杂的区别，归专业应用，非新原件。
 - E 2ee8f36b-9ce8-8332-897b-19e5332386ec，00:01:41Z，正文截断 BLOCKED，不消费。A/B/D接收来自实际独立任务结果，非同chat推定。
+
+
+## 20261204-V5｜既有来源定向复核与规范补充
+不进行新一轮生态搜索；直接读取已知官方页面及既有固定原件。
+| 来源 | 类型与实际读取 | 知识去向 |
+|---|---|---|
+| D05 [Claude Code Skills](https://code.claude.com/docs/en/skills) | 官方文档，2026-12-04实际返回开头功能说明选段；非全页核验 | engineering-learning V5 |
+| D14 / A09 | 固定源码定向回读，具体blob/范围见artifact-cases V5 | skills-and-workflows V5 |
+| V5-SPEC [Agent Skills Specification](https://agentskills.io/specification) | 公开通用规范，2026-12-04读取目录、字段、资源、渐进披露与验证；未运行参考校验器 | engineering-learning V5、技能设计稿 |
