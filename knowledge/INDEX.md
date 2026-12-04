@@ -146,3 +146,5 @@
 - [局部源码验证与专业交付历史评测](../evaluation/first-cross-domain-tests.md#2026-11-30整体建设续轮核心源码控制保真与可重复生成的实际验收)：区分格式合法、结构正确、专业语义及实际验收；浏览器离线夹具不是实际手机HTTPS部署。
 
 **一线认知差异化 V7（候选，2026-12-04）**：按 K-EXPERT/K-UNKNOWN/K-CAP/K-PROMPT/K-EVOLVE/K-EVAL 查[专业正本](2026-11-27-professional-knowledge-and-leverage.md#2026-12-04-一线认知差异化与经验提取-v7-候选)，含判断/事实/应用职责分离、真实优秀事件证据提取、评审器偏差、认知野心和持续研究运行记录。非已部署技能、非新全局规则，独立增益未验。
+
+**卓越认知事件与专业发现 V8（候选）**：按 K-EXPERT/K-UNKNOWN/K-SEARCH/K-PROV/K-CAP/K-EVAL/K-EVOLVE 读取[专业正本](2026-11-27-professional-knowledge-and-leverage.md#2026-12-04-卓越认知事件与专业发现-v8-候选)，含跨域发现与新颖性失效、新闻调查的低成本筛查及真实失败机制、SQL计量夹具、竞争性假设复验及实际运行限制。非部署、非独立模型增益。
