@@ -158,3 +158,7 @@ PR4起点8fb8f5edadf86ceeb31300ac6f526190e5e51a4c（206文件）；PR5固定079a
 
 ### 行业专属AI培养 V0.2（人工专项候选，不覆盖现行任务）
 基线 c587573cc57001360ea0d1ed1ee5409b3a2d74ff，本分支 research/domain-capability-workflow-v0.2。继承2026-12-04设想与V0.1附件，新增直接成熟Skill使用、交接机制及真实行业试作，[入口](domain-capability-workflow/README.md)、[试作](domain-capability-workflow/pilot-amazon-oa.md)。14个算术构造测试通过；DBS及RW仅原件语义部分应用，外部程序未运行；实际商业软件、经济收益及独立模型未验。下一步取得可核真实对象或对照案例，检查工具/任务/产物接力；无付费交易授权、不合并main、不变更调度。
+
+
+### 核心指导与专业能力连接 V1.0（人工专项候选）
+继承219e1e26389deeb58a8343f812ce9260e7507eba；[实际结果及复跑入口](domain-capability-workflow/core-guidance-bridge-v1/README.md)。KR-02、V0.6、个人基础设施和并行领域形成分支已定向恢复；Skill-Use论文表1实际SciPy分析，Resource2Skill旧方法摘录实际异常复现，默认wiki未验。RW CLI/Zenodo数据下载受阻；原生加载与独立模型未验。未改账户、main、其他分支或调度。

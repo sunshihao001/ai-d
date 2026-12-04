@@ -1,0 +1,71 @@
+{
+  "upstream_commit": "1d562f932f65a7fe7ecfc40f946ad97b4b4dc866",
+  "method_lines": "302-358",
+  "actual_index_row": {
+    "skill_id": "header_band",
+    "skill_name": "Header Band",
+    "tier": "component",
+    "category": "layout",
+    "theme": null,
+    "applicability": "Page-style title bar with column headers. Use at the top of any data sheet to set visual hierarchy.",
+    "detail_path": null
+  },
+  "observed_exception": "TypeError: unsupported operand type(s) for /: 'PosixPath' and 'NoneType'",
+  "diagnostic_control_match": 1,
+  "diagnostic_control_no_match": 0,
+  "original_default_excel_backend": "wiki (domain.yaml); not the tested legacy fallback",
+  "method_sha256": "588e9e31427d57991681ead51bd784e2656eb39a53ed0d60341e8f54ee6b32a1",
+  "analysis_source": "https://arxiv.org/abs/2608.04828 Table 1",
+  "scipy_version": "1.17.0",
+  "rank_correlation_rounded_table": 0.7619047619047621,
+  "per_model": [
+    {
+      "model": "Claude Opus 4.7",
+      "delta_trigger": -0.13,
+      "delta_conditional_compliance": 0.02,
+      "delta_SU": -0.064
+    },
+    {
+      "model": "Claude Opus 4.8",
+      "delta_trigger": -0.059,
+      "delta_conditional_compliance": -0.012,
+      "delta_SU": -0.038
+    },
+    {
+      "model": "GPT-5.5",
+      "delta_trigger": -0.006,
+      "delta_conditional_compliance": -0.135,
+      "delta_SU": -0.11
+    },
+    {
+      "model": "DeepSeek-V4-Pro",
+      "delta_trigger": 0.326,
+      "delta_conditional_compliance": -0.017,
+      "delta_SU": 0.129
+    },
+    {
+      "model": "GLM-5.1",
+      "delta_trigger": 0.382,
+      "delta_conditional_compliance": -0.039,
+      "delta_SU": 0.154
+    },
+    {
+      "model": "MiniMax-M3",
+      "delta_trigger": 0.031,
+      "delta_conditional_compliance": -0.095,
+      "delta_SU": -0.055
+    },
+    {
+      "model": "Kimi-K2.6",
+      "delta_trigger": 0.369,
+      "delta_conditional_compliance": -0.047,
+      "delta_SU": 0.184
+    },
+    {
+      "model": "Qwen3.6-Max",
+      "delta_trigger": 0.238,
+      "delta_conditional_compliance": -0.286,
+      "delta_SU": -0.08
+    }
+  ]
+}

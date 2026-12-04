@@ -1,0 +1,19 @@
+# 核心指导与真实专业能力连接 V1.0（2026-12-04）
+继承V3.0账户候选及领域工作流V0.2。本轮主干实际 c587573cc57001360ea0d1ed1ee5409b3a2d74ff；基线 219e1e26389deeb58a8343f812ce9260e7507eba。本轮本地实际读取V2.0/2.1/2.2/3.0分别4575/3645/4961/2879字符。未修改账户、调度或main。以下为真实运行记录及专业知识接力，不另立行业框架。
+## 恢复既有实际成果
+- [Claude KR-02 be1279c](https://github.com/sunshihao001/ai-d/blob/be1279c07fc4fd1f8fbaabffb6cc76cce4a5a65a/research/claude-engineering-learning/knowledge/professional-reasoning-kr02.md)：来源谱系、认识情态及引用依赖。用于本轮区别论文摘要/正文、同项目代码/README与独立研究，不计同源为互证。Zenodo原始XLSX下载失败，未复现历史个体数据。
+- [专业判断V0.6 6392dc3](https://github.com/sunshihao001/ai-d/blob/6392dc3e3598082cc811f1a36a42151eeae4ebab/research/2026-12-04-command-driven-professional-capability-construction-v0.6.md)：历史12题候选并集平均4.25对3，Recall不提高，文件命中非充分片段。仅继承实际旧结果，不称新检索试验。
+- [个人基础设施V2 9c3438d](https://github.com/sunshihao001/ai-d/blob/9c3438dbc28619db517dec2d00dfd9fab396cce3/research/2026-12-04-personal-ai-infrastructure-v2.md)：真实宿主、配置路径、过程结果与交接证据分开。
+- [领域形成 fe24acf](https://github.com/sunshihao001/ai-d/blob/fe24acfa58bc15cfa93ca380cb51837e1c160fa2/prompts/tasks/domain-ai-formation-v1.md) 已存在与本分支重叠工作流；保留各自状态，按对象选用，不新建并行架构或擅自合并。
+## 实际任务表达及成熟方法利用
+原问题：为什么有很多知识和Skill却不能稳定使用？实际读取并应用 DBS dbs-deconstruct（be415227f2e6d67b62439e01a87e628da48a3796，原件及许可见上级入口）及 Thinking Toolkit abstraction-laddering（blob 6a350302a5a20c59eed98a8eb18e32bcf8d8a7bc）。向上：调整指令→使AI主动取得适用能力→人利用成熟劳动做事；向下：表达、资源发现、方法选择、运行路径、验收。三个候选：改全局指令、按需资源取得、实际执行验证。当前选后两种，尚无证据证明全局指令是首要原因。
+转化的专业任务：用外部实证真实表格分析技能触发/遵循/成果，选择实际成熟系统的一个检索路径，用原件和真实索引检查局部行为，再回查默认配置、校勘结论，保存可复跑证据。非独立模型实验。
+## 实际专业工作
+[Skill-Use](https://arxiv.org/abs/2608.04828) Han等2026-08-05，表1的8模型2宿主已取所需列。Python SciPy 1.17.0 实际计算基于四舍五入的模型平均SU的Spearman 0.7619047619；不是论文表6逐任务相关。GPT-5.5触发0.972→0.966、条件遵循0.625→0.490、SU0.613→0.503；GLM-5.1触发0.324→0.706、SU0.267→0.421；Qwen3.6-Max触发增加0.238、条件遵循下降0.286、SU下降0.080。表1、[转录数据](skill-use-table1.csv)、[实际结果数值](results.json)。只作描述性分析，不能外推账户表现或作为独立模型测量。
+[Jiang等2026-08-14](https://arxiv.org/abs/2608.14036) RQ4：候选池扩大后解析的目标技能使用精度下降，任务成功率没有同比下降。不能将离线排名、显式选择和实际运行当同一条流水线。评价以成果与安全边界为主，适用时再核触发及实际方法执行；无需外部能力时原生求解。[OpenAI技能评价](https://developers.openai.com/blog/eval-skills)明确区分显式、隐式、负例及轨迹和产物。
+Resource2Skill固定 1d562f932f65a7fe7ecfc40f946ad97b4b4dc866：core/skill_retriever.py L302–358 原始方法，L245–284直接读index；skills_library/excel/index.json 63条中9条detail_path=null，真实首条header_band。实际隔离运行摘录，Python Path / None 抛TypeError；仅改变输入路径字段为不存在字符串作诊断对照，匹配score=1，无匹配仍返回score=0候选。原件、MIT许可和复跑入口在本目录。进一步读 domains/excel/domain.yaml，实际默认 library_backend: wiki；wiki_adapter.py 表明默认使用Wiki发现。因此错误只归属于这个固定旧函数+旧库输入组合，默认Excel路径和整个项目未执行、未证明失败。未修改上游。此为实际原件局部运行、不是整个软件部署。复跑脚本为保存后的等效入口版本，实际本地运行脚本见GPT会话完整ZIP；本目录脚本未另行执行。
+medsci-skills b336bb82fc32052c690b5124eeb7134d0b097bbd 实际读skills/analyze-stats/skill.yml：分析设计/数据输入、禁止编造结果、统计推断条件；当前论文均值数据不适合其医学推断工作，拒绝硬套，使用成熟SciPy作描述性分析。
+RW rw-claim-audit ce8407d94e8321a431c15a0b338f8dcdb5d81bec 正文和method/verdicts/acceptance实际读取并进行语义审查：有技能不等于使用；更多技能不保证成功；Resource2Skill整体不可用为过宽主张；相同模型换宿主不保证不变；本轮未形成行业专属AI。原CLI下载/DNS失败，未运行其程序与原hash门禁，不称PASS。
+Co-STORM fb951af7744dab086e34962e9bc6fe878e145f83 的 grounded_question_generation.py 实际取得：未使用的检索材料、知识摘要、上轮话语生成新问题；本轮借此发现“旧函数还是实际默认路径”新问题，未运行DSPy。Supermind Ideator [论文](https://journals.sagepub.com/doi/full/10.1177/26339137241305117)、[项目](https://ideator.mit.edu/)只读作者摘要/概要；PAI/TheAlgorithm [作者原文](https://danielmiessler.com/blog/personal-ai-infrastructure)、[仓库](https://github.com/danielmiessler/TheAlgorithm)定位8849ba2c3f9c515e083d1c1e2977d79a426096d3，未逐文件复原或运行。引用同一原件不计独立证据。
+## 分层裁决及最大缺陷
+个人背景保留长程目的及现实条件；自定义指令保留主动查能力缺口、成熟能力直接利用、真实执行及反馈等长期行为；专项指令保留行业与权限；GPT当次专业表达绑定真实对象、必要能力、输入、来源、工具、成果和验收；方法原件、专业知识和代码留AI-D/实际技能资源；运行环境负责加载、版本、调用、权限、日志与产物。V2.x历史文件及已归位专业知识保留；不把所有术语重新写回账户。此次可证实的实际缺口是当前环境的外部原件取得、运行路径与输入兼容；不是已经证明V3.0失效。原件能从GitHub读取但容器DNS不可用，部分代码可局部运行；自动触发、独立跨会话消费、完整行业业务与经济结果尚未验证。后续用真实领域劳动的新会话测试显式触发、隐式触发及不需要Skill三类，并观察真正使用、产物、边界；优先实际成果，按错误发生层定向修改。此候选不修改主干、账户、其他分支、自动任务。
