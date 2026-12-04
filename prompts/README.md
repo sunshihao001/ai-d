@@ -39,3 +39,8 @@ V0.1保留冻结，当前V0.2接力优先；V9真实能力定位与V10重规划�
 
 ## V0.3 当前试用接力
 继续整体构建时以[当前V0.3研究接力](../research/2026-12-04-command-driven-professional-capability-construction-v0.3.md)与commands V0.3段为准；V0.1/V0.2历史保留。**当前GPT对话每轮先完成实际活动，输出后依据实际成果生成下一轮优选专业组合及完整指令；下一轮直接用、按反馈改。** 新意图优先，短问题轻量、完成可停止。知识原件与程序按当前对象选择，不全部加载。此为候选语义指令，不是账号设置或自动运行。
+
+
+## V0.5 当前整体研究试用接力
+> /aid 采用V0.5候选能力。先读取main权威入口，再固定 research/professional-expression-v4 实际HEAD，按本候选commands.md和[当前V0.5研究正本](../research/2026-12-04-command-driven-professional-capability-construction-v0.5.md)恢复真实知识、方法和后续候选。当前实际问题优先，按需选择专业知识，不自动重启整体研究；完成实质活动后保留可视化优选编排、多选、完整指令与修改。未验证独立新会话或原生注册，不自动写main。
+V0.2/V0.3试用段及V0.4接力为历史；V9四Skill定位、V10局部重规划仍为可选支撑。

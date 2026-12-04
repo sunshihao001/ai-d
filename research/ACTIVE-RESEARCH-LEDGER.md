@@ -199,3 +199,7 @@ A+B+C实际执行：恢复原配送数据/代码/情景、A16固定列联表、V
 
 ## 2026-12-04｜V0.4 专业知识纵深、干预设计与创造性认识
 继承2a481df9414135cfd839d6d0659857e6ca8f1a66，实际计算并保存两次：d4265dbde76a74986d1ef2c4076b392b5b846f83及d23a0eec3bc6777f6e86be81aa4289f1c5bb1890，两次均2/2精确回读。127双停运阈值、16个+3、136个+6限制分配，均真实模型计算；阈值1178.798919英里，8/136满足整单元失效后所有对比识别。正常表现与失效能力不同，形成具体条件化方法，按原K-CAP/K-EXPERT/K-EVAL/K-LEARN归[知识正本V0.4](../knowledge/2026-11-27-professional-knowledge-and-leverage.md)及候选索引；[当前研究V0.4](2026-12-04-command-driven-professional-capability-construction-v0.4.md)保留来源、实际产物与候选集合V0.4-next。Bailey/Cameron和Gentner摘要实际取得，全文未读；C-K/Geneplore为既有知识实例化，非新全文研究。用户要求恢复可视化专业编排，commands原位补充交互与实际使用边界，当前输出立即使用。优选A+C，B/D按具体对象，未自动执行。无main、账户、调度、Skill正文变更；无现场、医疗、独立模型或新会话增益验证。最终变更回读另核。
+
+
+## 2026-12-04｜V0.5 真实工程评价迁移、知识投资与生成性认识
+继承54b7e3a587fd0cfcacb544907b527194cf351ce3，A+C实际使用V8历史评价收据、两Skill与D14固定两源码，计算源分支JS构造重放和边界挑战。8ad8dab17e6c63dc266bd670252ad14a20fa4e8b、c0917bedbbc2476412f9d896da8f3f26760c4e04两次各2/2精确回读；15情景93决策差异对，首次两个充分字段组被三挑战反例推翻；当前限定四字段组、三值阈值与冲突标签完成顺序反例。脚本blobde8af94bb86ebf1f1449c3b2e3524760cb0d6063、结果blob8de80b13c3097cf96fd25c23752dbe0b5afbf8b6。新知识原位归K-CAP/K-EXPERT/K-EVAL/K-DEFECT可用正本，候选决策分离性知识、反例储备、目标条件下能力替代，非普遍理论。参照Reiter/de Kleer/Williams仅摘要，既有Gentner/Geneplore/C-K使用；非原Python、原生宿主、独立模型实验/独立会话。当前[V0.5整体研究与候选集合V0.5-next](2026-12-04-command-driven-professional-capability-construction-v0.5.md)，优选A+C，B/D按实际任务。保留既有命令与可视化交互，未新增Skill/命令，未改main、学习分支、账户或调度。最终回读另核。

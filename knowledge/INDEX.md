@@ -147,3 +147,6 @@
 
 
 > **V0.4 候选专业能力定位（仅明确采用本研究候选时，非main权威）**：按K-CAP/K-EXPERT/K-EVAL/K-LEARN，在[专业知识正本V0.4段](2026-11-27-professional-knowledge-and-leverage.md)查固定网络的距离断点/可行性临界值、加性设计信息矩阵与对比方差、支持丢失与干预组合；相应实际代码/数据及证据见[当前研究V0.4](../research/2026-12-04-command-driven-professional-capability-construction-v0.4.md)。仅在具体判断需用时读取，不将案例默认应用到任何新领域。正式main索引原有坐标保持。
+
+
+> **V0.5 候选知识定位（仅明确采用候选时）**：从K-CAP/K-EXPERT/K-EVAL/K-DEFECT进入[专业知识正本V0.5段](2026-11-27-professional-knowledge-and-leverage.md)：决策条件化的观测充分性、源码诊断、部分识别阈值、反例驱动修订及目标条件下替代。按真实领域对象选择，不用构造案例代替实际证据；[研究及现行候选接力](../research/2026-12-04-command-driven-professional-capability-construction-v0.5.md)。main正式坐标不变。
