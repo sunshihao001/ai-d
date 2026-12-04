@@ -144,3 +144,5 @@
 - [知识组织与学习进阶对标](../research/2026-11-29-knowledge-organization-learning-progression-comparative-study.md)与[组织规范3C](foundations/organization-protocol.md#3c-收敛v2学习与专业工作知识的实际装配)：CS2023能力规格、学习状态内外边界、主题—来源矩阵、阶段装配及关系约束；关联21/32/61/63。完整调用不是全库注入或独立理解证明。
 - [专业全景](../docs/knowledge-workbench/professional-knowledge-atlas.html)为固定目录数据的浏览视图；当前访问链接统一至main；不将旧目录统计当实时资产总数。
 - [局部源码验证与专业交付历史评测](../evaluation/first-cross-domain-tests.md#2026-11-30整体建设续轮核心源码控制保真与可重复生成的实际验收)：区分格式合法、结构正确、专业语义及实际验收；浏览器离线夹具不是实际手机HTTPS部署。
+
+**经济发展设想与思想演进（2026-12-04，按需）**：[时间线、用户确认的成熟专业能力借用路线及比较分析](../research/2026-12-04-idea-evolution-and-economic-participation.md)。涉及个人经济机会、细分行业、成熟付费工具/专家资源、AI行业专属知识与实践成长时读；区分K-GOAL/K-REAL/K-CAP/K-LEARN，验证真实收入机制、进入条件和净成本，不把此应用路线升级为全局目标或盈利保证。
