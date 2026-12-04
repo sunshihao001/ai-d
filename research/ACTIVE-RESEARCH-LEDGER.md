@@ -203,3 +203,7 @@ A+B+C实际执行：恢复原配送数据/代码/情景、A16固定列联表、V
 
 ## 2026-12-04｜V0.5 真实工程评价迁移、知识投资与生成性认识
 继承54b7e3a587fd0cfcacb544907b527194cf351ce3，A+C实际使用V8历史评价收据、两Skill与D14固定两源码，计算源分支JS构造重放和边界挑战。8ad8dab17e6c63dc266bd670252ad14a20fa4e8b、c0917bedbbc2476412f9d896da8f3f26760c4e04两次各2/2精确回读；15情景93决策差异对，首次两个充分字段组被三挑战反例推翻；当前限定四字段组、三值阈值与冲突标签完成顺序反例。脚本blobde8af94bb86ebf1f1449c3b2e3524760cb0d6063、结果blob8de80b13c3097cf96fd25c23752dbe0b5afbf8b6。新知识原位归K-CAP/K-EXPERT/K-EVAL/K-DEFECT可用正本，候选决策分离性知识、反例储备、目标条件下能力替代，非普遍理论。参照Reiter/de Kleer/Williams仅摘要，既有Gentner/Geneplore/C-K使用；非原Python、原生宿主、独立模型实验/独立会话。当前[V0.5整体研究与候选集合V0.5-next](2026-12-04-command-driven-professional-capability-construction-v0.5.md)，优选A+C，B/D按实际任务。保留既有命令与可视化交互，未新增Skill/命令，未改main、学习分支、账户或调度。最终回读另核。
+
+
+## 2026-12-04｜V0.6 知识覆盖、实际判断与生成性学习
+继承914ef681eaf7c42026faf90ee9889f54ccc1e537，实际读取历史检索JSON、组织规范、方案评审、跨学科基础、关键词导航及H04快照片段，复算12题条件/分段/融合并集：宏召回.750、平均4.25文档、增量标注文档0；H03/H06实际恢复遗漏知识，H04命中文档但片段未完整支持具体证据判断。新增[复算结果](artifacts/semantic-reorganization/v0.6-retrieval-coverage.json)、[本轮研究](2026-12-04-command-driven-professional-capability-construction-v0.6.md)；知识原位归正本和组织规范，补候选索引及接力。W3C SKOS属性本轮实查；Gentner类比编码及How People Learn仅摘要/摘录，未全文审计。形成判断条件知识、对比案例学习、未定用途知识储备三个条件性候选。未运行新检索、独立模型/个人学习实验；不证明通用增益。main、学习分支、账户、Skill及调度不改；无新命令。V0.6-next优选A+B，C开放独立，D有证据缺口时用。

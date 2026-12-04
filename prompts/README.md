@@ -44,3 +44,7 @@ V0.1保留冻结，当前V0.2接力优先；V9真实能力定位与V10重规划�
 ## V0.5 当前整体研究试用接力
 > /aid 采用V0.5候选能力。先读取main权威入口，再固定 research/professional-expression-v4 实际HEAD，按本候选commands.md和[当前V0.5研究正本](../research/2026-12-04-command-driven-professional-capability-construction-v0.5.md)恢复真实知识、方法和后续候选。当前实际问题优先，按需选择专业知识，不自动重启整体研究；完成实质活动后保留可视化优选编排、多选、完整指令与修改。未验证独立新会话或原生注册，不自动写main。
 V0.2/V0.3试用段及V0.4接力为历史；V9四Skill定位、V10局部重规划仍为可选支撑。
+
+
+## V0.6 当前候选接力
+> /aid 采用V0.6候选。读取main权威入口，固定research/professional-expression-v4实际HEAD，按commands及[本轮研究正本](../research/2026-12-04-command-driven-professional-capability-construction-v0.6.md)恢复具体知识和当前候选。真实新问题优先；不自动进入检索/知识治理研究，不自动写main。延续每轮可视化优选编排、完整指令和自由选择。旧V0.5-next为历史。

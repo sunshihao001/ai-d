@@ -150,3 +150,6 @@
 
 
 > **V0.5 候选知识定位（仅明确采用候选时）**：从K-CAP/K-EXPERT/K-EVAL/K-DEFECT进入[专业知识正本V0.5段](2026-11-27-professional-knowledge-and-leverage.md)：决策条件化的观测充分性、源码诊断、部分识别阈值、反例驱动修订及目标条件下替代。按真实领域对象选择，不用构造案例代替实际证据；[研究及现行候选接力](../research/2026-12-04-command-driven-professional-capability-construction-v0.5.md)。main正式坐标不变。
+
+
+> **V0.6 候选知识定位**（明确采用候选时）：K-SEARCH/K-FACET/K-LEARN/K-UNKNOWN按需查[专业知识V0.6](2026-11-27-professional-knowledge-and-leverage.md)及[组织规范补充](foundations/organization-protocol.md)，实际旧检索共同遗漏、文档/片段/判断的区别、目的条件替代、对比案例与开放知识生成；[实际研究接力](../research/2026-12-04-command-driven-professional-capability-construction-v0.6.md)。正式main坐标不变。

@@ -1,0 +1,525 @@
+{
+  "baseline": "914ef681eaf7c42026faf90ee9889f54ccc1e537",
+  "main": "1a5142063656228158eff9a06c76a808f6732d4a",
+  "source": {
+    "path": "evaluation/retrieval-multiscale-v3-results.json",
+    "blob": "444e4c4ec684e77ec979a83423b936e73b9596dd"
+  },
+  "scope": "Actual recomputation from saved historical top-3 ranking arrays; no new retrieval or LLM run. Document labels are historical, not exhaustive truth.",
+  "snapshot": "cd51f614fc9e7672c8fcf750ddc1f8dec59f4cdd",
+  "rows": [
+    {
+      "id": "H01",
+      "query": "工厂安全培训资料有新版本，几个旧文件互相矛盾，应该怎样管理可用知识？",
+      "gold": [
+        "knowledge/foundations/organization-protocol.md",
+        "planning/historical-consolidation-v0.1.md"
+      ],
+      "lists": [
+        [
+          "knowledge/foundations/organization-protocol.md",
+          "knowledge/COGNITIVE-MAP.md",
+          "planning/historical-consolidation-v0.1.md"
+        ],
+        [
+          "research/2026-11-05-ai-coordination-reverse-inference.md",
+          "knowledge/COGNITIVE-MAP.md",
+          "planning/research-to-github-v0.1.md"
+        ],
+        [
+          "knowledge/COGNITIVE-MAP.md",
+          "research/2026-11-05-ai-coordination-reverse-inference.md",
+          "planning/historical-consolidation-v0.1.md"
+        ]
+      ],
+      "union": [
+        "knowledge/foundations/organization-protocol.md",
+        "knowledge/COGNITIVE-MAP.md",
+        "planning/historical-consolidation-v0.1.md",
+        "research/2026-11-05-ai-coordination-reverse-inference.md",
+        "planning/research-to-github-v0.1.md"
+      ],
+      "recall": [
+        1,
+        0,
+        0.5
+      ],
+      "unionRecall": 1,
+      "extraGold": [],
+      "missing": []
+    },
+    {
+      "id": "H02",
+      "query": "我看到家电维修的一套经验，想用到医疗器械维护上，怎样知道能不能直接照搬？",
+      "gold": [
+        "knowledge/COGNITIVE-MAP.md",
+        "knowledge/foundations/expert-concept-navigation-v0.1.md"
+      ],
+      "lists": [
+        [
+          "knowledge/COGNITIVE-MAP.md",
+          "research/2026-11-05-ai-coordination-reverse-inference.md",
+          "knowledge/foundations/expert-concept-navigation-v0.1.md"
+        ],
+        [
+          "knowledge/foundations/cross-disciplinary-foundations.md",
+          "knowledge/COGNITIVE-MAP.md",
+          "research/2026-11-05-ai-coordination-reverse-inference.md"
+        ],
+        [
+          "knowledge/foundations/cross-disciplinary-foundations.md",
+          "research/2026-11-05-ai-coordination-reverse-inference.md",
+          "knowledge/COGNITIVE-MAP.md"
+        ]
+      ],
+      "union": [
+        "knowledge/COGNITIVE-MAP.md",
+        "research/2026-11-05-ai-coordination-reverse-inference.md",
+        "knowledge/foundations/expert-concept-navigation-v0.1.md",
+        "knowledge/foundations/cross-disciplinary-foundations.md"
+      ],
+      "recall": [
+        1,
+        0.5,
+        0.5
+      ],
+      "unionRecall": 1,
+      "extraGold": [],
+      "missing": []
+    },
+    {
+      "id": "H03",
+      "query": "团队一直在调查新市场、分析更多方案，却迟迟没有可演示成果，如何及时停止研究？",
+      "gold": [
+        "planning/proposal-review-v0.1.md"
+      ],
+      "lists": [
+        [
+          "evaluation/first-cross-domain-tests.md",
+          "knowledge/COGNITIVE-MAP.md",
+          "README.md"
+        ],
+        [
+          "evaluation/first-cross-domain-tests.md",
+          "planning/goal-navigation-v0.1.md",
+          "knowledge/INDEX.md"
+        ],
+        [
+          "evaluation/first-cross-domain-tests.md",
+          "planning/goal-navigation-v0.1.md",
+          "knowledge/INDEX.md"
+        ]
+      ],
+      "union": [
+        "evaluation/first-cross-domain-tests.md",
+        "knowledge/COGNITIVE-MAP.md",
+        "README.md",
+        "planning/goal-navigation-v0.1.md",
+        "knowledge/INDEX.md"
+      ],
+      "recall": [
+        0,
+        0,
+        0
+      ],
+      "unionRecall": 0,
+      "extraGold": [],
+      "missing": [
+        "planning/proposal-review-v0.1.md"
+      ]
+    },
+    {
+      "id": "H04",
+      "query": "开源项目的主页说功能齐全，但代码和运行日志可能不同，应该信哪个证据？",
+      "gold": [
+        "knowledge/COGNITIVE-MAP.md",
+        "research/workflow-components-and-boundaries.md"
+      ],
+      "lists": [
+        [
+          "knowledge/COGNITIVE-MAP.md",
+          "research/workflow-components-and-boundaries.md",
+          "research/2026-11-05-ai-coordination-reverse-inference.md"
+        ],
+        [
+          "research/2026-11-05-ai-coordination-reverse-inference.md",
+          "research/workflow-components-and-boundaries.md",
+          "knowledge/COGNITIVE-MAP.md"
+        ],
+        [
+          "research/2026-11-05-ai-coordination-reverse-inference.md",
+          "research/workflow-components-and-boundaries.md",
+          "knowledge/COGNITIVE-MAP.md"
+        ]
+      ],
+      "union": [
+        "knowledge/COGNITIVE-MAP.md",
+        "research/workflow-components-and-boundaries.md",
+        "research/2026-11-05-ai-coordination-reverse-inference.md"
+      ],
+      "recall": [
+        1,
+        1,
+        1
+      ],
+      "unionRecall": 1,
+      "extraGold": [],
+      "missing": []
+    },
+    {
+      "id": "H05",
+      "query": "我不知道行业里专家用什么专业说法，如何沿着一个普通词找到相邻领域的知识？",
+      "gold": [
+        "knowledge/foundations/expert-concept-navigation-v0.1.md",
+        "knowledge/COGNITIVE-MAP.md"
+      ],
+      "lists": [
+        [
+          "knowledge/foundations/expert-concept-navigation-v0.1.md",
+          "knowledge/COGNITIVE-MAP.md",
+          "evaluation/first-cross-domain-tests.md"
+        ],
+        [
+          "knowledge/foundations/expert-concept-navigation-v0.1.md",
+          "knowledge/COGNITIVE-MAP.md",
+          "knowledge/foundations/organization-protocol.md"
+        ],
+        [
+          "knowledge/foundations/expert-concept-navigation-v0.1.md",
+          "knowledge/COGNITIVE-MAP.md",
+          "knowledge/foundations/organization-protocol.md"
+        ]
+      ],
+      "union": [
+        "knowledge/foundations/expert-concept-navigation-v0.1.md",
+        "knowledge/COGNITIVE-MAP.md",
+        "evaluation/first-cross-domain-tests.md",
+        "knowledge/foundations/organization-protocol.md"
+      ],
+      "recall": [
+        1,
+        1,
+        1
+      ],
+      "unionRecall": 1,
+      "extraGold": [],
+      "missing": []
+    },
+    {
+      "id": "H06",
+      "query": "一个部门每周把同行文章放入共享库，但没人知道什么时候该用哪项结论，如何整理？",
+      "gold": [
+        "knowledge/foundations/organization-protocol.md",
+        "knowledge/foundations/cross-disciplinary-foundations.md"
+      ],
+      "lists": [
+        [
+          "knowledge/COGNITIVE-MAP.md",
+          "evaluation/first-cross-domain-tests.md",
+          "planning/research-to-github-v0.1.md"
+        ],
+        [
+          "knowledge/COGNITIVE-MAP.md",
+          "evaluation/first-cross-domain-tests.md",
+          "research/workflow-components-and-boundaries.md"
+        ],
+        [
+          "evaluation/first-cross-domain-tests.md",
+          "knowledge/COGNITIVE-MAP.md",
+          "knowledge/source-register-2026-11-05.md"
+        ]
+      ],
+      "union": [
+        "knowledge/COGNITIVE-MAP.md",
+        "evaluation/first-cross-domain-tests.md",
+        "planning/research-to-github-v0.1.md",
+        "research/workflow-components-and-boundaries.md",
+        "knowledge/source-register-2026-11-05.md"
+      ],
+      "recall": [
+        0,
+        0,
+        0
+      ],
+      "unionRecall": 0,
+      "extraGold": [],
+      "missing": [
+        "knowledge/foundations/organization-protocol.md",
+        "knowledge/foundations/cross-disciplinary-foundations.md"
+      ]
+    },
+    {
+      "id": "H07",
+      "query": "助手说已经做完研究，可代码仓库没有新的提交；如何检查是否真正交付？",
+      "gold": [
+        "planning/research-to-github-v0.1.md"
+      ],
+      "lists": [
+        [
+          "planning/research-to-github-v0.1.md",
+          "planning/README.md",
+          "planning/proposal-review-v0.1.md"
+        ],
+        [
+          "planning/research-to-github-v0.1.md",
+          "planning/README.md",
+          "knowledge/COGNITIVE-MAP.md"
+        ],
+        [
+          "planning/README.md",
+          "planning/research-to-github-v0.1.md",
+          "README.md"
+        ]
+      ],
+      "union": [
+        "planning/research-to-github-v0.1.md",
+        "planning/README.md",
+        "planning/proposal-review-v0.1.md",
+        "knowledge/COGNITIVE-MAP.md",
+        "README.md"
+      ],
+      "recall": [
+        1,
+        1,
+        1
+      ],
+      "unionRecall": 1,
+      "extraGold": [],
+      "missing": []
+    },
+    {
+      "id": "H08",
+      "query": "新项目中我说继续上一次讨论，但上次的目标已被我撤销，系统该怎么理解这句话？",
+      "gold": [
+        "planning/goal-navigation-v0.1.md",
+        "planning/historical-consolidation-v0.1.md"
+      ],
+      "lists": [
+        [
+          "planning/goal-navigation-v0.1.md",
+          "planning/historical-consolidation-v0.1.md",
+          "research/2026-11-05-ai-coordination-reverse-inference.md"
+        ],
+        [
+          "planning/goal-navigation-v0.1.md",
+          "knowledge/COGNITIVE-MAP.md",
+          "README.md"
+        ],
+        [
+          "planning/goal-navigation-v0.1.md",
+          "research/2026-11-05-ai-coordination-reverse-inference.md",
+          "knowledge/foundations/cross-disciplinary-foundations.md"
+        ]
+      ],
+      "union": [
+        "planning/goal-navigation-v0.1.md",
+        "planning/historical-consolidation-v0.1.md",
+        "research/2026-11-05-ai-coordination-reverse-inference.md",
+        "knowledge/COGNITIVE-MAP.md",
+        "README.md",
+        "knowledge/foundations/cross-disciplinary-foundations.md"
+      ],
+      "recall": [
+        1,
+        0.5,
+        0.5
+      ],
+      "unionRecall": 1,
+      "extraGold": [],
+      "missing": []
+    },
+    {
+      "id": "H09",
+      "query": "知识库改版后回答更长了，到底有没有让问题解决得更好，如何做对照检查？",
+      "gold": [
+        "evaluation/first-cross-domain-tests.md"
+      ],
+      "lists": [
+        [
+          "knowledge/foundations/expert-concept-navigation-v0.1.md",
+          "knowledge/COGNITIVE-MAP.md",
+          "evaluation/first-cross-domain-tests.md"
+        ],
+        [
+          "knowledge/foundations/expert-concept-navigation-v0.1.md",
+          "evaluation/first-cross-domain-tests.md",
+          "knowledge/COGNITIVE-MAP.md"
+        ],
+        [
+          "knowledge/foundations/expert-concept-navigation-v0.1.md",
+          "knowledge/COGNITIVE-MAP.md",
+          "evaluation/first-cross-domain-tests.md"
+        ]
+      ],
+      "union": [
+        "knowledge/foundations/expert-concept-navigation-v0.1.md",
+        "knowledge/COGNITIVE-MAP.md",
+        "evaluation/first-cross-domain-tests.md"
+      ],
+      "recall": [
+        1,
+        1,
+        1
+      ],
+      "unionRecall": 1,
+      "extraGold": [],
+      "missing": []
+    },
+    {
+      "id": "H10",
+      "query": "我们应先做可查询的理论库还是直接搭建多智能体工作平台，有什么路线取舍？",
+      "gold": [
+        "decisions/2026-11-05-goal-options.md"
+      ],
+      "lists": [
+        [
+          "decisions/2026-11-05-goal-options.md",
+          "README.md",
+          "knowledge/foundations/expert-concept-navigation-v0.1.md"
+        ],
+        [
+          "decisions/2026-11-05-goal-options.md",
+          "knowledge/foundations/expert-concept-navigation-v0.1.md",
+          "README.md"
+        ],
+        [
+          "decisions/2026-11-05-goal-options.md",
+          "knowledge/foundations/expert-concept-navigation-v0.1.md",
+          "README.md"
+        ]
+      ],
+      "union": [
+        "decisions/2026-11-05-goal-options.md",
+        "README.md",
+        "knowledge/foundations/expert-concept-navigation-v0.1.md"
+      ],
+      "recall": [
+        1,
+        1,
+        1
+      ],
+      "unionRecall": 1,
+      "extraGold": [],
+      "missing": []
+    },
+    {
+      "id": "H11",
+      "query": "发布新版本之后旧的操作建议已经不适用了，怎样避免历史内容继续干扰判断？",
+      "gold": [
+        "planning/historical-consolidation-v0.1.md",
+        "knowledge/foundations/organization-protocol.md"
+      ],
+      "lists": [
+        [
+          "knowledge/COGNITIVE-MAP.md",
+          "knowledge/foundations/organization-protocol.md",
+          "knowledge/foundations/expert-concept-navigation-v0.1.md"
+        ],
+        [
+          "planning/research-to-github-v0.1.md",
+          "knowledge/COGNITIVE-MAP.md",
+          "knowledge/foundations/organization-protocol.md"
+        ],
+        [
+          "knowledge/foundations/organization-protocol.md",
+          "knowledge/COGNITIVE-MAP.md",
+          "planning/research-to-github-v0.1.md"
+        ]
+      ],
+      "union": [
+        "knowledge/COGNITIVE-MAP.md",
+        "knowledge/foundations/organization-protocol.md",
+        "knowledge/foundations/expert-concept-navigation-v0.1.md",
+        "planning/research-to-github-v0.1.md"
+      ],
+      "recall": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "unionRecall": 0.5,
+      "extraGold": [],
+      "missing": [
+        "planning/historical-consolidation-v0.1.md"
+      ]
+    },
+    {
+      "id": "H12",
+      "query": "几篇研究文章结论互相冲突，如何找到原始来源并区分哪条主张有支持？",
+      "gold": [
+        "knowledge/source-register-2026-11-05.md",
+        "knowledge/foundations/organization-protocol.md"
+      ],
+      "lists": [
+        [
+          "knowledge/COGNITIVE-MAP.md",
+          "knowledge/INDEX.md",
+          "knowledge/foundations/organization-protocol.md"
+        ],
+        [
+          "knowledge/foundations/organization-protocol.md",
+          "knowledge/INDEX.md",
+          "planning/research-to-github-v0.1.md"
+        ],
+        [
+          "knowledge/foundations/organization-protocol.md",
+          "knowledge/INDEX.md",
+          "knowledge/COGNITIVE-MAP.md"
+        ]
+      ],
+      "union": [
+        "knowledge/COGNITIVE-MAP.md",
+        "knowledge/INDEX.md",
+        "knowledge/foundations/organization-protocol.md",
+        "planning/research-to-github-v0.1.md"
+      ],
+      "recall": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "unionRecall": 0.5,
+      "extraGold": [],
+      "missing": [
+        "knowledge/source-register-2026-11-05.md"
+      ]
+    }
+  ],
+  "meanRecall": [
+    0.75,
+    0.5833333333333334,
+    0.625
+  ],
+  "meanUnionRecall": 0.75,
+  "meanUnionCount": 4.25,
+  "missedGoldCount": 5,
+  "addedGoldCount": 0,
+  "cases": [
+    {
+      "id": "H03",
+      "source": "planning/proposal-review-v0.1.md",
+      "blob": "ce6924c94ab9bcc8bd461e5dcb6e479b29898426",
+      "heading": "提前规划的停止条件",
+      "judgment": "不是继续调查或立即实施二选一；目标关联、主要路线、可管理风险、追加证据改变决定的可能性、验收与回滚齐备后，进入最小可逆行动。无法获得关键证据则标阻塞。纯思想研究有独立价值，不以交付强制停止。",
+      "counterexample": "若市场研究涉及不可逆大量投资，不能以已查多轮或已有演示作为行动充分条件。"
+    },
+    {
+      "id": "H06",
+      "source": "knowledge/foundations/organization-protocol.md",
+      "blob": "3f585b82ad8baea009c1eaf03dcacbcd9de680eb",
+      "heading": "3B、3C、4A",
+      "judgment": "部门周度文章库要从业务判断反向连接知识主张、条件、原件及反例；先选一个真实决策，检查已存文章的适用性和授权。保存、解释、试用、升级执行规范分别处理；仅有文章不能确定哪项结论值得采用。",
+      "counterexample": "两篇文章同词但对象、法规版本或风险条件不同，不能合并为一项强制规范。"
+    },
+    {
+      "id": "H04",
+      "source": "research/workflow-components-and-boundaries.md",
+      "snapshot": "cd51f614fc9e7672c8fcf750ddc1f8dec59f4cdd",
+      "blob": "cd5a69898c1fcba81a6e02906dd82604cdf68396",
+      "heading": "第4–10行（历史分段实际命中）",
+      "judgment": "该片段能区分认知方法、运行时、业务任务，却没有给出主页功能、代码实现与运行日志冲突时的具体证据核验程序。另一标注文档命中段讨论GitHub知识组织，亦不直接解决此判断。文档级Recall=1不推出片段充分。",
+      "counterexample": "即使找到代码，也只能证明版本中的实现路径；特定运行状态仍需相应配置、调用及日志。"
+    }
+  ],
+  "method": "For each holdout row, take unique document paths from the three top arrays; calculate gold intersections and per-query recall; macro-average over 12 questions. All extraGold arrays empty."
+}
