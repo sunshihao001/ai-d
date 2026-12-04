@@ -1,0 +1,150 @@
+{
+  "baseline": "b2247ffed5bf81c0de7122176f948ce18eba9a65",
+  "scope": "Actual existing pure JS renderer and check/test/v2 functions executed in V8 with fixed repository contents; not Node filesystem/browser/independent model run",
+  "historical": {
+    "checks": [
+      {
+        "name": "actual map interfaces",
+        "pass": true
+      },
+      {
+        "name": "missing handoff",
+        "pass": true
+      },
+      {
+        "name": "missing canonical source",
+        "pass": true
+      },
+      {
+        "name": "missing knowledge object",
+        "pass": true
+      },
+      {
+        "name": "broken order",
+        "pass": true
+      },
+      {
+        "name": "missing acceptance",
+        "pass": true
+      },
+      {
+        "name": "wrong completion",
+        "pass": true
+      },
+      {
+        "name": "duplicate node",
+        "pass": true
+      },
+      {
+        "name": "historical real input replay count",
+        "pass": true
+      },
+      {
+        "name": "historical real input replay signals",
+        "pass": true
+      }
+    ],
+    "replay": {
+      "n": 1500,
+      "d": 347,
+      "center": 0.23133333333333334,
+      "signals": [
+        15,
+        23
+      ],
+      "scope": "published worked example; no causal, specification, field or independent model claim"
+    },
+    "errors": []
+  },
+  "v2": [
+    {
+      "name": "exact knowledge and static interfaces",
+      "pass": true
+    },
+    {
+      "name": "all current cards placed",
+      "pass": true
+    },
+    {
+      "name": "actual version-bound receipt",
+      "pass": true
+    },
+    {
+      "name": "orphan card detected",
+      "pass": true
+    },
+    {
+      "name": "substring fake knowledge rejected",
+      "pass": true
+    },
+    {
+      "name": "missing actual payload",
+      "pass": true
+    },
+    {
+      "name": "wrong task",
+      "pass": true
+    },
+    {
+      "name": "wrong object",
+      "pass": true
+    },
+    {
+      "name": "stale version",
+      "pass": true
+    },
+    {
+      "name": "wrong producer",
+      "pass": true
+    },
+    {
+      "name": "wrong source blob",
+      "pass": true
+    },
+    {
+      "name": "missing artifact",
+      "pass": true
+    },
+    {
+      "name": "false completion",
+      "pass": true
+    },
+    {
+      "name": "blocked path saves checkpoint",
+      "pass": true
+    },
+    {
+      "name": "blocked path cannot be accepted",
+      "pass": true
+    },
+    {
+      "name": "F2/F3 revalidate final revision",
+      "pass": true
+    }
+  ],
+  "additional": [
+    {
+      "name": "external knowledge feedback paths",
+      "pass": true
+    },
+    {
+      "name": "reject feedback without receiver input",
+      "pass": true
+    },
+    {
+      "name": "retain existing forward paths and nodes",
+      "pass": true
+    },
+    {
+      "name": "deterministic regenerated workbench",
+      "pass": true
+    }
+  ],
+  "baselineHTMLExact": true,
+  "oldChars": 453750,
+  "newChars": 454955,
+  "nodes": 12,
+  "flows": 4,
+  "cards": 28,
+  "routes": 8
+}
