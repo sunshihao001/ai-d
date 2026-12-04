@@ -1,0 +1,675 @@
+{
+  "baseline": "54b7e3a587fd0cfcacb544907b527194cf351ce3",
+  "source": {
+    "repo": "anthropics/skills",
+    "ref": "6e83444ffacecd38b93d1be8381967de84a427f6",
+    "observer": {
+      "path": "skills/skill-creator/scripts/run_eval.py",
+      "blob": "e58c70bea39d5b252a1e819f242bbdcdf20e8b87"
+    },
+    "loop": {
+      "path": "skills/skill-creator/scripts/run_loop.py",
+      "blob": "30a263d674ef19de11c756d6f7537f91a421909e"
+    },
+    "anchorChecks": [
+      {
+        "text": "if process.poll() is not None:",
+        "found": true
+      },
+      {
+        "text": "buffer += remaining.decode",
+        "found": true
+      },
+      {
+        "text": "if tool_name in (\"Skill\", \"Read\"):",
+        "found": true
+      },
+      {
+        "text": "if clean_name in accumulated_json:",
+        "found": true
+      },
+      {
+        "text": "return clean_name in accumulated_json",
+        "found": true
+      },
+      {
+        "text": "query_items[query] = item",
+        "found": true
+      },
+      {
+        "text": "query_triggers[query].append(False)",
+        "found": true
+      },
+      {
+        "text": "did_pass = trigger_rate < trigger_threshold",
+        "found": true
+      }
+    ]
+  },
+  "scope": "Source-derived JavaScript model of selected historical observer branches; synthetic alternative traces and stipulated load/outcome facts; not Python/CLI/model execution. Diagnostic policy and fields defined for this fixture set only.",
+  "rows": [
+    {
+      "id": "H0",
+      "name": "完整运行未调用",
+      "events": [
+        {
+          "kind": "message_stop"
+        },
+        {
+          "kind": "result"
+        }
+      ],
+      "terminal": "complete",
+      "load": "unobserved",
+      "quality": "unknown",
+      "expected": "selection_review",
+      "legacy": false,
+      "exactAttempt": false,
+      "complete": true,
+      "action": "selection_review"
+    },
+    {
+      "id": "H1",
+      "name": "先无关工具后目标调用",
+      "events": [
+        {
+          "kind": "start",
+          "tool": "Bash"
+        },
+        {
+          "kind": "delta",
+          "json": "{\"command\":\"echo observation\"}"
+        },
+        {
+          "kind": "stop"
+        },
+        {
+          "kind": "message_stop"
+        },
+        {
+          "kind": "start",
+          "tool": "Skill"
+        },
+        {
+          "kind": "delta",
+          "json": "{\"skill\":\"audit-skill-12345678\"}"
+        },
+        {
+          "kind": "stop"
+        },
+        {
+          "kind": "message_stop"
+        },
+        {
+          "kind": "result"
+        }
+      ],
+      "terminal": "complete",
+      "load": "verified",
+      "quality": "pass",
+      "expected": "accept_scoped",
+      "legacy": false,
+      "exactAttempt": true,
+      "complete": true,
+      "action": "accept_scoped"
+    },
+    {
+      "id": "H2",
+      "name": "直接准确调用且成果通过",
+      "events": [
+        {
+          "kind": "start",
+          "tool": "Skill"
+        },
+        {
+          "kind": "delta",
+          "json": "{\"skill\":\"audit-skill-12345678\"}"
+        },
+        {
+          "kind": "stop"
+        },
+        {
+          "kind": "message_stop"
+        },
+        {
+          "kind": "result"
+        }
+      ],
+      "terminal": "complete",
+      "load": "verified",
+      "quality": "pass",
+      "expected": "accept_scoped",
+      "legacy": true,
+      "exactAttempt": true,
+      "complete": true,
+      "action": "accept_scoped"
+    },
+    {
+      "id": "H3",
+      "name": "调用后权限失败",
+      "events": [
+        {
+          "kind": "start",
+          "tool": "Skill"
+        },
+        {
+          "kind": "delta",
+          "json": "{\"skill\":\"audit-skill-12345678\"}"
+        },
+        {
+          "kind": "stop"
+        },
+        {
+          "kind": "message_stop"
+        },
+        {
+          "kind": "result"
+        }
+      ],
+      "terminal": "complete",
+      "load": "error",
+      "quality": "unknown",
+      "expected": "load_review",
+      "legacy": true,
+      "exactAttempt": true,
+      "complete": true,
+      "action": "load_review"
+    },
+    {
+      "id": "H4",
+      "name": "进程异常无有效事件",
+      "events": [
+        {
+          "kind": "poll_exit",
+          "remaining": []
+        }
+      ],
+      "terminal": "error",
+      "load": "unobserved",
+      "quality": "unknown",
+      "expected": "observation_review",
+      "legacy": false,
+      "exactAttempt": false,
+      "complete": false,
+      "action": "observation_review"
+    },
+    {
+      "id": "H5",
+      "name": "超时无有效事件",
+      "events": [],
+      "terminal": "timeout",
+      "load": "unobserved",
+      "quality": "unknown",
+      "expected": "observation_review",
+      "legacy": false,
+      "exactAttempt": false,
+      "complete": false,
+      "action": "observation_review"
+    },
+    {
+      "id": "H6",
+      "name": "名称子串碰撞",
+      "events": [
+        {
+          "kind": "start",
+          "tool": "Skill"
+        },
+        {
+          "kind": "delta",
+          "json": "{\"skill\":\"audit-skill-12345678-other\"}"
+        },
+        {
+          "kind": "stop"
+        },
+        {
+          "kind": "message_stop"
+        },
+        {
+          "kind": "result"
+        }
+      ],
+      "terminal": "complete",
+      "load": "unobserved",
+      "quality": "unknown",
+      "expected": "selection_review",
+      "legacy": true,
+      "exactAttempt": false,
+      "complete": true,
+      "action": "selection_review"
+    },
+    {
+      "id": "H7",
+      "name": "结束时缓冲区含准确调用",
+      "events": [
+        {
+          "kind": "poll_exit",
+          "remaining": [
+            {
+              "kind": "start",
+              "tool": "Skill"
+            },
+            {
+              "kind": "delta",
+              "json": "{\"skill\":\"audit-skill-12345678\"}"
+            },
+            {
+              "kind": "stop"
+            },
+            {
+              "kind": "message_stop"
+            },
+            {
+              "kind": "result"
+            }
+          ]
+        }
+      ],
+      "terminal": "complete",
+      "load": "verified",
+      "quality": "pass",
+      "expected": "accept_scoped",
+      "legacy": false,
+      "exactAttempt": true,
+      "complete": true,
+      "action": "accept_scoped"
+    },
+    {
+      "id": "H8",
+      "name": "正确加载但专业成果失败",
+      "events": [
+        {
+          "kind": "start",
+          "tool": "Skill"
+        },
+        {
+          "kind": "delta",
+          "json": "{\"skill\":\"audit-skill-12345678\"}"
+        },
+        {
+          "kind": "stop"
+        },
+        {
+          "kind": "message_stop"
+        },
+        {
+          "kind": "result"
+        }
+      ],
+      "terminal": "complete",
+      "load": "verified",
+      "quality": "fail",
+      "expected": "domain_review",
+      "legacy": true,
+      "exactAttempt": true,
+      "complete": true,
+      "action": "domain_review"
+    },
+    {
+      "id": "H9",
+      "name": "准确调用后记录截断",
+      "events": [
+        {
+          "kind": "start",
+          "tool": "Skill"
+        },
+        {
+          "kind": "delta",
+          "json": "{\"skill\":\"audit-skill-12345678\"}"
+        },
+        {
+          "kind": "stop"
+        }
+      ],
+      "terminal": "truncated",
+      "load": "unobserved",
+      "quality": "unknown",
+      "expected": "load_observe",
+      "legacy": true,
+      "exactAttempt": true,
+      "complete": false,
+      "action": "load_observe"
+    },
+    {
+      "id": "H10",
+      "name": "调用名称正确但正文版本错绑",
+      "events": [
+        {
+          "kind": "start",
+          "tool": "Skill"
+        },
+        {
+          "kind": "delta",
+          "json": "{\"skill\":\"audit-skill-12345678\"}"
+        },
+        {
+          "kind": "stop"
+        },
+        {
+          "kind": "message_stop"
+        },
+        {
+          "kind": "result"
+        }
+      ],
+      "terminal": "complete",
+      "load": "mismatch",
+      "quality": "unknown",
+      "expected": "load_review",
+      "legacy": true,
+      "exactAttempt": true,
+      "complete": true,
+      "action": "load_review"
+    },
+    {
+      "id": "H11",
+      "name": "先读取其他材料后读取目标",
+      "events": [
+        {
+          "kind": "start",
+          "tool": "Read"
+        },
+        {
+          "kind": "delta",
+          "json": "{\"file_path\":\"/project/README.md\"}"
+        },
+        {
+          "kind": "stop"
+        },
+        {
+          "kind": "start",
+          "tool": "Read"
+        },
+        {
+          "kind": "delta",
+          "json": "{\"file_path\":\"/project/.claude/commands/audit-skill-12345678.md\"}"
+        },
+        {
+          "kind": "stop"
+        },
+        {
+          "kind": "message_stop"
+        },
+        {
+          "kind": "result"
+        }
+      ],
+      "terminal": "complete",
+      "load": "verified",
+      "quality": "pass",
+      "expected": "accept_scoped",
+      "legacy": false,
+      "exactAttempt": true,
+      "complete": true,
+      "action": "accept_scoped"
+    }
+  ],
+  "pairCount": 57,
+  "probes": [
+    {
+      "fields": [
+        "legacy"
+      ],
+      "distinct": 32,
+      "unresolved": 25,
+      "examples": [
+        [
+          "H0",
+          "H1"
+        ],
+        [
+          "H0",
+          "H4"
+        ],
+        [
+          "H0",
+          "H5"
+        ],
+        [
+          "H0",
+          "H7"
+        ]
+      ]
+    },
+    {
+      "fields": [
+        "legacy",
+        "exactAttempt"
+      ],
+      "distinct": 46,
+      "unresolved": 11,
+      "examples": [
+        [
+          "H0",
+          "H4"
+        ],
+        [
+          "H0",
+          "H5"
+        ],
+        [
+          "H2",
+          "H3"
+        ],
+        [
+          "H2",
+          "H8"
+        ]
+      ]
+    },
+    {
+      "fields": [
+        "legacy",
+        "exactAttempt",
+        "complete"
+      ],
+      "distinct": 52,
+      "unresolved": 5,
+      "examples": [
+        [
+          "H2",
+          "H3"
+        ],
+        [
+          "H2",
+          "H8"
+        ],
+        [
+          "H2",
+          "H10"
+        ],
+        [
+          "H3",
+          "H8"
+        ]
+      ]
+    },
+    {
+      "fields": [
+        "legacy",
+        "exactAttempt",
+        "complete",
+        "load"
+      ],
+      "distinct": 56,
+      "unresolved": 1,
+      "examples": [
+        [
+          "H2",
+          "H8"
+        ]
+      ]
+    },
+    {
+      "fields": [
+        "legacy",
+        "exactAttempt",
+        "complete",
+        "load",
+        "quality"
+      ],
+      "distinct": 57,
+      "unresolved": 0,
+      "examples": []
+    }
+  ],
+  "minimalSufficient": [
+    {
+      "fields": [
+        "exactAttempt",
+        "complete",
+        "quality"
+      ],
+      "distinct": 57,
+      "unresolved": 0,
+      "examples": []
+    },
+    {
+      "fields": [
+        "legacy",
+        "complete",
+        "load",
+        "quality"
+      ],
+      "distinct": 57,
+      "unresolved": 0,
+      "examples": []
+    }
+  ],
+  "countCases": [
+    {
+      "t": 0,
+      "f": 0,
+      "u": 3,
+      "N": 3,
+      "low": 0,
+      "high": 1,
+      "coverage": 0,
+      "decision": "unknown",
+      "old": "non_trigger"
+    },
+    {
+      "t": 0,
+      "f": 1,
+      "u": 2,
+      "N": 3,
+      "low": 0,
+      "high": 0.6666666666666666,
+      "coverage": 0.3333333333333333,
+      "decision": "unknown",
+      "old": "non_trigger"
+    },
+    {
+      "t": 0,
+      "f": 2,
+      "u": 1,
+      "N": 3,
+      "low": 0,
+      "high": 0.3333333333333333,
+      "coverage": 0.6666666666666666,
+      "decision": "non_trigger",
+      "old": "non_trigger"
+    },
+    {
+      "t": 0,
+      "f": 3,
+      "u": 0,
+      "N": 3,
+      "low": 0,
+      "high": 0,
+      "coverage": 1,
+      "decision": "non_trigger",
+      "old": "non_trigger"
+    },
+    {
+      "t": 1,
+      "f": 0,
+      "u": 2,
+      "N": 3,
+      "low": 0.3333333333333333,
+      "high": 1,
+      "coverage": 0.3333333333333333,
+      "decision": "unknown",
+      "old": "non_trigger"
+    },
+    {
+      "t": 1,
+      "f": 1,
+      "u": 1,
+      "N": 3,
+      "low": 0.3333333333333333,
+      "high": 0.6666666666666666,
+      "coverage": 0.6666666666666666,
+      "decision": "unknown",
+      "old": "non_trigger"
+    },
+    {
+      "t": 1,
+      "f": 2,
+      "u": 0,
+      "N": 3,
+      "low": 0.3333333333333333,
+      "high": 0.3333333333333333,
+      "coverage": 1,
+      "decision": "non_trigger",
+      "old": "non_trigger"
+    },
+    {
+      "t": 2,
+      "f": 0,
+      "u": 1,
+      "N": 3,
+      "low": 0.6666666666666666,
+      "high": 1,
+      "coverage": 0.6666666666666666,
+      "decision": "trigger",
+      "old": "trigger"
+    },
+    {
+      "t": 2,
+      "f": 1,
+      "u": 0,
+      "N": 3,
+      "low": 0.6666666666666666,
+      "high": 0.6666666666666666,
+      "coverage": 1,
+      "decision": "trigger",
+      "old": "trigger"
+    },
+    {
+      "t": 3,
+      "f": 0,
+      "u": 0,
+      "N": 3,
+      "low": 1,
+      "high": 1,
+      "coverage": 1,
+      "decision": "trigger",
+      "old": "trigger"
+    }
+  ],
+  "invalidSummary": {
+    "cases": 6,
+    "ambiguous": 4,
+    "ambiguousOldNegative": 4
+  },
+  "labelOrders": [
+    {
+      "completionOrder": [
+        true,
+        false
+      ],
+      "selectedLabel": false,
+      "rate": 0.5,
+      "pass": false
+    },
+    {
+      "completionOrder": [
+        false,
+        true
+      ],
+      "selectedLabel": true,
+      "rate": 0.5,
+      "pass": true
+    }
+  ]
+}
