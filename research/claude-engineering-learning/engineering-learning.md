@@ -112,3 +112,53 @@ D14 run_eval.py前8500字符：临时command+唯一名+claude -p流事件；首�
 ### V7 补核｜F04–F08的差异定位与A09诊断方法
 主帖历史报告，不是本轮复现；读取日2026-12-04。F04 #95105 open：云端桌面斜杠菜单缺项目项，但报告者称完整名称/自然语言仍可用；优先区分客户端展示与服务端发现、调用（菜单缺项不等于技能失效）。F05 #78505 closed：报告多仓云会话cwd为父目录，项目settings未加载、CLAUDE_PROJECT_DIR为空，而单仓可用；区分配置发现与Hook注册后命令路径解析。F06 #36793 closed：报告2.1.80从子目录启动时项目Hook计数为0、根目录可阻断；比较cwd而非改Hook正文。F07 #78119 open：报告2.1.211项目Hook能运行、marketplace注册文件缺失且插件无法解析；分离配置键处理、市场注册、认证/拉取、安装及技能发现，不把所有失败归权限。F08 #19312 closed：报告2.0.67日志watch三份设置但仅应用用户配置；文件被监视不等于解析/合并/应用，不将临时全局权限扩大当合理修复。closed不证明根因已确认/当前版本修复，评论/官方修复未核。
 A09 diagnosing-bugs@fe3b143完整正文：先设计能捕获用户具体症状的低成本反馈回路，选择测试、CLI/HTTP、记录重放、差分、二分或人工采样；真实复现后逐项删减，形成可证伪竞争假设及对应单变量探针，再在正确调用层做回归、核原场景及清理。其严格顺序面向可复现软件故障，不能将无环境的阅读学习称复现，或以强制实验阻碍开放知识判断。本轮为F01–F08定位候选层与可区分证据，未建立实际red/green回路，不宣称修复。日志应脱敏、最小权限；不照搬报告中的高权限选项。
+
+
+## 20261204 CC-01 | 工作对象、上下文加载与任务接力
+日期：2026-12-04。专业归属 L07/L08，关联 L01/L05/L06。基线 d2a116f7196811456646eac5e8e60f66617c4634；继承 LP-V2、CW-01、既有工程 V6/V7、技能 V8。本节为专业知识正本；GPT文件库 Claude_Code_CC01.md 为检索副本。仅研读规范、真实案例与原件，不运行 Claude。
+
+### 1. 关键认识
+AI 的专业表现不只取决于模型：实际工作对象是否可见、当前上下文有什么、专业方法何时加载、工具有何权限、状态是否能恢复，都会改变结果。持久知识、当次任务状态、行为指导与运行约束是不同对象。真正的接力不是让 AI 记住整段聊天，而是让它在新环境重新取得正确对象、知识、方法与证据。
+
+### 2. Claude Code 的工作对象及运行层（CC-D1/D2）
+模型根据工具反馈继续判断、行动与核验；宿主把模型决策连接到文件、终端、Git 和外部工具。工作目录不是项目名称：启动位置决定可访问范围和项目设置的发现入口，Git 分支则决定当前文件版本；切换分支不会自动改变原会话历史中的判断。Local 在本机执行；Cloud 在远程环境执行；Remote Control 从远端界面控制本机执行。界面相似不意味着文件系统、安装依赖或权限相同。检查当前 cwd、仓库及 worktree、HEAD、未提交差异、工具与身份；真实任务先核对象再作判断。手机可作为远程入口，不由此推断拥有本机终端或任意文件权限。
+
+配置的作用域不能简单理解成文本覆盖。共享设置 `.claude/settings.json` 由主工作目录发现；个人项目设置 `.claude/settings.local.json` 在新版特定 Git 情境下落在仓库根目录或主 checkout，旧版本及例外见 D2。`/cd` 后的加载版本要求、路径相对于主工作目录而不是文件落盘位置等细节会产生不同结果。用户级 `~/.claude/settings.json` 不自动跨机器；组织托管约束有更高权威。用 `/status` 查来源、`/doctor` 查无效配置，结合实际版本和工具返回确定是否生效。不要因项目 Hook 未运行就先改 Hook 内容：先定位 cwd、发现、解析、注册、触发、执行、输出消费六类故障层。旧 F05/F06/F08 是这一判断的历史例证，未重做实验。
+
+### 3. 具体知识怎样进入上下文（CC-D1/D3/D4）
+| 对象 | 载体及加载 | 专业判断 |
+|---|---|---|
+| 常驻行为指导 | CLAUDE.md、适用 AGENTS.md、路径规则 | 祖先目录发现的 CLAUDE.md 组合进入上下文，不是后者机械覆盖前者；子目录文件在访问相应范围时加载。导入只是拆文件，并不降低整体上下文成本。AGENTS.md 默认回退受是否已有 CLAUDE.md 和配置影响。 |
+| 已得经验 | 自动记忆 MEMORY.md 与专题文件 | 启动只取得索引文件前 200 行或 25KB 中较先达到者，专题按需读。文件保存不代表知识已读取。 |
+| 专业方法 | Skill 描述及调用后正文 | 默认描述供发现、调用才展开正文；显式专用技能可用 disable-model-invocation。正文持续于对话，而 allowed-tools 授权仅调用当轮；不把技能当权限限制器。 |
+| 外部信息或动作 | MCP/工具 | 工具可达、认证、调用、真实结果及副作用是不同状态；定义存在不保证结果取得。 |
+| 事件控制 | Hook 与权限 | 生命周期事件触发外部处理程序，可补上下文或在支持的事件阻断动作；配置存在不代表脚本执行、注入成功或模型采纳。 |
+
+D4 现行规范的关键细节：压缩后宿主会尝试重新附加近期调用过的技能内容，但存在每技能约 5000 token、合计 25000 token 的预算，按近期优先，旧技能可能完全掉出；不能把加载过一次理解为永久保留。正文更改不自动改写已进入历史的版本。对长期任务需分辨当前版本、实际调用及工作产物，不通过堆叠同名 Skill 修复。该数值依当前文档，其他宿主（包括 GPT）不直接适用。
+
+### 4. 何时继续、恢复、压缩或交接（D1/A09-CC1）
+继续会话保留正在发展的问题及历史，适合依赖细节的探索；resume 恢复同一会话并继续写入其历史，不保证外部工作树仍处于旧状态；fork 复制会话历史到新身份，文件隔离需要另外确认；compact 压缩既有对话，继续同一个任务，信息有损；clear 放弃当前工作上下文，适用于确实无依赖的新任务；handoff 把任务的可移交部分表达为另一个会话/环境可读的对象。
+Matt Pocock 当前固定成品 A09-CC1 的 `/handoff` 采用显式调用，把下一活动作为参数，将所需事实、理由和下一步写入临时 Markdown，列出建议使用的技能，引用已有 spec/ADR/issue/commit/diff 而不是复制。作者区分 portability 和 compression：换宿主、目录、协作者、旁支工作时文件有价值；同环境任务不必一律交接。临时目录不是持久资产，跨日或跨环境须将文件及必要引用落到接收方实际能访问的持久位置。交接前区分已验证事实与未决假设，防止错误被当事实继承。此为作者成品设计，不是最优策略的实证。
+
+### 5. 一线反例与机制诊断（CC-R1–R3）
+R1 Stunning-Sherbet1853 报告 Windows 桌面 Opus 5.5 会话经历 62 次压缩，抽查更早的 12 个决定，现有摘要未保留其中任何一个，记忆文件约保留 8 个。作者曾用新会话交接，感觉事实转移但其需要的批判性工作方式未转移。评论 ComprehensiveShake76 提议决策日志及原始证据指针；SirRobinBlibs 建议方法放进短 Skill，实际例子分文件，必要控制用测试/Hook。AndreyBegma 提议压缩事件重新注入短状态；楼主后续报告真实压缩后 24 条决定与工作风格文件被注入，但自设 9k 字符上限导致截断，并报告旧决定关闭偶尔错误。均为自述，不能推断普遍丢失率或 Hook 必然成功。
+R2 该讨论的原帖描述交接文档太重，反而消耗上下文；notwatchingnetflix 指出交接可能诱导模型一次读取过多文档，新会话也可能因不了解未知而漏读。评论给出相互矛盾的上下文百分比阈值，不能采为全局参数。要比较的是读取成本、遗漏关键依赖、任务完成与错误，不是单一窗口使用率。
+R3 不同实践者分歧：spnyc 以计划、实施、审查分会话并选择各自资源；WordWithinTheWord 倾向每仓持久会话并在阶段结束时人工压缩，但指出管理负担。无独立数据支持任一绝对优越。结合 A09-CC1：按是否需要保留历史、是否跨环境、任务独立程度及外部状态可恢复性选择；不设固定百分比、固定新会话频率。
+D5 现行 Hook 规范允许 SessionStart 根据 startup/resume/clear/compact/fork 区分事件；可返回 additionalContext，甚至重新扫描技能，但同步时序及插件迟加载存在条件。若接力失败需区分事件未触发、处理程序错误、输出未注入、内容截断、实际模型未应用；即使注入日志存在也不证明后续行为正确。未安装或运行 Hook。
+
+### 6. LP-V2 学习方法实际迁移到当前项目
+本轮通过 GPT 文件库找到 LP-V2 和索引、按实际 HEAD 取得既有工程与技能正文，再根据一线反例补足技术规范与成熟成品，而不是重读课程目录。既有知识影响了选择：跳过重复学习 Skill 基础；从 V6 加载区别深入到 V7 故障层、压缩和交接。由新材料形成三个可用判断：长期方法需要可定位且适用的专业正文；当前任务的短索引只携带对象、实际版本、进度、未决和必要指针；需要强制控制时检查真实宿主是否具备相应约束，不以文件指导冒充强制。现行 learning-map §0.5 记录当前活动，Library 的稳定索引只负责发现与调用，知识原件留正本；不把所有历史摘要灌入每次会话。此次真实检索、静态原件综合及知识编入是本轮观察，不证明新独立会话自动调用或学习增益。
+下一学习疑问：同一任务如何在 Explore → Plan → Code → Commit 中保持需求、专业判断、实际修改和验证证据的对应？以真实代码审查和测试案例深入，必要时读取 Code 101 相关课文及原件，而非安装或模拟运行。
+
+### 7. 来源与证据范围（2026-12-04）
+- CC-D0 [Claude Code 101](https://academy.claude.com/courses/claude-code-101)：12课、约1.5小时、1测验，目录及正文 19–33、58–94；带 /en 的入口本次无可读正文。仅课程目录学习，非逐课完成。
+- CC-D1 [How Claude Code works](https://code.claude.com/docs/en/how-claude-code-works)：94–184 选段。既有 V6 官方来源定向补读。
+- CC-D2 [Settings](https://code.claude.com/docs/en/settings)：92–126、131–185 选段。
+- CC-D3 [Memory](https://code.claude.com/docs/en/memory)：138–196、223–234、364–391、495 等选段；既有 D07。
+- CC-D4 [Skills](https://code.claude.com/docs/en/skills)：521–544；既有 D05。
+- CC-D5 [Hooks](https://code.claude.com/docs/en/hooks)：1161–1189、1206–1228；既有 D08。
+- CC-R1 [Reddit 决策丢失及嵌套回复](https://www.reddit.com/r/ClaudeCode/comments/1xbfly6/60_compactions_into_one_claude_code_session_the/)：33–50、94–145、171–204、255–279，用户原帖及部分评论；具体日期以原站相对时间为准。
+- CC-R2 [Reddit 交接耗尽上下文](https://www.reddit.com/r/ClaudeCode/comments/1uefjj1/context_drastically_exhausts_with_handoffs/)：17–34、69–148；原帖及部分回复，作者名需另核，不将回复账号视为原帖作者。
+- CC-R3 [Reddit 会话接力争议](https://www.reddit.com/r/ClaudeCode/comments/1y3ztn1/am_i_the_only_one_who_still_does_handoffs_session/)：20–21、71–132；原帖与部分回复。未读全部嵌套评论或统计票数。
+- A09-CC1 mattpocock/skills@e4d08bbd9e963d9c2ffabefe892a6b2e7f3d1ed1：[SKILL.md](https://github.com/mattpocock/skills/blob/e4d08bbd9e963d9c2ffabefe892a6b2e7f3d1ed1/skills/productivity/handoff/SKILL.md) blob a224edc643a20ddb989f9bca1547440169159810；[配套说明](https://github.com/mattpocock/skills/blob/e4d08bbd9e963d9c2ffabefe892a6b2e7f3d1ed1/docs/productivity/handoff.md) blob d106b37e9fcb0ef9e7765be5a62f28451ac62fc8；完整取得，未安装执行。新固定版本不覆盖旧 A09 档案。
+查询：Claude Code 101 Claude Academy course working with Claude Code sessions context；site:code.claude.com/docs/en Claude Code context session resume compact working directory permissions；site:reddit.com/r/ClaudeCode context compaction session resume CLAUDE.md skills workflow handoff；Claude Code session handoff context compaction practitioner blog Boris Cherny 2026；site:github.com/mattpocock/skills handoff SKILL.md "handoff"；site:github.com/anthropics/claude-code "compaction" "SessionStart" hook context issue。其他相关搜索线索 #15174/#28305/#98747/#102134 尚未深读，仅待核；其余镜像、重复课程入口、未展开社区帖均不作为已读证据。实际学习到此，不声称完成 12 课、Claude 实际运行、个人独立掌握或长期效果。
