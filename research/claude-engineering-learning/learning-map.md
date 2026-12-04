@@ -49,7 +49,7 @@
 学习者当前可用认识：如果希望Claude持续帮助理解某领域，Projects提供背景；若需要反复开展可明确描述的方法，Skill提供方法；如果需要有意启动一轮复杂需求澄清，可以借用上述组合的设计思想（不必安装），但开放思想不应被强制访谈。当前疑问：同样一个Skill在Chat、Cowork和Code中由谁发现、在哪里加载、具备何种实际工具？回到C101-04产品入口区分；随后到D02/D05深化而非继续研究Matt Pocock仓库全量。人的独立掌握未知。
 
 ### 0.5 当前接力（唯一活动指针）
-**当前：L04/L06/L08/L09｜真实专业劳动迁移与评价诊断（20261204 V7 A+B+E）**。继承V6实际3edd02c及V4候选303b456。本轮以A16固定公开科研成品实际只读开展主张级专业审查：[专业应用V7](knowledge/professional-applications.md)保留ADD与来源非等价、PDD比较口径冲突、实际EN JSON、SVM/site probe路径404及推断边界；[技能与工作流V7](knowledge/skills-and-workflows.md)和[工程V7](engineering-learning.md)深化评价及F01–F03诊断。将实际错误反馈入既有两个reference契约，不改Skill正文/运行配置。未复跑科研、Claude或独立模型实验；个人掌握未判断。通用语义候选另分支更新，待核其真实提交，main不变。
+**当前：L04/L06/L08/L09｜真实专业劳动迁移与评价诊断（20261204 V7 A+B+E）**。继承V6实际3edd02c及V4候选303b456。本轮以A16固定公开科研成品实际只读开展主张级专业审查：[专业应用V7](knowledge/professional-applications.md)保留ADD与来源非等价、PDD比较口径冲突、实际EN JSON、SVM/site probe路径404及推断边界；[技能与工作流V7](knowledge/skills-and-workflows.md)和[工程V7](engineering-learning.md)深化评价及F01–F08主帖诊断（补核A09与D14描述优化）。将实际错误反馈入既有两个reference契约，不改Skill正文/运行配置。未复跑科研、Claude或独立模型实验；个人掌握未判断。通用语义候选已更新并回读固定[8901bad](https://github.com/sunshihao001/ai-d/commit/8901badbbfcff43fc6e9b1f525f93e0dd54eddf2)，main不变。
 下一单元按用户实际目标选择：以当前A16具体对象深入统计/因果与科研工作（需读实际分类脚本、重编码与预处理来源才可进一步裁决）；或迁移到已有非编码职业案例，形成可核的领域交付；或利用已有知识开展原创专业活动。针对已暴露缺口查原件，不为架构扩张而延迟实际使用。保持Claude主学习及已有课程台账，未授权不部署、运行或改调度。普通“继续”从此处恢复。
 
 ## 1. 学习目标与能力范围

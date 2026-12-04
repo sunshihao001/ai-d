@@ -143,3 +143,7 @@ A16固定 e975426b0050eb98b88b7afb3f3705d2cba5abca 基址 https://github.com/uw-
 - results/classification/902c1e98c018/_result.json 全2770 blob18bd32263b92682ad7ccbc1fd6bc933e61dcda5f；a0e23fb510a0及b31f645d39ee同类路径404，未证明其他位置不存在。未取得原始矩阵、二进制折预测/完整分类代码，未运行分析；结果是记录核对非复算。实际主张裁决归professional-applications V7。
 D14 anthropics/skills@6e83444ffacecd38b93d1be8381967de84a427f6：skills/skill-creator/scripts/run_eval.py 前8500/11464 blobe58c70bea39d5b252a1e819f242bbdcdf20e8b87；agents/grader.md（位于skill-creator）前6000/9031 blob558ab05c0a9a8bb062ef4c51823d4d76c3acf7c4。未运行。
 A18 mriffle/findings-ai-collab-workflow@ac9f37d0a90c47ac9e46825f5fae1bbfd983da00：commands/stage5-validate.md 全4860 blobcefbff97cda53933528ee71119666d0f550b80af；hooks/guard_promotion.py 前6000/6489 blobe508eb3424412b25f9e0fcfcb0f8e43d44460aa5；agents/verifier.md 前6000/6168 blob5786d9761f9bc0b01cf806cbb28924ec75cda71b。未运行。
+
+
+### 20261204-V7补核｜A09与D14
+A09 mattpocock/skills@fe3b143d813e0d9f0b22531e4e4c5f239745d643 skills/engineering/diagnosing-bugs/SKILL.md 全8661字符 blobd039541ddd1c46e6ddbd662fe99d49b686fc5e12；D14 anthropics/skills@6e83444ffacecd38b93d1be8381967de84a427f6 skills/skill-creator/scripts/improve_description.py 前9500/11108字符 blob06bcec76122446986e3610c20a39c466de36f495。实际读取，未执行。知识归工程/技能正本V7补核。
