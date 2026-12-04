@@ -147,3 +147,7 @@ A18 mriffle/findings-ai-collab-workflow@ac9f37d0a90c47ac9e46825f5fae1bbfd983da00
 
 ### 20261204-V7补核｜A09与D14
 A09 mattpocock/skills@fe3b143d813e0d9f0b22531e4e4c5f239745d643 skills/engineering/diagnosing-bugs/SKILL.md 全8661字符 blobd039541ddd1c46e6ddbd662fe99d49b686fc5e12；D14 anthropics/skills@6e83444ffacecd38b93d1be8381967de84a427f6 skills/skill-creator/scripts/improve_description.py 前9500/11108字符 blob06bcec76122446986e3610c20a39c466de36f495。实际读取，未执行。知识归工程/技能正本V7补核。
+
+
+## 20261204-V8｜D14完整评价调用链及实际片段检查
+固定 anthropics/skills@6e83444ffacecd38b93d1be8381967de84a427f6：skills/skill-creator/scripts/run_loop.py（全文13605字符 blob30a263d674ef19de11c756d6f7537f91a421909e）、run_eval.py（全文11464 blobe58c70bea39d5b252a1e819f242bbdcdf20e8b87）、improve_description.py（全文11108 blob06bcec76122446986e3610c20a39c466de36f495）。完成固定源码静态调用链核对，并在当前Python环境对split_eval_set函数体、分组表达式、max选择表达式及触发阈值执行4个构造反例。具体输出、技能blob与接力见[真实使用收据](design-assets/research-knowledge-workflow/references/v8-use-receipt.json)。未运行完整原程序、Claude或独立模型。

@@ -442,3 +442,7 @@ C101-00/05/06/07 2026-12-03 Anthropic Claude Academy 官方课程（许可未核
 
 ### 20261204-V7补核｜F04–F08
 F04 https://github.com/anthropics/claude-code/issues/95105 open，更新2026-11-26；F05 https://github.com/anthropics/claude-code/issues/78505 closed，更新2026-11-03；F06 https://github.com/anthropics/claude-code/issues/36793 closed，更新2026-07-31；F07 https://github.com/anthropics/claude-code/issues/78119 open，更新2026-11-26；F08 https://github.com/anthropics/claude-code/issues/19312 closed，更新2026-01-27。主帖各前2700字符（不足则全文），评论/关闭原因/当前修复未核；原S摘要状态已有本次实际正文选段补证。A09诊断与D14优化见成品档案；不新开搜索、不复现。
+
+
+## 20261204-V8｜D14定向补齐
+现有D14三份评价/优化脚本全文回读，固定版本及具体范围见artifact-cases V8；不开展新生态搜索。实际使用两份自有技能及三个参考资源，保留固定源、逻辑片段检查和边界，知识归skills-and-workflows V8，接力归真实使用收据。

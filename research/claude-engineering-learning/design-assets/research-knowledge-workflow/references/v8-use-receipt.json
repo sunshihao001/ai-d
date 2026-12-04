@@ -1,0 +1,152 @@
+{
+  "task_id": "aid-v8-gpt-external-skill-use-20261204",
+  "revision": 1,
+  "scope": "GPT with GitHub connector and Python; manual semantic assembly; no native skill or Claude model invocation",
+  "baseline": {
+    "main": "1a5142063656228158eff9a06c76a808f6732d4a",
+    "expression": "8901badbbfcff43fc6e9b1f525f93e0dd54eddf2",
+    "learning": "e3dc6660bcb82f09d99c44ec7c2875432c647dec"
+  },
+  "bindings": [
+    {
+      "name": "research-knowledge-workflow",
+      "path": "research/claude-engineering-learning/design-assets/research-knowledge-workflow/SKILL.md",
+      "blob": "c1f2ec567006c1434eb1a2507f33d023373cbf63",
+      "read": "full",
+      "contribution": "W01–W06; distinguish hard dependencies and permission; evidence and bounded handoff"
+    },
+    {
+      "name": "professional-source-to-knowledge",
+      "path": "research/claude-engineering-learning/design-assets/professional-source-to-knowledge/SKILL.md",
+      "blob": "3818d7fdba71c054bbe4b1b0101aacdb0ee31e07",
+      "read": "full",
+      "contribution": "source-to-condition claims; actual mechanisms, counterexamples, applicability and effect on evaluation design"
+    }
+  ],
+  "references": [
+    {
+      "path": "research/claude-engineering-learning/design-assets/professional-source-to-knowledge/references/transfer-contract.md",
+      "blob": "d5cff03716e93710885052756d2765f1474e3fb6"
+    },
+    {
+      "path": "research/claude-engineering-learning/design-assets/research-knowledge-workflow/references/handoff-and-recovery.md",
+      "blob": "e7bc80be1a21031167011b1c4dfa642d6ec1e701"
+    },
+    {
+      "path": "research/claude-engineering-learning/design-assets/research-knowledge-workflow/references/workflow-contract.json",
+      "blob": "cf427a767fbdac8a729a112eba0e04e02561e1d2"
+    }
+  ],
+  "source_bundle": [
+    {
+      "path": "run_loop.py",
+      "blob": "30a263d674ef19de11c756d6f7537f91a421909e",
+      "chars": 13605,
+      "url": "https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/skills/skill-creator/scripts/run_loop.py",
+      "read": "full"
+    },
+    {
+      "path": "run_eval.py",
+      "blob": "e58c70bea39d5b252a1e819f242bbdcdf20e8b87",
+      "chars": 11464,
+      "url": "https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/skills/skill-creator/scripts/run_eval.py",
+      "read": "full"
+    },
+    {
+      "path": "improve_description.py",
+      "blob": "06bcec76122446986e3610c20a39c466de36f495",
+      "chars": 11108,
+      "url": "https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/skills/skill-creator/scripts/improve_description.py",
+      "read": "full"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "claim": "holdout test scores excluded from optimizer history, but used to choose best description; validation set not independent final test",
+      "evidence": "run_loop: blinded_history, improve_description call without test_results, max(history,key=lambda h:h['test_passed'] or 0)",
+      "decision": "supported_static_and_expression_check"
+    },
+    {
+      "id": "C2",
+      "claim": "two queries one per class at holdout=.4 yields train 0, test 2; train failed=0 permits early stop",
+      "evidence": "split_eval_set max(1,int(...)); run_loop train_summary failed==0",
+      "decision": "supported_fragment_check"
+    },
+    {
+      "id": "C3",
+      "claim": "duplicate query text across train/test is aggregated by query text, then assigned to train; test result count can be zero despite nonempty test split",
+      "evidence": "run_eval query_triggers/query_items keys; run_loop train_queries_set",
+      "decision": "supported_fragment_check"
+    },
+    {
+      "id": "C4",
+      "claim": "exception or invalid observation mapped to False can pass negative trigger assertion",
+      "evidence": "run_eval future.result exception -> append(False); negative trigger_rate<threshold",
+      "decision": "supported_fragment_check"
+    }
+  ],
+  "checks": [
+    {
+      "id": "T1",
+      "fixture": "two unique queries, one per class, holdout .4",
+      "actual": "small_split 0 2 train_failed 0 early_stop True"
+    },
+    {
+      "id": "T2",
+      "fixture": "two identical positive texts and two identical negative texts; result list grouped by query text",
+      "actual": "duplicate_query 2 2 test_results 0"
+    },
+    {
+      "id": "T3",
+      "fixture": "two histories (train/test passed 3/1 and 2/2)",
+      "actual": "selection_by_test 2 train_passed 2 test_passed 2"
+    },
+    {
+      "id": "T4",
+      "fixture": "one False observation, threshold .5",
+      "actual": "error_as_false: negative_pass True positive_pass False"
+    }
+  ],
+  "check_scope": "Actual Python execution of extracted split_eval_set body, relevant list comprehensions and selection/threshold expressions on constructed inputs. No complete original script, CLI, subprocess, external model, or end-to-end run. Fixtures test mechanism, not skill accuracy.",
+  "handoff": [
+    {
+      "node": "W01",
+      "output": "problem: evaluate trustworthy skill-use measurement",
+      "status": "formed"
+    },
+    {
+      "node": "W02",
+      "output": "source_bundle and skill/reference readback",
+      "status": "formed"
+    },
+    {
+      "node": "W03",
+      "output": "claims C1–C4",
+      "status": "formed"
+    },
+    {
+      "node": "W04",
+      "output": "T1–T4 and source evidence",
+      "status": "accepted_within_fragment_and_static_scope"
+    },
+    {
+      "node": "W05",
+      "output": "evaluation acceptance rules in knowledge/skills-and-workflows.md V8",
+      "status": "formed"
+    },
+    {
+      "node": "W06",
+      "output": "this receipt and knowledge paths; storage verified separately by remote readback",
+      "status": "prepared_for_write"
+    }
+  ],
+  "unverified": [
+    "native discovery/selection/loading",
+    "independent new conversation",
+    "with/without-skill model comparison",
+    "full Anthropic evaluation pipeline",
+    "personal mastery"
+  ],
+  "next_consumer": "expression candidate route and evaluation rules; read this file by fixed commit, check C1–C4 and T1–T4 before updating task semantics"
+}
