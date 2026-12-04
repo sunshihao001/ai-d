@@ -172,3 +172,6 @@ PR4起点8fb8f5edadf86ceeb31300ac6f526190e5e51a4c（206文件）；PR5固定079a
 
 ### 2026-12-04 全域专业建设与开放发展第二批（人工专项）
 初始f3ae77f7cccf2582721b81327f3a278b060ac63b；并发保护拒绝旧基线，实查并继承7243f7970a15c49faa3eb112c9f6b804a8098fc4 V4.1增量。恢复Claude 3项专业方法及契约、V6/MemUse、LP-V3，原位归正本与索引。实际取得[51份行为记录](https://github.com/safety-research/how-ai-impacts-skill-formation/tree/55d2bbadfd3770ef4e1a69fe8d7fa37a29d39618/annotated_transcripts)，首次超调用限/一次断开后分批取得全部；[专业研究案例](../cases/2026-12-04-ai-assisted-professional-learning-evidence.md)、[实际复算](../research/artifacts/skill-formation-20261204/results.json)6项通过；远程回读及复验以实际工具结果为准。未重算逐人quiz、独立模型、原生Skill、用户学习或经济结果。保留E-1130-01及并行任务，不修改账户、调度、其他分支或工作台输入，不授予自动发布权限。
+
+### 2026-12-04｜蒸馏与破甲重点认知部件（人工归档）
+实际main基线 b886450487dbd6f9e00edbd23d3891cc31788fc6，完整V4.1文件实际核SHA256 863dd655dd640f20176e2719b85eb43b7936e191cb2ccb6cd2f0bb91d45f3e5d、4622字符；保留原版，V4.2账户候选定向修改6处（4868字符、8板块），SHA256 d378a8fdd8504487b68c20338354a0b710b87d8431b345207316a9062f479bf4。用户确认优先研究两部件；将术语边界、实际对象、适用信号、方法及反例归现有[专业正本](../knowledge/2026-11-27-professional-knowledge-and-leverage.md#2026-12-04-认知蒸馏与认知破甲的条件性锚点)与[锚点](../knowledge/foundations/cross-layer-project-anchors.md#2026-12-04-认知蒸馏与认知破甲的条件性锚点)、索引及来源登记。不新建命令、固定流程、独立分类或改账户设置/调度；尚无自动调用、独立增益验证。以已有实际产物和新任务检查能力，而非关键词命中。保留并行main专业成果和E-1130-01。

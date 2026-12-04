@@ -209,3 +209,8 @@
 - [Bastani等2025 PNAS](https://pmc.ncbi.nlm.nih.gov/articles/PMC12232635/)实际读方法/结果/讨论；[Otis等2026正式版](https://doi.org/10.1287/mnsc.2024.06909)实际读§5.2–5.6/讨论，未复算二者数据。
 - [MemUse固定README](https://github.com/ryuichi-sumida/memuse/blob/a90c8b4984265e09e99c2929ea038ad153cfc3d6/README.md) blob 7cb88250a85a24648a4aca3ea6200f1d56afc929实际重读指标及修订；未运行。
 - [Claude LP-V3](https://github.com/sunshihao001/ai-d/blob/be1279c07fc4fd1f8fbaabffb6cc76cce4a5a65a/research/claude-engineering-learning/knowledge/learning-components-v3.md)、[V6](https://github.com/sunshihao001/ai-d/blob/fd457625494e7974b0d7447250b20b8d8f118df8/knowledge/2026-11-27-professional-knowledge-and-leverage.md)实际正文及3项Skill/契约；固定来源及blob见继承的Skill。原证据范围不升级。
+
+## 2026-12-04｜蒸馏与破甲术语边界复核
+- [Militello/Hutton 1998 ACTA](https://pubmed.ncbi.nlm.nih.gov/9819578/)摘要及公开摘录：专家难以表达的认知技能与互补访谈。未进行实际专家访谈。
+- [Jansson/Smith 1991](https://doi.org/10.1016/0142-694X(91)90003-F)摘要、[2023解固着综述](https://doi.org/10.3389/feduc.2023.1183025)相关索引选段：固着来源和问题类型的区别，例子也可能诱发固着。非本账户实证。
+- [Hinton等2015](https://arxiv.org/abs/1503.02531)书目/摘要定位；[Elicitation Game 2025](https://proceedings.mlr.press/v267/hofstatter25a.html)会议摘要；区分模型训练与专业经验迁移、受控能力引出实验与提示词效果。已有研究条件不变。

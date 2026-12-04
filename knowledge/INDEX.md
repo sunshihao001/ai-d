@@ -156,3 +156,5 @@
 **2026-12-04｜认知风格蒸馏、能力引出与方向性突破**：[专业正本](2026-11-27-professional-knowledge-and-leverage.md#2026-12-04-认知风格蒸馏能力引出与方向性突破)（K-UNKNOWN/K-PROMPT/K-EXPERT/K-CAP/K-EVAL/K-EVOLVE）。区分探索幅度和方向、创意及实施、执行器与评价、局部和整体标准；按需借鉴可运行能力积累、反馈诊断和多样性保持。含实际公开数据复算，不是指令A/B验证。
 
 **全域建设第二批：专业判断与人的学习**：[专业正本](2026-11-27-professional-knowledge-and-leverage.md#2026-12-04-全域建设第二批专业能力借用与人的判断成长)、[真实51份行为数据分析](../cases/2026-12-04-ai-assisted-professional-learning-evidence.md)、[专业任务形成](../prompts/skills/professional-task-framing/SKILL.md)、[原件转化](../prompts/skills/professional-source-to-knowledge/SKILL.md)、[证据验收](../prompts/skills/evidence-handoff-review/SKILL.md)。与professional-search按实际活动互补；K-INTENT/K-LEARN/K-CAP/K-EVAL/K-CONT/K-REAL，不表示原生安装或独立能力增益。
+
+**认知蒸馏 / 认知破甲（2026-12-04，重点条件性能力锚点）**：[专业正本](2026-11-27-professional-knowledge-and-leverage.md#2026-12-04-认知蒸馏与认知破甲的条件性锚点)、[跨层锚点](foundations/cross-layer-project-anchors.md#2026-12-04-认知蒸馏与认知破甲的条件性锚点)（K-EXPERT/K-CAP/K-LEARN/K-UNKNOWN/K-PROMPT/K-HOOK/K-EVAL）。蒸馏=专长获取与能力迁移；破甲=认知解固着与能力引出。按实际缺口选择专业方法和原件，关键词不等于自动调用、特殊权限或参数训练；无需固定阶段。
