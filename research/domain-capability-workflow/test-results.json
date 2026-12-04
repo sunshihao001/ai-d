@@ -1,0 +1,108 @@
+{
+  "environment": "JavaScript isolate, same assess function; not independent model",
+  "fixture": {
+    "mode": "fixture",
+    "marketplace": "US",
+    "currency": "USD",
+    "category": "Backpacks, Handbags, and Luggage",
+    "plan": "individual",
+    "fee_reference_date": "2026-12-04",
+    "purchase_cents": 1200,
+    "base_sale_cents": 3000,
+    "stress_sale_cents": 2000,
+    "other_cost_cents": 650,
+    "minimum_profit_cents": 300,
+    "minimum_roi_bps": 3000,
+    "evidence": {}
+  },
+  "fixture_result": {
+    "status": "FIXTURE_ONLY",
+    "missing": [
+      "identity_match",
+      "sale_history",
+      "seller_eligibility",
+      "fees_current",
+      "other_costs_complete"
+    ],
+    "screen": "NUMERIC_SCREEN_FAIL",
+    "normal": {
+      "sale_cents": 3000,
+      "referral_cents": 450,
+      "plan_fee_cents": 99,
+      "residual_cents": 1801,
+      "profit_cents": 601,
+      "roi_pct": 50.08,
+      "maximum_purchase_cents": 1385,
+      "thresholds_met": true
+    },
+    "stress": {
+      "sale_cents": 2000,
+      "referral_cents": 300,
+      "plan_fee_cents": 99,
+      "residual_cents": 951,
+      "profit_cents": -249,
+      "roi_pct": -20.75,
+      "maximum_purchase_cents": 651,
+      "thresholds_met": false
+    },
+    "approval": false
+  },
+  "results": [
+    {
+      "name": "base/stress exact arithmetic",
+      "pass": true
+    },
+    {
+      "name": "missing evidence blocks",
+      "pass": true
+    },
+    {
+      "name": "evidence pointers do not auto-approve",
+      "pass": true
+    },
+    {
+      "name": "reject other marketplace",
+      "pass": true
+    },
+    {
+      "name": "reject other category",
+      "pass": true
+    },
+    {
+      "name": "reject other plan",
+      "pass": true
+    },
+    {
+      "name": "reject missing other costs",
+      "pass": true
+    },
+    {
+      "name": "reject zero cost",
+      "pass": true
+    },
+    {
+      "name": "reject higher downside price",
+      "pass": true
+    },
+    {
+      "name": "both meet numeric threshold at lower buy price",
+      "pass": true
+    },
+    {
+      "name": "limit rounds down under ROI",
+      "pass": true
+    },
+    {
+      "name": "one cent above limit fails",
+      "pass": true
+    },
+    {
+      "name": "no feasible nonnegative purchase",
+      "pass": true
+    },
+    {
+      "name": "reject different fee snapshot",
+      "pass": true
+    }
+  ]
+}

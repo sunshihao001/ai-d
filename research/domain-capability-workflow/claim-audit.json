@@ -1,0 +1,63 @@
+{
+  "status": "MANUAL_REVIEW_ONLY",
+  "source_snapshot_hashes": "NOT_CAPTURED",
+  "rw_cli": "NOT_RUN",
+  "records": [
+    {
+      "id": "C01",
+      "claim": "美国 Individual 单件计划费用为0.99美元",
+      "source": "https://sell.amazon.com/pricing",
+      "locator": "Selling plans / Individual",
+      "verdict": "VERIFIED_MANUAL",
+      "note": "官方当前网页，US范围"
+    },
+    {
+      "id": "C02",
+      "claim": "Backpacks, Handbags, and Luggage 佣金为15%，最低0.30美元",
+      "source": "https://sell.amazon.com/pricing",
+      "locator": "Referral fees / Backpacks, Handbags, and Luggage",
+      "verdict": "VERIFIED_MANUAL",
+      "note": "仅该类目和美国市场；固定快照"
+    },
+    {
+      "id": "C03",
+      "claim": "FBA计算器默认包含全部成本",
+      "source": "https://sell.amazon.com/blog/how-to-use-fba-calculator",
+      "locator": "What is the FBA Revenue Calculator? — omitted expenses",
+      "verdict": "DISTORTED_REPAIRED",
+      "note": "官方列举未自动包含的长期仓储、移除、退货处理，改为费用须额外核"
+    },
+    {
+      "id": "C04",
+      "claim": "工具使用者必然获得利润",
+      "source": "https://www.reddit.com/r/FulfillmentByAmazon/comments/1q0x4oc/100_online_arbitrage/",
+      "locator": "OP opening and risk description",
+      "verdict": "UNSUPPORTED_REPAIRED",
+      "note": "自述有负面经历，真实概率/净收益未知；取消该结论"
+    },
+    {
+      "id": "C05",
+      "claim": "供应商个案的450000+销售额是个人净利润",
+      "source": "https://selleramp.com/tips-and-tutorials/how-selleramp-sas-transformed-jasmines-amazon-business-a-case-study/",
+      "locator": "From First Sale to $450,000+ in Amazon Sales",
+      "verdict": "DISTORTED_REPAIRED",
+      "note": "销售额不是净利润；只保留供应商转述实际操作线索"
+    },
+    {
+      "id": "C06",
+      "claim": "满足两个最低阈值的采购上限应取两约束的较小值",
+      "source": "https://support.selleramp.com/portal/en/kb/articles/what-is-max-cost",
+      "locator": "Max Cost and ROI equations",
+      "verdict": "DERIVED",
+      "note": "自行代数推导，公式适用条件见知识正本；不声称官方软件算法"
+    },
+    {
+      "id": "C07",
+      "claim": "用户的历史数据窗口和订阅工具选择适用于所有人",
+      "source": "https://www.reddit.com/r/AmazonFBA/comments/1y6l5yk/the_oa_tool_stack_i_actually_pay_for_in_2026_and/",
+      "locator": "OP tool list / disclosure",
+      "verdict": "UNSUPPORTED_REPAIRED",
+      "note": "仅自述经验且存在商业利益，不能普遍化"
+    }
+  ]
+}

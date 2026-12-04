@@ -154,3 +154,7 @@ PR4起点8fb8f5edadf86ceeb31300ac6f526190e5e51a4c（206文件）；PR5固定079a
 
 ### 2026-12-04 思想记录表达修订
 根据用户反馈，修正前次提交 1c1780d742a0e8695469e41651a0b261a6a5f888 中过度抽象、过于简短的最新思想表述，恢复原意、起因、具体做法、个人与AI的学习分工及假设例子；既有[思想史正本](AI-D-THOUGHT-EVOLUTION.md)追加11月30日至12月4日演进，[日期详细记录](2026-12-04-idea-evolution-and-economic-participation.md)作为依据，不另立平行权威。历史原文、根本目标、现有任务及权限不变；无行业收益实证。表达要求仅适用于本次修订，不作为新增全局强制规则。
+
+
+### 行业专属AI培养 V0.2（人工专项候选，不覆盖现行任务）
+基线 c587573cc57001360ea0d1ed1ee5409b3a2d74ff，本分支 research/domain-capability-workflow-v0.2。继承2026-12-04设想与V0.1附件，新增直接成熟Skill使用、交接机制及真实行业试作，[入口](domain-capability-workflow/README.md)、[试作](domain-capability-workflow/pilot-amazon-oa.md)。14个算术构造测试通过；DBS及RW仅原件语义部分应用，外部程序未运行；实际商业软件、经济收益及独立模型未验。下一步取得可核真实对象或对照案例，检查工具/任务/产物接力；无付费交易授权、不合并main、不变更调度。
