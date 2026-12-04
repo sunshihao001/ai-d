@@ -20,3 +20,9 @@
 **统一语义命令访问（不改变执行基线）**：按需读取[现行命令接口](commands.md)；阶段范围继续使用[main同分支阶段导航](../knowledge/stage-study/README.md)。命令不要求用户学习语法，不是原生注册工具，不将候选知识升级为执行授权。正式main执行坐标由本页确定。
 
 **专业访问与活动边界（GH-6/V4）**：自然语言可直接指定只深化、继续当前活动、专业学习/探索、只规划、只审查、完整执行，不强制选择。参见[活动边界与动态知识正本](../knowledge/2026-11-27-professional-knowledge-and-leverage.md#2026-11-30活动边界动态认知状态与专业能力适用性gh-6v3)。按需访问现行命令与main同分支阶段范围，历史分支坐标不替代上述正式main规则。工作台为现有输入生成的静态投影，维护时运行 `node docs/knowledge-workbench/generate-workbench.cjs --check` 检查是否与输入一致；不一致时先审查差异再同步生成，不将通过检查视为独立模型或浏览器验证。
+
+
+## V9 手机GPT试用入口（仅明确选择候选时）
+正式main的权威规则不变。可在新对话复制：
+> /aid 采用V9候选能力。读取 https://github.com/sunshihao001/ai-d 的 main 权威入口，以及 research/professional-expression-v4 分支的 prompts/commands.md 最新V9段；固定本次实际HEAD，按真实任务选择和读取技能及专业知识。需要继续上次V9时读取同一固定候选提交中的 research/artifacts/semantic-reorganization/v9-mobile-continuation.json 及台账；不自动启动整项目研究、不自动写main、不声称原生技能或独立会话已验。
+此页为候选试用说明，不是第二正式入口；只输入 /aid 需当前对话已知候选坐标，否则不能保证发现。新会话实际测试另验。

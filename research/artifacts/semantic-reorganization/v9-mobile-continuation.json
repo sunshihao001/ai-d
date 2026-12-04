@@ -1,0 +1,93 @@
+{
+  "schema": "aid-continuation-v0.1",
+  "task_id": "aid-v9-mobile-command-20261204",
+  "revision": 1,
+  "authority": {
+    "main": "1a5142063656228158eff9a06c76a808f6732d4a",
+    "expression_parent": "6c671745f5f604648d3a02f6dbfb912bbf10cc2c",
+    "learning": "57dd9faa586efb18a080779965b522da04518f56"
+  },
+  "purpose": "手机GPT通过现有统一命令获得真实专业能力、完成工作并恢复产物",
+  "activity": "authorized candidate construction; no main publication",
+  "bindings": [
+    {
+      "name": "professional-task-framing",
+      "path": "research/claude-engineering-learning/design-assets/professional-task-framing/SKILL.md",
+      "blob": "3ccdf9d9f7ac7fbeb33c3d47ca731484711a94a9",
+      "ref": "57dd9faa586efb18a080779965b522da04518f56",
+      "kind": "manual-semantic-assembly"
+    },
+    {
+      "name": "research-knowledge-workflow",
+      "path": "research/claude-engineering-learning/design-assets/research-knowledge-workflow/SKILL.md",
+      "blob": "c1f2ec567006c1434eb1a2507f33d023373cbf63",
+      "ref": "57dd9faa586efb18a080779965b522da04518f56",
+      "kind": "manual-semantic-assembly"
+    },
+    {
+      "name": "professional-source-to-knowledge",
+      "path": "research/claude-engineering-learning/design-assets/professional-source-to-knowledge/SKILL.md",
+      "blob": "3818d7fdba71c054bbe4b1b0101aacdb0ee31e07",
+      "ref": "57dd9faa586efb18a080779965b522da04518f56",
+      "kind": "manual-semantic-assembly"
+    },
+    {
+      "name": "evidence-handoff-review",
+      "path": "research/claude-engineering-learning/design-assets/evidence-handoff-review/SKILL.md",
+      "blob": "2fa4af50a87d5983cfb924c04b62cee26678fb74",
+      "ref": "57dd9faa586efb18a080779965b522da04518f56",
+      "kind": "manual-semantic-assembly"
+    }
+  ],
+  "previous": {
+    "ref": "73861c75631e6fb3aa1fab4f9b9a0117f435f3e8",
+    "path": "research/claude-engineering-learning/design-assets/research-knowledge-workflow/references/v8-use-receipt.json",
+    "blob": "f7fee6490e47cdcc13efa84a4a5a7e732e9b9d64",
+    "status_at_creation": "prepared_for_write",
+    "subsequent_evidence": {
+      "ref": "6c671745f5f604648d3a02f6dbfb912bbf10cc2c",
+      "path": "research/ACTIVE-RESEARCH-LEDGER.md",
+      "blob": "d99a09249bd872688af64f623d29cc3956a5d65e"
+    },
+    "accepted_scope": "V8 actual storage/readback and same-session routing; not native skill or independent conversation"
+  },
+  "decisions": [
+    {
+      "id": "F1",
+      "finding": "只输入/aid不能保证发现候选；main commands不含V8或V9定位清单",
+      "evidence": {
+        "ref": "1a5142063656228158eff9a06c76a808f6732d4a",
+        "path": "prompts/commands.md",
+        "blob": "ad39d2fcf92093d325d253f263351beef7adf1d0"
+      },
+      "effect": "use explicit candidate bootstrap; no automatic main promotion"
+    },
+    {
+      "id": "F2",
+      "finding": "V8 receipt historical prepared_for_write does not imply current write missing; later ledger records remote readback",
+      "effect": "recover current state from later evidence without rewriting old receipt"
+    },
+    {
+      "id": "F3",
+      "finding": "V8 references specified by path but not separately bound blob in manifest",
+      "effect": "V9 binds actual reference blobs; verify identity and version on read"
+    }
+  ],
+  "outputs": {
+    "skills_ref": "57dd9faa586efb18a080779965b522da04518f56",
+    "command_registry": "prompts/commands.md",
+    "stage_map_count": 21,
+    "method": "P1/P5/P7/P8 existing methods and four skills"
+  },
+  "next": {
+    "goal": "use actual new professional task with candidate entry and only relevant capabilities",
+    "open": [
+      "independent new-chat selection and continuation",
+      "native registration not verified",
+      "model uplift unknown",
+      "formal main publication requires separate authorization"
+    ],
+    "resume": "resolve candidate ref once, read commands registry and this record; recover requested current object and stop boundary; not a mandate to continue V9"
+  },
+  "state": "candidate assets formed; final route checks recorded separately after commit"
+}

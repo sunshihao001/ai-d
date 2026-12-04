@@ -100,6 +100,8 @@
 
 
 ### 2026-12-04｜V8 GPT外部Skills定位与使用（审查候选，非main生效）
+
+> V9试用时本节为历史验证证据，当前定位以文末V9清单为准；不同时使用两份定位版本。
 保留唯一 /aid。用户明确选择V8试用时，从本候选文件读取以下两项真实能力坐标；正式main尚无自动到达本候选的入口，普通会话需显式给本文件路径或链接，不能称跨会话自动发现。候选固定到已回读学习提交，不随未审查的分支变化漂移；需要升级时核实际HEAD与变更，保持旧固定证据。此定位清单仅承载能力身份、用途、文件及参考，不复制专业知识、不注册原生Skill、不赋权。
 ```json
 {
@@ -146,3 +148,272 @@
 ```
 使用：先按真实意图选择总控、专项、两者组合或均不选。总控不要求必调用专项；专项可独立使用。读选中SKILL.md完整正文、核blob与名称；按实际产物/判断需求读取references；文件不可访问时标阻塞，不凭名字恢复。工具和宿主权限另查，手工读取并使用为manual-semantic-assembly。实际专业结果、来源、执行动作、接受条件与后续接力按需记录；没有真实结果不能仅以已读证明能力。源文件读取不足、仅翻译等近邻负例不强行进入工作流。
 按[真实V8收据](https://github.com/sunshihao001/ai-d/blob/73861c75631e6fb3aa1fab4f9b9a0117f435f3e8/research/claude-engineering-learning/design-assets/research-knowledge-workflow/references/v8-use-receipt.json)所证，技能评价需分有效触发、无效观测、实际方法使用及领域质量；开发/选择/最终评价数据分离，校验非空和重复问题跨集合，不能以空训练集或错误归负类证明通过。
+
+
+### 2026-12-04｜V9 手机GPT命令驱动能力承接（审查候选）
+**唯一入口仍为 /aid。** 正式main仍为唯一现行权威；显式选择V9只启用候选能力坐标与表达方法，不替换main目标/权限。新对话先取得 main 权威，再解析本候选分支当前HEAD，固定一次commit读取本文件及接力记录；不假定仅 /aid 能发现候选。若不可访问，说明缺口并按原生能力解决可解部分。V8定位为历史证据。
+```json
+{
+  "kind": "V9-external-skill-location-candidate-not-runtime-registration",
+  "repository": "sunshihao001/ai-d",
+  "ref": "57dd9faa586efb18a080779965b522da04518f56",
+  "main_baseline": "1a5142063656228158eff9a06c76a808f6732d4a",
+  "authority": "main remains official; explicit V9 candidate opt-in only",
+  "skills": [
+    {
+      "name": "professional-task-framing",
+      "role": "问题形成",
+      "blob": "3ccdf9d9f7ac7fbeb33c3d47ca731484711a94a9",
+      "when": "目标未定、专业对象不清、方向偏移、多路径任务表达",
+      "not_when": "明确简单任务或规格充分",
+      "references": [],
+      "path": "research/claude-engineering-learning/design-assets/professional-task-framing/SKILL.md"
+    },
+    {
+      "name": "research-knowledge-workflow",
+      "role": "任务层总控",
+      "blob": "c1f2ec567006c1434eb1a2507f33d023373cbf63",
+      "when": "明确多项专业活动、产物依赖、接力或局部重规划；不接管普通问题",
+      "not_when": "单一问答、纯思想探索、翻译、无目标全库扫描",
+      "references": [
+        {
+          "path": "research/claude-engineering-learning/design-assets/research-knowledge-workflow/references/handoff-and-recovery.md",
+          "blob": "5401bffe056b7f6da0c4f2f839862f90f30d7575"
+        },
+        {
+          "path": "research/claude-engineering-learning/design-assets/research-knowledge-workflow/references/workflow-contract.json",
+          "blob": "cf427a767fbdac8a729a112eba0e04e02561e1d2"
+        }
+      ],
+      "path": "research/claude-engineering-learning/design-assets/research-knowledge-workflow/SKILL.md"
+    },
+    {
+      "name": "professional-source-to-knowledge",
+      "role": "原件知识转化",
+      "blob": "3818d7fdba71c054bbe4b1b0101aacdb0ee31e07",
+      "when": "已取得专业原件或有明确取得路径，需恢复机制、专业方法、条件与自身知识增量",
+      "not_when": "单纯翻译、摘要、简单问答、无实际原件却声称已核",
+      "references": [
+        {
+          "path": "research/claude-engineering-learning/design-assets/professional-source-to-knowledge/references/transfer-contract.md",
+          "blob": "d5cff03716e93710885052756d2765f1474e3fb6"
+        }
+      ],
+      "path": "research/claude-engineering-learning/design-assets/professional-source-to-knowledge/SKILL.md"
+    },
+    {
+      "name": "evidence-handoff-review",
+      "role": "证据与接力",
+      "blob": "2fa4af50a87d5983cfb924c04b62cee26678fb74",
+      "when": "复杂专业主张审查、成果验收、版本/接力冲突、有效运行评价",
+      "not_when": "简单低风险问题、无实际审查对象",
+      "references": [],
+      "path": "research/claude-engineering-learning/design-assets/evidence-handoff-review/SKILL.md"
+    }
+  ],
+  "previous_receipt": {
+    "ref": "73861c75631e6fb3aa1fab4f9b9a0117f435f3e8",
+    "path": "research/claude-engineering-learning/design-assets/research-knowledge-workflow/references/v8-use-receipt.json",
+    "blob": "f7fee6490e47cdcc13efa84a4a5a7e732e9b9d64"
+  },
+  "continuation": {
+    "path": "research/artifacts/semantic-reorganization/v9-mobile-continuation.json",
+    "ref_policy": "same fixed expression commit as commands; read after resolving candidate branch once"
+  },
+  "stage_map": [
+    {
+      "id": "01",
+      "topic": "价值与能力边界",
+      "modules": "P1/P6",
+      "optional_skill": "professional-task-framing",
+      "output": "价值、能力边界与保持项",
+      "knowledge_path": "knowledge/stage-study/stage-0.md",
+      "knowledge_ref": "main_baseline"
+    },
+    {
+      "id": "02",
+      "topic": "意图与目标演化",
+      "modules": "P1/P2",
+      "optional_skill": "professional-task-framing",
+      "output": "已确认目标与候选问题",
+      "knowledge_path": "knowledge/stage-study/stage-0.md",
+      "knowledge_ref": "main_baseline"
+    },
+    {
+      "id": "03",
+      "topic": "委托、学习与授权",
+      "modules": "P1/P6",
+      "optional_skill": "professional-task-framing",
+      "output": "活动终点与权限",
+      "knowledge_path": "knowledge/stage-study/stage-0.md",
+      "knowledge_ref": "main_baseline"
+    },
+    {
+      "id": "11",
+      "topic": "专业关键词与问题空间",
+      "modules": "P1/P3",
+      "optional_skill": "professional-task-framing",
+      "output": "实体、概念关系与检索词",
+      "knowledge_path": "knowledge/stage-study/stage-1.md",
+      "knowledge_ref": "main_baseline"
+    },
+    {
+      "id": "12",
+      "topic": "一线实践、文献与搜索",
+      "modules": "P3/P4",
+      "optional_skill": null,
+      "output": "原件及实际读取范围",
+      "knowledge_path": "knowledge/stage-study/stage-1.md",
+      "knowledge_ref": "main_baseline"
+    },
+    {
+      "id": "13",
+      "topic": "探索范围与机会选择",
+      "modules": "P2/P3",
+      "optional_skill": "professional-task-framing",
+      "output": "差异化未知及探索路径",
+      "knowledge_path": "knowledge/stage-study/stage-1.md",
+      "knowledge_ref": "main_baseline"
+    },
+    {
+      "id": "21",
+      "topic": "概念、抽象与颗粒度",
+      "modules": "P2/P4",
+      "optional_skill": "professional-source-to-knowledge",
+      "output": "概念关系及解释尺度",
+      "knowledge_path": "knowledge/stage-study/stage-2.md",
+      "knowledge_ref": "main_baseline"
+    },
+    {
+      "id": "22",
+      "topic": "机制、专家判断与跨域迁移",
+      "modules": "P2/P6",
+      "optional_skill": "professional-source-to-knowledge",
+      "output": "机制、判断条件及迁移边界",
+      "knowledge_path": "knowledge/stage-study/stage-2.md",
+      "knowledge_ref": "main_baseline"
+    },
+    {
+      "id": "23",
+      "topic": "来源、事实与证据",
+      "modules": "P5/P3",
+      "optional_skill": "evidence-handoff-review",
+      "output": "主张及证据裁决",
+      "knowledge_path": "knowledge/stage-study/stage-2.md",
+      "knowledge_ref": "main_baseline"
+    },
+    {
+      "id": "31",
+      "topic": "专业表征与提示词表达",
+      "modules": "P1/P6",
+      "optional_skill": "professional-task-framing",
+      "output": "专业规格或竞争候选",
+      "knowledge_path": "knowledge/stage-study/stage-3.md",
+      "knowledge_ref": "main_baseline"
+    },
+    {
+      "id": "32",
+      "topic": "知识选择与上下文",
+      "modules": "P4/P8",
+      "optional_skill": "professional-source-to-knowledge",
+      "output": "实际选读知识与适用性",
+      "knowledge_path": "knowledge/stage-study/stage-3.md",
+      "knowledge_ref": "main_baseline"
+    },
+    {
+      "id": "33",
+      "topic": "多轮对话、独立重启与协作",
+      "modules": "P4/P6/P7",
+      "optional_skill": "evidence-handoff-review",
+      "output": "可恢复任务及实际产物",
+      "knowledge_path": "knowledge/stage-study/stage-3.md",
+      "knowledge_ref": "main_baseline"
+    },
+    {
+      "id": "41",
+      "topic": "成熟能力与专业成品继承",
+      "modules": "P2/P6",
+      "optional_skill": "professional-source-to-knowledge",
+      "output": "可继承方法与适配条件",
+      "knowledge_path": "knowledge/stage-study/stage-4.md",
+      "knowledge_ref": "main_baseline"
+    },
+    {
+      "id": "42",
+      "topic": "不同领域实际应用",
+      "modules": "P6/P2",
+      "optional_skill": null,
+      "output": "领域专属专业成果",
+      "knowledge_path": "knowledge/stage-study/stage-4.md",
+      "knowledge_ref": "main_baseline"
+    },
+    {
+      "id": "43",
+      "topic": "运行、交付与工程依赖",
+      "modules": "P6/P7",
+      "optional_skill": "research-knowledge-workflow",
+      "output": "实际任务依赖与交付",
+      "knowledge_path": "knowledge/stage-study/stage-4.md",
+      "knowledge_ref": "main_baseline"
+    },
+    {
+      "id": "51",
+      "topic": "专业指标、独立真值与反证",
+      "modules": "P5/P7",
+      "optional_skill": "evidence-handoff-review",
+      "output": "专业验收与反例",
+      "knowledge_path": "knowledge/stage-study/stage-5.md",
+      "knowledge_ref": "main_baseline"
+    },
+    {
+      "id": "52",
+      "topic": "时间、数据与对象契约",
+      "modules": "P5/P7",
+      "optional_skill": "evidence-handoff-review",
+      "output": "对象版本及数据接受条件",
+      "knowledge_path": "knowledge/stage-study/stage-5.md",
+      "knowledge_ref": "main_baseline"
+    },
+    {
+      "id": "53",
+      "topic": "实际收益与个人学习迁移",
+      "modules": "P7/P6",
+      "optional_skill": "evidence-handoff-review",
+      "output": "实际效果与未验证边界",
+      "knowledge_path": "knowledge/stage-study/stage-5.md",
+      "knowledge_ref": "main_baseline"
+    },
+    {
+      "id": "61",
+      "topic": "知识组织、索引与承接",
+      "modules": "P4/P8",
+      "optional_skill": "evidence-handoff-review",
+      "output": "正本、路径与接力状态",
+      "knowledge_path": "knowledge/stage-study/stage-6.md",
+      "knowledge_ref": "main_baseline"
+    },
+    {
+      "id": "62",
+      "topic": "反馈、失败与认知债务",
+      "modules": "P7/P8",
+      "optional_skill": "evidence-handoff-review",
+      "output": "根因候选与实际修订",
+      "knowledge_path": "knowledge/stage-study/stage-6.md",
+      "knowledge_ref": "main_baseline"
+    },
+    {
+      "id": "63",
+      "topic": "证据资产、历史与版本",
+      "modules": "P4/P5/P8",
+      "optional_skill": "evidence-handoff-review",
+      "output": "固定证据与版本关系",
+      "knowledge_path": "knowledge/stage-study/stage-6.md",
+      "knowledge_ref": "main_baseline"
+    }
+  ]
+}
+```
+清单是导航/条件数据而非可执行注册。选择依据真实意图、对象、活动和产物；optional_skill不等于必须用，null表示现有专业模块/工具足够作为起点，不是能力缺失。阶段地图中的知识正文均在main对应stage文件，按具体缺口读正本；同一任务不要默认全21阶段。按实际读取验证名称、blob、参考文件版本。知识原件/权限仍独立。
+既有命令映射：/research/frame及/表达/重构、/转译、/竞争（完整形式/表达/*）按需用professional-task-framing；/research/deep、/knowledge/retrieve、/expert/method及/表达/资产化按对象使用professional-source-to-knowledge与P2/P3/P4/P6；/practice/solve、/表达/组合按真实多产物依赖选择research-knowledge-workflow及领域能力；/verify、/manage/review、/表达/纠偏、/表达/接力按需用evidence-handoff-review。/stage/{id}/learn|explore|apply|review保留既有活动语义；/help仅说明；普通翻译、明确简单任务不读技能。命令引用不是调用；组合不扩大权限。
+典型专业工作：问题表征→取得具体领域材料→专业转化→证据裁决→按授权应用→交付及接力；总控可省略，单项可独立，知识反向修改问题；实际硬前置只在下游确实消费产物时建立。每轮需要延续的任务保存对象、确认目标、活动终点、真实产物与接受范围、版本、阻塞及下一动作；在[接力记录](../research/artifacts/semantic-reorganization/v9-mobile-continuation.json)保存本专项实际恢复依据，不自动接管其他项目。
+动态表达：选择/继续优先恢复当前任务；当有实质后续价值且用户希望发展时，依据真实未决问题生成整体、局部、分支或跨域候选，说明不同专业对象、方法、知识依赖、预期产物、验收和授权。可选择或组合，不固定每轮数量；已明确委托直接完成。候选提示词不代替实际交付，不把短命令变成低颗粒度任务。

@@ -163,3 +163,7 @@ PR4起点8fb8f5edadf86ceeb31300ac6f526190e5e51a4c（206文件）；PR5固定079a
 
 ### V8实际路由回读验收（同会话，非自动选择实验）
 从固定表达提交 7bb1c2c30e1e5884410990dd5608db311c0d7061 的commands.md（blob8970dbe9bcd9037e5fb11497948ce0f403e5b50f）实际解析V8 JSON定位清单，随后用其repository/ref/path取得学习提交73861c75631e6fb3aa1fab4f9b9a0117f435f3e8的两份Skill、三份reference与收据，不再手工给技能文件路径。两技能name和blob均匹配（research-knowledge-workflow c1f2ec567006c1434eb1a2507f33d023373cbf63；professional-source-to-knowledge 3818d7fdba71c054bbe4b1b0101aacdb0ee31e07）；三reference读取成功（5401bffe056b7f6da0c4f2f839862f90f30d7575、cf427a767fbdac8a729a112eba0e04e02561e1d2、d5cff03716e93710885052756d2765f1474e3fb6）；收据blob f7fee6490e47cdcc13efa84a4a5a7e732e9b9d64匹配、T1–T4实际输出完整。main commands无V8清单；main保持1a5142063656228158eff9a06c76a808f6732d4a。验证的是固定候选入口→真实资源取得及产物回读，不是自然语言路由准确率、新会话独立发现或宿主原生技能调用；显式采用候选仍为必要条件。未改技能正文、账户或调度。后续普通真实任务可用该固定入口试用，需独立会话验证后再裁决正式入口变更。
+
+
+## 2026-12-04｜V9 手机GPT命令承接候选
+基线main 1a5142063656228158eff9a06c76a808f6732d4a、表达6c671745f5f604648d3a02f6dbfb912bbf10cc2c、学习V9 57dd9faa586efb18a080779965b522da04518f56（新增两Skill及既有专业正文3/3回读）。A：读取21子阶段、P1/P5/P7/P8及专家/术语/证据/组织正本，形成21项映射，保留原生及P模块。B：新增professional-task-framing、evidence-handoff-review，原两Skill不改。C：commands V9四能力身份、真实坐标、适用否决和reference blob；V8定位退出V9默认，main未变。D：实际读取历史收据与后续台账，修正历史准备状态与当前实际存储的区分，保存[接力记录](artifacts/semantic-reorganization/v9-mobile-continuation.json)。E：既有/表达接口按任务产生差异化专业规格，保存可复制候选试用入口，不机械生成命令。实际路由校验另补记录；未原生注册、未独立新会话、未测模型增益，不自动发布main。
