@@ -146,3 +146,5 @@
 - [局部源码验证与专业交付历史评测](../evaluation/first-cross-domain-tests.md#2026-11-30整体建设续轮核心源码控制保真与可重复生成的实际验收)：区分格式合法、结构正确、专业语义及实际验收；浏览器离线夹具不是实际手机HTTPS部署。
 
 **普通人怎样借行业专家、成熟工具和AI进入细分领域（2026-12-04，按需）**：[思想史正本](../research/AI-D-THOUGHT-EVOLUTION.md#2026-11-30至12-04从借用专业能力进一步想到如何进入行业赚钱并逐渐深耕)及[详细设想与分析](../research/2026-12-04-idea-evolution-and-economic-participation.md)。用于研究实际收入渠道、工具使用者、AI行业知识、人的学习与实际操作；K-GOAL/K-REAL/K-CAP/K-LEARN按需调用。具体行业及盈利尚待证实，不扩大授权。
+
+**核心思想持续生成与普通人专业控制（2026-12-04，用户确认）**：[专业正本](2026-11-27-professional-knowledge-and-leverage.md#2026-12-04-核心思想的持续生成与普通人的专业控制)；[详细演进与V3.3登记](../research/2026-12-04-idea-evolution-and-economic-participation.md#6-同日后续思想发展从专业能力借用到持续生成与人机控制)。关联K-GOAL/K-INTENT/K-PROMPT/K-CAP/K-EXPERT/K-LEARN/K-EVAL/K-CONT。按实际意图与未知推导新需要、成熟能力、专业任务表达、范围选择、阶段校正及评价；无需全量加载，不新增固定流程。
