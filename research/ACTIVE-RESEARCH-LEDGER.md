@@ -188,3 +188,7 @@ PR4起点8fb8f5edadf86ceeb31300ac6f526190e5e51a4c（206文件）；PR5固定079a
 
 ### 2026-12-05｜自主认知编排与深层专业方法入口（人工专项候选）
 继承 9a5d1aec9fd290568394b87fa6b737fc12c9c73e，实读MCTR/EGuR/GraSP/EvoScientist原论文方法段、Russell/Wefald与Ackerman/Thompson出版摘要、Corpus2Skill正式论文摘要及固定源码、Thinking Toolkit、AgentSkillOS、EvoSkills、新版AutoSkills及Muse社区原件；专业增量原位写入[专业正本](../knowledge/2026-11-27-professional-knowledge-and-leverage.md#2026-12-05-自主认知编排与专业能力的条件性组合)并连接现有INDEX和问题—方法图。实际比较main与候选树中五个资源路径/blob，发现候选正文、采购程序在main缺失及AGENTS/INDEX差异，保留现行发布边界。未进行外部完整系统运行、模型A/B、独立效果验证或账户变更。保留既有E-1130-01，不新增通用架构或固定认知流程。
+
+
+### 2026-12-05｜自主专业认知编排、知识参与推理与自适应求解纵深研究（人工专项候选）
+基线 894ab8dfb493e1c9de6bc0d34cad78ed98c0fd01；实读Nelson/Narens原章、Woods等原研究摘要、适应性专长综述、Corpus2Skill正式PDF§4–5和表、MCTR附录8、EGuR附录E、GraSP算法、EvoScientist AutoSkills agent prompt、AgentSkillOS执行入口及Muse社区验收Skill。实际两函数Python 3.13.5十项检查，[程序](artifacts/adaptive-professional-solving-20261205/repro.py)、[结果](artifacts/adaptive-professional-solving-20261205/results.json)；[专业正本](../knowledge/2026-11-27-professional-knowledge-and-leverage.md#2026-12-05-自适应求解的实际原件身份与依赖完整性审查)，既有INDEX及问题—方法图接入。未运行完整宿主/模型系统，未修改账户及main；未完成的完整源码/部署验证仍保留，非独立能力增益证据。

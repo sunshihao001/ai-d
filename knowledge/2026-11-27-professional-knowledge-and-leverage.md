@@ -627,3 +627,31 @@ Russell/Wefald 1991 [Principles of metareasoning](https://doi.org/10.1016/0004-3
 
 ### Muse实际Skill原件与当次应用
 固定社区项目 [agent-orchestration](https://github.com/ExaltedTunic/muse-skills/blob/69edb72f3dd7908e11ec4ac07ca87faeafea0f81/skills/agent-workflow/agent-orchestration/SKILL.md) 面向真实多执行者并行建设；共享brief承载不变约束/共享资源/检查，scoped brief绑定base/文件责任/测量/停止/交付，单一集成者逐分支合并并核门禁；ledger承接任务状态而非重新派发。配套[verify-before-shipping](https://github.com/ExaltedTunic/muse-skills/blob/69edb72f3dd7908e11ec4ac07ca87faeafea0f81/skills/agent-workflow/verify-before-shipping/SKILL.md)对命令、完整输出、实际远端回读负责。此前已读[identity-adaptation](https://github.com/ExaltedTunic/muse-skills/blob/69edb72f3dd7908e11ec4ac07ca87faeafea0f81/skills/agent-workflow/identity-adaptation/SKILL.md)用于行为反馈，区别一时失误、稳定事实、重复行为缺陷及执行失败/冲突/缺项；其[skill.yaml](https://github.com/ExaltedTunic/muse-skills/blob/69edb72f3dd7908e11ec4ac07ca87faeafea0f81/skills/agent-workflow/identity-adaptation/skill.yaml) name为identity_adaptation，SKILL.md为identity-adaptation；存在平台元数据差别，不推断加载冲突或自动注册。该仓库为社区而非Meta官方，实际个人宿主未取得。适用选择：当前研究无真实委派，直接读取原件并综合，非启动agent-orchestration；涉及仓库变更则借回读与版本核查。对实际V3.1访问问题，使用完整Git对象而非索引摘要，比较main和候选树：AGENTS.md main=6595b4387c0a4b2f08e2eca74dcf56928ec82960 candidate=24f5e6d12a6599d45bb581dddfb9d216ef977443；knowledge/INDEX.md main=7e02828ee36d8016786ac8818e645e0d019f965e candidate=4eec025bb2b5b4a59cb4d9b7be92ffc544402864；prompts/custom-instructions-v3.md main=ABSENT candidate=df27f2a76e8e6e02cee6899dab4d3712dc77dc1a；research/artifacts/procurement-semantics-20261204/audit-normalized.mjs main=ABSENT candidate=3bed589f7d950252ea34c1a4704ceb5bfbca3fa5；prompts/skills/professional-source-to-knowledge/SKILL.md main=a10bd7e44f8042237ac2bcdba39d120744fdbc21 candidate=9f23ceac74cb31f0d747cd66c76b4d60d215c918。实际候选新增正文和采购程序在main缺失，AGENTS和INDEX亦有版本差异；明确是发布/访问层问题，不是新指令或知识缺失。保存本节并将具体方法入口接回现有索引和问题—方法图；不擅自切换正式main或修复其他独立分支。此为真实资源定位与方法选择，不是独立A/B或宿主加载试验。后续按实际专业任务选择方法；若缺Muse运行证据，恢复实际个人实例文件与日志，勿用社区源码假称已运行。
+
+## 2026-12-05 自适应求解的实际原件身份与依赖完整性审查
+
+承接 894ab8dfb493e1c9de6bc0d34cad78ed98c0fd01，本轮专业对象为知识/Skills编排软件的原件定位与依赖状态是否足以支持下游实际工作。不是新框架或固定工作阶段。以两个真实固定版本源码的边界行为为可检验问题，使用程序理解、因果诊断、条件化知识、最小复现及变更影响分析；未修改上游软件。
+
+### 知识怎样改变认知活动与判断
+
+Nelson/Narens 1990 [原章](https://sites.socsci.uci.edu/~lnarens/1990/Nelson%26Narens_Book_Chapter_1990.pdf) pp.125–128、Fig.1：对象层信息更新元层的状态表征，元层控制启动/继续/停止具体活动。作者明确主观自省并非真实内部过程的直接窗口，应与外部行为对照。此处不声称读取GPT内部思维；把实际源代码、反例、缺失条件作为监控输入，将下一项行动从继续比较编排概念转到追踪真正决策函数、构造反例及校验调用路径。
+
+Woods/Brooks/Norman 2007 [原研究摘要](https://pubmed.ncbi.nlm.nih.gov/17206465/) 的人工疾病诊断实验比较因果机制学习与特征列表学习；新手遇无关信息或陌生术语时，机制学习组表现更好，延迟一周的实验亦观察到陌生术语上的优势。不是LLM实验，不可外推效应量。启发本次诊断不仅储存「必须核实依赖/原件」的规则，还恢复判断失败为何发生的实际机制，使知识能在新对象上重构解释。2022年 [adaptive expertise综述之综述](https://doi.org/10.1007/s10459-022-10190-y) 区分例行执行、适应性专长及可观察适应性表现；领域专属性、特征间因果关系、测量仍有争议，不以本轮单次表现证明稳定专长。
+
+### AgentSkillOS：依赖节点身份与实际执行路径
+固定 c3cfae10ea34a13973c461273ad9c5cc4aa907fe，[graph.py](https://github.com/ynulihao/AgentSkillOS/blob/c3cfae10ea34a13973c461273ad9c5cc4aa907fe/src/orchestrator/dag/graph.py) 原方法 get_ready_nodes 仅遍历存在于 self.nodes 的依赖，缺失节点被过滤；all(空迭代)为True。实际Python使用原函数主体和最小状态夹具，缺失上游时下游consume被判就绪；pending、completed、failed三组对照表现符合预期。局部候选要求依赖节点存在且COMPLETED，四组结果符合预期。进一步读[engine.py](https://github.com/ynulihao/AgentSkillOS/blob/c3cfae10ea34a13973c461273ad9c5cc4aa907fe/src/orchestrator/dag/engine.py) 约L337–361，实际DAG运行使用get_execution_phases而非直接调用get_ready_nodes；graph.py中valid_deps同样过滤不存在节点。因而局部改动不等于完整修复。engine.py L686起_build_artifacts_context实际遍历全部COMPLETED且有output_path的节点，不仅是直接依赖；usage_hints存在则附加消费说明。前轮「依赖产物」措辞需修正为已完成产物集合，不假定严格上游过滤。更进一步的工程修复需验证计划入边/节点ID唯一性、真实批次入口、状态/数据前置条件和证据；不能依prompt声明替代。未端到端运行，未判定全部预校验路径，无上游变更。
+
+GraSP [论文](https://arxiv.org/html/2604.17870v1) §2.4和附录B.1算法：检查实际状态前置条件、执行结果及后置验证；局部修复失败有边界的整体重规划，最后核目标状态而非节点数。迁移：缺失硬依赖先补齐或报告阻塞，错误产物身份先rebind而非重建整条工作链；已通过且不受影响的工作保留。类型化修复与真实依赖关系区分，不将所有知识活动装配静态DAG。未运行GraSP。
+
+### Corpus2Skill：导航、原件身份和证据粒度
+正式[论文PDF](https://aclanthology.org/2026.findings-emnlp.172.pdf) §4.1/4.2、表1、表3/4（实读并核对应页图）：WixQA 200问题上token F1 0.456 vs RAPTOR 0.398，$0.153/问 vs $0.012/问；entity index去除后0.312、soft assignment去除后0.333，宽层级0.382，说明跨分支定位与主题粒度有价值；不是普遍胜出，也不要求固定两分支或多轮探索。原件导航区别于操作型Skill。固定 [serve.py](https://github.com/dukesun99/Corpus2Skill/blob/b0108ce22d434983cf97abc2ca455aebc6b625dd/corpus2skill/serve.py) _get_document 在精确匹配失败后双向前缀匹配，按字典顺序返回首项。六个合成输入验证：精确ID正常、共享前缀及颠倒顺序分别返回A/B、过长ID和空串返回A、唯一前缀返回B。保守候选要求完整ID，拒绝不精确输入；代价是放弃便利的唯一前缀访问。若采用前缀功能，应拒绝歧义、空串、反向过长匹配，显示实际解析身份并验证源版本；并非主张所有模糊检索均禁止。真实项目未观察到实际文档哈希碰撞或终端用户误答，仅确认源码函数在合成边界条件的行为。向AI-D迁移时，正式路径/固定提交/blob身份负责原件接地，标题或导航摘要仅帮助发现；错误原件不能因存在而升级为证据。
+
+### 从工作经验回到具体可利用方法
+[MCTR原论文](https://arxiv.org/html/2511.23262v1) §8.1–8.2实读附录：meta-memory容量20，间隔3–15，meta模型gpt-4o-mini；根据轨迹与现有规则使用add/delete/keep，更新为先删除再增加。区分知识内容修订和独立的强化学习参数更新；此轮证据不足以判定上游系统总体缺陷或生成全局行为规则，只修订本轮机制知识与原件路径，保留正常对照和前轮有效结论。 [EGuR](https://arxiv.org/html/2511.11519v1) 附录E实读实际BBEH影片相似性经验及生成策略：任务专属判断维度、模型推理方式、格式失败后的再次调用属不同策略成分；不能把影片语言/年代经验无条件迁移为普遍审美判断。结合实际原件与结果选择下一次程序理解、边界测试或领域解释，而非把反思次数当能力。未运行模型或论文系统。
+
+固定 [EvoScientist autoskills.py](https://github.com/EvoScientist/EvoScientist/blob/01eac079581e29c1456f871cf203c31e2364f90e/EvoScientist/memory/agents/autoskills.py)：实际agent先inspect_autoskill_candidates，排除已处理/待审候选；complements/contradicts/supersedes作为解释输入，不能自动批准或拒绝；可改现有Skill则优先update，保留已有有效资源，创建候选文件并submit而非直接修改installed skills。无连贯可复用程序时不提案。此轮两例虽已有明确函数级反例和修正候选，但专业任务尚未复现完整宿主缺陷，适合归入当前程序理解/证据审查知识，而非生成新全局Skill或把两例固化为一条普遍规则。
+
+Muse社区 [verify-before-shipping](https://github.com/ExaltedTunic/muse-skills/blob/69edb72f3dd7908e11ec4ac07ca87faeafea0f81/skills/agent-workflow/verify-before-shipping/SKILL.md) 的可核运行证据要求适用于本次实际局部程序；未用agent-orchestration虚构多执行者。个人Muse运行环境未连接，因此不从社区源码推断自身技能加载成功。
+
+### 可复跑证据及适用边界
+[实际Python复现](../research/artifacts/adaptive-professional-solving-20261205/repro.py)，[完整输出](../research/artifacts/adaptive-professional-solving-20261205/results.json)，Python 3.13.5，命令 python research/artifacts/adaptive-professional-solving-20261205/repro.py，10/10预期行为检查通过（包括复现原函数不符合严格条件的行为），非独立模型A/B、系统测试或泛化能力证明。局部原方法主体、合成输入和修正候选同时保留；复跑无需模型、安装外部框架或网络。结果只证明这两个固定版本的抽取函数在给定最小状态下的行为。后续真实专业判断：导航找到对象后验证完整身份；计划声明与运行前置分开核；有异常优先定位真正消费/判断函数，必要时才修订规则或组合新方法。常驻V3.1不动，不改main，不新增框架。

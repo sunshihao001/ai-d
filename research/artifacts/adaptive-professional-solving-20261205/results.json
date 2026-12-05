@@ -1,0 +1,76 @@
+{
+  "scope": "Python function-level, synthetic fixtures; original function bodies, minimal dependency state stub; no full host or model run",
+  "checks": 10,
+  "results": [
+    {
+      "case": "graph:absent",
+      "original": [
+        "consume"
+      ],
+      "candidate": [],
+      "expected_observation_confirmed": true
+    },
+    {
+      "case": "graph:pending",
+      "original": [
+        "source"
+      ],
+      "candidate": [
+        "source"
+      ],
+      "expected_observation_confirmed": true
+    },
+    {
+      "case": "graph:completed",
+      "original": [
+        "consume"
+      ],
+      "candidate": [
+        "consume"
+      ],
+      "expected_observation_confirmed": true
+    },
+    {
+      "case": "graph:failed",
+      "original": [],
+      "candidate": [],
+      "expected_observation_confirmed": true
+    },
+    {
+      "case": "lookup:exact",
+      "original": "document B",
+      "candidate": "document B",
+      "expected_observation_confirmed": true
+    },
+    {
+      "case": "lookup:ambiguous prefix",
+      "original": "document A",
+      "candidate": "REJECT",
+      "expected_observation_confirmed": true
+    },
+    {
+      "case": "lookup:ambiguous reversed order",
+      "original": "document B",
+      "candidate": "REJECT",
+      "expected_observation_confirmed": true
+    },
+    {
+      "case": "lookup:overlong ID",
+      "original": "document A",
+      "candidate": "REJECT",
+      "expected_observation_confirmed": true
+    },
+    {
+      "case": "lookup:empty ID",
+      "original": "document A",
+      "candidate": "REJECT",
+      "expected_observation_confirmed": true
+    },
+    {
+      "case": "lookup:unique prefix",
+      "original": "document B",
+      "candidate": "REJECT",
+      "expected_observation_confirmed": true
+    }
+  ]
+}

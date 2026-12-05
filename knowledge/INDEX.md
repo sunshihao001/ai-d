@@ -170,3 +170,5 @@
 **采购数据专业操作（K-DATA/K-REAL，2026-12-05候选）**：[采购数据审查案例及使用说明](../cases/2026-12-04-procurement-data-semantics-audit.md#2026-12-05可调用的采购金额与归属审查实际复算增量) → [可执行审查程序](../research/artifacts/procurement-semantics-20261204/audit-normalized.mjs) / [实际输入](../research/artifacts/procurement-semantics-20261204/normalized-input.json) / [运行证据](../research/artifacts/procurement-semantics-20261204/audit-normalized-results.json)。用于单一过程的金额归属、币种分组和合同关联，不是市场规模、净收入或全量OCDS解析；原件转化Skill和证据审查按需消费该产物，不要求先遍历阶段。
 
 **元推理、认知策略适应与知识/能力组合（2026-12-05候选，K-UNKNOWN/K-EXPERT/K-CAP/K-CONT/K-RUNTIME/K-EVOLVE）**：[自主认知编排与专业能力的条件性组合](2026-11-27-professional-knowledge-and-leverage.md#2026-12-05-自主认知编排与专业能力的条件性组合)。依认知缺口选择对象层行动、原件检索或方法切换；可按对象深入MCTR/EGuR、Thinking Toolkit、Corpus2Skill、AgentSkillOS/GraSP、EvoScientist/EvoSkills及Muse社区原件。包含真实源码位置、实际主干/候选访问差异及失效边界；不要求运行或加载全部方法。
+
+**自适应专业求解的具体源码与边界验证（2026-12-05候选）**：[自适应求解：实际原件身份与依赖完整性](2026-11-27-professional-knowledge-and-leverage.md#2026-12-05-自适应求解的实际原件身份与依赖完整性审查)。适用于知识原件定位、技能节点缺失依赖、实际产物消费异常；含Nelson/Narens、Woods等专业方法机制及AgentSkillOS/Corpus2Skill两个函数的10项Python实测、原件和反例，非宿主运行验收。
