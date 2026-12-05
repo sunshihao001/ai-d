@@ -195,3 +195,6 @@ PR4起点8fb8f5edadf86ceeb31300ac6f526190e5e51a4c（206文件）；PR5固定079a
 
 ### 2026-12-05｜自定义指令核心缺陷治理、专业知识参与推理与正向认知能力发展
 基线 e5455b695947733f31deae9872ec47ecfad0d400；实查Chi、Schwartz/Bransford、Spiro原件页图及关键段，Scardamalia原章相关段、C-K出版摘要、Min摘要、Yasunaga原论文§4/6/8；真实UCBAdmissions六院系数据V8复算6/6，描述性共同权重不等于因果，[结果](artifacts/knowledge-participation-20261205/results.json)、[程序](artifacts/knowledge-participation-20261205/recompute.mjs)，真实“留入口”思想的认知发展与[专业正本](../knowledge/2026-11-27-professional-knowledge-and-leverage.md#2026-12-05-专业知识辨识表征与生成性转化)。V3.3候选仅L3一处改写，L1/L2及自主编排保持。无独立模型试验、账户修改、main发布；MODEL_AB=NOT_RUN，UPLIFT=UNKNOWN。
+
+### 2026-12-05｜专业智能引出、命令语义激活与生成性认知控制专项 V1.0（人工候选）
+基线 cac3f8dff71a3476321f601b1b4f04d05e35ed1c，核现有命令、V3.3及专业正本。实读FormatSpread、POSIX、GEPA/DSPy固定源码及相关论文/摘要、METR协议；POSIX公式与固定非batch源码的合成矩阵实际V8复核2 vs 1。实际形成24个独立输入及与之隔离的验收依据：[提示材料](../evaluation/2026-12-05-professional-input-elicitation-prompts.md)、[专业对照](../evaluation/2026-12-05-professional-input-elicitation-v1.md)、[材料核查](artifacts/professional-input-elicitation-20261205/design-checks.json)、[专业正本](../knowledge/2026-11-27-professional-knowledge-and-leverage.md#2026-12-05-专业智能引出与命令语义的区分性输入)。13项静态/算术检查通过，模型调用接口及凭证不可用，MODEL_AB=NOT_RUN、UPLIFT=UNKNOWN。候选定义/资源访问差异已记录；不更改V3.3正文、main、账户或调度，不新增通用架构。

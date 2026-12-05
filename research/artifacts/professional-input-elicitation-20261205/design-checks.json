@@ -1,0 +1,58 @@
+{
+  "status": "MATERIALS_VALIDATED_MODEL_NOT_RUN",
+  "base": "cac3f8dff71a3476321f601b1b4f04d05e35ed1c",
+  "taskSources": [
+    {
+      "id": "P1",
+      "source": "AI-D 固定案例 cases/2026-12-04-procurement-data-semantics-audit.md 及 research/artifacts/procurement-semantics-20261204/normalized-input.json；OCP OCDS 示例与巴拉圭政府API部分字段，非全量市场记录"
+    },
+    {
+      "id": "P2",
+      "source": "用户历史学习构想（本专项前文），ExaltedTunic/muse-skills 固定 69edb72f3dd7908e11ec4ac07ca87faeafea0f81 的社区技能原件"
+    }
+  ],
+  "commandDefinitions": {
+    "deep": "原子：竞争解释、条件与反例；机制未知时可开放探索",
+    "verify": "原子：按对象核证据、独立真值、适用条件及关键反例",
+    "idea": "理解真实意图、审查前提、深化专业机制、推导潜在需要、竞争解释、成熟思想及未知；到此结束，不转设计、正式研究项目或外部写入",
+    "aid": "总入口：按目标自动组合已有阶段、方法、专家、工具与验证；可显式追加子命令"
+  },
+  "ciChars": 3489,
+  "numberOfPrompts": 24,
+  "checks": {
+    "uniqueIds": true,
+    "caseCount": true,
+    "commonTaskUnchanged": true,
+    "factorialIdentity": true,
+    "formatOnly": true,
+    "paraphraseActuallyChanges": true,
+    "exactCommandDefinitions": true,
+    "commandLabelAblation": true,
+    "knowledgeAddition": true,
+    "numericReference": true,
+    "noComputedAnswerInP1Prompts": true,
+    "candidateExact": true,
+    "posixSyntheticMatrix": true
+  },
+  "metricAudit": {
+    "upstream": "https://github.com/kowndinya-renduchintala/POSIX/blob/8e73401dea697b5960d5459a26880354c39faf5d/src/prompt_sensitivity_index/posix.py",
+    "paper": "https://arxiv.org/html/2410.02185",
+    "matrixMeaning": "M[i][j]=log P(y_j|x_i); synthetic entries, all response lengths 1",
+    "matrix": [
+      [
+        -1,
+        -2
+      ],
+      [
+        -4,
+        -3
+      ]
+    ],
+    "paperFormula": 2,
+    "sourceLoopFormula": 1,
+    "scope": "Actual V8 arithmetic re-expression of both formulas; not an execution of POSIX or a model evaluation. Code uses fixed max_new_tokens; paper uses observed response length. Batch path not exercised."
+  },
+  "modelResults": [],
+  "independentModelAvailable": false,
+  "notes": "Static checks and synthetic formula arithmetic were executed in V8. Semantic equivalence of F2 and effects of all prompts are untested. No model/API calls. No raw output, score or uplift. Prior known cases for development, not held-out evaluation."
+}

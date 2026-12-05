@@ -174,3 +174,5 @@
 **自适应专业求解的具体源码与边界验证（2026-12-05候选）**：[自适应求解：实际原件身份与依赖完整性](2026-11-27-professional-knowledge-and-leverage.md#2026-12-05-自适应求解的实际原件身份与依赖完整性审查)。适用于知识原件定位、技能节点缺失依赖、实际产物消费异常；含Nelson/Narens、Woods等专业方法机制及AgentSkillOS/Corpus2Skill两个函数的10项Python实测、原件和反例，非宿主运行验收。
 
 **专业知识辨识与推理转化（2026-12-05候选）**：[专业知识辨识、表征与生成性转化](2026-11-27-professional-knowledge-and-leverage.md#2026-12-05-专业知识辨识表征与生成性转化)；专业原理分类、近邻案例、情境图式重组、实际六院系统计和开放思想发展；含直接LLM证据及错误类比边界，V3.3仅一处定向改写。
+
+**专业智能引出、命令语义与生成控制（2026-12-05候选）**：[专业智能引出与命令语义的区分性输入](2026-11-27-professional-knowledge-and-leverage.md#2026-12-05-专业智能引出与命令语义的区分性输入)；FormatSpread、POSIX源码/论文比较、METR、GEPA/DSPy及直接LLM竞争证据；[24份实际输入](../evaluation/2026-12-05-professional-input-elicitation-prompts.md)、[专业验收](../evaluation/2026-12-05-professional-input-elicitation-v1.md)。区别输入差异、专业知识和评分，按实际失败选择修订层；模型未运行，不当作能力增益。
