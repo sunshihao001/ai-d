@@ -19,3 +19,7 @@ main: prompts/professional-task-modules.md P1/P2/P6；knowledge/2026-11-27-probl
 
 ## 主干采用与证据（2026-12-04）
 [固定原件](https://github.com/sunshihao001/ai-d/blob/be1279c07fc4fd1f8fbaabffb6cc76cce4a5a65a/research/claude-engineering-learning/design-assets/professional-task-framing/SKILL.md)，blob 3ccdf9d9f7ac7fbeb33c3d47ca731484711a94a9。选择性继承原有专业方法，按具体任务读取和使用，未注册、原生加载或自动触发。与[实际研究案例](../../../cases/2026-12-04-ai-assisted-professional-learning-evidence.md)相连；本轮使用了对应的问题表征、原件转化、证据核查操作，不是独立Skill消融。开放思想不强制套用，具体权限以现行为准。
+
+
+## 实际专业语义与生成性思想案例（2026-12-06候选）
+[具体原件、认知关系和可直接使用的专业表达](../../../knowledge/2026-11-27-professional-knowledge-and-leverage.md#2026-12-06-专业语义生成命令互补与新概念发展)：同一普通人专业参与构想中，区分保真转述、领域问题表征及新知识引起的候选变化；实际采购专业服务显示匹配、资格、可行性和交付判断不同，专业命令组合应当消费不同产物。仅当需发展问题或思想时读对应内容；明确任务无需强制扩展，不将案例行业或角色写成用户目标，不强制选择多路径。该案例为真实原件分析及表达产物，未独立验证Skill增益。

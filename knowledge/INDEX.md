@@ -176,3 +176,6 @@
 **专业知识辨识与推理转化（2026-12-05候选）**：[专业知识辨识、表征与生成性转化](2026-11-27-professional-knowledge-and-leverage.md#2026-12-05-专业知识辨识表征与生成性转化)；专业原理分类、近邻案例、情境图式重组、实际六院系统计和开放思想发展；含直接LLM证据及错误类比边界，V3.3仅一处定向改写。
 
 **专业智能引出、命令语义与生成控制（2026-12-05候选）**：[专业智能引出与命令语义的区分性输入](2026-11-27-professional-knowledge-and-leverage.md#2026-12-05-专业智能引出与命令语义的区分性输入)；FormatSpread、POSIX源码/论文比较、METR、GEPA/DSPy及直接LLM竞争证据；[24份实际输入](../evaluation/2026-12-05-professional-input-elicitation-prompts.md)、[专业验收](../evaluation/2026-12-05-professional-input-elicitation-v1.md)。区别输入差异、专业知识和评分，按实际失败选择修订层；模型未运行，不当作能力增益。
+
+
+**专业语义生成、命令互补与生成性认知（2026-12-06候选）**：[专业语义生成、命令互补与新概念发展](2026-11-27-professional-knowledge-and-leverage.md#2026-12-06-专业语义生成命令互补与新概念发展)。ROPE、需求欠明确性、Query2doc、Least-to-Most、C-K 2003全文及真实专家创意评价；含Oregon/NJIT采购专业服务实际原件、活动角色与具体输入候选。适用于开放思想与专业表达发展，非行业选择、固定命令组合或模型增益证明。
