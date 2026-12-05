@@ -30,3 +30,6 @@ description: 将已取得的专业原件、源码、课程或成熟工作案例�
 
 ## 主干采用与证据（2026-12-04）
 [固定原件](https://github.com/sunshihao001/ai-d/blob/be1279c07fc4fd1f8fbaabffb6cc76cce4a5a65a/research/claude-engineering-learning/design-assets/professional-source-to-knowledge/SKILL.md)，blob 3818d7fdba71c054bbe4b1b0101aacdb0ee31e07。选择性继承原有专业方法，按具体任务读取和使用，未注册、原生加载或自动触发。与[实际研究案例](../../../cases/2026-12-04-ai-assisted-professional-learning-evidence.md)相连；本轮使用了对应的问题表征、原件转化、证据核查操作，不是独立Skill消融。开放思想不强制套用，具体权限以现行为准。
+
+## 按需实际操作资源
+- 采购金额/供应商/合同关系：在已有规范化输入或可取得真实领域数据时，直接进入[专业操作示例与可复跑程序](references/transfer-contract.md#2026-12-05实际能力转化从采购领域知识到可运行的专业程序)，保留其领域适用范围。不将固定案例复述成新任务的计算结果。

@@ -1,0 +1,43 @@
+{
+  "ocid": "ocds-03ad3f-340885-1",
+  "awards": [
+    {
+      "id": "340885-electropar-sa-6",
+      "amount": 0,
+      "currency": "USD",
+      "suppliers": [
+        "ELECTROPAR SA"
+      ]
+    },
+    {
+      "id": "340885-limburg-equities-s-a-5",
+      "amount": 698160,
+      "currency": "USD",
+      "suppliers": [
+        "Limburg Equities S.A."
+      ]
+    },
+    {
+      "id": "340885-sas-paraguay-s-a-2",
+      "amount": 330000,
+      "currency": "USD",
+      "suppliers": [
+        "SAS PARAGUAY S.A."
+      ]
+    }
+  ],
+  "contracts": [
+    {
+      "id": "LI-25002-19-177771",
+      "awardID": "340885-limburg-equities-s-a-5",
+      "amount": 698160,
+      "currency": "USD"
+    },
+    {
+      "id": "LI-25002-18-157332",
+      "awardID": "340885-sas-paraguay-s-a-2",
+      "amount": 330000,
+      "currency": "USD"
+    }
+  ]
+}

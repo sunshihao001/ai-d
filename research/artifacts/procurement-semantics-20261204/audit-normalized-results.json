@@ -1,0 +1,196 @@
+{
+  "execution": "Actual V8 execution of same auditSnapshot function saved as module; Node CLI wrapper not executed",
+  "base": "4ba5149ff76b60e1666ba7513017736e190ea74f",
+  "input": {
+    "ocid": "ocds-03ad3f-340885-1",
+    "awards": [
+      {
+        "id": "340885-electropar-sa-6",
+        "amount": 0,
+        "currency": "USD",
+        "suppliers": [
+          "ELECTROPAR SA"
+        ]
+      },
+      {
+        "id": "340885-limburg-equities-s-a-5",
+        "amount": 698160,
+        "currency": "USD",
+        "suppliers": [
+          "Limburg Equities S.A."
+        ]
+      },
+      {
+        "id": "340885-sas-paraguay-s-a-2",
+        "amount": 330000,
+        "currency": "USD",
+        "suppliers": [
+          "SAS PARAGUAY S.A."
+        ]
+      }
+    ],
+    "contracts": [
+      {
+        "id": "LI-25002-19-177771",
+        "awardID": "340885-limburg-equities-s-a-5",
+        "amount": 698160,
+        "currency": "USD"
+      },
+      {
+        "id": "LI-25002-18-157332",
+        "awardID": "340885-sas-paraguay-s-a-2",
+        "amount": 330000,
+        "currency": "USD"
+      }
+    ]
+  },
+  "result": {
+    "ocid": "ocds-03ad3f-340885-1",
+    "documentedEligibleAwardAmountsByCurrency": {
+      "USD": 1028160
+    },
+    "singleSupplierDocumentedAmounts": [
+      {
+        "currency": "USD",
+        "supplier": "ELECTROPAR SA",
+        "amount": 0
+      },
+      {
+        "currency": "USD",
+        "supplier": "Limburg Equities S.A.",
+        "amount": 698160
+      },
+      {
+        "currency": "USD",
+        "supplier": "SAS PARAGUAY S.A.",
+        "amount": 330000
+      }
+    ],
+    "contractJoins": [
+      {
+        "contractId": "LI-25002-19-177771",
+        "awardID": "340885-limburg-equities-s-a-5",
+        "relation": "NUMERIC_MATCH"
+      },
+      {
+        "contractId": "LI-25002-18-157332",
+        "awardID": "340885-sas-paraguay-s-a-2",
+        "relation": "NUMERIC_MATCH"
+      }
+    ],
+    "flags": [
+      {
+        "id": "340885-electropar-sa-6",
+        "reason": "STATUS_NOT_CONFIRMED"
+      },
+      {
+        "id": "340885-limburg-equities-s-a-5",
+        "reason": "STATUS_NOT_CONFIRMED"
+      },
+      {
+        "id": "340885-sas-paraguay-s-a-2",
+        "reason": "STATUS_NOT_CONFIRMED"
+      }
+    ],
+    "scope": "Documented snapshot amounts only, unknown statuses retained and flagged; not active-only total, complete market, payments, income, profit or corruption finding. No contract total inferred."
+  },
+  "ukGuidanceExample": {
+    "ocid": "OCP-guidance-DFT-2019-example-not-live-record",
+    "documentedEligibleAwardAmountsByCurrency": {
+      "GBP": 1200000
+    },
+    "singleSupplierDocumentedAmounts": [
+      {
+        "currency": "GBP",
+        "supplier": "KPMG",
+        "amount": 1200000
+      }
+    ],
+    "contractJoins": [
+      {
+        "contractId": "DFT-2019-C78967",
+        "awardID": "DFT-2019-78967-A78678",
+        "relation": "NUMERIC_MATCH"
+      },
+      {
+        "contractId": "DFT-2019-C78967-PO001",
+        "awardID": "DFT-2019-78967-A78678",
+        "relation": "NUMERIC_DIFFERENCE_NOT_AUTOMATIC_ERROR"
+      },
+      {
+        "contractId": "DFT-2019-C78967-PO002",
+        "awardID": "DFT-2019-78967-A78678",
+        "relation": "NUMERIC_DIFFERENCE_NOT_AUTOMATIC_ERROR"
+      },
+      {
+        "contractId": "DFT-2019-C78967-PO003",
+        "awardID": "DFT-2019-78967-A78678",
+        "relation": "NUMERIC_DIFFERENCE_NOT_AUTOMATIC_ERROR"
+      },
+      {
+        "contractId": "DFT-2019-C78967-PO004",
+        "awardID": "DFT-2019-78967-A78678",
+        "relation": "NUMERIC_DIFFERENCE_NOT_AUTOMATIC_ERROR"
+      }
+    ],
+    "flags": [
+      {
+        "id": "DFT-2019-78967-A78678",
+        "reason": "STATUS_NOT_CONFIRMED"
+      },
+      {
+        "id": "DFT-2019-78967-A78678",
+        "reason": "MULTIPLE_CONTRACTS_REVIEW_PARENT_ORDER_SCOPE",
+        "count": 5
+      }
+    ],
+    "scope": "Documented snapshot amounts only, unknown statuses retained and flagged; not active-only total, complete market, payments, income, profit or corruption finding. No contract total inferred."
+  },
+  "tests": [
+    {
+      "name": "Paraguay documented amount",
+      "pass": true
+    },
+    {
+      "name": "Paraguay two visible contract joins",
+      "pass": true
+    },
+    {
+      "name": "Unknown status preserved",
+      "pass": true
+    },
+    {
+      "name": "Joint award no false supplier attribution",
+      "pass": true
+    },
+    {
+      "name": "Mixed currency not collapsed",
+      "pass": true
+    },
+    {
+      "name": "Missing amount not zero",
+      "pass": true
+    },
+    {
+      "name": "Cancelled excluded",
+      "pass": true
+    },
+    {
+      "name": "Duplicate award ID rejected",
+      "pass": true
+    },
+    {
+      "name": "One-to-many and unequal value not automatically erroneous",
+      "pass": true
+    },
+    {
+      "name": "Contract currency mismatch distinguished",
+      "pass": true
+    },
+    {
+      "name": "OCP UK parent-order example flagged, no contract total inferred",
+      "pass": true
+    }
+  ],
+  "limits": "Historical Paraguay excerpt normalized from existing project results; UK example reread from OCP guidance, not live contract. Synthetic mutations marked; no full API/schema/decimal-currency validation, no independent model or Muse deployment."
+}
