@@ -168,3 +168,5 @@
 - **GPT模型与LM Head学习**：[同一固定正文](https://github.com/sunshihao001/ai-d/blob/788648df6a231c86fa28bfff0e32b9e5ac3d74a1/research/open-development/C/2026-12-04-feed-data-audit-and-professional-transfer.md)末尾“同轮学习原件恢复与独立数学复算”，K-LEARN；姜岳Day08/09、交叉熵梯度、固定h局部实验，非完整训练。按对象选择原件，不因文件标题遗漏。
 
 **采购数据专业操作（K-DATA/K-REAL，2026-12-05候选）**：[采购数据审查案例及使用说明](../cases/2026-12-04-procurement-data-semantics-audit.md#2026-12-05可调用的采购金额与归属审查实际复算增量) → [可执行审查程序](../research/artifacts/procurement-semantics-20261204/audit-normalized.mjs) / [实际输入](../research/artifacts/procurement-semantics-20261204/normalized-input.json) / [运行证据](../research/artifacts/procurement-semantics-20261204/audit-normalized-results.json)。用于单一过程的金额归属、币种分组和合同关联，不是市场规模、净收入或全量OCDS解析；原件转化Skill和证据审查按需消费该产物，不要求先遍历阶段。
+
+**元推理、认知策略适应与知识/能力组合（2026-12-05候选，K-UNKNOWN/K-EXPERT/K-CAP/K-CONT/K-RUNTIME/K-EVOLVE）**：[自主认知编排与专业能力的条件性组合](2026-11-27-professional-knowledge-and-leverage.md#2026-12-05-自主认知编排与专业能力的条件性组合)。依认知缺口选择对象层行动、原件检索或方法切换；可按对象深入MCTR/EGuR、Thinking Toolkit、Corpus2Skill、AgentSkillOS/GraSP、EvoScientist/EvoSkills及Muse社区原件。包含真实源码位置、实际主干/候选访问差异及失效边界；不要求运行或加载全部方法。

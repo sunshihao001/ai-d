@@ -56,3 +56,7 @@ P5的R36时点知识→P8事后知识污染→P7历史评价→[真实回放证�
 
 ## V3.0｜真实条件性知识激活
 [12条专题主张](2026-11-27-conditional-claims-manufacturing-v3.md)、[制造质检成果](../cases/2026-11-27-manufacturing-quality-evidence-v3.md)、[手机阅读页](../docs/ai-d-prompt/manufacturing-quality-v3.html)。C01/C08→P1/P6目标；C04/C09→P5对象；C07/C11→P5/P8时点；C03/C10/C12→P7交付与增益分评。原72项快照保持。
+
+
+## 2026-12-05｜认知方法选择与产物依赖（候选补充）
+当问题是继续思考还是获取新证据、怎样选择不同认知方法、知识或Skill之间如何实际交接，按需读取[自主认知编排与专业能力的条件性组合](2026-11-27-professional-knowledge-and-leverage.md#2026-12-05-自主认知编排与专业能力的条件性组合)。其中元推理与Thinking Toolkit服务P1/P2方法选择，Corpus2Skill与AgentSkillOS服务P3/P4知识及能力发现，GraSP和Muse实际接力服务P6/P7/P8依赖与失败修复，EGuR/MCTR及EvoScientist服务反馈后的条件性经验修订。正文含实际专业操作和源级位置；不新增执行阶段或要求按P编号遍历。
