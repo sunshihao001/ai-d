@@ -192,3 +192,6 @@ PR4起点8fb8f5edadf86ceeb31300ac6f526190e5e51a4c（206文件）；PR5固定079a
 
 ### 2026-12-05｜自主专业认知编排、知识参与推理与自适应求解纵深研究（人工专项候选）
 基线 894ab8dfb493e1c9de6bc0d34cad78ed98c0fd01；实读Nelson/Narens原章、Woods等原研究摘要、适应性专长综述、Corpus2Skill正式PDF§4–5和表、MCTR附录8、EGuR附录E、GraSP算法、EvoScientist AutoSkills agent prompt、AgentSkillOS执行入口及Muse社区验收Skill。实际两函数Python 3.13.5十项检查，[程序](artifacts/adaptive-professional-solving-20261205/repro.py)、[结果](artifacts/adaptive-professional-solving-20261205/results.json)；[专业正本](../knowledge/2026-11-27-professional-knowledge-and-leverage.md#2026-12-05-自适应求解的实际原件身份与依赖完整性审查)，既有INDEX及问题—方法图接入。未运行完整宿主/模型系统，未修改账户及main；未完成的完整源码/部署验证仍保留，非独立能力增益证据。
+
+### 2026-12-05｜自定义指令核心缺陷治理、专业知识参与推理与正向认知能力发展
+基线 e5455b695947733f31deae9872ec47ecfad0d400；实查Chi、Schwartz/Bransford、Spiro原件页图及关键段，Scardamalia原章相关段、C-K出版摘要、Min摘要、Yasunaga原论文§4/6/8；真实UCBAdmissions六院系数据V8复算6/6，描述性共同权重不等于因果，[结果](artifacts/knowledge-participation-20261205/results.json)、[程序](artifacts/knowledge-participation-20261205/recompute.mjs)，真实“留入口”思想的认知发展与[专业正本](../knowledge/2026-11-27-professional-knowledge-and-leverage.md#2026-12-05-专业知识辨识表征与生成性转化)。V3.3候选仅L3一处改写，L1/L2及自主编排保持。无独立模型试验、账户修改、main发布；MODEL_AB=NOT_RUN，UPLIFT=UNKNOWN。

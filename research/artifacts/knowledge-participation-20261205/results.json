@@ -1,0 +1,129 @@
+{
+  "source": "https://stat.ethz.ch/CRAN/web/packages/vcdinteractive/vignettes/ucb-admissions.html",
+  "inputColumnOrder": [
+    "department",
+    "menAdmitted",
+    "menRejected",
+    "womenAdmitted",
+    "womenRejected"
+  ],
+  "input": [
+    [
+      "A",
+      512,
+      313,
+      89,
+      19
+    ],
+    [
+      "B",
+      353,
+      207,
+      17,
+      8
+    ],
+    [
+      "C",
+      120,
+      205,
+      202,
+      391
+    ],
+    [
+      "D",
+      138,
+      279,
+      131,
+      244
+    ],
+    [
+      "E",
+      53,
+      138,
+      94,
+      299
+    ],
+    [
+      "F",
+      22,
+      351,
+      24,
+      317
+    ]
+  ],
+  "totals": {
+    "menApplicants": 2691,
+    "womenApplicants": 1835,
+    "menAdmitted": 1198,
+    "womenAdmitted": 557
+  },
+  "raw": {
+    "men": 0.4451876625789669,
+    "women": 0.30354223433242505,
+    "womenMinusMen": -0.14164542824654186
+  },
+  "standardized": {
+    "men": 0.3873185826894222,
+    "women": 0.4299553804607252,
+    "womenMinusMen": 0.04263679777130297
+  },
+  "rows": [
+    {
+      "department": "A",
+      "menApplicants": 825,
+      "womenApplicants": 108,
+      "menRate": 0.6206060606060606,
+      "womenRate": 0.8240740740740741,
+      "pooledWeight": 0.20614228899690676
+    },
+    {
+      "department": "B",
+      "menApplicants": 560,
+      "womenApplicants": 25,
+      "menRate": 0.6303571428571428,
+      "womenRate": 0.68,
+      "pooledWeight": 0.12925320371188687
+    },
+    {
+      "department": "C",
+      "menApplicants": 325,
+      "womenApplicants": 593,
+      "menRate": 0.36923076923076925,
+      "womenRate": 0.3406408094435076,
+      "pooledWeight": 0.20282810428634557
+    },
+    {
+      "department": "D",
+      "menApplicants": 417,
+      "womenApplicants": 375,
+      "menRate": 0.33093525179856115,
+      "womenRate": 0.34933333333333333,
+      "pooledWeight": 0.17498895271763146
+    },
+    {
+      "department": "E",
+      "menApplicants": 191,
+      "womenApplicants": 393,
+      "menRate": 0.2774869109947644,
+      "womenRate": 0.23918575063613232,
+      "pooledWeight": 0.12903225806451613
+    },
+    {
+      "department": "F",
+      "menApplicants": 373,
+      "womenApplicants": 341,
+      "menRate": 0.058981233243967826,
+      "womenRate": 0.07038123167155426,
+      "pooledWeight": 0.15775519222271323
+    }
+  ],
+  "checks": {
+    "total": true,
+    "menAdmitted": true,
+    "womenAdmitted": true,
+    "weightSum": true,
+    "rawDirection": true,
+    "standardizedDirection": true
+  },
+  "scope": "Descriptive rates and common pooled department weights, six departments in 1973. Not causal identification, independent model evaluation or present-day admissions analysis."
+}
