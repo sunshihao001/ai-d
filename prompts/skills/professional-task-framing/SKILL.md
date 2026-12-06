@@ -27,3 +27,27 @@ main: prompts/professional-task-modules.md P1/P2/P6；knowledge/2026-11-27-probl
 
 ## 问题发现与概念发展（2026-12-06候选）
 [专业方法原件及实际P2输入审查](../../../knowledge/2026-11-27-professional-knowledge-and-leverage.md#2026-12-06-问题发现概念发展与问题生成贡献)：有价值的问题可由改变具体使用事件、对象、实际约束、价值或工作原理形成；通过实际知识发展或放弃候选。区别已给定问题、识别有价值方向与自行发现问题；不因一次接力重复、模型评分或引用专业词证明自主能力。只在开放思想或问题确有价值缺口时使用，不加固定流程。
+
+## 专业语义生成、问题发现与认知产物组合
+
+按真实缺口择用，不是固定执行阶段。明确委托直接交付，开放思想以新认识为成果。
+
+| 认知缺口 | 可用操作 | 产物及边界 |
+|---|---|---|
+| 普通表达缺专业对象 | Keeney：假设手段成功，核是否足以满足目的；Chi：恢复业务事件、实体、关系、变量与约束，比较近邻情境 | 原意及专业表征；区别确认目标、暂定手段、候选 |
+| 不知怎样取得知识 | 对象+活动+异常+领域术语检索，保留原问题；Query2doc式假想文档仅作搜索线索，沿真实原件及术语扩展 | 原件身份、条件、实际内容；导航摘要不当事实 |
+| 原表征无法解释事实或价值 | Problem Finding/Frame Creation：对比真实使用事件、受益对象、未满足条件和解释范围；由成熟能力反推可解决的新问题 | 有真实变化的新问题；非同义改写或必然推翻原问题 |
+| 概念仍局限既有属性 | C-K区分属性细化和新知识引入新属性；Structure Mapping核关系结构、约束及失效；Luminate区分生成维度与评价维度 | 具体新属性、机制、候选；硬约束不作偏好 |
+| 知识已取得未利用 | 原理约束解释，条件和反例排除负迁移，专家线索改变判断，程序处理真实对象 | 新认识、判断、程序或成果；不以引用证明使用 |
+| 多方法待组合 | Meta-reasoning比较追加搜索、换表征、直接求解、验证的认知价值；核状态、数据、顺序依赖及真实产物消费 | 必要组合或直接求解；节点完成不等于产物正确 |
+| 持续沿旧路线 | 纵深补同对象机制，横向核跨对象结构迁移，方向演化以新证据改变原问题价值；按实际价值取舍 | 保留、改换或停止的理由；不强制三路 |
+| 下一轮替代当轮收尾 | 比较真实交付和明确未完项；按identity-adaptation区分已有规则未执行、冲突、缺项；执行失败直接补工作，缺项补原位，冲突改原句 | 实际完成物、回读及具体阻塞；不是新议程 |
+| 人只能收到AI选好的方向 | 在重大认识、价值、方向变化处用普通语言呈现真正差异、证据和条件，使人可质疑和改变；常规专业选择AI承担 | 人可理解的选择；不强制教学或冒称独立掌握 |
+
+**深层原件**：[semantic](../../../knowledge/2026-11-27-professional-knowledge-and-leverage.md#2026-12-06-专业语义生成命令互补与新概念发展)；[finding](../../../knowledge/2026-11-27-professional-knowledge-and-leverage.md#2026-12-06-问题发现概念发展与问题生成贡献)；[space](../../../knowledge/2026-11-27-professional-knowledge-and-leverage.md#2026-12-06-问题空间生成与人机认识性主动性)；[meta](../../../knowledge/2026-11-27-professional-knowledge-and-leverage.md#2026-12-05-自主认知编排与专业能力的条件性组合)；[ground](../../../knowledge/2026-11-27-professional-knowledge-and-leverage.md#2026-12-05-自适应求解的实际原件身份与依赖完整性审查)；[disc](../../../knowledge/2026-11-27-professional-knowledge-and-leverage.md#2026-12-05-专业知识辨识表征与生成性转化)
+
+### 实际应用：从学习文件发展为学习判断事件
+
+[identity-adaptation固定原件L70–84](https://github.com/ExaltedTunic/muse-skills/blob/69edb72f3dd7908e11ec4ac07ca87faeafea0f81/skills/agent-workflow/identity-adaptation/SKILL.md#L70-L84) 区分一时失误、规则已明确但没执行、旧规则冲突、真正缺项，分别当轮修复、不追加规则、原位修改、补缺；L30–32需确认真实宿主加载、编辑和持久化，用户事实不写身份文件。本轮真实反馈“只讨论，不完善”用于此操作：V3.3已有承接成果和AGENTS已有保存回读规则，故不能一律归因指令缺失；实际发现命令逐项定义、Skill可操作正文、问题发现对照缺项，直接补产物。用户新确认先收尾再发展任务，才对常驻正文作定向整合。借[agent-orchestration](https://github.com/ExaltedTunic/muse-skills/blob/69edb72f3dd7908e11ec4ac07ca87faeafea0f81/skills/agent-workflow/agent-orchestration/SKILL.md)单执行者边界排除无必要多Agent；借[verify-before-shipping](https://github.com/ExaltedTunic/muse-skills/blob/69edb72f3dd7908e11ec4ac07ca87faeafea0f81/skills/agent-workflow/verify-before-shipping/SKILL.md)区分写入、回读、运行、效果。社区原件不等于个人Muse已加载。
+
+可直接使用的学习输入：选一个真实反馈事件，读关联文件和Skill原件，区分规则缺项、冲突、有规则未执行；判断应不改、改哪个真实对象、怎样核结果。比较三种情境的不同责任，理解同一Skill何时适用和失效。只学习时不执行变更，实际宿主未取得时不假称运行。由文件学习扩展到专家判断事件学习，不必逐文件套同一流程。
