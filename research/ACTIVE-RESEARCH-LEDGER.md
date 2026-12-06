@@ -202,3 +202,7 @@ PR4起点8fb8f5edadf86ceeb31300ac6f526190e5e51a4c（206文件）；PR5固定079a
 
 ### 2026-12-06｜专业语义生成、专业命令组合与生成性认知引出（人工专项候选）
 基线 2965f0dea675eeb242ef632e86e9db7db63e7d7e；实读ROPE原文、What Prompts Don't Say、Query2doc方法和页图、Least-to-Most相关段、C-K 2003全文相关原件/页图、Sukhov等创意评价§4–6、Oregon/NJIT APEX服务和实际客户条件。对既有开放思想实际开展专业表征、专业查询、角色及活动关系恢复，产生“可借用完整专业判断活动”候选认识及两条具体输入；[专业正本](../knowledge/2026-11-27-professional-knowledge-and-leverage.md#2026-12-06-专业语义生成命令互补与新概念发展)、原问题形成Skill和INDEX/方法入口连接。无行业决定、外部经营操作、独立模型运行或增益证明；冻结24输入、V3.3、main和账户不改，不另建命令框架。MODEL_AB=NOT_RUN，UPLIFT=UNKNOWN。
+
+
+### 2026-12-06｜问题发现、概念发展与自主生成专业输入（人工专项候选）
+继承 684c6edfa7b7ca0a4ee36f15df150f4a7ad84527；实际读取Re-Search 2026-11 §3–6、RQ-Bench §3–7及真实数据说明、Evidence of problem exploration in creative designs方法/案例/讨论、Dorst出版摘要及2022综述、ResearchBench §4.3；用V8解析固定P2输入10/10共同提供Skill证据及失效分类，回读评价生成性条款，定位不能独立区分自主问题发现的范围限制，形成情境化输入及按需隔离的观察条件。增量[专业正本](../knowledge/2026-11-27-professional-knowledge-and-leverage.md#2026-12-06-问题发现概念发展与问题生成贡献)、既有Skill/索引/方法图；不改变V3.3、冻结24输入/评价、main或账户。未运行独立模型，外部论文报告非本项目实测，MODEL_AB=NOT_RUN、UPLIFT=UNKNOWN。
