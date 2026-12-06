@@ -206,3 +206,6 @@ PR4起点8fb8f5edadf86ceeb31300ac6f526190e5e51a4c（206文件）；PR5固定079a
 
 ### 2026-12-06｜问题发现、概念发展与自主生成专业输入（人工专项候选）
 继承 684c6edfa7b7ca0a4ee36f15df150f4a7ad84527；实际读取Re-Search 2026-11 §3–6、RQ-Bench §3–7及真实数据说明、Evidence of problem exploration in creative designs方法/案例/讨论、Dorst出版摘要及2022综述、ResearchBench §4.3；用V8解析固定P2输入10/10共同提供Skill证据及失效分类，回读评价生成性条款，定位不能独立区分自主问题发现的范围限制，形成情境化输入及按需隔离的观察条件。增量[专业正本](../knowledge/2026-11-27-professional-knowledge-and-leverage.md#2026-12-06-问题发现概念发展与问题生成贡献)、既有Skill/索引/方法图；不改变V3.3、冻结24输入/评价、main或账户。未运行独立模型，外部论文报告非本项目实测，MODEL_AB=NOT_RUN、UPLIFT=UNKNOWN。
+
+### 2026-12-06｜问题空间生成与认识性主动性（人工专项候选）
+继承 5f1c7d646b0c8fe48f515e30609b8aeb66e46ee8；实读Ananth等问题表征综述、2024理论性问题发现、Zhang 2022 §3.1–3.2、2026知识建构AI概念研究、Wu 2025及Lee CHI2025摘要/结论、Luminate项目说明和固定源码（5ad81fb3…），未取得可读论文全文HTML；实际使用现有README、AGENTS、V3.3与P2验收，区分模型好问题与人的可理解/可质疑/可选择的认识空间，形成候选概念及情境表达。将用户明确确认的三方向开放选择和问题空间思想归入README及思想史；专业机制进入[正本](../knowledge/2026-11-27-professional-knowledge-and-leverage.md#2026-12-06-问题空间生成与人机认识性主动性)、INDEX和既有方法入口。不改变V3.3、24份输入/评价、main、账户或运行系统；无独立模型实验或能力增长证明。
