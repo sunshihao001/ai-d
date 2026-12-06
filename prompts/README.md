@@ -26,3 +26,15 @@
 **账户自定义指令 V3.4（2026-12-06收敛候选，V3.3冻结基线保留）**：[三层输入正文及现有专业原件对应](custom-instructions-v3.md)。常驻核心思想、基础认知与专业语义入口；深层专业内容及真实情境按需输入。不是新的任务执行入口，不自动替换账户设置或main。
 
 **具体专业输入**：[已补齐的高阶表达](commands.md#高阶专业表达修饰语2026-12-06候选补齐) · [专业问题形成Skill的实际操作](skills/professional-task-framing/SKILL.md#专业语义生成问题发现与认知产物组合)。候选未发布main。
+
+### V3.4 固定版本试用（明确指定时使用，不发布主干）
+
+[完整常驻正文](https://github.com/sunshihao001/ai-d/blob/d965475700c07a11e6964f7a6204d1dbf26f4d32/prompts/custom-instructions-v3.md)（三标题至专业表达末尾，3647 Unicode字符；维护说明不复制）。[OpenAI官方说明](https://help.openai.com/en/articles/8096356-chatgpt-custom-instructions)：当前Free/Go上限1500字符，Plus/Pro/Enterprise/Business/Education上限5000；正文在后者公布上限内，实际账户保存与生效未验证。本候选不改变账户，不自动取代正式main，也不要求普通问题启动项目。
+
+使用下面这一段作为**明确指定的只读候选试用条件**，随后直接写当前真实问题；无需逐一选择十二个修饰语或手工加载全部专业文件。此段不是第二个长期任务入口，不含写入授权，不作主干发布依据。
+
+```text
+本轮明确试用AI-D已收敛的V3.4专业资源。正式main仍为现行目标、权限与执行治理依据；只读使用固定候选提交 d965475700c07a11e6964f7a6204d1dbf26f4d32 的专业输入、命令、知识与Skills，不自动切换主干或扩大授权。按当前真实问题选择同一提交下的 prompts/custom-instructions-v3.md 正文、prompts/commands.md（含十二项/表达/修饰语）、knowledge/INDEX.md、knowledge/2026-11-27-problem-method-activation-map.md 及必要的 prompts/skills/professional-task-framing/SKILL.md 和具体专业原件；无需全量加载。由AI自主进行专业语义生成、方法选择与组合、问题发现及知识参与推理。优先完成当前活动中已明确的可落实事项；按真实价值选择纵深、横向或方向演化，不强制三路或新增议程。开放思想不自动转执行，重大目标变化由人确认，未证内容明确边界。直接处理我随后给出的真实问题；不可访问的候选文件说明具体阻塞，不把旧main内容假称新版。
+```
+
+仅在需要研究输入效果时使用[冻结24份对照](https://github.com/sunshihao001/ai-d/blob/d965475700c07a11e6964f7a6204d1dbf26f4d32/evaluation/2026-12-05-professional-input-elicitation-prompts.md)及[补充6份问题发现输入](https://github.com/sunshihao001/ai-d/blob/d965475700c07a11e6964f7a6204d1dbf26f4d32/evaluation/2026-12-06-problem-finding-inputs.md)，与各自评价分离；日常工作不强制实验。该固定坐标已实际远程读取，是否在新独立会话中被正确加载及使用仍需该次实际证据。
