@@ -610,3 +610,29 @@ lint.py（blob d4c31f513adc6852df995434c8703a617087ca62）数字筛查用无符�
 - **成果反馈**：以实际专业对象、所用知识及其具体贡献、生成的可用成果、来源与版本、未解条件和下一可行动作为接力依据。按已授权的保存范围反馈 AI-D，使后续 GPT 或其他载体可真实读取；区分研究继承、原生能力调用、持续运行和专业效果验证。若载体不满足实际需求，可比较其他成熟执行方式，不将 Muse 固化为长期唯一选择。
 
 适用：AI-D 向 Muse 或其他实际执行环境迁移研究、委托后续专业工作与诊断承接失败。按实际问题调用 K-CAP/K-RUNTIME/K-CONT/K-EVAL/K-GOAL；不新增流程、角色或默认全量加载。证据性质：用户本轮确认的思想与方向修正，非 Muse 实例接入、原生 Skill 注册、独立运行或能力增益证明。本条不变更既有调度、账户、权限或研究分支发布条件。
+
+## 2026-12-08｜原生智能增强：跨域启发、创造性认识与持续发现
+
+接续本审查分支开放智能增强V4.0，用户要求固定参考项目并逐个吸收有效机制。定位与固定文件坐标见[来源登记](source-register-2026-11-05.md#2026-12-08开放智能增强六项参考项目)。本节是按需专业资源，不是新的常驻规则、步骤、强制调用清单或账户指令。以下均为本轮实读后的独立中文归纳；未复制外部整段提示词、安装软件或运行其模型管线。
+
+### AR Science：跨域结构映射与成熟方法发现
+[固定Skill](https://github.com/andrew7shen/ar_science/blob/c28fb9b2387cca51b0c28654dcad5380bd273fb1/skills/analogical-reasoning/SKILL.md)，blob 070a384b0f616873f0bad2e3d92d5f0c09c2c9be。上轮Skill访问失败已恢复。第一段提示恢复对象、功能、关系及其他领域映射，第二段针对目标领域实体与共享关系寻找已经存在的方法，再带回原问题。强处是改变搜索词与检索对象，而非仅说“跨领域思考”。适用于直接求解反复趋同、其他领域可能已处理相同机制的难题。具体操作：用原问题的实体与作用关系建立对应，找目标领域原件，恢复其处理关系的具体机制，回到原问题核条件、因果与失败差异。不能仅凭映射证明可迁移；原Skill末尾明确警告模型生成引文可能失真，必须真实回读来源。固定3领域/3方案、JSON及单独LLM调用是该项目工作条件，不复制为GPT默认要求。论文[2605.11258v1](https://arxiv.org/html/2605.11258v1)为作者研究，非当前模型效果。
+可选表达：如果当前领域的常规方案无法推进，寻找在功能关系上真正相似的其他专业问题，了解它们已有的具体解决办法，并判断哪些机制能够迁移回来。
+
+### Idea-Catalyst：外部知识改变问题表征
+[固定prompts.py](https://github.com/pkargupta/idea_catalyst/blob/96ab10f6bcb1f54e41aca45c1fcc4a5663c4f1cb/prompts.py)，blob 3dbf2d4ba72cb861e58545533c58302ceb78aead。读取初始分解、目标域分析/缺口、跨域查询/分析函数导航及目标域重表征、整合的实际提示。关键区别：同一瓶颈保持两种表述，一种保留专业词和实际对象，另一种用机制关系描述；先理解本领域已经解决什么，再取得外域的解释性知识，不要求外域已有直接方案；最后重情境化并形成具体创意片段。双表征防止泛化丢掉关键领域条件；能理解机制而没有现成方法也是有价值增量。适合问题尚未成熟、概念固着、现有搜索难以产生新认识时。回到原对象核变量、约束及适用条件，区分原作者结论与迁移假设。七个函数、固定数量、域名枚举及Pydantic格式服务其科学检索系统，不转为每轮GPT流程。[论文](https://arxiv.org/html/2603.12226v1)为特定实验，未复跑。
+可选表达：保留实际专业问题的具体含义，同时从更普遍的机制重新认识它；借助其他领域已有思想改变对问题的理解，再回到真实对象发展可能的认识和方法。
+
+### AutoDiscovery：知识改变后续发现的价值
+[Surprisal](https://github.com/allenai/asta-autodiscovery/blob/69184c8ea1177ad76e79abb202b93633a195da95/docs/autodiscovery/surprisal.md)、[假设生成](https://github.com/allenai/asta-autodiscovery/blob/69184c8ea1177ad76e79abb202b93633a195da95/docs/autodiscovery/hypothesis_generation.md)、[beliefs.py](https://github.com/allenai/asta-autodiscovery/blob/69184c8ea1177ad76e79abb202b93633a195da95/packages/autodiscovery/src/autodiscovery/beliefs.py)。根据已加载数据及此前实验生成新可证伪关系；审查通过的实验才参与奖励。默认boolean_cat将模型多次判断转换为分数票，Beta初始参数(.5,.5)，证据票权重2，默认均值变化除以.2作为奖励；online beliefs可将此前惊奇发现纳入后续先验判断。此为模型判断构造的启发式量，不等同来自独立证据的校准统计概率。后续论文[2606.29182](https://arxiv.org/abs/2606.29182)摘要实核：历史发现检索用于更新预期、过滤重复奖励；全文HTML本轮访问失败，未复核全部实验。发现的价值应相对于有效历史认识，而不是模型每轮的静态背景知识。保留推翻已有判断的负例；不强制把哲学/审美/开放研究量化成惊奇奖励。
+本轮独立算术复核（JS执行5/5通过；不是运行AutoDiscovery）：依文档先验Beta(2.25,3.75)，五次肯定证据，后验Beta(12.25,3.75)，均值.375→.765625，奖励1.953125。构造对照：若已有证据已令同样五票规模的先验为Beta(5.5,.5)，相同肯定证据后均值.916667→.96875，奖励.260417；若全否定证据则后验均值.34375、奖励2.864583。仅示范先验改变如何影响信息价值，不证明LLM实际更新或先验选择正确。
+可选表达：以已获得且仍有效的知识重新判断哪些发现真正改变了认识，区分重复确认、扩展条件和实质反证，让新认识改变后续探索。
+
+### RE-idea-generation：不同性质的创造操作及方向更新
+[creative-thinking-for-research](https://github.com/Research-Equality/RE-idea-generation/blob/f0fb69c6d0afe44ad10ab829096ab24a7ff30824/skills/creative-thinking-for-research/SKILL.md)与[direction-evolution](https://github.com/Research-Equality/RE-idea-generation/blob/f0fb69c6d0afe44ad10ab829096ab24a7ff30824/skills/direction-evolution/SKILL.md)。第一份提供八种不同创造操作：跨框架重组、换表征、关系类比、改变软/隐含约束、反转假设、上下抽象、从新出现的条件发现邻近可能性、保留矛盾寻找新解释。第二份侧重后验方向判断：保留支持/反证、把思想本身与当前实现的失败分开，只改变证据所影响的方向。最有用的是针对实际固着方式选择一种操作：目标错位换目标表征，手段固着检查是否为真实必要条件，技术条件变化寻找新可行事项，局部失败不直接否定上位思想。原文件的理论归属及“最高影响”等普遍断言尚需查各原始研究；时间配额、固定矩阵和研究阶段属于作者的专项设计，不采用为默认。可选表达：辨认当前认识中被误当成必然条件的假设，尝试不同表征或新出现的能力，看它们能打开哪些真正不同的可能性。
+
+### Pi与mini-SWE-agent：认知自主不等于没有专业操作条件
+[Pi现行系统提示构建](https://github.com/earendil-works/pi/blob/902cd683f234766a8c5e47266b5036de06d4898b/packages/coding-agent/src/core/system-prompt.ts)、[Skills说明](https://github.com/earendil-works/pi/blob/902cd683f234766a8c5e47266b5036de06d4898b/packages/coding-agent/docs/skills.md)。实读：短前言、工具规则、项目上下文、技能目录及独立section；section diff可移除已不需要的段落；技能名称/描述/路径先进入上下文，正文按需读取，模型漏选时可明确调用；这并不等于默认不加载项目指令。旧badlogic/pi-mono访问异常，已通过现行earendil-works/pi恢复；2025作者旧博文不能证明今天全部功能。[mini.yaml](https://github.com/SWE-agent/mini-swe-agent/blob/04d809ceab9df28f9adaed044884180159172930/src/minisweagent/config/mini.yaml)实读：极短系统前言，但任务模板包含查代码、复现、修复、验证、边缘测试、终止命令及shell状态限制；工具返回限制与格式错误恢复均有具体指令。不能以“100行Agent”推断全部提示词短或无约束。两者共同支持把具体工作条件留给具体任务、把知识详细正文留给相关工作，不将所有操作指导常驻。GPT没有Pi的自动技能目录和section patch保证，能做的是自然语言按需读取；未装宿主或执行mini。前两者为工程设计证据，非开放创造的直接效果证明。
+
+### 本轮实质综合与采用
+例：此前AI-D将“怎样保证GPT调用已有知识”视为需要长期指令解决的难题。利用AR的功能关系映射（资源/访问成本/实际任务）、Idea-Catalyst的双表征、Pi的实际延迟读取与既有[信息获取决策](../cases/2026-12-08-information-acquisition-handoff.md)，更具体地得到候选认识：知识选择可以看作有成本的调查行为，关键不是调用率，而是它能否改变当前认识/判断/行动，且未知收益不能被固定候选集合中的净值计算穷尽。因此原生智能先发展问题与专业资源随时参与相互兼容，不强制先独立后检索；必要事实先取证，开放思考可先独立形成认识。AutoDiscovery则提醒后续接力要改变“什么值得再研究”，而不只列历史成果。RE方向演化区分当前提示实现失败与AI-D根本思想的有效性。该综合为本轮实际新推论，不宣称因果提升或首次提出。六项目分开使用，保留既有V4.0全文与专业资产；不增加总提示词、分类、角色、固定阶段或商品匹配任务。主要关联已有K-UNKNOWN/K-CAP/K-SEARCH/K-PROMPT/K-CONT/K-EVOLVE；必要时深入原件。
