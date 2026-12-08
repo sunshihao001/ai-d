@@ -168,3 +168,5 @@
 - **GPT模型与LM Head学习**：[同一固定正文](https://github.com/sunshihao001/ai-d/blob/788648df6a231c86fa28bfff0e32b9e5ac3d74a1/research/open-development/C/2026-12-04-feed-data-audit-and-professional-transfer.md)末尾“同轮学习原件恢复与独立数学复算”，K-LEARN；姜岳Day08/09、交叉熵梯度、固定h局部实验，非完整训练。按对象选择原件，不因文件标题遗漏。
 
 **2026-12-07｜专业认知资源继承与自主执行载体（用户确认）**：[专业正本](2026-11-27-professional-knowledge-and-leverage.md#2026-12-07-专业认知资源继承与自主执行载体) · [思想史](../research/AI-D-THOUGHT-EVOLUTION.md#2026-12-07-专业认知积累与自主执行载体的关系纠偏)。K-GOAL/K-CAP/K-RUNTIME/K-CONT/K-EVAL。Muse 用于继承 GPT/AI-D 已有专业认知资源并自主开展后续专业活动；优先真实知识利用与成果反馈，仅在具体承接或运行缺口出现时研究宿主，不把智能体内部建设替代专业发展。未证明接入、持续运行或能力增益，不改变授权。
+
+**2026-12-08｜开放智能增强（审查候选）**：[专业知识](2026-11-27-professional-knowledge-and-leverage.md#2026-12-08原生智能增强跨域启发创造性认识与持续发现) · [六项目固定原件](source-register-2026-11-05.md#2026-12-08开放智能增强六项参考项目)。AR结构迁移、Idea-Catalyst双表征与启发、AutoDiscovery动态预期、RE创造操作/方向更新、Pi/mini的按需指导；作为可选专业资源，非新增常驻指令。六项源码/文档选读、算术5/5检查，未运行外部模型管线。V4.0保持不变，main未发布。
