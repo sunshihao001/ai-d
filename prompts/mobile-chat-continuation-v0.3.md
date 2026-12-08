@@ -27,7 +27,7 @@
 - 九阶段：[知识生命周期](../knowledge/foundations/knowledge-lifecycle-nine-stages.md)诊断知识形成、理解、关联、转化、验证与进化断点；[组织规范](../knowledge/foundations/organization-protocol.md)3B/4A保存颗粒度和变更影响；[跨层锚点](../knowledge/foundations/cross-layer-project-anchors.md)按真实依赖检查受影响目标与产物。
 - 12流程/4路径：[全局流程](../planning/process-architecture.json)；G1–G3目标/选择/授权，C1–C5研究/知识/组合/执行/交付，S1–S4资源/治理/接力/进化；F1需求到成果、F2外部能力到知识、F3失败到修复、F4中断到下一交付。依据真实输入输出跨轮组合。
 - 实际方法：[任务形成](skills/professional-task-framing/SKILL.md)、[专业搜索](skills/professional-search/SKILL.md)、[原件转化](skills/professional-source-to-knowledge/SKILL.md)、[验收接力](skills/evidence-handoff-review/SKILL.md)。Claude学习分支固定[接力契约](https://github.com/sunshihao001/ai-d/blob/be1279c07fc4fd1f8fbaabffb6cc76cce4a5a65a/research/claude-engineering-learning/design-assets/research-knowledge-workflow/references/handoff-and-recovery.md)：产物形成与验收分开，依赖变化只复核受影响部分；人工语义使用不冒称原生加载。
-- 主干以外的24分支（含main）的盘点来自上一轮；具体专业资源按实际任务读取，非全部分支知识已经归并。候选原件和实际成果比重复生成研究概述重要。
+- 24个远程分支（含main）的盘点来自上一轮；具体专业资源按实际任务读取，非全部分支知识已经归并。候选原件和实际成果比重复生成研究概述重要。
 - 外部成熟参照：Anthropic长程工作、Planning with Files、Hermes Kanban、EvoScientist；继承增量交付、状态与原件分离、产物依赖、经验提取思想，不宣称GPT实现其运行机制。
 
 ## 四、本轮实际使用及验收
