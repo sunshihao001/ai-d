@@ -1,0 +1,319 @@
+{
+  "baseline": "585facb9d22242f497c9ee2f86d00f70956b547a",
+  "scriptBlob": "82f65df5ce3078ce0dbc64bff04985f9b0c5fc55",
+  "execution": "same JS function and fixtures executed in V8; no third-party software or live API",
+  "passed": 18,
+  "total": 18,
+  "realEvidence": "WDC public negative pair and manufacturer model spec comparison; API wrapper IDs, score and other regression inputs are synthetic",
+  "results": [
+    {
+      "id": "WDC-public-negative",
+      "passed": true,
+      "result": {
+        "id": 1,
+        "productId": 101,
+        "status": "UNPROCESSED",
+        "identity": "DISTINCT",
+        "recommendation": "PROPOSE_REJECT",
+        "reason": [
+          "VERIFIED_DISTINCTION"
+        ],
+        "decision": null,
+        "externalAction": false
+      }
+    },
+    {
+      "id": "manufacturer-cross-language-model",
+      "passed": true,
+      "result": {
+        "id": 1,
+        "productId": 101,
+        "status": "UNPROCESSED",
+        "identity": "SAME",
+        "recommendation": "MODEL_IDENTITY_ONLY",
+        "reason": [],
+        "decision": null,
+        "externalAction": false
+      }
+    },
+    {
+      "id": "model-not-sellable-unit",
+      "passed": true,
+      "result": {
+        "id": 1,
+        "productId": 101,
+        "status": "UNPROCESSED",
+        "identity": "UNRESOLVED",
+        "recommendation": "REVIEW",
+        "reason": [
+          "MODEL_NOT_SELLABLE_UNIT",
+          "RAW_SCORE_NOT_PROBABILITY"
+        ],
+        "decision": null,
+        "externalAction": false
+      }
+    },
+    {
+      "id": "high-score-no-proof",
+      "passed": true,
+      "result": {
+        "id": 1,
+        "productId": 101,
+        "status": "UNPROCESSED",
+        "identity": "UNRESOLVED",
+        "recommendation": "REVIEW",
+        "reason": [
+          "RAW_SCORE_NOT_PROBABILITY"
+        ],
+        "decision": null,
+        "externalAction": false
+      }
+    },
+    {
+      "id": "evidence-wrong-product",
+      "passed": true,
+      "result": {
+        "id": 1,
+        "productId": 101,
+        "status": "UNPROCESSED",
+        "identity": "UNRESOLVED",
+        "recommendation": "REVIEW",
+        "reason": [
+          "EVIDENCE_BINDING_MISSING_OR_WRONG"
+        ],
+        "decision": null,
+        "externalAction": false
+      }
+    },
+    {
+      "id": "missing-status-vs-false",
+      "passed": true,
+      "result": {
+        "id": 1,
+        "productId": 101,
+        "status": "REJECTED",
+        "identity": "DISTINCT",
+        "recommendation": "KEEP_REJECTED",
+        "reason": [
+          "VERIFIED_DISTINCTION"
+        ],
+        "decision": null,
+        "externalAction": false
+      }
+    },
+    {
+      "id": "invalid-null-status",
+      "passed": true,
+      "result": {
+        "id": 1,
+        "productId": 101,
+        "status": "UNKNOWN",
+        "identity": "UNRESOLVED",
+        "recommendation": "REVIEW",
+        "reason": [
+          "INVALID_STATUS"
+        ],
+        "decision": null,
+        "externalAction": false
+      }
+    },
+    {
+      "id": "existing-match-destructive-boundary",
+      "passed": true,
+      "result": {
+        "id": 1,
+        "productId": 101,
+        "status": "APPROVED",
+        "identity": "DISTINCT",
+        "recommendation": "ESCALATE_EXISTING_MATCH",
+        "reason": [
+          "VERIFIED_DISTINCTION"
+        ],
+        "decision": null,
+        "externalAction": false
+      }
+    },
+    {
+      "id": "approved-no-url-id",
+      "passed": true,
+      "result": {
+        "id": 1,
+        "productId": 101,
+        "status": "APPROVED",
+        "identity": "UNRESOLVED",
+        "recommendation": "REVIEW",
+        "reason": [
+          "MISSING_TRACKED_URL_ID"
+        ],
+        "decision": null,
+        "externalAction": false
+      }
+    },
+    {
+      "id": "conflicting-evidence",
+      "passed": true,
+      "result": {
+        "id": 1,
+        "productId": 101,
+        "status": "UNPROCESSED",
+        "identity": "UNRESOLVED",
+        "recommendation": "REVIEW",
+        "reason": [
+          "EVIDENCE_CONFLICT"
+        ],
+        "decision": null,
+        "externalAction": false
+      }
+    },
+    {
+      "id": "pack-quantity-difference",
+      "passed": true,
+      "result": {
+        "id": 1,
+        "productId": 101,
+        "status": "UNPROCESSED",
+        "identity": "DISTINCT",
+        "recommendation": "PROPOSE_REJECT",
+        "reason": [
+          "VERIFIED_DISTINCTION"
+        ],
+        "decision": null,
+        "externalAction": false
+      }
+    },
+    {
+      "id": "synthetic-positive",
+      "passed": true,
+      "result": {
+        "id": 1,
+        "productId": 101,
+        "status": "UNPROCESSED",
+        "identity": "SAME",
+        "recommendation": "PROPOSE_PROMOTE",
+        "reason": [],
+        "decision": null,
+        "externalAction": false
+      }
+    },
+    {
+      "id": "unverified-evidence",
+      "passed": true,
+      "result": {
+        "id": 1,
+        "productId": 101,
+        "status": "UNPROCESSED",
+        "identity": "UNRESOLVED",
+        "recommendation": "REVIEW",
+        "reason": [
+          "EVIDENCE_INVALID"
+        ],
+        "decision": null,
+        "externalAction": false
+      }
+    },
+    {
+      "id": "calibrated-scenario-90",
+      "passed": true,
+      "result": {
+        "id": 1,
+        "productId": 101,
+        "status": "UNPROCESSED",
+        "identity": "UNRESOLVED",
+        "recommendation": "REVIEW",
+        "reason": [
+          "RAW_SCORE_NOT_PROBABILITY",
+          "RISK_ADVICE_NOT_IDENTITY_PROOF"
+        ],
+        "decision": {
+          "risks": {
+            "merge": 19.999999999999996,
+            "reject": 8,
+            "refer": 3
+          },
+          "minimum": 3,
+          "preferred": [
+            "refer"
+          ],
+          "queryNet": -0.2799999999999989
+        },
+        "externalAction": false
+      }
+    },
+    {
+      "id": "calibrated-scenario-95",
+      "passed": true,
+      "result": {
+        "id": 1,
+        "productId": 101,
+        "status": "UNPROCESSED",
+        "identity": "UNRESOLVED",
+        "recommendation": "REVIEW",
+        "reason": [
+          "RAW_SCORE_NOT_PROBABILITY",
+          "RISK_ADVICE_NOT_IDENTITY_PROOF"
+        ],
+        "decision": {
+          "risks": {
+            "merge": 19.999999999999996,
+            "reject": 8,
+            "refer": 3
+          },
+          "minimum": 3,
+          "preferred": [
+            "refer"
+          ],
+          "queryNet": 1.099999999999999
+        },
+        "externalAction": false
+      }
+    },
+    {
+      "id": "uncalibrated-score",
+      "passed": true,
+      "result": {
+        "id": 1,
+        "productId": 101,
+        "status": "UNPROCESSED",
+        "identity": "UNRESOLVED",
+        "recommendation": "REVIEW",
+        "reason": [
+          "RAW_SCORE_NOT_PROBABILITY"
+        ],
+        "decision": null,
+        "externalAction": false
+      }
+    },
+    {
+      "id": "wrong-probability-binding",
+      "passed": true,
+      "result": {
+        "id": 1,
+        "productId": 101,
+        "status": "UNPROCESSED",
+        "identity": "UNRESOLVED",
+        "recommendation": "REVIEW",
+        "reason": [
+          "RAW_SCORE_NOT_PROBABILITY"
+        ],
+        "decision": null,
+        "externalAction": false
+      }
+    },
+    {
+      "id": "invalid-probability",
+      "passed": true,
+      "result": {
+        "id": 1,
+        "productId": 101,
+        "status": "UNPROCESSED",
+        "identity": "UNRESOLVED",
+        "recommendation": "REVIEW",
+        "reason": [
+          "RAW_SCORE_NOT_PROBABILITY"
+        ],
+        "decision": null,
+        "externalAction": false
+      }
+    }
+  ]
+}
