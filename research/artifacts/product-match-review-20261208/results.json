@@ -1,11 +1,132 @@
 {
   "baseline": "585facb9d22242f497c9ee2f86d00f70956b547a",
-  "scriptBlob": "82f65df5ce3078ce0dbc64bff04985f9b0c5fc55",
-  "execution": "same JS function and fixtures executed in V8; no third-party software or live API",
-  "passed": 18,
-  "total": 18,
-  "realEvidence": "WDC public negative pair and manufacturer model spec comparison; API wrapper IDs, score and other regression inputs are synthetic",
+  "scriptBlob": "2334b4b43389d422a996645d562e0631925cc401",
+  "execution": "Exact candidate script executed in isolated JS V8 with captured output; no third-party software or live API",
+  "passed": 23,
+  "total": 23,
+  "realEvidence": "WDC 2017 public negative pair and GIGABYTE cross-language model specification comparison; all API wrappers and other fact flags are synthetic, not external source proofs.",
+  "priorRun": {
+    "ref": "6db212a137a2bf82d9bb4b2b2e70b3878b5bed7b",
+    "passed": 18,
+    "total": 18
+  },
   "results": [
+    {
+      "id": "cross-scope-model-conflict",
+      "passed": true,
+      "result": {
+        "id": 1,
+        "productId": 101,
+        "status": "UNPROCESSED",
+        "identity": "UNRESOLVED",
+        "recommendation": "REVIEW",
+        "reason": [
+          "EVIDENCE_CONFLICT"
+        ],
+        "decision": null,
+        "externalAction": false
+      }
+    },
+    {
+      "id": "cross-scope-unit-conflict",
+      "passed": true,
+      "result": {
+        "id": 1,
+        "productId": 101,
+        "status": "UNPROCESSED",
+        "identity": "UNRESOLVED",
+        "recommendation": "REVIEW",
+        "reason": [
+          "EVIDENCE_CONFLICT"
+        ],
+        "decision": null,
+        "externalAction": false
+      }
+    },
+    {
+      "id": "missing-query-90",
+      "passed": true,
+      "result": {
+        "id": 1,
+        "productId": 101,
+        "status": "UNPROCESSED",
+        "identity": "UNRESOLVED",
+        "recommendation": "REVIEW",
+        "reason": [
+          "RAW_SCORE_NOT_PROBABILITY",
+          "RISK_ADVICE_NOT_IDENTITY_PROOF"
+        ],
+        "decision": {
+          "risks": {
+            "merge": 19.999999999999996,
+            "reject": 8,
+            "refer": 3
+          },
+          "minimum": 3,
+          "preferred": [
+            "refer"
+          ],
+          "queryNet": -0.20000000000000007
+        },
+        "externalAction": false
+      }
+    },
+    {
+      "id": "missing-query-20",
+      "passed": true,
+      "result": {
+        "id": 1,
+        "productId": 101,
+        "status": "UNPROCESSED",
+        "identity": "UNRESOLVED",
+        "recommendation": "REVIEW",
+        "reason": [
+          "RAW_SCORE_NOT_PROBABILITY",
+          "RISK_ADVICE_NOT_IDENTITY_PROOF"
+        ],
+        "decision": {
+          "risks": {
+            "merge": 19.999999999999996,
+            "reject": 8,
+            "refer": 3
+          },
+          "minimum": 3,
+          "preferred": [
+            "refer"
+          ],
+          "queryNet": 1.9000000000000004
+        },
+        "externalAction": false
+      }
+    },
+    {
+      "id": "informative-failure-unknown",
+      "passed": true,
+      "result": {
+        "id": 1,
+        "productId": 101,
+        "status": "UNPROCESSED",
+        "identity": "UNRESOLVED",
+        "recommendation": "REVIEW",
+        "reason": [
+          "RAW_SCORE_NOT_PROBABILITY",
+          "QUERY_FAILURE_MODEL_UNKNOWN",
+          "RISK_ADVICE_NOT_IDENTITY_PROOF"
+        ],
+        "decision": {
+          "risks": {
+            "merge": 19.999999999999996,
+            "reject": 8,
+            "refer": 3
+          },
+          "minimum": 3,
+          "preferred": [
+            "refer"
+          ]
+        },
+        "externalAction": false
+      }
+    },
     {
       "id": "WDC-public-negative",
       "passed": true,
